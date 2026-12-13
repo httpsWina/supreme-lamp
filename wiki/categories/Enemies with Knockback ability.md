@@ -1,0 +1,87 @@
+# Category: Enemies with Knockback ability (83 articles)
+
+Files in wiki/articles/:
+
+- Ange Lackey.md
+- Angelic Sleipnir.md
+- Anji Yukyuzan (Enemy).md
+- Ashura (Enemy).md
+- Aura (Enemy).md
+- Baki Hanma (Enemy).md
+- Bears Be Back.md
+- Bears Be Bare.md
+- Betakkuma (Enemy).md
+- Black Marmod.md
+- Bridal Princess Punt (Enemy).md
+- Call Center Cat (Enemy).md
+- Cat God.md
+- Chocolate Cat (Enemy).md
+- Christmas D.md
+- Chun-Li (Enemy).md
+- Count Owlbrow.md
+- Crazed Titan Cat (Enemy).md
+- CyberFace.md
+- Dark Cyclone.md
+- Diabrollow.md
+- Dot Hero.md
+- E. Honda (Enemy).md
+- Elder Sloth.md
+- Festive Otter.md
+- Firecracker.md
+- Gato Amigo (Enemy).md
+- Gigahaniwan.md
+- Guard Emperor Nyandam.md
+- Gudegude à la mode (Enemy).md
+- H. Nah.md
+- Haniwanwan.md
+- HAPPI & Maji Cat & Cat (Enemy).md
+- HAPPI (Enemy).md
+- Iron Claw X (Enemy).md
+- J.J. Jackrabbit.md
+- Kabuki Ashura (Enemy).md
+- Kagamine Rin & Len (Enemy).md
+- Ken (Enemy).md
+- King Wahwah.md
+- Large Red Ball.md
+- Log.md
+- Lookout Guard Face.md
+- Lord Gravey.md
+- Lucky Sloth.md
+- Lutrinae Gokurakko.md
+- M. Ost.md
+- Manic Jamiera Cat (Enemy).md
+- Masked Okame.md
+- Mega-Mooth.md
+- MikuGory.md
+- Mind-Controlled Gold Ranger.md
+- Mr. Mole.md
+- Ms. Madonna.md
+- Naughty Woody (Enemy Base).md
+- Neko-Musume (Enemy).md
+- Nimoy Bore.md
+- Nuclear Dragon King Berius (PC Enemy).md
+- Nutcracker Witch (Enemy).md
+- Pigge Victorious.md
+- Pinky Bear.md
+- Poultrio.md
+- Puffsley's Comet.md
+- Red EnerG.md
+- Ren Katagiri (Enemy).md
+- Ryoga Hibiki (Enemy).md
+- Samurai Doggy.md
+- Scissoroo.md
+- Selena.md
+- Setsuko (Enemy).md
+- Shakurel Panda (Enemy).md
+- Shaman Khan (Enemy).md
+- Sonic (Enemy).md
+- South Seas Doge.md
+- Super Metal Hippoe.md
+- The 4th Angel (Enemy).md
+- The Red Malice.md
+- Trolly Blogger.md
+- Unit-13's False Evolution.md
+- Wafer Cat XL (Enemy).md
+- White Wind.md
+- Wondermaria (Enemy).md
+- Zigge.md

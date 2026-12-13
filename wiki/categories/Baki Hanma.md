@@ -1,0 +1,41 @@
+# Category: Baki Hanma (37 articles)
+
+Files in wiki/articles/:
+
+- Baki Cat (Special Cat).md
+- Baki Hanma (Enemy).md
+- Baki Hanma (Uber Rare Cat).md
+- Baki Hanma Collaboration Event.md
+- Baki Hanma Collaboration Event_Event Gacha.md
+- Champion of the Underground Arena.md
+- Chinese Martial Arts Pugilist.md
+- Doppo Cat (Special Cat).md
+- Jack Hammer (Enemy).md
+- Jack Hammer (Uber Rare Cat).md
+- Japan's Greatest Brawler.md
+- Kaioh Cat (Special Cat).md
+- Kaoru Hanayama (Enemy).md
+- Kaoru Hanayama (Uber Rare Cat).md
+- Katsumi Orochi (Enemy).md
+- Katsumi Orochi (Uber Rare Cat).md
+- Li'l Baki (Special Cat).md
+- Ogre Cat (Super Rare Cat).md
+- Pit Fighter.md
+- Retsu Kaioh (Enemy).md
+- Retsu Kaioh (Uber Rare Cat).md
+- Scion of the Hanayama Group.md
+- Son of the Strongest Thing.md
+- The Lethal Weapon of Karate.md
+- The Master of Chinese Kenpo.md
+- The Warrior With Demon Blood.md
+- Vs Baki Hanma.md
+- Vs Baki Hanma_The Strongest Student Lv.1~10.md
+- Vs Jack Hammer.md
+- Vs Jack Hammer_Bite for Bite Lv.1~10.md
+- Vs Kaoru Hanayama.md
+- Vs Kaoru Hanayama_We're Still Doing This_ Lv.1~10.md
+- Vs Katsumi Orochi.md
+- Vs Katsumi Orochi_Beyond Supersonic Lv.1~10.md
+- Vs Retsu Kaioh.md
+- Vs Retsu Kaioh_I Don't Mind One Bit Lv.1~10.md
+- Young Leader of Shinshinkai.md

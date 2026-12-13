@@ -1,0 +1,63 @@
+# Category: Red Enemies (59 articles)
+
+Files in wiki/articles/:
+
+- Archbaron Face.md
+- B.B.Bunny.md
+- Baron Face.md
+- Baron Seal.md
+- Bears Be Back.md
+- Berserkory.md
+- Blinky Kory.md
+- Bore.md
+- Capy.md
+- Casaurian Ahirujo.md
+- Christmas D.md
+- Commander Hannya.md
+- Commander Nyandam.md
+- CTO Seal.md
+- Dark Emperor Santa.md
+- Doctor K.O.md
+- Dot Hero.md
+- Evil Emperor Nyandam.md
+- Firecracker.md
+- Ginger Snache.md
+- Guard Emperor Nyandam.md
+- Hackey.md
+- Hannya.md
+- Infernal Pegasus Deonil.md
+- J.J. Jackrabbit.md
+- J.K. Bun Bun.md
+- Johnnyleon.md
+- Kaijin Doge.md
+- Ken (Enemy).md
+- Knuckles (Enemy).md
+- Large Red Ball.md
+- Le'Prude.md
+- Li'l Bore.md
+- Li'l Nyandam (Enemy).md
+- Lord Enma.md
+- Masked Okame.md
+- One Horn.md
+- Pigge Back.md
+- Pigge Victorious.md
+- Pigge.md
+- Poultrio.md
+- Professor A.md
+- Puffzerker.md
+- Raynard.md
+- Red Cyclone.md
+- Red EnerG.md
+- Red Marmod.md
+- Red Slug.md
+- Red Wind.md
+- Sage of Logic Newtone.md
+- Samurai Doggy.md
+- Sho Ayanokoji (Enemy).md
+- Shy Boy.md
+- Sir Seal.md
+- St. Pigge the 2nd.md
+- Tasmanian Giant Crab (Enemy).md
+- The Red Malice.md
+- Two Can.md
+- Zangief (Enemy).md

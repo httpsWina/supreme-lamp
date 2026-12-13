@@ -1,0 +1,64 @@
+# Category: Princess Punt Sweets (60 articles)
+
+Files in wiki/articles/:
+
+- Bridal Princess Punt (Enemy).md
+- Calette (Uber Rare Cat).md
+- Cat Princess (Special Cat).md
+- Competing for the Princess.md
+- Cow Princess (Rare Cat).md
+- Crazed Princess Punt (Uber Rare Cat).md
+- For The Princess' Eyes Only.md
+- Forbidden Sweets Are Like Nectar.md
+- Gekirinchi (Enemy).md
+- Herme (Uber Rare Cat).md
+- High Heels and Chamomile.md
+- Hina (Super Rare Cat).md
+- HMS Princess (Uber Rare Cat).md
+- How Do You Say Yurinchi_.md
+- In A Rush_ Kick!.md
+- Ineffective Kick.md
+- Judgment (Enemy).md
+- Kerihime (form 1) (Enemy).md
+- Kerihime (form 2) (Enemy).md
+- Kerihime (Special Cat).md
+- Kicks Over Flowers.md
+- Laughter Brings Kicks.md
+- Li'l Gau (form 1) (Enemy).md
+- Li'l Gau (form 2) (Enemy).md
+- Li'l Gau (Rare Cat).md
+- Looks Can Be Deceiving.md
+- Oversleeping Beauty Punt (Enemy).md
+- PPT48 (Uber Rare Cat).md
+- Princess Head.md
+- Princess Punt Awakens!.md
+- Princess Punt Has Arrived! (Expert).md
+- Princess Punt Joins the Fight! (Hard).md
+- Princess Punt Sweets Collaboration Event.md
+- Princess Punt Sweets Collaboration Event_2013 (Version 2.1)~2014 Collab.md
+- Princess Punt Sweets Collaboration Event_2013 Collab (Version 1.4).md
+- Princess Punt Sweets Collaboration Event_2015~2016 Collab.md
+- Princess Punt Sweets Collaboration Event_2017 Collab.md
+- Princess Punt Sweets Collaboration Event_2018 Collab.md
+- Princess Punt Sweets Collaboration Event_2019 Collab.md
+- Princess Punt Sweets Collaboration Event_2020 Collab.md
+- Princess Punt Sweets Collaboration Event_2021 Collab.md
+- Princess Punt Sweets Collaboration Event_2023 Collab (10th Anniversary).md
+- Princess Punt Sweets Collaboration Event_2023 Collab (November).md
+- Princess Punt Takes the Stage!.md
+- Reaper (Super Rare Cat).md
+- Sleeping Beauty Punt (Super Rare Cat).md
+- Sleeping Beauty Punt Awakens!.md
+- Swordsman (form 1) (Enemy).md
+- Swordsman (form 2) (Enemy).md
+- Swordsman (Rare Cat).md
+- The Best Medicine is Sweet.md
+- The Kicked Get Kicked More.md
+- There's Always Room for Sweets.md
+- Way of Princess Punt (Insane).md
+- Way of Princess Punt (Veteran).md
+- Way of Sleeping Beauty Punt (Insane).md
+- Way of Sleeping Beauty Punt (Veteran).md
+- You! Rinchi!.md
+- Yurinchi (Enemy).md
+- Yurinchi (Super Rare Cat).md

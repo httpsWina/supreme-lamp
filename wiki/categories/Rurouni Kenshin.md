@@ -1,0 +1,57 @@
+# Category: Rurouni Kenshin (53 articles)
+
+Files in wiki/articles/:
+
+- A Blade Which Does Not Kill-Sakabato.md
+- Aoshi Shinomori (Enemy).md
+- Aoshi Shinomori (Uber Rare Cat).md
+- Aoshi Shinomori Strikes!.md
+- Aoshi Shinomori Strikes!_Oniwaban Group Lv.1~20.md
+- Evil-Immediate-Slaughter.md
+- Feared Bakumatsu Warrior.md
+- Hajime Saito (Enemy).md
+- Hajime Saito (Uber Rare Cat).md
+- Hiten Mitsurugi-ryu.md
+- I Disavow You Entirely.md
+- I Won't Be Beaten!.md
+- I've Come for a Fight.md
+- Kaoru Cat (Special Cat).md
+- Kenshin Cat (Rare Cat).md
+- Kenshin Himura (Enemy).md
+- Kenshin Himura (Uber Rare Cat).md
+- Let's Finish This!.md
+- Li'l Kaoru (Super Rare Cat).md
+- Li'l Yahiko (Super Rare Cat).md
+- Mark of Villainy.md
+- Master of Battojutsu.md
+- Master of the Oniwaban.md
+- Rurouni Kenshin Collaboration Event.md
+- Rurouni Kenshin Collaboration Event_2024 Collab.md
+- Rurouni Kenshin Collaboration Event_Gacha Drop.md
+- Sakabato and Zanbato.md
+- Sanosuke Sagara (Enemy).md
+- Sanosuke Sagara (Uber Rare Cat).md
+- Secret Police.md
+- Swift Satsujinken.md
+- The Wolf Revived.md
+- Wandering Swordsman.md
+- Zanbato, the Giant Sword.md
+- Zanza, Fighter for Hire.md
+- この俺から一本取ってみろ.md
+- せめて供養はしてやる.md
+- できたらまた戦ってください.md
+- 人斬り抜刀斎の後継者.md
+- 信じれば裏切られる.md
+- 俺が教えられるのはここまでだ.md
+- 俺は熱くてしょうがねえ.md
+- 勝負あり、かな.md
+- 所詮この世は弱肉強食.md
+- 抜刀術の打ち合い.md
+- 救世のために編み出した秘伝.md
+- 新月村・志々雄の館.md
+- 本気で打ち込んで来い.md
+- 森の出会い.md
+- 燃える殺人奇剣・無限刃.md
+- 破壊の極意・二重の極み.md
+- 神速同士の対決.md
+- 習得できねば死んでもらう.md

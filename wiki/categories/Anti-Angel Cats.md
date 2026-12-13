@@ -1,0 +1,208 @@
+# Category: Anti-Angel Cats (204 articles)
+
+Files in wiki/articles/:
+
+- A Gift of Cats (Rare Cat).md
+- AAA Wunder (Uber Rare Cat).md
+- Akechi Mitsuhide (Uber Rare Cat).md
+- Alois (Super Rare Cat).md
+- Ancient Egg_ N004 (Special Cat).md
+- Ancient Egg_ N106 (Rare Cat).md
+- Ancient Egg_ N110 (Rare Cat).md
+- Ancient Egg_ N207 (Special Cat).md
+- Ancient Egg_ N208 (Special Cat).md
+- Aoshi Shinomori (Uber Rare Cat).md
+- Ashura (Rare Cat).md
+- Asiluga (Uber Rare Cat).md
+- Baby Gao (Uber Rare Cat).md
+- Baby Garu (Uber Rare Cat).md
+- Bakery Cat (Rare Cat).md
+- Balaluga (Uber Rare Cat).md
+- Barista Cat (Special Cat).md
+- Battle God Odin (PC Uber Rare Cat).md
+- Benevolent Souma (Uber Rare Cat).md
+- Betrothed Balaluga (Uber Rare Cat).md
+- Bird Cat (Normal Cat).md
+- Bishop Cat (Rare Cat).md
+- Boogie Cat (Special Cat).md
+- C. Honda (Super Rare Cat).md
+- Cake Machine (Uber Rare Cat).md
+- Calette (Uber Rare Cat).md
+- Cat Devil (Special Cat).md
+- Cat God the Great (Special Cat).md
+- Cat Tengu (Uber Rare Cat).md
+- Cat Toaster (Super Rare Cat).md
+- Catman (Uber Rare Cat).md
+- Catway (Super Rare Cat).md
+- Child of Destiny Phono (Uber Rare Cat).md
+- Chronos the Bride (Uber Rare Cat).md
+- D'artanyan (Uber Rare Cat).md
+- Daybreaker Izanagi (Legend Rare Cat).md
+- Dioramos (Uber Rare Cat).md
+- Dotty Cat (Special Cat).md
+- Dynasaurus Cat (Uber Rare Cat).md
+- E. Honda (Uber Rare Cat).md
+- Eggy Cat (Rare Cat).md
+- Emilia & Cat (Rare Cat).md
+- Emperor Cat (Legend Rare Cat).md
+- Empress Chronos (Uber Rare Cat).md
+- EVA Unit-00 (Uber Rare Cat).md
+- Evangelion Cat (Rare Cat).md
+- Evangelist Cat (Uber Rare Cat).md
+- Food Stall Cat (Rare Cat).md
+- Freshman Cat Jobs (Super Rare Cat).md
+- Frosty Kai (Uber Rare Cat).md
+- Fuma Kotaro (Uber Rare Cat).md
+- Gacha Cat (Special Cat).md
+- Gaia the Creator (Legend Rare Cat).md
+- God (Special Cat).md
+- God of War - Odin (Uber Rare Cat).md
+- Goddess of Abundance - Freya (Super Rare Cat).md
+- Goddess of Light Sirius (Uber Rare Cat).md
+- Golem (Special Cat).md
+- Good-Luck Ebisu (Super Rare Cat).md
+- Hanasaka Cat (Uber Rare Cat).md
+- HAPPI (Rare Cat).md
+- Hare of Inaba (Uber Rare Cat).md
+- Hatsune Miku (Uber Rare Cat).md
+- Hatsune Miku_ MM2020 Osaka (Uber Rare Cat).md
+- Hatsune Miku_ MM2020 Tokyo (Uber Rare Cat).md
+- Healer (Special Cat).md
+- Heavenly God Super Zeus (Uber Rare Cat).md
+- Hell Warden Emma (Uber Rare Cat).md
+- High School Kingpin Riki (Uber Rare Cat).md
+- Holy Coppermine (Uber Rare Cat).md
+- Holy Knight Alibaba (Super Rare Cat).md
+- Issun Boshi (Uber Rare Cat).md
+- Issun Boushi (PC Uber Rare Cat).md
+- Iz the Dancer (Uber Rare Cat).md
+- Juliet Cat (Super Rare Cat).md
+- Jungle Gourmet Tomoe (Uber Rare Cat).md
+- Juri (Uber Rare Cat).md
+- Juvens (Uber Rare Cat).md
+- Kachi-Kachi (Uber Rare Cat).md
+- Kalisa (Uber Rare Cat).md
+- Kaoluga (Uber Rare Cat).md
+- Kasa Jizo (Uber Rare Cat).md
+- Kasli the Bane (Uber Rare Cat).md
+- Kasli the Scourge (Uber Rare Cat).md
+- Ken (Uber Rare Cat).md
+- King of Doom Phono (Uber Rare Cat).md
+- Kintaro (Uber Rare Cat).md
+- Kubiluga (Uber Rare Cat).md
+- Li'l Axe Cat (Special Cat).md
+- Li'l Nyandam (Special Cat).md
+- Li'l Prisoner Cat (Special Cat).md
+- Li'l Titan Cat (Special Cat).md
+- Li'l Yahiko (Super Rare Cat).md
+- Lilin (Uber Rare Cat).md
+- Lilith Cat (Uber Rare Cat).md
+- Lost World Yuki (Uber Rare Cat).md
+- Lovestruck Lesser Demon (Uber Rare Cat).md
+- Lucifer the Fallen (Uber Rare Cat).md
+- Luke (Uber Rare Cat).md
+- Makoto Shishio (Uber Rare Cat).md
+- Mallet Cat (Switch Special Cat).md
+- Mami Cat (Rare Cat).md
+- Mami Tomoe (Uber Rare Cat).md
+- Mamoluga (Uber Rare Cat).md
+- Mass Production EVA (Uber Rare Cat).md
+- Master of Life Dr. Nova (Special Cat).md
+- Master of Mind Soractes (Special Cat).md
+- Master of Selection Darvin (Special Cat).md
+- Medal King (Special Cat).md
+- Meditation Cat (Special Cat).md
+- Mekako Saionji (Uber Rare Cat).md
+- Midsummer Rabbit (Uber Rare Cat).md
+- Mighty Deth-Troy-R (Uber Rare Cat).md
+- Mighty Rekon Korps (Uber Rare Cat).md
+- Miko Mitama (Uber Rare Cat).md
+- Mimiluga (PC Uber Rare Cat).md
+- Mizuki Tachibana (Super Rare Cat).md
+- Mola King (Uber Rare Cat).md
+- Momotaro (Uber Rare Cat).md
+- Music Fest Thundia (Uber Rare Cat).md
+- Nakamura Kanae (Special Cat).md
+- Natsu Mikan (PC Uber Rare Cat).md
+- Nekoluga (Uber Rare Cat).md
+- Nerd Cat (Super Rare Cat).md
+- Netherworld Nymph Lunacia (Uber Rare Cat).md
+- Night Oracle Rei (Uber Rare Cat).md
+- Nubobo (Special Cat).md
+- Nymph Cat (Super Rare Cat).md
+- Oden (Special Cat).md
+- One-Eyed Asuka (Uber Rare Cat).md
+- Onmyoji Cat (Rare Cat).md
+- Otaku Geek Cat (Super Rare Cat).md
+- Papaluga (Uber Rare Cat).md
+- Phantom Cat (Rare Cat).md
+- PPT48 (Uber Rare Cat).md
+- Pretty Cat (Rare Cat).md
+- Princess Cat (Uber Rare Cat).md
+- Princess Kaguya (Uber Rare Cat).md
+- Ranma Saotome (Leotard) (Uber Rare Cat).md
+- Rathian (Special Cat).md
+- Rei Ayanami (Super Rare Cat).md
+- Rei Cat (Rare Cat).md
+- Rider (Uber Rare Cat).md
+- Rider the Cat (Rare Cat).md
+- Rocker Cat (Rare Cat).md
+- Ryuichi (Uber Rare Cat).md
+- Sairi Nijitani (Rare Cat).md
+- Sakura (Uber Rare Cat).md
+- Samurai Cat (Special Cat).md
+- Santa Kuu (Uber Rare Cat).md
+- Sarukani (Uber Rare Cat).md
+- Sea Serpent Daliasan (Uber Rare Cat).md
+- Shaman Khan (Uber Rare Cat).md
+- Shining Amaterasu (Uber Rare Cat).md
+- Shinobu Kocho (Uber Rare Cat).md
+- Shitakiri Sparrow (Uber Rare Cat).md
+- Slug Jockey Cat (Rare Cat).md
+- Sniper the Recruit (Super Rare Cat).md
+- Snow Angel Twinstars (Uber Rare Cat).md
+- Sojiro Seta (Uber Rare Cat).md
+- SOL DAE ROKKER (Uber Rare Cat).md
+- Sonic (Uber Rare Cat).md
+- Spectral Goth Vega (Uber Rare Cat).md
+- Springtime Kenshin (Uber Rare Cat).md
+- Squad Leader Cat (Special Cat).md
+- Squire Luno (Uber Rare Cat).md
+- Squirtgun Saki (Uber Rare Cat).md
+- Stilts Cat (Rare Cat).md
+- Subaru Hoshi (Uber Rare Cat).md
+- Super Devil (Uber Rare Cat).md
+- Super Zeus (Uber Rare Cat).md
+- Swordsman Cat (Rare Cat).md
+- Tails Cat (Special Cat).md
+- Takeda Shingen (Uber Rare Cat).md
+- Tanjiro Kamado (Uber Rare Cat).md
+- Tatewaki Kuno (Gi) (Super Rare Cat).md
+- Tekachi (Uber Rare Cat).md
+- The 10th Angel (Uber Rare Cat).md
+- The Amazing Catman (Uber Rare Cat).md
+- The Grateful Crane (Uber Rare Cat).md
+- The Invisible Cat (Special Cat).md
+- Thunder God Zeus (Uber Rare Cat).md
+- Thunder Jack (Uber Rare Cat).md
+- Titan Cat (Normal Cat).md
+- Titi (Special Cat).md
+- Trickster Himeyuri (Uber Rare Cat).md
+- Undies Cat Jr. (Switch Special Cat).md
+- Urashima Taro (Uber Rare Cat).md
+- Urs & Fenrir (Special Cat).md
+- Ururun Wolf (Special Cat).md
+- Ushiwakamaru (Legend Rare Cat).md
+- Valkyrie Cat (Special Cat).md
+- Vega Cat (Rare Cat).md
+- Victorious Skanda (Uber Rare Cat).md
+- Voluptuous Peony - Daji (Uber Rare Cat).md
+- Wafer Cat (Special Cat).md
+- Warlock and Pierre (Uber Rare Cat).md
+- Wise Empress Nobel (PC Uber Rare Cat).md
+- Wolfchild Deale (Uber Rare Cat).md
+- Wonder MOMOCO (Legend Rare Cat).md
+- Yakisoba Cat (Special Cat).md
+- Yamaoka Minori (Special Cat).md
+- Yuletide Nurse (Uber Rare Cat).md
+- Yurinchi (Super Rare Cat).md

@@ -1,0 +1,79 @@
+# Category: Empress' Research (75 articles)
+
+Files in wiki/articles/:
+
+- Aku Studies 101_ Field Research.md
+- Aku Studies 101_ Inquiry.md
+- Aku Studies 101_ Intro.md
+- Aku Studies 101_ Methods.md
+- Aku Studies 201_ Field Research.md
+- Aku Studies 201_ Inquiry.md
+- Aku Studies 201_ Intro.md
+- Aku Studies 201_ Methods.md
+- Aku Studies 301_ Field Research.md
+- Aku Studies 301_ Inquiry.md
+- Aku Studies 301_ Intro.md
+- Aku Studies 301_ Methods.md
+- Aku Studies 401_ Field Research.md
+- Aku Studies 401_ Inquiry.md
+- Aku Studies 401_ Intro.md
+- Aku Studies 401_ Methods.md
+- Aku Studies 501_ Field Research.md
+- Aku Studies 501_ Inquiry.md
+- Aku Studies 501_ Intro.md
+- Aku Studies 501_ Methods.md
+- Aku's Nest.md
+- Arcane Confluence.md
+- Archaeology 101_ Analysis.md
+- Archaeology 101_ Methods.md
+- Archaeology 101_ Planning.md
+- Archaeology 101_ Results.md
+- Archaeology 201_ Analysis.md
+- Archaeology 201_ Methods.md
+- Archaeology 201_ Planning.md
+- Archaeology 201_ Results.md
+- Archaeology 301_ Analysis.md
+- Archaeology 301_ Methods.md
+- Archaeology 301_ Planning.md
+- Archaeology 301_ Results.md
+- Archaeology 401_ Analysis.md
+- Archaeology 401_ Methods.md
+- Archaeology 401_ Planning.md
+- Archaeology 401_ Results.md
+- Archaeology 501_ Analysis.md
+- Archaeology 501_ Methods.md
+- Archaeology 501_ Planning.md
+- Archaeology 501_ Results.md
+- Cats of Evil.md
+- Cave of Magics.md
+- Cursed Lake.md
+- Dangerous Backwater.md
+- Demon's Park.md
+- Demon's Wall.md
+- Devil's Nest (Cat).md
+- Devil's Nest (Tank).md
+- Dimension Rift.md
+- Empress' Excavation 1.md
+- Empress' Excavation 2.md
+- Empress' Excavation 3.md
+- Empress' Excavation 4.md
+- Empress' Excavation 5.md
+- Empress' Report 1.md
+- Empress' Report 2.md
+- Empress' Report 3.md
+- Empress' Report 4.md
+- Empress' Report 5.md
+- Forbidden Archives.md
+- Frozen Wisdom.md
+- Otherworld Forest.md
+- Otherworld Meadow.md
+- Ritual Burns.md
+- Servant of Darkness.md
+- Sinister Wasteland.md
+- The Astral Plains.md
+- The Devil War.md
+- The Gates of Aku.md
+- Ultramarine Castle.md
+- Wicked Axe.md
+- Wicked Cat.md
+- Wicked Tank.md

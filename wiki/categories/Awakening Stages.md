@@ -1,0 +1,297 @@
+# Category: Awakening Stages (293 articles)
+
+Files in wiki/articles/:
+
+- A Cat Screaming Love (Merciless).md
+- A Deeper Dream.md
+- A Fake Mitakihara.md
+- A Tower Piercing the Sky (Hard).md
+- A Tower Piercing the Sky (Insane).md
+- Actress Awakens!.md
+- Adrift in Fear (Merciless).md
+- Adult Cat Awakes!.md
+- Apocalypse (Merciless).md
+- Azure Annihilation.md
+- Babies First (Merciless).md
+- Be Bee Queen (Merciless).md
+- Beautiful Island (Orange Line).md
+- Beefcake Cat (Enemy).md
+- Bitter Irony.md
+- Bloomin' Brightly (Easy).md
+- Bondage Awakens!.md
+- Boogie Awakens!.md
+- Boogie Up (Expert).md
+- Boogie Up (Insane).md
+- Bound to Evolve (Expert).md
+- Bound to Evolve (Insane).md
+- Box Cats Awaken!.md
+- Boxing Clever (Expert).md
+- Boxing Clever (Insane).md
+- Bridal Blues (Expert).md
+- Bridal Blues (Insane).md
+- Bride Awakens!.md
+- Cabaret Cat Awakens!.md
+- Carp A Diem (Expert).md
+- Carp A Diem (Insane).md
+- Castle and Dragon Awakens!.md
+- Cat Kart Awakens!.md
+- Catburger Awakens!.md
+- Century's End (Merciless).md
+- Chocolate Awakens!.md
+- Clionel Dominant.md
+- Consumed by Shadow (Deadly).md
+- Consumed by Shadow (Merciless).md
+- Consumed by Shadow (Veteran).md
+- Courts of Agony.md
+- Creation's Gyre (Merciless).md
+- Crescendo (Insane).md
+- Crescendo (Veteran).md
+- Crimson Vengeance.md
+- Dadong.md
+- Dancer Cat (Enemy).md
+- Dark Lazer (Enemy).md
+- Dead by Encore.md
+- Deathhawk (Deadly).md
+- Demon Eraser (Merciless).md
+- Devilish Illusion.md
+- Devilish Strides (Merciless).md
+- Dimension of Delirium.md
+- Divine Daughter (Merciless).md
+- Dogsville Annex (Merciless).md
+- Doll Cats Awake!.md
+- Dolled Up (Expert).md
+- Dolled Up (Insane).md
+- Draconian (Deadly).md
+- Droid Awakes!.md
+- Eggy Cat Awakens!.md
+- End of Holiday (Expert).md
+- End of Holiday (Insane).md
+- EVA Unit-13 Strikes!.md
+- Evil Cat Awakes!.md
+- Extinction's Vortex (Merciless).md
+- Flower Cat Awakens!.md
+- Flying Ninja Cat (Enemy).md
+- Food Stall Cat Awakes!.md
+- Forest Beasts (Deadly).md
+- Fury of Hell (Merciless).md
+- Gato Amigo (Enemy).md
+- Growing Up (Expert).md
+- Growing Up (Insane).md
+- Gudetama Cat Awakens!.md
+- Guided by Currents (Merciless).md
+- Hardboiled Eggs (Expert).md
+- Hardboiled Eggs (Insane).md
+- Healer Awakens (Expert).md
+- Healer Awakens (Insane).md
+- Healer Awakens!.md
+- Heaven and Hell (Merciless).md
+- Heavy Assault C.A.T. (Enemy).md
+- Hell on 3 Wheels (Expert).md
+- Hell on 3 Wheels (Insane).md
+- Hikakin Awakens!.md
+- Hiroshi Mihara Awakens!.md
+- Holy War_ Saber Alter.md
+- Honey Drip (Deadly).md
+- How Did it Come to This_.md
+- Hyper Mr. (Enemy).md
+- Hyperberserker (Merciless).md
+- I'll Big Bug (Merciless).md
+- Inherited Ambition (Deadly).md
+- Inherited Ambition (Veteran).md
+- It's Not Your Fault (Veteran).md
+- Kaohsiung Rapid Transit Orange Line.md
+- Kartopia (Expert).md
+- Kartopia (Insane).md
+- King Wahwah's Return.md
+- Kite Cat (Enemy).md
+- Koi Awakens!.md
+- Kung-Fu Awakens!.md
+- Kung-Fu X Awakens!.md
+- Loincloth Cat (Enemy).md
+- Lots O' Lion (Deadly).md
+- Maiden Awakes!.md
+- March to Death (Merciless).md
+- Merc Awakens (Insane).md
+- Merc Awakens (Veteran).md
+- Merc Awakens!.md
+- Mr. Awakens!.md
+- Mr.-ious Evolution (Expert).md
+- Mr.-ious Evolution (Insane).md
+- Muscle Party (Deadly).md
+- Nekondo Awakens!.md
+- NEO Darkness Heaven.md
+- NEO First Errand.md
+- NEO Wanwan's Glory.md
+- New Testament (Deadly).md
+- Nine to Five Fever (Expert).md
+- Nine to Five Fever (Insane).md
+- Ninja Awakens!.md
+- No Frills Evolution (Expert).md
+- No Frills Evolution (Insane).md
+- No Need to Curse! (Expert).md
+- No Need to Curse! (Insane).md
+- Nutcracker Witch.md
+- Ogre Island (Deadly).md
+- Oh Yokozuna! (Expert).md
+- Oh Yokozuna! (Insane).md
+- Okame's Teahouse (Merciless).md
+- Old Master (Expert).md
+- Old Master (Insane).md
+- Order Maiden (Expert).md
+- Order Maiden (Insane).md
+- Panties Awakens!.md
+- Papuu's Paradox.md
+- ParaDroid (Expert).md
+- ParaDroid (Insane).md
+- Pastry Cat (Enemy).md
+- Path of Kung-Fu (Expert).md
+- Path of Kung-Fu (Insane).md
+- Peerless Too.md
+- Phoenix Dance (Easy).md
+- Princess Punt Awakens!.md
+- Prisoner's Progress (Merciless).md
+- Prof. Wild's Challenge.md
+- Professional Babbler (Merciless).md
+- Pufferfish Pulsar (Merciless).md
+- Queen's Condemnation.md
+- Red Sky at Night.md
+- Redhead Rise (Insane).md
+- Redhead Rise (Veteran).md
+- Redhead Yuki Cat Awakens!.md
+- Refusal Type (Hard).md
+- Refusal Type (Merciless).md
+- Reindeer Fish Awakens!.md
+- Reindeer Road (Expert).md
+- Reindeer Road (Insane).md
+- Requiem for Angels (Merciless).md
+- Resident Feline (Deadly).md
+- Revenge of A-Cyclone (Deadly).md
+- Revenge of Black Hole (Deadly).md
+- Revenge of Carnage (Merciless).md
+- Revenge of N-1 (Merciless).md
+- Revenge of Red Sky (Merciless).md
+- Revenge of the Dreamer (Merciless).md
+- Revenge of the Unholy (Merciless).md
+- Revenge of the Wormhole (Merciless).md
+- Revenge of Titanium (Deadly).md
+- Revenge of W-Cyclone (Deadly).md
+- Riceball Cat (Enemy).md
+- Ritual Cat (Enemy).md
+- River Acheron.md
+- Road to Ashura Evolution (Easy).md
+- Road to Battle Balloon Evolution (Normal).md
+- Road to Chocolate Evolution (Easy).md
+- Road to Chocolate Evolution (Normal).md
+- Road to Cyclops Evolution (Hard).md
+- Road to Dragon Rider Evolution (Normal).md
+- Road to Golem Evolution (Hard).md
+- Road to Gudetama Cat Evolution (Insane).md
+- Road to Gudetama Cat Evolution (Veteran).md
+- Road to Hiroshi Evolution (Easy).md
+- Road to Hiroshi Evolution (Normal).md
+- Road to Horsemen Cavalry Evolution (Easy).md
+- Road to Nekondo Evolution (Normal).md
+- Road to Pretty Cat Evolution (Normal).md
+- Road to Swordsman Evolution (Easy).md
+- Royal Jelly Hell (Merciless).md
+- Ruthless Tyrant (Merciless).md
+- Salaryman Awakes!.md
+- Samurai Awakens!.md
+- Shambling Along (Expert).md
+- Shambling Along (Insane).md
+- Sizihwan.md
+- Skelecat (Enemy).md
+- Skirt Awakens!.md
+- Skirting Danger (Insane).md
+- Skirting Danger (Veteran).md
+- Sleeping Beauty Punt Awakens!.md
+- Something Wicked (Expert).md
+- Something Wicked (Insane).md
+- Special Events.md
+- Spiky Supercluster (Merciless).md
+- Spitting Death (Merciless).md
+- Sports Day Awakens!.md
+- Stalled Evolution 1 (Merciless).md
+- Stalled Evolution 2 (Merciless).md
+- Sumo Awakens!.md
+- Sweat and Tears (Expert).md
+- Sweat and Tears (Insane).md
+- Symphony of Bankruptcy (Merciless).md
+- Taking the Stage (Insane).md
+- Taking the Stage (Veteran).md
+- Takuya & Yuki Awaken! (Insane).md
+- Takuya & Yuki Awaken! (Veteran).md
+- Takuya & Yuki Awaken.md
+- Temptation's Rhapsody.md
+- Thank You For Coming.md
+- The 10th Angel Strikes!.md
+- The 3rd Dimension.md
+- The Dead Keep Rolling.md
+- The Devil's Rhythm (Merciless).md
+- The Dom Awakens!.md
+- The Eldest Queen.md
+- The Final Corpse (Merciless).md
+- The Greatest Diablo.md
+- The Nutcracker Witch (Merciless).md
+- The Nutcracker Witch (Veteran).md
+- The Stagebuilding Witch (Deadly).md
+- This is My Despair.md
+- Tiny Chopper (Deadly).md
+- Tiny Creeper (Deadly).md
+- Tiny Fins (Deadly).md
+- Tiny Fists (Deadly).md
+- Tiny Horns (Deadly).md
+- Tiny Meows (Deadly).md
+- Tiny Tail (Deadly).md
+- Tiny Will (Deadly).md
+- Tiny Wings (Deadly).md
+- Titanic Rampage (Merciless).md
+- Titi Awakens (Insane).md
+- Titi Awakens (Veteran).md
+- Titi Awakens!.md
+- Top Dog (Merciless).md
+- Top of the Bog.md
+- Tricycle Awakens!.md
+- Typhoon Nihil.md
+- Ultimate Bondage Cat (Enemy).md
+- Unit-13 Strikes! (Removed).md
+- Unjust War (Deadly).md
+- Vacation Awakes!.md
+- Value Ordeal (Normal).md
+- Vengeance Awakes!.md
+- Vulcanizer (Deadly).md
+- Walpurgisnacht (Gauntlet).md
+- Walpurgisnacht (Gauntlet)_Stagebuilding Witch_ Cycle 1~10.md
+- Walpurgisnacht.md
+- Water Conservancy (Merciless).md
+- Way of Princess Punt (Insane).md
+- Way of Princess Punt (Veteran).md
+- Way of Sleeping Beauty Punt (Insane).md
+- Way of Sleeping Beauty Punt (Veteran).md
+- Way of the Ninja (Insane).md
+- Way of the Ninja (Veteran).md
+- Way of the Samurai (Insane).md
+- Way of the Samurai (Veteran).md
+- We'll Meet Again (Merciless).md
+- Weiwuying.md
+- Whipped into Shape (Expert).md
+- Whipped into Shape (Insane).md
+- Willing Sacrifice (Deadly).md
+- Willing Sacrifice (Veteran).md
+- With Sympathy (Merciless).md
+- Wrath of A-Cyclone (Insane).md
+- Wrath of Black Hole (Deadly).md
+- Wrath of Carnage (Deadly).md
+- Wrath of Hell (Merciless).md
+- Wrath of Red Sky (Deadly).md
+- Wrath of the Divine.md
+- Wrath of the Dogelord (Merciless).md
+- Wrath of the Dreamer (Deadly).md
+- Wrath of the Unholy (Deadly).md
+- Wrath of the Wormhole (Merciless).md
+- Wrath of Titanium (Deadly).md
+- Xmas Pudding Cat (Enemy).md
+- Yamato Awakens!.md
+- Yanchengpu.md
+- Z-Onel Resurrected!.md
+- Zombie Awakens!.md

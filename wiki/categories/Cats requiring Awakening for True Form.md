@@ -1,0 +1,121 @@
+# Category: Cats requiring Awakening for True Form (117 articles)
+
+Files in wiki/articles/:
+
+- Actress Cat (Special Cat).md
+- Adult Cat (Rare Cat).md
+- Akio Yabe (Rare Cat).md
+- Aku Researcher (Rare Cat).md
+- Ashura (Rare Cat).md
+- Bahamut Cat (Special Cat).md
+- Bakery Cat (Rare Cat).md
+- Battle Balloon (Rare Cat).md
+- Bondage Cat (Special Cat).md
+- Boogie Cat (Special Cat).md
+- Brainwashed Axe Cat (Super Rare Cat).md
+- Brainwashed Bird Cat (Super Rare Cat).md
+- Brainwashed Cat (Super Rare Cat).md
+- Brainwashed Cow Cat (Super Rare Cat).md
+- Brainwashed Fish Cat (Super Rare Cat).md
+- Brainwashed Gross Cat (Super Rare Cat).md
+- Brainwashed Lizard Cat (Super Rare Cat).md
+- Brainwashed Tank Cat (Super Rare Cat).md
+- Brainwashed Titan Cat (Super Rare Cat).md
+- Bronze Cat (Rare Cat).md
+- Cabaret Cat (Special Cat).md
+- Castle Guard (Rare Cat).md
+- Castle Horseman (Rare Cat).md
+- Cat Kart R (Rare Cat).md
+- Catburger (Special Cat).md
+- Catornado (Super Rare Cat).md
+- Cats in a Box (Special Cat).md
+- Catway (Super Rare Cat).md
+- Cheerleader Cat (Super Rare Cat).md
+- Clockwork Cat (Rare Cat).md
+- Cossack Cat (Rare Cat).md
+- Crazed Axe Cat (Super Rare Cat).md
+- Crazed Bird Cat (Super Rare Cat).md
+- Crazed Cat (Super Rare Cat).md
+- Crazed Cow Cat (Super Rare Cat).md
+- Crazed Fish Cat (Super Rare Cat).md
+- Crazed Gross Cat (Super Rare Cat).md
+- Crazed Lizard Cat (Super Rare Cat).md
+- Crazed Tank Cat (Super Rare Cat).md
+- Crazed Titan Cat (Super Rare Cat).md
+- Curling Cat (Rare Cat).md
+- Cyclops (Rare Cat).md
+- Doll Cats (Rare Cat).md
+- Dom Cat (Special Cat).md
+- Dragon Rider (Rare Cat).md
+- Droid Cat (Rare Cat).md
+- Drumcorps Cat (Rare Cat).md
+- Eggy Cat (Rare Cat).md
+- Evil Cat (Rare Cat).md
+- Express Cat (Super Rare Cat).md
+- Flower Cat (Special Cat).md
+- Food Stall Cat (Rare Cat).md
+- Glass Cat (Rare Cat).md
+- Golem (Special Cat).md
+- Gudetama Cat (Special Cat).md
+- HAPPI (Rare Cat).md
+- Healer (Special Cat).md
+- Hermit Cat (Special Cat).md
+- Hikakin (Special Cat).md
+- Hoop Cat (Rare Cat).md
+- Idi_N (Special Cat).md
+- Kaworu & Cat (Special Cat).md
+- Kerihime (Special Cat).md
+- Koi Cat (Rare Cat).md
+- Kung Fu Cat (Special Cat).md
+- Kung Fu Cat X (Rare Cat).md
+- Li'l Axe Cat (Special Cat).md
+- Li'l Bird Cat (Special Cat).md
+- Li'l Cat (Special Cat).md
+- Li'l Cow Cat (Special Cat).md
+- Li'l Fish Cat (Special Cat).md
+- Li'l Gross Cat (Special Cat).md
+- Li'l Homura (Special Cat).md
+- Li'l Lizard Cat (Special Cat).md
+- Li'l Madoka (Rare Cat).md
+- Li'l Tank Cat (Special Cat).md
+- Li'l Titan Cat (Special Cat).md
+- Little Leaguer Cat (Super Rare Cat).md
+- Lone Cat and Kitten (Rare Cat).md
+- Madam Bride (Rare Cat).md
+- Maiden Cat (Rare Cat).md
+- Masked Yulala (Special Cat).md
+- Master Uril (Special Cat).md
+- Medusa Cat (Rare Cat).md
+- Merc (Special Cat).md
+- Mightycat (Rare Cat).md
+- Mr. (Special Cat).md
+- Nekondo (Special Cat).md
+- Ninja Cat (Special Cat).md
+- Panties Cat (Special Cat).md
+- Phantom Cat (Rare Cat).md
+- Pied Piper Cat (Rare Cat).md
+- Pretty Cat (Rare Cat).md
+- Primordial Cat (Rare Cat).md
+- Prince Yamato (Rare Cat).md
+- Reindeer Fish Cat (Rare Cat).md
+- Rope Jump Cat (Rare Cat).md
+- Rosary Angel (Special Cat).md
+- Rugby Cat (Rare Cat).md
+- Saber the Cat (Special Cat).md
+- Salaryman Cat (Rare Cat).md
+- Samurai Cat (Special Cat).md
+- Shinji & Cat (Rare Cat).md
+- Skirt Cat (Special Cat).md
+- Slime Cat (Rare Cat).md
+- Space Cat (Rare Cat).md
+- Sports Day Cat (Rare Cat).md
+- Sumo Cat (Special Cat).md
+- Takuya & Yuki (Rare Cat).md
+- Teacher BearCat (Rare Cat).md
+- Titi (Special Cat).md
+- Tricycle Cat (Special Cat).md
+- Vacation Queen (Rare Cat).md
+- Valkyrie Cat (Special Cat).md
+- Vengeful Cat (Rare Cat).md
+- Volley Cat (Rare Cat).md
+- Zombie Cat (Special Cat).md

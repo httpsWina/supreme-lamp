@@ -1,0 +1,164 @@
+# Category: User Rank Dump-class Cats (160 articles)
+
+Files in wiki/articles/:
+
+- Akane Cat (Rare Cat).md
+- Akio Yabe (Rare Cat).md
+- Akuma Giraffe (Rare Cat).md
+- Ancient Egg_ N000 (Special Cat).md
+- Ancient Egg_ N001 (Special Cat).md
+- Ancient Egg_ N003 (Special Cat).md
+- Ancient Egg_ N004 (Special Cat).md
+- Ancient Egg_ N005 (Special Cat).md
+- Ancient Egg_ N006 (Special Cat).md
+- Ancient Egg_ N101 (Rare Cat).md
+- Ancient Egg_ N102 (Rare Cat).md
+- Ancient Egg_ N103 (Rare Cat).md
+- Ancient Egg_ N104 (Rare Cat).md
+- Ancient Egg_ N105 (Rare Cat).md
+- Ancient Egg_ N106 (Rare Cat).md
+- Ancient Egg_ N107 (Rare Cat).md
+- Ancient Egg_ N108 (Super Rare Cat).md
+- Ancient Egg_ N109 (Rare Cat).md
+- Ancient Egg_ N110 (Rare Cat).md
+- Ancient Egg_ N111 (Super Rare Cat).md
+- Ancient Egg_ N112 (Rare Cat).md
+- Ancient Egg_ N201 (Special Cat).md
+- Ancient Egg_ N202 (Special Cat).md
+- Ancient Egg_ N203 (Special Cat).md
+- Ancient Egg_ N204 (Special Cat).md
+- Ancient Egg_ N205 (Special Cat).md
+- Ancient Egg_ N206 (Special Cat).md
+- Ancient Egg_ N207 (Special Cat).md
+- Ancient Egg_ N208 (Special Cat).md
+- Archer the Cat (Rare Cat).md
+- Ashura (Rare Cat).md
+- Asuka Cat (Rare Cat).md
+- Aura (Super Rare Cat).md
+- Baki Cat (Special Cat).md
+- Balrog Cat (Rare Cat).md
+- Battle Balloon (Rare Cat).md
+- Belial (Super Rare Cat).md
+- Brainwashed Axe Cat (Super Rare Cat).md
+- Bun Bun Monger Prototype (PC Special Cat).md
+- Burgle Boss Cat (Retired) (Special Cat).md
+- Capsule Cat (Special Cat).md
+- Castle Horseman (Rare Cat).md
+- Cat Base Mini (Super Rare Cat).md
+- Cat Bros (Special Cat).md
+- Cat Bros (Switch Special Cat).md
+- Cat Kart R (Rare Cat).md
+- Cat Princess (Special Cat).md
+- Chun-Li Cat (Special Cat).md
+- Clone Elle (Special Cat).md
+- Coco (Rare Cat).md
+- Cornelia (Uber Rare Cat).md
+- Corodragon (Switch Special Cat).md
+- CPAC (Special Cat).md
+- Cuckoo Crew 12 (Special Cat).md
+- Cyclops (Rare Cat).md
+- Doppo Cat (Special Cat).md
+- Dotty Cat (Special Cat).md
+- Dragon League Swordsman (Rare Cat).md
+- Dragon Rider (Rare Cat).md
+- Droid Cat (Rare Cat).md
+- Eggy Cat (Rare Cat).md
+- Evangelion Cat (Rare Cat).md
+- Evangelist Cat (Uber Rare Cat).md
+- Farmer Cat (Special Cat).md
+- Felix the Cat Duke Cat (Special Cat).md
+- Futenyan (Rare Cat).md
+- Fuu (Rare Cat).md
+- Giraffe Unit-01 (Rare Cat).md
+- God (Special Cat).md
+- Godzilla Cat (Rare Cat).md
+- Golem (Special Cat).md
+- Gummy Cat (Special Cat).md
+- Happy 100 (Special Cat).md
+- Hikakin (Special Cat).md
+- Hiroshi Mihara (Rare Cat).md
+- Homura Cat (Rare Cat).md
+- Honeyto-kun (Special Cat).md
+- HYAKUTARO (Rare Cat).md
+- Illya the Cat (Rare Cat).md
+- Junior God Brynhildr (Rare Cat).md
+- Junior God of Light - Valkyrie (Rare Cat).md
+- Junior God Suruzu (Rare Cat).md
+- Kabuto Cat (Switch Special Cat).md
+- Kaioh Cat (Special Cat).md
+- Kamen Rider Cat (Rare Cat).md
+- Kaoru Cat (Special Cat).md
+- Kenshin Cat (Rare Cat).md
+- Killer Cowbird Cat (Rare Cat).md
+- Killer Gross Cat (Rare Cat).md
+- Killer Tank Cat (Rare Cat).md
+- Kitarou (Special Cat).md
+- Kuromi (Special Cat).md
+- Kuwagata Cat (Switch Special Cat).md
+- Kyoko Cat (Rare Cat).md
+- Li'l Baki (Special Cat).md
+- Li'l Clops Cat Egg (Special Cat).md
+- Li'l Sakura (Special Cat).md
+- Li'l Shirou (Rare Cat).md
+- M. Bison Cat (Rare Cat).md
+- Madoka Cat (Rare Cat).md
+- Mami Cat (Rare Cat).md
+- Medal King (Special Cat).md
+- Meowla Meowla (Special Cat).md
+- Merc (Special Cat).md
+- Misa Ono & Cat (Rare Cat).md
+- Mob Cat (Special Cat).md
+- Moe Uzumasa & Cat (Rare Cat).md
+- Momo (PC Special Cat).md
+- Mr. Ninja (Special Cat).md
+- Nakamura Kanae (Special Cat).md
+- Nazousagi (Special Cat).md
+- Neko Hakase (Special Cat).md
+- Neko-Musume (Rare Cat).md
+- Nekondo (Special Cat).md
+- New Year Momo (PC Special Cat).md
+- Nezuko Cat (Special Cat).md
+- Nora (Special Cat).md
+- Norn (Rare Cat).md
+- Nubobo (Special Cat).md
+- Nyanko Village Cat (Rare Cat).md
+- Oden (Special Cat).md
+- Panda Cat (Special Cat).md
+- PIKOTARO (Rare Cat).md
+- Pochi (Special Cat).md
+- Pokota (Rare Cat).md
+- Pretty Cat (Rare Cat).md
+- Ranma Cat (M) (Rare Cat).md
+- Redhead Yuki Cat (Rare Cat).md
+- Rin the Cat (Rare Cat).md
+- Rosary Angel (Special Cat).md
+- Rugby Cat (Rare Cat).md
+- Ryu Cat (Rare Cat).md
+- Saber the Cat (Special Cat).md
+- Sagat Cat (Rare Cat).md
+- Saki Matsuga & Cat (Rare Cat).md
+- Sayaka Cat (Rare Cat).md
+- Serum (Rare Cat).md
+- Shakurel Tiger (Special Cat).md
+- Shirou the Cat (Special Cat).md
+- Shouchikubai Shiratori (Special Cat).md
+- Sonic Cat (Rare Cat).md
+- Sorakara (Rare Cat).md
+- Squish Ball Cat (Special Cat).md
+- Stealth Cat (Special Cat).md
+- Swordsman (Rare Cat).md
+- Tails Cat (Special Cat).md
+- Tanjiro Cat (Rare Cat).md
+- Tin Cat (Rare Cat).md
+- Tomboy Lion Cat (Special Cat).md
+- Tutorial Cat (Special Cat).md
+- Type 10 (Special Cat).md
+- Ultraman Cat (Rare Cat).md
+- Undead Cat (Special Cat).md
+- Undies Cat Jr. (Switch Special Cat).md
+- White Cat (Special Cat).md
+- Yakisoba Cat (Special Cat).md
+- Yamaoka Minori (Special Cat).md
+- Yoichi (Rare Cat).md
+- Yuki Cat (Special Cat).md
+- Yuma Kuga & Cat (Rare Cat).md

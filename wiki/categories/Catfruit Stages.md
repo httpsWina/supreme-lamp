@@ -1,0 +1,50 @@
+# Category: Catfruit Stages (46 articles)
+
+Files in wiki/articles/:
+
+- Aku's Murmur (Deadly).md
+- Aku's Murmur (Insane).md
+- Aku's Whisper (Deadly).md
+- Aku's Whisper (Merciless).md
+- An Elder Secret (Merciless).md
+- Blue Illusion (Expert).md
+- Blue Illusion (Hard).md
+- Blue Illusion (Insane).md
+- Blue Illusion.md
+- Catfruit Buffet.md
+- Catfruit Jubilee.md
+- Clash of Steel (Merciless).md
+- Color of Blood (Merciless).md
+- Fear of Flying (Merciless).md
+- Galactic Threat (Merciless).md
+- Green Envy (Expert).md
+- Green Envy (Hard).md
+- Green Envy (Insane).md
+- Green Envy.md
+- Growing Blue.md
+- Growing Catfruit.md
+- Growing Epic.md
+- Growing Evil.md
+- Growing Green.md
+- Growing Purple.md
+- Growing Red.md
+- Growing Strange.md
+- Growing Yellow.md
+- Hearts of Darkness (Merciless).md
+- Holy Wrath (Merciless).md
+- Mining Epic.md
+- Miracle Iris (Deadly).md
+- Rays of Gold (Expert).md
+- Rays of Gold (Hard).md
+- Rays of Gold (Insane).md
+- Rays of Gold.md
+- Red Passions (Expert).md
+- Red Passions (Hard).md
+- Red Passions (Insane).md
+- Red Passions.md
+- Seas of Death (Merciless).md
+- Spectrum of Truth (Deadly).md
+- Violet Flash (Expert).md
+- Violet Flash (Hard).md
+- Violet Flash (Insane).md
+- Violet Flash.md

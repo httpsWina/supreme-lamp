@@ -1,0 +1,724 @@
+# Category: Timed Score Stages (720 articles)
+
+Files in wiki/articles/:
+
+- 100 Legendary Pools.md
+- 2 Minutes 30 Seconds To Settle.md
+- 2012 Debut.md
+- 2013 Debut.md
+- 2014 Debut.md
+- 2015 Debut.md
+- 2016 Debut.md
+- 2017 Debut.md
+- 2018 Debut.md
+- 2019 Debut.md
+- 2020 Debut.md
+- 2021 Debut.md
+- 2022 Debut.md
+- 300 Yard Strike.md
+- 5000 Presents per Sec.md
+- 7 Days on Mt. Fujikasane.md
+- 7-Minute War.md
+- A Beautiful Station Formosa Boulevard Station.md
+- A Big Turnaround with Hyakki Yagyō!.md
+- A Blade Which Does Not Kill-Sakabato.md
+- A Bothersome Cat (~Chapter 2~).md
+- A Bothersome Cat.md
+- A City Aflame (Insane).md
+- A Fragile Peace.md
+- A Girl Who Longs for Peace.md
+- A Mystery Girl (~Chapter 1~).md
+- A Mystery Girl.md
+- A New Mythology, Begins.md
+- A Post-Apocalypse Tale (~Chapter 1~).md
+- A Post-Apocalypse Tale.md
+- A Race for 3-year-old Mares Only.md
+- A Race With Tradition and History.md
+- A Straight Line's Beauty.md
+- A Strange Bottled Girl.md
+- A Time for Courage.md
+- A.K.A. Miles Prower.md
+- Abandoned but Occupied.md
+- Abandoned Future (Expert).md
+- After-Battle Introspection.md
+- Ahosan Domain.md
+- Aim for the Autumn Shield.md
+- Aim for the Top.md
+- Alaska (Into the Future).md
+- Alaska (Into the Future)_Outbreak.md
+- All Worlds Will End.md
+- All You Can Eat Rancid Meat.md
+- Alois_ Cowards Flight.md
+- Always Sharp, Always Cool.md
+- An Early Clock Game.md
+- An Encounter With Sin.md
+- An Unusual Demon.md
+- Annihilate! Radiation Heat Ray!!.md
+- Another Mystery Girl.md
+- Argentina (Into the Future).md
+- Argentina (Into the Future)_Outbreak.md
+- Asuka On Board (Easy).md
+- Asuka On Board (Expert).md
+- At the Nintendo eShop!.md
+- Attack of the 2500m Turf.md
+- Attack on Huge Hermit.md
+- Australia (Into the Future).md
+- Australia (Into the Future)_Outbreak.md
+- Backyard BBQ.md
+- Band of Brothers.md
+- Battle with Loose Youkai!.md
+- Battling on Bikes.md
+- Bear's Bashfulness.md
+- Beautiful Island (Orange Line).md
+- Beautiful Island (Red Line).md
+- Because I'm Human.md
+- Begging for Chocolate.md
+- Beginning of the End.md
+- Bermuda (Into the Future).md
+- Bermuda (Into the Future)_Outbreak.md
+- Bewitched Bodies.md
+- Beyond Springtide.md
+- Blackened Soul.md
+- Blade Ritual.md
+- Blazing Wastes.md
+- Blue Jade (Easy).md
+- Blue Jade (Hard).md
+- Blue Jade (Normal).md
+- Blue-Green Present.md
+- BONUS STAGE (Easy).md
+- BONUS STAGE (Hard).md
+- BONUS STAGE (Normal).md
+- Bouquet Toss in the Dark.md
+- Brain-and-Mech Support.md
+- Brazil (Into the Future).md
+- Brazil (Into the Future)_Outbreak.md
+- Brink of Despair.md
+- Brute Force Trial (13 1_2).md
+- Brute Force Trial.md
+- Bunny Bros.md
+- Burning Beach.md
+- But the App's Fun Too _) (TBCP).md
+- But the App's Fun Too _).md
+- Cacao-less Chocolate.md
+- Cafe Coworkers.md
+- Cambodia (Into the Future).md
+- Cambodia (Into the Future)_Outbreak.md
+- Came From the Planet of Light.md
+- Canada (Into the Future).md
+- Canada (Into the Future)_Outbreak.md
+- Candy Apple Dentistry.md
+- Castle and Dragon and Cats.md
+- Castle Dragon Great War (Deadly).md
+- Cat Attempts Escape!.md
+- Cat Hesitates.md
+- Cat's All-Out Attack!.md
+- Cats After All.md
+- Cats On The Road.md
+- Cats Stand Together.md
+- Cave of Beginnings (The March of Flames).md
+- Cave of Beginnings.md
+- Cavity Creeping.md
+- Central Park.md
+- Chainsaw to Wedding Cake.md
+- Chaos Construct (Veteran).md
+- China (Into the Future).md
+- China (Into the Future)_Outbreak.md
+- Chompin' Trees.md
+- Climactic Showdown (13 1_2).md
+- Climactic Showdown.md
+- Closest to _God_.md
+- Cold Snowfield.md
+- Collecting Cherries.md
+- Colombia (Into the Future).md
+- Colombia (Into the Future)_Outbreak.md
+- Coming to Town!.md
+- Commander (Deadly).md
+- Commander (Easy).md
+- Commander (Hard).md
+- Commander (Insane).md
+- Commander (Merciless).md
+- Commander (Veteran).md
+- Competing for the Princess.md
+- Complete Power.md
+- Conclusion of the Classic Triple Crown.md
+- Conquer the Galaxy.md
+- Consumed by Shadow (Deadly).md
+- Consumed by Shadow (Merciless).md
+- Consumed by Shadow (Veteran).md
+- Converging Rays.md
+- Cornelia_ Heaven's Grace.md
+- Cosplay Carnival.md
+- Coup d'Workshop.md
+- Crazy Uncle's Toast.md
+- Creaking Tatami.md
+- Current-Carried Cats.md
+- Daidai Domain.md
+- Dark Country Roads.md
+- Dark Forest.md
+- Day's End Chime.md
+- DDoS Takedown.md
+- Deadly! Spacium Beam.md
+- Decide On a Racehorse by Fan Voting.md
+- Decrepit Gingerbread House.md
+- Defeat in Aimless Wandering.md
+- Defending Dignity.md
+- Deliveryman Takuya (~Chapter 1~).md
+- Deliveryman Takuya.md
+- Demon of Countless Arms (Easy).md
+- Demon of Countless Arms (Hard).md
+- Demon-Masked Lord (Deadly).md
+- Demon-Masked Lord (Insane).md
+- Demon-Masked Lord (Veteran).md
+- Denmark (Into the Future).md
+- Denmark (Into the Future)_Outbreak.md
+- Despot's Ambition (Deadly).md
+- Despot's Ambition (Expert).md
+- Despot's Ambition (Merciless).md
+- Despot's Ambition (Normal).md
+- Destroy as Much as Possible.md
+- Deter SHOCKER's Plan!.md
+- Devils on the Doorstep (Insane).md
+- Different Beasts (13 1_2).md
+- Different Beasts.md
+- Dilapidated Streetlamps.md
+- Dolly With a Fade.md
+- Don't Act Like You Know Me.md
+- Don't Say Farewell.md
+- Dubai (Into the Future).md
+- Dubai (Into the Future)_Outbreak.md
+- Earth-Shattering Howl (13 1_2).md
+- Earth-Shattering Howl.md
+- Easter Island (Into the Future).md
+- Easter Island (Into the Future)_Outbreak.md
+- Eastern Cave.md
+- Eastern Cemetery.md
+- Eastern Sands.md
+- Egypt (Into the Future).md
+- Egypt (Into the Future)_Outbreak.md
+- Elite (Deadly) (Sea).md
+- Elite (Deadly).md
+- Elite (Easy).md
+- Elite (Expert).md
+- Elite (Hard).md
+- Elite (Normal).md
+- Endless Scavenging.md
+- Energy Source is Spacium 133.md
+- Enforcement Distance・Turf 3000m.md
+- Enormous Humanoid Organism, Identity Unknown.md
+- Expectation for Humankind.md
+- Explosive Escape.md
+- Face the Threat.md
+- False Bonds.md
+- Famed Pilgrimage.md
+- Feared Bakumatsu Warrior.md
+- Feathered.md
+- Fever Time!.md
+- Fight for Life.md
+- Fight your Friends!.md
+- Final Battleground (The March of Flames).md
+- Final Battleground.md
+- Final Round (Hard).md
+- Finals (Deadly) (Expert).md
+- Finals (Deadly).md
+- Finals (Easy).md
+- Finals (Expert).md
+- Finals (Veteran).md
+- Fireworks! (Deadly).md
+- Fireworks! (Merciless).md
+- Fists of Avarice (Easy).md
+- Fists of Avarice (Hard).md
+- Fit to Burst.md
+- Five-color Present.md
+- Fleeing is a Part of Battle.md
+- Floating Continent (Into the Future).md
+- Floating Continent (Into the Future)_Outbreak.md
+- Foolish Wanderer Kano.md
+- For Leisure Facilities Kusanagi Station.md
+- For Pretty Cat.md
+- For The Princess' Eyes Only.md
+- Forbidden Sweets Are Like Nectar.md
+- Four Years of Fun!!.md
+- France (Into the Future).md
+- France (Into the Future)_Outbreak.md
+- Frozen Glacier.md
+- Fruits of Training.md
+- Fuku Domain.md
+- Futagoyama Fortress.md
+- General Purpose Humanoid Battle Weapon.md
+- Germany (Into the Future).md
+- Germany (Into the Future)_Outbreak.md
+- Get those Ghosts.md
+- Get Those Ubers.md
+- Ghana (Into the Future).md
+- Ghana (Into the Future)_Outbreak.md
+- Gift of Smiles.md
+- Gnawin' Bones.md
+- Go To Sleeeeep.md
+- Goal Is Extermination of Angels.md
+- Good Cats, Bad Cats (~Chapter 2~).md
+- Good Cats, Bad Cats.md
+- Good Effort.md
+- Good Morning.md
+- Gotta Keep Movin'.md
+- Grats! 3 Years!!.md
+- Greece (Into the Future).md
+- Greece (Into the Future)_Outbreak.md
+- Greenland (Into the Future).md
+- Greenland (Into the Future)_Outbreak.md
+- Groom in the Sewers.md
+- Gross-cute_ Dull-cute_.md
+- Gyusetsu Domain.md
+- Hands on the Check.md
+- Happy 2020!.md
+- Harvest Festival.md
+- Healer's Journey.md
+- Hearscht_ Silver Beast.md
+- Heavy Gummy.md
+- Hello Hello Halloween.md
+- Helping Those In Need.md
+- Hidden Village Honeymoon.md
+- High Heels and Chamomile.md
+- High-Flying Partner.md
+- High-Order Energy.md
+- Hiten Mitsurugi-ryu.md
+- Hollywood (Into the Future).md
+- Hollywood (Into the Future)_Outbreak.md
+- Home Bearing Gifts.md
+- Horde of Cats (Old)_Bloodthirsty Lv.1~10.md
+- Horde of Tank Cats_Deadly Protection Lv.1~10.md
+- Horror of the Waters.md
+- Hotaruika Domain.md
+- How Do You Say Yurinchi_.md
+- Hunt for Sustenance.md
+- I Can't Beat It Myself.md
+- I Can't Do It.md
+- I can't refuse to fight.md
+- I Don't Want To Grow Up.md
+- I Mustn't Run Away.md
+- I Won't Be Beaten!.md
+- I'll Do What I Must.md
+- I'm No Hero.md
+- I've Come for a Fight.md
+- Illuminating Flame (Easy).md
+- Illuminating Flame (Hard).md
+- Illuminating Flame (Normal).md
+- Immortal Allen O'Neil.md
+- Imperial City Bardia.md
+- Impregnable Fortress (Easy).md
+- Impregnable Fortress (Hard).md
+- Impregnable Fortress (Normal).md
+- In A Rush_ Kick!.md
+- In EUROPE.md
+- In INDONESIA.md
+- In JAPAN (MIKU EXPO).md
+- In TAIWAN.md
+- In USA.md
+- Inconspicuous Trap.md
+- India (Into the Future).md
+- India (Into the Future)_Outbreak.md
+- Industrial Town Siaogang Station.md
+- Ineffective Kick.md
+- International Airport Kaohsiung International Airport Station.md
+- Invincible Fist (Easy).md
+- Invincible Fist (Hard).md
+- Invincible Fist (Normal).md
+- Invitation to a High Score.md
+- Iron Cyclone (Easy).md
+- Iron Cyclone (Hard).md
+- Iron Cyclone (Normal).md
+- Iron Orb Trial (13 1_2).md
+- Iron Orb Trial.md
+- Island Egg Hunt.md
+- It's Good To Have It Raw.md
+- It's Not Your Fault (Veteran).md
+- Italy (Into the Future).md
+- Italy (Into the Future)_Outbreak.md
+- Jamaica (Into the Future).md
+- Jamaica (Into the Future)_Outbreak.md
+- Japan (Into the Future).md
+- Japan (Into the Future)_Outbreak.md
+- Joy of 20 Million!.md
+- Joy of 30 Million!.md
+- Joy of 40 Million!.md
+- Joy of 50 Million!.md
+- Joy of 60 Million!.md
+- Jujo.md
+- Jupiter King Convoy.md
+- Just One More Battle.md
+- Justice Unyielding.md
+- Kaohsiung Station.md
+- Kenya (Into the Future).md
+- Kenya (Into the Future)_Outbreak.md
+- Kicks Over Flowers.md
+- Kindly Two-Tails.md
+- King of Heroes (Merciless).md
+- King Of The Sky・Rathalos 【Inferior】.md
+- King's Mimic Appears!.md
+- Koi Domain.md
+- Korea (Into the Future).md
+- Korea (Into the Future)_Outbreak.md
+- Koyo Domain.md
+- Kuinabashi.md
+- Kyoto.md
+- Lantern O'Jack.md
+- Las Vegas (Into the Future).md
+- Las Vegas (Into the Future)_Outbreak.md
+- Last Stop Kaisyuan Rueitian Station.md
+- Laughter Brings Kicks.md
+- League Lifting (Expert).md
+- Legend Stages Too!.md
+- Let's Finish This!.md
+- Life Ain't Easy, Kid (Old).md
+- Life Ain't Easy, Kid.md
+- Life Is Serious.md
+- Life's Hard Mode.md
+- Life, Death, Hide, Seek.md
+- Light in the Cold.md
+- Living Cookie Man.md
+- Looks Can Be Deceiving.md
+- LOST (Insane) (~Chapter 3~).md
+- LOST (Insane).md
+- Lost Memories.md
+- Lots of Clinging.md
+- Lower Rank Five - Rui (Easy).md
+- Lower Rank Five - Rui (Insane).md
+- Lower Rank One - Enmu (Easy).md
+- Lower Rank One - Enmu (Merciless).md
+- Lunar New Year Blowout.md
+- Lush Greenery At Central Park Station.md
+- Machu Picchu (Into the Future).md
+- Machu Picchu (Into the Future)_Outbreak.md
+- Madagascar (Into the Future).md
+- Madagascar (Into the Future)_Outbreak.md
+- Make the Last Run!.md
+- Malice's Last Stand.md
+- Mallow March.md
+- Manor Ruins.md
+- Mark of Villainy.md
+- Marzi Pain.md
+- Master of Battojutsu.md
+- Master of the Fist (Veteran).md
+- Master of the Oniwaban.md
+- Match_ Jonokuchi.md
+- Match_ Juuryou.md
+- Match_ Ozeki.md
+- Match_ Yokozuna.md
+- Mean Morning Sunbeams (Old).md
+- Mean Morning Sunbeams.md
+- Mentai Domain.md
+- Mexico (Into the Future).md
+- Mexico (Into the Future)_Outbreak.md
+- Middle and Long Distance Elite.md
+- Midnight Abyss.md
+- Midnight Interception.md
+- Mimic Gathers Power.md
+- Mimic's Mockery.md
+- Mimic's Nimble Dodge!.md
+- Mimic's Sly Smirk.md
+- Minato Domain.md
+- Minigames Galore!.md
+- Miracle Power.md
+- Miscalculated Bill.md
+- Mistakes Don't Matter.md
+- Monaco (Into the Future).md
+- Monaco (Into the Future)_Outbreak.md
+- Mongolia (Into the Future).md
+- Mongolia (Into the Future)_Outbreak.md
+- Moon (Into the Future).md
+- Moon (Into the Future)_Outbreak.md
+- Mosquito Hell.md
+- Most Ancient.md
+- Mucha! I'm So Excited!.md
+- Munchin' Rocks.md
+- NASA (Into the Future).md
+- NASA (Into the Future)_Outbreak.md
+- Native Cultures.md
+- Nen Nen Korori.md
+- Nepal (Into the Future).md
+- Nepal (Into the Future)_Outbreak.md
+- NERV.md
+- New York (Into the Future).md
+- New York (Into the Future)_Outbreak.md
+- Nightmare Tag-Team (13 1_2).md
+- Nightmare Tag-Team.md
+- No I-A-P!.md
+- No Reception Ahead.md
+- No Sleep For Days.md
+- No Time for Slacking.md
+- Noble Queen・Rathian 【Village】.md
+- Northern Crater (Cover of Darkness).md
+- Northern Crater.md
+- Northern Ruins.md
+- Norway (Into the Future).md
+- Norway (Into the Future)_Outbreak.md
+- Nyaku Domain.md
+- Objects in Motion.md
+- Occupy Afterschool.md
+- Ocha Domain.md
+- Ogo Domain.md
+- Oh, You're Awake_.md
+- Olympia.md
+- On Holy Wings.md
+- One Step from Heaven.md
+- One with the Shadows.md
+- Only Brother Left.md
+- Order_Disorder.md
+- Over 350 Cats!.md
+- Overcome The Odds.md
+- Pac-Dots or Cat Food_.md
+- Pay Only Once!.md
+- Peaks of the South.md
+- People make up the stupidest lies.md
+- Perfect Power.md
+- Philippines (Into the Future).md
+- Philippines (Into the Future)_Outbreak.md
+- Pivotal Battle.md
+- Plain-Looking Cake.md
+- Play All You Want!.md
+- Play Battle Cats Together!.md
+- Player VS Player.md
+- Playtime with the Spirits.md
+- Poppin' in 3D!.md
+- Post-Mortem Portrait.md
+- Power On Through.md
+- Power-Up Pandemonium.md
+- Pre-fire Sequence.md
+- Pretend to Watch.md
+- Pride & Passion (Hard).md
+- Pride & Passion (Normal).md
+- Princess Punt Has Arrived! (Expert).md
+- Princess Punt Joins the Fight! (Hard).md
+- Princess Punt Takes the Stage!.md
+- Prize Money Is The Highest In Japan at 300 Million Yen.md
+- Promises Kept.md
+- Proud and Strongest Couple! 【Superior】.md
+- Puzzle Attack!.md
+- Quarterfinals (Deadly).md
+- Quarterfinals (Easy).md
+- Quarterfinals (Expert).md
+- Quarterfinals (Normal).md
+- Quarterfinals (Veteran).md
+- Rabbit's Mischief.md
+- Raging Enormous Monster.md
+- Rainbow Blast!.md
+- Reality vs Fiction.md
+- Red-Purple Present.md
+- Refusal Type (Hard).md
+- Refusal Type (Merciless).md
+- Reimen Domain.md
+- Reindeer Games.md
+- Reindeer on Strike.md
+- Resist the Raging Current.md
+- Returning Gifts.md
+- Rising Sun.md
+- Rongorongo.md
+- Round 1 (Easy).md
+- Round 2 (Normal).md
+- Rubber Duck Glory Pier Station.md
+- Ruins of the North.md
+- Running on Fumes.md
+- Running Through The Battlefield.md
+- Runs Wild When Danger Approaches.md
+- Rush & Blaze (Easy).md
+- Rush & Blaze (Hard).md
+- Rush & Blaze (Normal).md
+- Russia (Into the Future).md
+- Russia (Into the Future)_Outbreak.md
+- Sacred Wood.md
+- Sadness Behind the Mask.md
+- Sahara (Into the Future).md
+- Sahara (Into the Future)_Outbreak.md
+- Saikyo Domain.md
+- Sakabato and Zanbato.md
+- Salt by the Mouthful.md
+- Sands of the East.md
+- Sardine Bones.md
+- Satsuma Imo Domain.md
+- Saudi Arabia (Into the Future).md
+- Saudi Arabia (Into the Future)_Outbreak.md
+- Save Japan from Dangerous Youkai!.md
+- School Festival Cleanup.md
+- Schoolyard Clash.md
+- Season of Rebirth.md
+- Secret Police.md
+- Sekia Goshoha (Deadly).md
+- Semifinals (Deadly).md
+- Semifinals (Easy).md
+- Semifinals (Hard).md
+- Semifinals (Insane).md
+- Semifinals (Veteran).md
+- Seriously Starting Next Year.md
+- Settanbo Domain.md
+- Sheep's Bravado.md
+- Shijo.md
+- Shining City.md
+- Shokudoraku Domain.md
+- Short Shorts.md
+- Sidewalk Origin Cianjhen Star Station.md
+- Silver-Tooth Caramel.md
+- Singapore (Into the Future).md
+- Singapore (Into the Future)_Outbreak.md
+- Sins of the Abyss.md
+- Sleepless Children.md
+- Slicing Spiderwebs.md
+- Smiles to Protect.md
+- Sold-Out Size.md
+- Solitary Emperor (Easy).md
+- Solitary Emperor (Normal).md
+- Sonic's Dependable Pal.md
+- South Africa (Into the Future).md
+- South Africa (Into the Future)_Outbreak.md
+- Southern Fort (Cover of Darkness).md
+- Southern Fort.md
+- Southern Peaks.md
+- Spain (Into the Future).md
+- Spain (Into the Future)_Outbreak.md
+- Sparkler Heaven.md
+- Spendy Postage.md
+- Squid Bender (Old).md
+- Squid Bender.md
+- Squirtgun Warfare.md
+- Stability Orientation.md
+- Start by Smiling.md
+- State of Emergency.md
+- Subjugated Cats.md
+- SUDDEN DEATH.md
+- Sudden Rampage (Normal).md
+- Suddenly Appeared From the Sea.md
+- Super Power.md
+- Super-Critical Hit!.md
+- Swarm of Spiders.md
+- Swaying On the Train To the Triumphant Two Holy Stations.md
+- Sweet Samhain.md
+- Swift Satsujinken.md
+- Synthetic Hubris (Hard).md
+- Taka Domain.md
+- Takeda.md
+- Tangible Existence (Deadly).md
+- Taroko Park.md
+- Team Up & Win!.md
+- Teraphobic.md
+- Thailand (Into the Future).md
+- Thailand (Into the Future)_Outbreak.md
+- The Backlash of the Gods.md
+- The Best Medicine is Sweet.md
+- The Biggest Grand Prix at The End Of The Year.md
+- The Clawed Rondo (Easy).md
+- The Clawed Rondo (Hard).md
+- The Clawed Rondo (Normal).md
+- The Diva of Ice.md
+- The End is Coming_! Nyagnarok!.md
+- The Fastest Hedgehog Alive.md
+- The Final Race Of The Triple Crown of Mares.md
+- The Future Is Chins.md
+- The Great Abyss (Into the Future).md
+- The Great Abyss (Into the Future)_Outbreak.md
+- The Great Summit War!!.md
+- The Highest Honor For an Old Horse.md
+- The Hunt for Power Pellets.md
+- The Jaws of Nature.md
+- The Kicked Get Kicked More.md
+- The Manipulated.md
+- The Name Comes from the Race Founder.md
+- The Nyanko Plan (~Chapter 2~).md
+- The Nyanko Plan.md
+- The Pickling Well.md
+- The Red General (Insane).md
+- The Red General (Normal).md
+- The Red General (Veteran).md
+- The Strongest Horse will Win.md
+- The Supreme Evil (Easy).md
+- The Supreme Evil (Hard).md
+- The Supreme Evil (Normal).md
+- The Two Yukis.md
+- There's Always Room for Sweets.md
+- They Can No Longer Awaken.md
+- Things Born From Eggs (Insane).md
+- This'll Be Easy.md
+- Threads of Love.md
+- Three Destinies.md
+- Tough Love Trial (13 1_2).md
+- Tough Love Trial.md
+- Trademark is a Red Muffler.md
+- Tradition.md
+- Tragically Drowned.md
+- Transfer Station Hamasen Station.md
+- Tree Strike Trial (13 1_2).md
+- Tree Strike Trial.md
+- Trick or Treatment.md
+- Troops of Terror.md
+- Trouble Talking To Girls.md
+- Tsukai Domain.md
+- Turkey (Into the Future).md
+- Turkey (Into the Future)_Outbreak.md
+- Two Become One (13 1_2).md
+- Two Become One.md
+- U-don Domain.md
+- Unbroken Rock, Broken Heart.md
+- United Kingdom (Into the Future).md
+- United Kingdom (Into the Future)_Outbreak.md
+- Unprecedented Youkai Changes_!.md
+- Upper Rank Three - Akaza (Easy).md
+- Upper Rank Three - Akaza (Insane).md
+- Valhalla Battle.md
+- Vanguard (Deadly).md
+- Vanguard (Easy).md
+- Vanguard (Hard).md
+- Vanguard (Insane).md
+- Vanguard (Normal).md
+- Vanguard (Veteran).md
+- Villainous Threat.md
+- Virus of Love.md
+- Wanderer's Forest.md
+- Wandering Swordsman.md
+- War on Xmas.md
+- Warp Tunnel's End.md
+- Warrior of Nature (Easy).md
+- Warrior of Nature (Hard).md
+- Warrior of Nature (Normal).md
+- Wastes of the West.md
+- Way of Princess Punt (Insane).md
+- Way of Princess Punt (Veteran).md
+- Way of Sleeping Beauty Punt (Insane).md
+- Way of Sleeping Beauty Punt (Veteran).md
+- We'll Meet Again (Merciless).md
+- Weapon is the Spear of Cassius.md
+- Western Walk (Cover of Darkness).md
+- Western Walk.md
+- Western Wastes.md
+- When Bitten, Everyone Is A Yakuza.md
+- Whipped Cream.md
+- Wind Slash Trial (13 1_2).md
+- Wind Slash Trial.md
+- Wishing for Happiness.md
+- World of Snow.md
+- World War ALICE.md
+- Year's First Dawn (2016).md
+- Year's First Dawn (2017).md
+- Year's First Dawn (2018).md
+- Year's First Dawn (2019).md
+- Yellow Present.md
+- You Can Boil It.md
+- You Can Grill It.md
+- You Should Have Stayed Asleep.md
+- You! Rinchi!.md
+- Zanbato, the Giant Sword.md
+- Zanza, Fighter for Hire.md
+- この俺から一本取ってみろ.md
+- せめて供養はしてやる.md
+- できたらまた戦ってください.md
+- 人斬り抜刀斎の後継者.md
+- 信じれば裏切られる.md
+- 俺が教えられるのはここまでだ.md
+- 俺は熱くてしょうがねえ.md
+- 勝負あり、かな.md
+- 所詮この世は弱肉強食.md
+- 抜刀術の打ち合い.md
+- 救世のために編み出した秘伝.md
+- 新月村・志々雄の館.md
+- 本気で打ち込んで来い.md
+- 森の出会い.md
+- 燃える殺人奇剣・無限刃.md
+- 破壊の極意・二重の極み.md
+- 神速同士の対決.md
+- 習得できねば死んでもらう.md

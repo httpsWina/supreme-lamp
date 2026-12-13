@@ -1,0 +1,78 @@
+# Category: Enemies with Slow ability (74 articles)
+
+Files in wiki/articles/:
+
+- Angelic Slug.md
+- Bang-Bang.md
+- Bears Be Back.md
+- Blinky Kory.md
+- Cat God.md
+- Condemned Peng.md
+- Count Owlbrow.md
+- Crazed Titan Cat (Enemy).md
+- Croakley.md
+- Cruel Angel Clionel.md
+- Crustaceous Scissorex.md
+- Daboo of the Dead.md
+- Doremi.md
+- Easter Egg Cat (Enemy).md
+- Esoteric Uril (Enemy).md
+- EVA Unit-13 (Enemy).md
+- Firecracker.md
+- Galactic Overseer Nyandam.md
+- Gigahaniwan.md
+- Goddess of Abundance - Freya (Enemy).md
+- Golem (Enemy).md
+- Grand Mage Mimon.md
+- Great Angel Chibinel.md
+- Guard Emperor Nyandam.md
+- Gudebene Cat (Enemy).md
+- Guile (Enemy).md
+- Haniwanwan.md
+- HAPPI & Maji Cat & Cat (Enemy).md
+- Hatsune Miku XVI (Enemy).md
+- Head Guard Celeboodle.md
+- Illyasviel (Enemy).md
+- Imperator Sael.md
+- Judgment (Enemy).md
+- Jumbo Jones.md
+- Juri (Enemy).md
+- Kagamine Rin & Len (Enemy).md
+- Kitarou (Enemy).md
+- Large Iron Ball.md
+- Le'Grim.md
+- Log.md
+- Lophiiformes Angaburu.md
+- M. Ost.md
+- Makoto Shishio (Enemy).md
+- Manic Jamiera Cat (Enemy).md
+- Marmod.md
+- Nana & Doge.md
+- Naughty Woody (Enemy Base).md
+- Nebaaru-kun (Enemy).md
+- Pastry Cat (Enemy).md
+- Pinky Bear.md
+- Possessed Empress.md
+- Prof. Wild Base (Enemy Base).md
+- Professor A.md
+- Queen B.md
+- Rui.md
+- Sage of Life Dr. Nova.md
+- Sage of Logic Newtone.md
+- Sathankhamun VIII.md
+- Selena.md
+- Shampoo (Enemy).md
+- Sonic (Enemy).md
+- South Seas Otter.md
+- Sunfish Jones.md
+- Super Devil (Enemy).md
+- Super Hyppoh.md
+- Tarsiriel.md
+- Teacher A.md
+- Titi Cat.md
+- Todomeki (Enemy).md
+- Volcano Golem (Enemy).md
+- Wafer Cat XL (Enemy).md
+- Walpurgisnacht (Enemy).md
+- Yakisoba U.F.O. Cat (Enemy).md
+- Zomboe.md

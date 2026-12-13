@@ -1,0 +1,228 @@
+# Category: Collaboration Event Enemies (224 articles)
+
+Files in wiki/articles/:
+
+- 4D Cyclops (Enemy).md
+- Akane Tendo (Enemy).md
+- Akaza.md
+- Akuma (Enemy).md
+- ALLEN O'NEIL (Enemy).md
+- Alois (Enemy).md
+- Aoshi Shinomori (Enemy).md
+- Archer (Enemy).md
+- Ashura (Enemy).md
+- Aura (Enemy).md
+- Ayumi Manbosaki.md
+- Baki Hanma (Enemy).md
+- Balrog (Enemy).md
+- Battle Balloon (Enemy).md
+- Battle UFO (Enemy).md
+- Beastly Nero (Enemy).md
+- Betakkuma (Enemy).md
+- Black Marmod.md
+- Black Thunder Rider (Enemy).md
+- Blanka (Enemy).md
+- Blinky Kory.md
+- Box Witch and Minions.md
+- Bridal Princess Punt (Enemy).md
+- Cammy (Enemy).md
+- Castle Guard (Enemy).md
+- Castle Horseman (Enemy).md
+- Celesse (Enemy).md
+- Cherries (Enemy Base).md
+- Chocolate Cat (Enemy).md
+- Chun-Li (Enemy).md
+- Clyde Gory.md
+- Coco (Enemy).md
+- Cornelia (Enemy).md
+- Crazed Yuki (Enemy).md
+- Cyclops (Enemy).md
+- Dessert Witch - Obsession.md
+- Dessert Witch.md
+- Dhalsim (Enemy).md
+- DONALD MORDEN (Enemy).md
+- Dot Hero.md
+- Dragon League Swordsman (Enemy).md
+- Dragon League Witch (Enemy).md
+- E. Honda (Enemy).md
+- Emilia & Doge.md
+- Enmu.md
+- Finale Base (Enemy Base).md
+- Flame Dragon Rider (Enemy).md
+- Funghi (Enemy).md
+- Futenyan (Enemy).md
+- Fuu (Enemy).md
+- Gekirinchi (Enemy).md
+- Giant PAC-MAN.md
+- Gilgamesh (Enemy).md
+- God of War - Odin (Enemy).md
+- Goddess of Abundance - Freya (Enemy).md
+- Golem (Enemy).md
+- Gude-Doge Machine.md
+- Gudebene Cat (Enemy).md
+- Guile (Enemy).md
+- Hajime Saito (Enemy).md
+- HAPPI & Maji Cat & Cat (Enemy).md
+- HAPPI (Enemy).md
+- Hater.md
+- Hatsune Miku (Enemy).md
+- Hatsune Miku XVI (Enemy).md
+- Head Rococo (Enemy).md
+- Healer (Enemy).md
+- Healer Cat.md
+- Hearscht (Enemy).md
+- Heracrist (Enemy).md
+- HI-DO (Enemy).md
+- Hikakin (Enemy).md
+- Hikaru Saotome (Enemy).md
+- Hiroshi Mihara (Enemy).md
+- Hitomi Saionji (Enemy).md
+- Hoshi Grandmarnier (Enemy).md
+- HUGE HERMIT (Enemy).md
+- Idol Mihara & Cat (Enemy).md
+- Illyasviel (Enemy).md
+- Incubator.md
+- Inky Doge.md
+- Jack Hammer (Enemy).md
+- Judgment (Enemy).md
+- Junior God Brynhildr (Enemy).md
+- Junior God of Light - Valkyrie (Enemy).md
+- Junior God Suruzu (Enemy).md
+- JUPITER KING (Enemy).md
+- Juri (Enemy).md
+- Kabuki Ashura (Enemy).md
+- Kagamine Rin & Len (Enemy).md
+- Kano & Souma (Enemy).md
+- Kaoru Hanayama (Enemy).md
+- Karin Nekozuka (Enemy).md
+- Katsumi Orochi (Enemy).md
+- Ken (Enemy).md
+- Kenshin Himura (Enemy).md
+- Kerihime (form 1) (Enemy).md
+- Kerihime (form 2) (Enemy).md
+- Kitarou (Enemy).md
+- Knuckles (Enemy).md
+- Kyuubei.md
+- Lancer (Enemy).md
+- Li'l Gau (form 1) (Enemy).md
+- Li'l Gau (form 2) (Enemy).md
+- Lost World Yuki (Enemy).md
+- Luke (Enemy).md
+- M. Bison (Enemy).md
+- Maji Cat & Cat Tour Group (Enemy).md
+- Marmod.md
+- MARS PEOPLE (Enemy).md
+- Mass Production EVA (Enemy).md
+- Medama-Oyaji (Enemy).md
+- Megurine Luka (Enemy).md
+- Mentori (Enemy).md
+- Merc & Cat.md
+- Messier.md
+- Michelia (Enemy).md
+- MikuBear.md
+- MikuDoge.md
+- MikuGory.md
+- Misa Ono & Doge.md
+- Misaki Konno (Enemy).md
+- Mob Cat (Enemy).md
+- Moe Uzumasa & Doge.md
+- Mola King (Enemy).md
+- Monkey King (Enemy).md
+- Mousse (Enemy).md
+- Mukyakin (Enemy).md
+- Nana & Doge.md
+- Nazousagi (Enemy).md
+- Neko-Musume (Enemy).md
+- Neutralization Type Nimue (Enemy).md
+- Niconico TV (Enemy Base).md
+- Nimue (Enemy).md
+- Nisetama Army (Enemy).md
+- Nono (Enemy).md
+- Norn (Enemy).md
+- Nutcracker Witch (Enemy).md
+- Olga (Enemy).md
+- Orthos (Enemy).md
+- Osamu Mikumo & Doge.md
+- Ovis (Enemy).md
+- Pikotaro (Enemy).md
+- Pinky Bear.md
+- Pochi (Enemy).md
+- Pokota (Enemy).md
+- Pretty Cat (Enemy).md
+- Princess Head.md
+- Prof. Wild Base (Enemy Base).md
+- Ranma Saotome (M) (Enemy).md
+- Rathalos (Enemy).md
+- Rathian (Enemy).md
+- Red Marmod.md
+- Rei (Enemy).md
+- Ren Katagiri (Enemy).md
+- Retsu Kaioh (Enemy).md
+- Rider (Enemy).md
+- Rin Tohsaka (Enemy).md
+- Rui.md
+- Ryoga Hibiki (Enemy).md
+- Ryu (Enemy).md
+- Saber (Enemy).md
+- Saber Alter (Enemy).md
+- Sagat (Enemy).md
+- Sairi Nijitani (Enemy).md
+- Saki Matsuga & Doge.md
+- Sakura (Enemy).md
+- Sakura Android (Enemy).md
+- Sakura Miku (Enemy).md
+- Sanosuke Sagara (Enemy).md
+- Sardine (Enemy).md
+- Satanmaria (Enemy).md
+- Serum (Enemy).md
+- Shadow (Enemy).md
+- Shakurel Doge.md
+- Shakurel Face.md
+- Shakurel Gory.md
+- Shakurel Lion (Enemy).md
+- Shakurel Panda (Enemy).md
+- Shakurel Tiger (Enemy).md
+- Shaman Khan (Enemy).md
+- Shampoo (Enemy).md
+- Shin Godzilla.md
+- Sho Ayanokoji (Enemy).md
+- Shouchikubai Shiratori (Enemy).md
+- Snow Miku 2021 (Enemy).md
+- SOL DAE ROKKER (Enemy).md
+- Sonic (Enemy).md
+- Squid (Enemy).md
+- SSS Monkey King (Enemy).md
+- Super Devil (Enemy).md
+- Super Zeus (Enemy).md
+- SV-001 (Enemy).md
+- Swordsman (form 1) (Enemy).md
+- Swordsman (form 2) (Enemy).md
+- Tails (Enemy).md
+- Takuya (Enemy).md
+- Takuya and Lovely Yuki (Enemy).md
+- Tasmanian Giant Crab (Enemy).md
+- The 10th Angel (Enemy).md
+- The 4th Angel (Enemy).md
+- The 6th Angel (Enemy).md
+- The 9th Angel (Enemy).md
+- The Rose Garden Witch.md
+- Titi Cat.md
+- Todomeki (Enemy).md
+- True Assassin (Enemy).md
+- Type 10 (Hometown Self-Defense Force).md
+- Unit-13's False Evolution.md
+- Vega (Enemy).md
+- Volcano Golem (Enemy).md
+- Walpurgisnacht (Enemy).md
+- Wise Swordsman (Enemy).md
+- Wondermaria (Enemy).md
+- Wyvern (Enemy).md
+- Yakisoba Face.md
+- Yakisoba U.F.O. Cat (Enemy).md
+- Yakuza Vampire (Enemy).md
+- Yoichi (Enemy).md
+- Young Man Mola (Enemy).md
+- Yuki (Enemy).md
+- Yuma Kuga & Doge.md
+- Yurinchi (Enemy).md
+- Zangief (Enemy).md

@@ -1,0 +1,64 @@
+# Category: Castle & Dragon (60 articles)
+
+Files in wiki/articles/:
+
+- 4D Cyclops (Enemy).md
+- Ashura (Enemy).md
+- Ashura (Rare Cat).md
+- Battle Balloon (Enemy).md
+- Battle Balloon (Rare Cat).md
+- Battle UFO (Enemy).md
+- Because I'm Human.md
+- Black Thunder Rider (Enemy).md
+- Castle & Dragon Collaboration Event.md
+- Castle & Dragon Collaboration Event_2016 Collab.md
+- Castle & Dragon Collaboration Event_2017 Collab.md
+- Castle & Dragon Collaboration Event_2018 Collab.md
+- Castle & Dragon Collaboration Event_2019 Collab.md
+- Castle & Dragon Collaboration Event_2020 Collab.md
+- Castle & Dragon Collaboration Event_2022 Collab.md
+- Castle and Dragon and Cats.md
+- Castle and Dragon Assault!.md
+- Castle and Dragon Assault!_Siege Battle Lv.1~20.md
+- Castle and Dragon Awakens!.md
+- Castle Dragon Great War (Deadly).md
+- Castle Guard (Enemy).md
+- Castle Guard (Rare Cat).md
+- Castle Horseman (Enemy).md
+- Castle Horseman (Rare Cat).md
+- Cyber Pretty Cat (Enemy).md
+- Cyclops (Enemy).md
+- Cyclops (Rare Cat).md
+- Dragon Rider (Enemy).md
+- Dragon Rider (Rare Cat).md
+- Flame Dragon Rider (Enemy).md
+- For Pretty Cat.md
+- Golem (Enemy).md
+- Golem (Special Cat).md
+- Kabuki Ashura (Enemy).md
+- Knights Invasion (Demon).md
+- Knights Invasion (Dragon).md
+- Knights Invasion (Easy).md
+- Knights Invasion (God).md
+- Knights Invasion (Hard).md
+- League Lifting (Expert).md
+- Li'l Clops Cat Egg (Special Cat).md
+- Mucha! I'm So Excited!.md
+- Pretend to Watch.md
+- Pretty Cat (Enemy).md
+- Pretty Cat (Rare Cat).md
+- Road to Ashura Evolution (Easy).md
+- Road to Battle Balloon Evolution (Normal).md
+- Road to Cyclops Evolution (Hard).md
+- Road to Dragon Rider Evolution (Normal).md
+- Road to Golem Evolution (Hard).md
+- Road to Horsemen Cavalry Evolution (Easy).md
+- Road to Pretty Cat Evolution (Normal).md
+- Road to Swordsman Evolution (Easy).md
+- Running Through The Battlefield.md
+- Things Born From Eggs (Insane).md
+- Tradition.md
+- Trouble Talking To Girls.md
+- Volcano Golem (Enemy).md
+- White Swordsman Cat (Special Cat).md
+- Wise Swordsman (Enemy).md

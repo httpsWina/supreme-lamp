@@ -1,0 +1,42 @@
+# Category: Super-Backliner-class Cats (38 articles)
+
+Files in wiki/articles/:
+
+- Asiluga (Uber Rare Cat).md
+- Balaluga (Uber Rare Cat).md
+- Betrothed Balaluga (Uber Rare Cat).md
+- Cabaret Cat (Special Cat).md
+- Child of Destiny Phono (Uber Rare Cat).md
+- Crazed Princess Punt (Uber Rare Cat).md
+- Emperor Cat (Legend Rare Cat).md
+- Filibuster Cat X (Special Cat).md
+- Furiluga (Uber Rare Cat).md
+- Gunduros (Uber Rare Cat).md
+- Issun Boushi (PC Uber Rare Cat).md
+- Kaoluga (Uber Rare Cat).md
+- Kunio-kun (Uber Rare Cat).md
+- Li'l Nyandam (Special Cat).md
+- Lucifer the Fallen (Uber Rare Cat).md
+- Mamoluga (Uber Rare Cat).md
+- Master of Logic Newtone (Special Cat).md
+- Meditation Cat (Special Cat).md
+- Mimiluga (PC Uber Rare Cat).md
+- Mola King (Uber Rare Cat).md
+- Mystica (Uber Rare Cat).md
+- Nekoluga (Uber Rare Cat).md
+- Nerd Cat (Super Rare Cat).md
+- Princess Cat (Uber Rare Cat).md
+- Ranma Saotome (Leotard) (Uber Rare Cat).md
+- Ryuichi (Uber Rare Cat).md
+- Sea Serpent Daliasan (Uber Rare Cat).md
+- Shadow (Uber Rare Cat).md
+- Sharpshooter Saki (Uber Rare Cat).md
+- Shirou Emiya (Uber Rare Cat).md
+- Sniper the Recruit (Super Rare Cat).md
+- Squirtgun Saki (Uber Rare Cat).md
+- Summerluga (Uber Rare Cat).md
+- Tanjiro Kamado (Uber Rare Cat).md
+- Tecoluga (Uber Rare Cat).md
+- The 4th Angel (Uber Rare Cat).md
+- The Grateful Crane (Uber Rare Cat).md
+- Windy (Uber Rare Cat).md

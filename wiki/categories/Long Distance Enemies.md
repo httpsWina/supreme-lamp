@@ -1,0 +1,68 @@
+# Category: Long Distance Enemies (64 articles)
+
+Files in wiki/articles/:
+
+- Ackey.md
+- Akane Tendo (Enemy).md
+- Ancient Magamojoe.md
+- Ange Lackey.md
+- Aoshi Shinomori (Enemy).md
+- Archer (Enemy).md
+- Bakoo.md
+- Casaurian Ahirujo.md
+- Casaurian Darkjo.md
+- Codename _Red Riding_.md
+- Corporal Weyland.md
+- Croakley.md
+- Cruel Angel Clionel.md
+- Crustaceous Scissorex.md
+- Darkmadillo.md
+- Dead Donny Dash.md
+- Death Angel Z-Onel.md
+- Dolphina.md
+- Doremi.md
+- Filibuster Obstructa.md
+- Gardeneel Bros.md
+- Gilgamesh (Enemy).md
+- Golem Sunfish.md
+- Great Angel Chibinel.md
+- Hackey.md
+- Henry.md
+- J.J. Jackrabbit.md
+- Johnnyleon.md
+- Juri (Enemy).md
+- Kagamine Rin & Len (Enemy).md
+- Killer Cowbird Cat (Enemy).md
+- Kite Cat (Enemy).md
+- Loris.md
+- Marquis Clionius.md
+- Megurine Luka (Enemy).md
+- Mesmerizing Mage Mimon.md
+- Metafilibuster (Enemy).md
+- Mini Perfect Cyclone.md
+- Moe Uzumasa & Doge.md
+- Mousse (Enemy).md
+- Mr. Mole.md
+- Naughty Woody (Enemy Base).md
+- Prisoner Cat (Enemy).md
+- Pterowl Hazuku.md
+- Queen B.md
+- Queen Mother V.md
+- Raynard.md
+- Ribbo.md
+- Sage of Life Dr. Nova.md
+- Sage of Selection Darvin.md
+- Sakura Miku (Enemy).md
+- Shachiko.md
+- Shaman Khan (Enemy).md
+- Shin Godzilla.md
+- Super Devil (Enemy).md
+- Tackey.md
+- Tails (Enemy).md
+- Tarsiriel.md
+- The 9th Angel (Enemy).md
+- THE FOLIVOREAN.md
+- The Perfect Cyclone.md
+- True Assassin (Enemy).md
+- Ultima Beast Naala.md
+- Vega (Enemy).md

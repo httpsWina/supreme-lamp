@@ -1,0 +1,149 @@
+# Category: Cats with Strong ability (145 articles)
+
+Files in wiki/articles/:
+
+- Adult Cat (Rare Cat).md
+- Agent Staal (Uber Rare Cat).md
+- Akira (Uber Rare Cat).md
+- Ancient Egg_ N003 (Special Cat).md
+- Ancient Egg_ N102 (Rare Cat).md
+- Ancient Egg_ N111 (Super Rare Cat).md
+- Ancient Egg_ N204 (Special Cat).md
+- Ancient Egg_ N205 (Special Cat).md
+- Aoshi Shinomori (Uber Rare Cat).md
+- Asuka Langley (Super Rare Cat).md
+- Axe Cat (Normal Cat).md
+- Baby Gao (Uber Rare Cat).md
+- Balrog Cat (Rare Cat).md
+- Barista Cat (Special Cat).md
+- Blue Shinobi (Special Cat).md
+- Bondage Cat (Special Cat).md
+- Brainwashed Axe Cat (Super Rare Cat).md
+- Brainwashed Fish Cat (Super Rare Cat).md
+- Calligraphy Cat (Rare Cat).md
+- Cat Devil (Special Cat).md
+- Cat Giraffe Modoki (Special Cat).md
+- Cat Tengu (Uber Rare Cat).md
+- Catway (Super Rare Cat).md
+- Celestial Child Luna (Uber Rare Cat).md
+- Clone Elle (Special Cat).md
+- Coppermine (Uber Rare Cat).md
+- CPAC (Special Cat).md
+- Crazed Axe Cat (Super Rare Cat).md
+- Crazed Fish Cat (Super Rare Cat).md
+- Detective Vigler (Uber Rare Cat).md
+- Dom Cat (Special Cat).md
+- Dotty Cat (Special Cat).md
+- Dragon League Swordsman (Rare Cat).md
+- Driller Cat (Super Rare Cat).md
+- Elder Beast Naala (Special Cat).md
+- EVA Unit-01 (Uber Rare Cat).md
+- EVA Unit-13 (Uber Rare Cat).md
+- Figure Skating Cats (Super Rare Cat).md
+- Fish Cat (Normal Cat).md
+- Futenyan (Rare Cat).md
+- Ganglion (Uber Rare Cat).md
+- Giga-Nyan Rex (Uber Rare Cat).md
+- Giyu Tomioka (Uber Rare Cat).md
+- Goddess of Light Sirius (Uber Rare Cat).md
+- Godzilla Cat (Rare Cat).md
+- Gross Cat (Normal Cat).md
+- Gudetama Cat (Special Cat).md
+- Hare of Inaba (Uber Rare Cat).md
+- Hatsune Miku (Uber Rare Cat).md
+- Hatsune Miku XVI (Uber Rare Cat).md
+- Hayabusa (Uber Rare Cat).md
+- Heracrist (Uber Rare Cat).md
+- Herme (Uber Rare Cat).md
+- Hermit Cat (Special Cat).md
+- HI-DO (Uber Rare Cat).md
+- Hijiri Rokudo (Super Rare Cat).md
+- Holy Phoenix (Uber Rare Cat).md
+- Homura Akemi (Uber Rare Cat).md
+- Honeyto-kun (Special Cat).md
+- HUGE HERMIT (Uber Rare Cat).md
+- Imagawa Yoshimoto (Uber Rare Cat).md
+- Jagando Jr. (Special Cat).md
+- Jamie Cat (Super Rare Cat).md
+- Jungle Gourmet Tomoe (Uber Rare Cat).md
+- Junior God Brynhildr (Rare Cat).md
+- Juri (Uber Rare Cat).md
+- Kabuto Cat (Special Cat).md
+- Kachi-Kachi (Uber Rare Cat).md
+- Ken (Uber Rare Cat).md
+- Kenshin Cat (Rare Cat).md
+- Killer Cat (Rare Cat).md
+- Knuckles (Uber Rare Cat).md
+- Koi Cat (Rare Cat).md
+- Kuromi (Special Cat).md
+- Kuu (Uber Rare Cat).md
+- Kuwagata Cat (Special Cat).md
+- Kyojuro Rengoku (Uber Rare Cat).md
+- Li'l Axe Cat (Special Cat).md
+- Li'l Bird Cat (Special Cat).md
+- Li'l Clops Cat Egg (Special Cat).md
+- Li'l Fish Cat (Special Cat).md
+- Lilin (Uber Rare Cat).md
+- Lucifer the Fallen (Uber Rare Cat).md
+- Luke (Uber Rare Cat).md
+- M. Bison (Uber Rare Cat).md
+- M. Bison Cat (Rare Cat).md
+- Madoka Kaname (Uber Rare Cat).md
+- Maiden Cat (Rare Cat).md
+- Makoto Shishio (Uber Rare Cat).md
+- Mari Illustrious (Super Rare Cat).md
+- Master Uril (Special Cat).md
+- Mecha-Bun (Special Cat).md
+- Mer-Cat (Rare Cat).md
+- Michelia (Uber Rare Cat).md
+- Midsummer Rabbit (Uber Rare Cat).md
+- Mighty Thermae D-Lux (Uber Rare Cat).md
+- Mystica (Uber Rare Cat).md
+- Nekonosuke (Special Cat).md
+- Netherworld Nymph Lunacia (Uber Rare Cat).md
+- Night Beach Lilin (Uber Rare Cat).md
+- Ninja Cat (Special Cat).md
+- Ninja Girl Tomoe (Uber Rare Cat).md
+- Nobiluga (Uber Rare Cat).md
+- Nora (Special Cat).md
+- Oden (Special Cat).md
+- Ovis (Rare Cat).md
+- Principal Cat (Special Cat).md
+- Prisoner Cat (Special Cat).md
+- Pumpcat (Rare Cat).md
+- Raclesa (Uber Rare Cat).md
+- Raiden (Uber Rare Cat).md
+- Rei Ayanami (Super Rare Cat).md
+- Reindeer Terun (Uber Rare Cat).md
+- Retsu Kaioh (Uber Rare Cat).md
+- Rover Cat (Rare Cat).md
+- Rugby Cat (Rare Cat).md
+- Saber the Cat (Special Cat).md
+- Sagat Cat (Rare Cat).md
+- Salaryman Cat (Rare Cat).md
+- Santa Kuu (Uber Rare Cat).md
+- Sarukani (Uber Rare Cat).md
+- Sharpshooter Saki (Uber Rare Cat).md
+- Sheria - Kirin (Special Cat).md
+- Shirou the Cat (Special Cat).md
+- Sho Ayanokoji (Special Cat).md
+- Snow Miku 2021 (Uber Rare Cat).md
+- Spectral Goth Vega (Uber Rare Cat).md
+- Springtime Kenshin (Uber Rare Cat).md
+- Squirtgun Saki (Uber Rare Cat).md
+- Subaru Hoshi (Uber Rare Cat).md
+- Taitenki (Uber Rare Cat).md
+- Terun (Uber Rare Cat).md
+- The White Rabbit (Uber Rare Cat).md
+- Tomboy Lion Cat (Special Cat).md
+- Trixi the Merc (Uber Rare Cat).md
+- Uesugi Kenshin (Uber Rare Cat).md
+- Vacation Queen (Rare Cat).md
+- Vega Cat (Rare Cat).md
+- Viking Cat (Rare Cat).md
+- Wakamiko Cat (Special Cat).md
+- Waverider Kuu (Uber Rare Cat).md
+- White Knight Cyclops (Uber Rare Cat).md
+- Yuma Kuga & Cat (Rare Cat).md
+- Yurinchi (Super Rare Cat).md
+- Zombie Cat (Special Cat).md

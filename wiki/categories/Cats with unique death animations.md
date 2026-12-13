@@ -1,0 +1,41 @@
+# Category: Cats with unique death animations (37 articles)
+
+Files in wiki/articles/:
+
+- Chika Amatori & Cat (Special Cat).md
+- Crazed Moneko (Special Cat).md
+- Daybreaker Izanagi (Legend Rare Cat).md
+- Doktor Heaven (Legend Rare Cat).md
+- Emperor Cat (Legend Rare Cat).md
+- Gaia the Creator (Legend Rare Cat).md
+- Gude-Cat Machine (Uber Rare Cat).md
+- Gudegude Pudding (Super Rare Cat).md
+- Gudetama Cat (Special Cat).md
+- Gudetama Plate (Rare Cat).md
+- Hatsune Miku (Uber Rare Cat).md
+- Hatsune Miku_ MM2020 Osaka (Uber Rare Cat).md
+- Hatsune Miku_ MM2020 Tokyo (Uber Rare Cat).md
+- High Lord Babel (Legend Rare Cat).md
+- Jeanne (Legend Rare Cat).md
+- Kagamine Rin & Len (Uber Rare Cat).md
+- Kyosaka Nanaho (Legend Rare Cat).md
+- Legeluga (Legend Rare Cat).md
+- Lumina (Legend Rare Cat).md
+- Madoka Kaname (Uber Rare Cat).md
+- Mass Production EVA (Uber Rare Cat).md
+- Megurine Luka (Uber Rare Cat).md
+- Mighty Kristul Muu (Legend Rare Cat).md
+- Moneko (Special Cat).md
+- Musashi Miyamoto (Legend Rare Cat).md
+- Nezuko Kamado (Uber Rare Cat).md
+- Nisetama Army (Uber Rare Cat).md
+- Osamu Mikumo & Cat (Rare Cat).md
+- Snow Miku 2021 (Uber Rare Cat).md
+- Tanjiro Kamado (Uber Rare Cat).md
+- The 10th Angel (Uber Rare Cat).md
+- The 4th Angel (Uber Rare Cat).md
+- The 6th Angel (Uber Rare Cat).md
+- The 9th Angel (Uber Rare Cat).md
+- Ushiwakamaru (Legend Rare Cat).md
+- Wonder MOMOCO (Legend Rare Cat).md
+- Yuma Kuga & Cat (Rare Cat).md

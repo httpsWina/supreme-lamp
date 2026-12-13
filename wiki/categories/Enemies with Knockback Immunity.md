@@ -1,0 +1,78 @@
+# Category: Enemies with Knockback Immunity (74 articles)
+
+Files in wiki/articles/:
+
+- 10th Anniversary Dummy (Enemy Base).md
+- 11th Anniversary Dummy (Enemy Base).md
+- 12th Anniversary Dummy (Enemy Base).md
+- 5th Anniversary Dummy (Enemy Base).md
+- 6th Anniversary Dummy (Enemy Base).md
+- 7th Anniversary Dummy (Enemy Base).md
+- 8th Anniversary Dummy (Enemy Base).md
+- 9th Anniversary Dummy (Enemy Base).md
+- Aku Altar (Enemy Base).md
+- Ancient Magamojoe.md
+- Anji Yukyuzan (Enemy).md
+- Artillery Dummy (Enemy Base).md
+- Car (Enemy Base).md
+- Catclaw Castle (Enemy Base).md
+- Cherries (Enemy Base).md
+- Clown Base (Enemy Base).md
+- Confessional Tree (Enemy Base).md
+- Corrupted Cat Base (Enemy Base).md
+- Daboo of the Dead.md
+- Dark Wind.md
+- Doge Base (Enemy Base).md
+- Dummy (Enemy Base).md
+- E-644 (Enemy Base).md
+- Elder Flame Doron.md
+- Elephantidae Papaou.md
+- Emperor Warumongar.md
+- EVA Unit-13 (Enemy).md
+- Filibuster Obstructa.md
+- Finale Base (Enemy Base).md
+- Formicidaean Ariant.md
+- Freeze Dummy (Enemy Base).md
+- Gavel Base (Enemy Base).md
+- Goal Plate Base (Enemy Base).md
+- Grand Emperor Warumongar.md
+- Heavenly Herald Papuu.md
+- Iguanidae Ibilujon.md
+- Inactive Aku Altar (Enemy Base).md
+- Infernal Tyrant Nyandam.md
+- Jar Base (Enemy Base).md
+- Kaoru Hanayama (Enemy).md
+- Killer Axe Cat Base (Enemy Base).md
+- M. Bison (Enemy).md
+- Malevolent Mohawk Cat.md
+- Metafilibuster (Enemy).md
+- Moai Statue (Enemy Base).md
+- Mysterious Calamity.md
+- Naughty Woody (Enemy Base).md
+- Niconico TV (Enemy Base).md
+- Nutcracker Witch (Enemy).md
+- Origin Base (Enemy Base).md
+- Osamu Mikumo & Doge.md
+- Parasol Base (Enemy Base).md
+- Prof. Wild Base (Enemy Base).md
+- Red Wind.md
+- Relay Base (Enemy Base).md
+- Relic Doge Base (Enemy Base).md
+- Revolutionary Nobunaga.md
+- Sakura Miku (Enemy).md
+- Secret Crush Base (Enemy Base).md
+- Shin Godzilla.md
+- Speaker Base (Enemy Base).md
+- Suidae Piggicus.md
+- Sunrise Doge.md
+- Surge Base (Enemy Base).md
+- Talent Orb Castle (Enemy Base).md
+- The 10th Angel (Enemy).md
+- Unit-13's False Evolution.md
+- Vermilingua Rangmaster.md
+- Wafer Cat XL (Enemy).md
+- Walpurgisnacht (Enemy).md
+- Wave Dummy (Enemy Base).md
+- White Wind.md
+- Xenobeast Bunaglios.md
+- Zangief (Enemy).md

@@ -1,0 +1,77 @@
+# Category: Continuation Stages (73 articles)
+
+Files in wiki/articles/:
+
+- 1600m Relay_ Anchor Leg.md
+- 1600m Relay_ Second Fastest.md
+- 400m Relay_ Anchor Leg.md
+- 400m Relay_ Second Fastest.md
+- 800m Relay_ Anchor Leg.md
+- 800m Relay_ Second Fastest.md
+- Acts of Cat-God (Insane).md
+- Attack of the Omens_Cradle Wilderness (Deadly).md
+- Attack of the Omens_Frontier Wilderness (Merciless).md
+- Attack of the Omens_Summit Wilderness (Merciless).md
+- Baby Fake (Merciless) (Mask and Baby).md
+- Baron Seal Strikes_Cradle Wilderness (Deadly).md
+- Baron Seal Strikes_Frontier Wilderness (Merciless).md
+- Baron Seal Strikes_Summit Wilderness (Merciless).md
+- Big Peng Z Strikes_Cradle Wilderness (Deadly).md
+- Big Peng Z Strikes_Frontier Wilderness (Merciless).md
+- Big Peng Z Strikes_Summit Wilderness (Merciless).md
+- Blue Crystal Desert.md
+- Bombergirl (Deadly) (King & Maiden).md
+- Bombergirl (Deadly) (Queen & Maiden).md
+- Bonus Stage (StH).md
+- Catfruit Jubilee.md
+- Clash of Steel (Merciless).md
+- Color of Blood (Merciless).md
+- Divine Archangel Strikes_Cradle Wilderness (Deadly).md
+- Divine Archangel Strikes_Frontier Wilderness (Merciless).md
+- Divine Archangel Strikes_Summit Wilderness (Merciless).md
+- Doom Paradise (Insane).md
+- Fear of Flying (Merciless).md
+- Galactic Threat (Merciless).md
+- Gigahaniwan Strikes!_Cradle Wilderness.md
+- Gigahaniwan Strikes!_Frontier Wilderness (Merciless).md
+- Gigahaniwan Strikes!_Summit Wilderness (Merciless).md
+- Green Crystal Desert.md
+- Hearts of Darkness (Merciless).md
+- Holy Wrath (Merciless).md
+- Horrorpotamus_Cradle Wilderness (Deadly).md
+- Horrorpotamus_Frontier Wilderness (Merciless).md
+- Horrorpotamus_Summit Wilderness (Merciless).md
+- In the Mist-Shrouded Church.md
+- In THE MOON.md
+- Last of the Dead (Merciless) (Prince and Revenant).md
+- Le'Grim Strikes_Cradle Wilderness (Deadly).md
+- Le'Grim Strikes_Frontier Wilderness (Merciless).md
+- Le'Grim Strikes_Summit Wilderness (Merciless).md
+- Lucky! New Year's Loot!.md
+- Mega Menace_Cradle Wilderness (Deadly).md
+- Mega Menace_Frontier Wilderness (Merciless).md
+- Mega Menace_Summit Wilderness (Merciless).md
+- Memories of Fall Page 2.md
+- Memories of Fall Page 3.md
+- Memories of Spring Page 2.md
+- Memories of Spring Page 3.md
+- Memories of Summer Page 2.md
+- Memories of Summer Page 3.md
+- Memories of Winter Page 2.md
+- Memories of Winter Page 3.md
+- Miracle Iris (Deadly).md
+- No Plan A (Deadly) (King & Angel).md
+- Nuts 'n' Bolts (Expert).md
+- One more thing... (2018).md
+- One more thing... (2019).md
+- Parade of the Dead (Deadly) (Queen & Dead).md
+- Puffer Planet (Merciless) (Dead & Bloated).md
+- Purple Crystal Forest.md
+- Realm of Carnage (Deadly) (Angel & Demon).md
+- Red Crystal Forest.md
+- Seas of Death (Merciless).md
+- Space is the Place (Insane).md
+- Sudden Call From Your Crush.md
+- The Door Opens... (Heaven).md
+- The Door Opens... (Hell).md
+- Yellow Crystal Volcano.md

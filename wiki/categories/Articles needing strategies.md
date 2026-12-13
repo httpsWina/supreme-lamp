@@ -1,0 +1,307 @@
+# Category: Articles needing strategies (303 articles)
+
+Files in wiki/articles/:
+
+- Akaza Strikes!_Why Not Become a Demon_ Lv.1~20.md
+- Aoshi Shinomori Strikes!_Oniwaban Group Lv.1~20.md
+- Ascend the Tower of Saviors_Floors 1~10.md
+- Assault! Naughty Woody_Naughty Lv.1~20.md
+- Band of Brothers.md
+- Battlefield Stained with Blue.md
+- Battlefield Stained with Red.md
+- Bearhanded Brawler.md
+- Beginning of the End.md
+- Betelgeuse (Cats of the Cosmos)_Outbreak.md
+- Blue Shadow on the Water.md
+- Brain-and-Mech Support.md
+- Budget Breakdown.md
+- Buutara (Cats of the Cosmos)_Outbreak.md
+- Castle and Dragon Assault!_Siege Battle Lv.1~20.md
+- Cat Attempts Escape!.md
+- Consumed by Shadow (Deadly).md
+- Corona (Cats of the Cosmos)_Outbreak.md
+- Dance of Winter_ Exalted (Merciless).md
+- Darararah (Cats of the Cosmos)_Outbreak.md
+- Dark Clouds Rising.md
+- Dear Creators.md
+- Decaying Town.md
+- December Gauntlet II_In Space Lv.11~20.md
+- December Gauntlet_Jingle Cat Lv.1~10.md
+- Demon-Masked Lord (Deadly).md
+- Demon-Masked Lord (Insane).md
+- Demon-Masked Lord (Veteran).md
+- Deneb (Cats of the Cosmos)_Outbreak.md
+- Did I Do Well_.md
+- Dolly With a Fade.md
+- Emotional Ceremony.md
+- End of Holiday (Insane).md
+- Endless Possibility.md
+- Endless Scavenging.md
+- Erupted from the Deep.md
+- Evil-Immediate-Slaughter.md
+- Face the Threat.md
+- Feast of Fall_ Supreme (Merciless).md
+- Foolish Wanderer Kano.md
+- Forbidden Sweets Are Like Nectar.md
+- Found on Easter.md
+- Gauntlet of Servants_Grail War_ Day 1~20.md
+- Giant PAC-MAN Strikes!_ROUND 1~10.md
+- Gift of Smiles.md
+- Go To Sleeeeep.md
+- Going, Going, Gone!.md
+- Good Morning.md
+- Grandpa's Lettering.md
+- Gyusetsu Domain.md
+- High-Flying Partner.md
+- Hip-Hop Congress.md
+- Hiten Mitsurugi-ryu.md
+- Holy Wrath (Merciless).md
+- Home Bearing Gifts.md
+- Hot-Headed Echidna.md
+- Humans are Scarier.md
+- Hunt Sky And Fire Dragons! 【G Class】.md
+- I Disavow You Entirely.md
+- I Have No Regrets.md
+- I Won't Be Beaten!.md
+- I'm Afraid of Nothing.md
+- I'm No Hero.md
+- I'm Not Alone Anymore.md
+- I'm not here anymore.md
+- Imagine With Me.md
+- In EUROPE.md
+- Invitation to a High Score.md
+- Iron Orb Trial (13 1_2).md
+- Is In Order.md
+- Island Defenders!_Cultural Exchange Lv.1~10.md
+- King of Heroes (Merciless).md
+- King of Heroes (Veteran).md
+- Koi Domain.md
+- Late Nite Shake-Up.md
+- Laughter Brings Kicks.md
+- Legend Stages Too!.md
+- Let's Finish This!.md
+- Life in the Island City.md
+- Life, Death, Hide, Seek.md
+- Living Cookie Man.md
+- Living the Dream.md
+- Love Letter 100.md
+- Lower Rank Five - Rui (Insane).md
+- Magellanic (Cats of the Cosmos)_Outbreak.md
+- Master of Battojutsu.md
+- Master of the Oniwaban.md
+- Memories of Fall Page 3 (2025).md
+- Memories of Fall Page 3.md
+- Memories of Summer Page 2.md
+- Memories of Winter (2025).md
+- Memories of Winter Page 2 (2025).md
+- Memories of Winter Page 2.md
+- Memories of Winter Page 3 (2025).md
+- Memories of Winter Page 3.md
+- Memories of Winter.md
+- Mercury (Cats of the Cosmos)_Outbreak.md
+- Mertoz (Cats of the Cosmos)_Outbreak.md
+- METAL SLUG STRIKES!_MISSION 1~10.md
+- Miracles and Magic Are Real.md
+- Moai's Mystic Eyes.md
+- Monaco (Into the Future)_Outbreak.md
+- Moon (Into the Future)_Outbreak.md
+- Moon Dust Area_ Final.md
+- Moskandag (Cats of the Cosmos)_Outbreak.md
+- Multiclassing.md
+- Mutation Lv.7.md
+- N77 Nebula (Cats of the Cosmos)_Outbreak.md
+- Nepal (Into the Future)_Outbreak.md
+- Night 2_ Christmas Eve Delivery_Delivery Lv.1~10.md
+- No Plan A (Deadly) (King & Angel).md
+- No Price High Enough.md
+- No.1 Angel (Expert).md
+- Norway (Into the Future)_Outbreak.md
+- Oh, You're Awake_.md
+- Parade of the Dead (Deadly) (Queen & Dead).md
+- Perfect Power.md
+- Philippines (Into the Future)_Outbreak.md
+- Plumpit (Cats of the Cosmos)_Outbreak.md
+- Pluto (Cats of the Cosmos)_Outbreak.md
+- Rainbow Blast!.md
+- Ready to Go.md
+- Reawakening on a Beach.md
+- Red Rectangle (Cats of the Cosmos)_Outbreak.md
+- Redhead Rise (Insane).md
+- Reimen Domain.md
+- Reindeer on Strike.md
+- Reindeer Road (Insane).md
+- Right here, right meow.md
+- Rongorongo.md
+- Round 1 (Cooldown Equality 3).md
+- Round 1 (Dirt Cheap 2).md
+- Round 1 (Dirt Cheap).md
+- Round 1 (High Speed).md
+- Round 1 (Inflation_ Uber Rare).md
+- Round 1 (Limited Stock).md
+- Round 1 (Mega Cat Cannon).md
+- Round 1 (Pay Day).md
+- Round 1 (Rarity Draft_ Duo).md
+- Round 1 (Super Rare Sale).md
+- Round 1 (Synchronized +1).md
+- Round 1 (Uber Clearance 2).md
+- Round 1 (Uniform Motion 2).md
+- Round 1 (Uniform Motion).md
+- Round 2 (Cheap Labor).md
+- Round 2 (Cooldown Equality 3).md
+- Round 2 (Dirt Cheap 2).md
+- Round 2 (Dirt Cheap).md
+- Round 2 (High Speed).md
+- Round 2 (Inflation_ Uber Rare).md
+- Round 2 (Mega Cat Cannon).md
+- Round 2 (Only One Rarity 2).md
+- Round 2 (Only One Rarity).md
+- Round 2 (Pay Day).md
+- Round 2 (Rarity Draft_ Duo).md
+- Round 2 (Super Rare Sale).md
+- Round 2 (Synchronized +1).md
+- Round 2 (Trust Fund).md
+- Round 2 (Uber Clearance 2).md
+- Round 2 (Uniform Motion 2).md
+- Round 2 (Uniform Motion).md
+- Round 3 (Cheap Labor).md
+- Round 3 (Cooldown Equality 3).md
+- Round 3 (Dirt Cheap 2).md
+- Round 3 (Dirt Cheap).md
+- Round 3 (Grand Battle).md
+- Round 3 (High Speed).md
+- Round 3 (Mega Cat Cannon).md
+- Round 3 (Only One Rarity 2).md
+- Round 3 (Pay Day).md
+- Round 3 (Rarity Draft_ Duo).md
+- Round 3 (Super Rare Sale).md
+- Round 3 (Synchronized +1).md
+- Round 3 (Trust Fund).md
+- Round 3 (Uber Clearance 2).md
+- Round 3 (Uniform Motion).md
+- Round 4 (Cheap Labor).md
+- Round 4 (Cooldown Equality 3).md
+- Round 4 (Dirt Cheap 2).md
+- Round 4 (Dirt Cheap).md
+- Round 4 (Grand Battle).md
+- Round 4 (High Speed).md
+- Round 4 (Limited Stock).md
+- Round 4 (Mega Cat Cannon).md
+- Round 4 (Pay Day).md
+- Round 4 (Rarity Draft_ Duo).md
+- Round 4 (Super Rare Sale).md
+- Round 4 (Synchronized +1).md
+- Round 5 (Cheap Labor).md
+- Round 5 (Cooldown Equality 3).md
+- Round 5 (Cooldown Equality).md
+- Round 5 (Dirt Cheap 2).md
+- Round 5 (Grand Battle).md
+- Round 5 (Limited Stock).md
+- Round 5 (Mega Cat Cannon).md
+- Round 5 (Only One Rarity 2).md
+- Round 5 (Pay Day).md
+- Round 5 (Plus One_ Special).md
+- Round 5 (Rarity Draft_ Duo).md
+- Round 5 (Super Rare Sale).md
+- Round 5 (Synchronized +1).md
+- Round 5 (Uber Clearance 2).md
+- Round 5 (Uniform Motion 2).md
+- Round 5 (Uniform Motion).md
+- Sahara (Into the Future)_Outbreak.md
+- Saki Matsuga & Doge.md
+- Salt by the Mouthful.md
+- Saturn (Cats of the Cosmos)_Outbreak.md
+- Scent of Blossoms.md
+- September Gauntlet II_In The City Lv.11~20.md
+- September Gauntlet_About Town Lv.1~10.md
+- Settanbo Domain.md
+- Sighter's Star (Cats of the Cosmos)_Outbreak.md
+- Sirius (Cats of the Cosmos)_Outbreak.md
+- Skelling (Cats of the Cosmos)_Outbreak.md
+- Slicing Spiderwebs.md
+- Slumbering Cavern.md
+- So, What Do You Wish For_.md
+- Soba IV (Cats of the Cosmos)_Outbreak.md
+- Sold-Out Size.md
+- Some Cleaning Up.md
+- Song of Summer_ Advanced (Deadly).md
+- Song of Summer_ Basic (Expert).md
+- Song of Summer_ Exalted (Deadly).md
+- Song of Summer_ Supreme (Merciless).md
+- Sonic's Battle Buddy.md
+- Sonic's Dependable Pal.md
+- Spain (Into the Future)_Outbreak.md
+- Splashing Cash.md
+- Starving in Summer.md
+- Storm-Swallowed Raft.md
+- Successful Hunt!.md
+- Suffering Spring!_Eggs of Chaos Lv.1~20.md
+- Summertime Smoothie.md
+- Sun (Cats of the Cosmos)_Outbreak.md
+- Super Power.md
+- Super Zeus (Enemy).md
+- Super-Critical Hit!.md
+- Surging Blue Waves.md
+- Surging Red Waves.md
+- Survival of the Hungriest.md
+- Swift Satsujinken.md
+- Tails (Enemy).md
+- Taka Domain.md
+- Takuya & Yuki Awaken! (Insane).md
+- Takuya & Yuki Awaken! (Veteran).md
+- Tangible Existence (Deadly).md
+- Temptation's Tower.md
+- Textbook Free.md
+- Thanxbye (Cats of the Cosmos)_Outbreak.md
+- The Angels Strike!_Heaven's Gate Lv.1~20.md
+- The Big Bang (Cats of the Cosmos)_Outbreak.md
+- The Black Ship Meets Its End.md
+- The Blue Ship Meets its End.md
+- The Commodore Demands a Decision (Deadly).md
+- The Commodore Demands a Decision (Expert).md
+- The Commodore Demands a Decision (Merciless).md
+- The Commodore Demands a Decision (Normal).md
+- The Devils Strike!_Nether Reaches Lv.1~20.md
+- The Final Enigma.md
+- The Nyanko Plan.md
+- The Pickling Well.md
+- The Red General (Insane).md
+- The Red General (Veteran).md
+- The Supreme Evil (Hard).md
+- The Wife Still Wins.md
+- The Wolf Revived.md
+- They Can No Longer Awaken.md
+- Three Destinies.md
+- Thunderstorm Warning.md
+- Tiro Finale!.md
+- Titan (Cats of the Cosmos)_Outbreak.md
+- Too Many Zeroes.md
+- Tornado Carnival III (Deadly).md
+- Triton (Cats of the Cosmos)_Outbreak.md
+- True Assassin Assault!_Delusional Heartbeat Lv.1~10.md
+- True Assassin's Gauntlet_Delusional Heartbeat Lv.1~10.md
+- Tsukai Domain.md
+- Turkey (Into the Future)_Outbreak.md
+- Typhoon Warning.md
+- Upper Rank Three - Akaza (Insane).md
+- Uranus (Cats of the Cosmos)_Outbreak.md
+- Vega (Cats of the Cosmos)_Outbreak.md
+- Venus (Cats of the Cosmos)_Outbreak.md
+- VS DHALSIM (Expert).md
+- VS JURI (Expert).md
+- VS M. BISON (Insane).md
+- VS RYU (Expert).md
+- VS SAGAT (Insane).md
+- VS SAKURA (Expert).md
+- せめて供養はしてやる.md
+- できたらまた戦ってください.md
+- 人斬り抜刀斎の後継者.md
+- 信じれば裏切られる.md
+- 勝負あり、かな.md
+- 抜刀術の打ち合い.md
+- 救世のために編み出した秘伝.md
+- 新月村・志々雄の館.md
+- 森の出会い.md
+- 燃える殺人奇剣・無限刃.md
+- 破壊の極意・二重の極み.md
+- 神速同士の対決.md
+- 習得できねば死んでもらう.md

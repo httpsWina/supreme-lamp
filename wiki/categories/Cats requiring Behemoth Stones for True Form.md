@@ -1,0 +1,48 @@
+# Category: Cats requiring Behemoth Stones for True Form (44 articles)
+
+Files in wiki/articles/:
+
+- Adventurer Kanna (Uber Rare Cat).md
+- Ancient Egg_ N000 (Special Cat).md
+- Ancient Egg_ N001 (Special Cat).md
+- Ancient Egg_ N003 (Special Cat).md
+- Ancient Egg_ N004 (Special Cat).md
+- Ancient Egg_ N005 (Special Cat).md
+- Ancient Egg_ N006 (Special Cat).md
+- Ancient Egg_ N101 (Rare Cat).md
+- Ancient Egg_ N102 (Rare Cat).md
+- Ancient Egg_ N103 (Rare Cat).md
+- Ancient Egg_ N104 (Rare Cat).md
+- Ancient Egg_ N105 (Rare Cat).md
+- Ancient Egg_ N106 (Rare Cat).md
+- Ancient Egg_ N107 (Rare Cat).md
+- Ancient Egg_ N108 (Super Rare Cat).md
+- Ancient Egg_ N109 (Rare Cat).md
+- Ancient Egg_ N110 (Rare Cat).md
+- Ancient Egg_ N111 (Super Rare Cat).md
+- Ancient Egg_ N112 (Rare Cat).md
+- Ancient Egg_ N201 (Special Cat).md
+- Ancient Egg_ N202 (Special Cat).md
+- Ancient Egg_ N203 (Special Cat).md
+- Ancient Egg_ N204 (Special Cat).md
+- Ancient Egg_ N206 (Special Cat).md
+- Ancient Egg_ N207 (Special Cat).md
+- Ancient Egg_ N208 (Special Cat).md
+- Awa-Odori Cat (Rare Cat).md
+- Bean Cats (Special Cat).md
+- Dogumaru (Special Cat).md
+- DONALD MORDEN (Uber Rare Cat).md
+- Elder Beast Naala (Special Cat).md
+- Elder Mask Doron (Special Cat).md
+- Filibuster Cat X (Special Cat).md
+- Gummy Cat (Special Cat).md
+- High Lord Babel (Legend Rare Cat).md
+- HUGE HERMIT (Uber Rare Cat).md
+- Idi_N (Special Cat).md
+- Jeanne (Legend Rare Cat).md
+- Killer Cat (Rare Cat).md
+- Lifeguard Cats (Super Rare Cat).md
+- Musashi Miyamoto (Legend Rare Cat).md
+- Pumpcat (Rare Cat).md
+- Summerluga (Uber Rare Cat).md
+- Urs & Fenrir (Special Cat).md

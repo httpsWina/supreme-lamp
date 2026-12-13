@@ -1,0 +1,86 @@
+# Category: Stories of Legend Enemies (82 articles)
+
+Files in wiki/articles/:
+
+- Angel Fanboy.md
+- Angelic Gory.md
+- Angelic Sleipnir.md
+- Assassin Bear.md
+- Berserkory.md
+- Big Sal.md
+- Boraphim.md
+- Bore.md
+- Brollow.md
+- Bun Bun Black.md
+- Cala Maria.md
+- Camelle.md
+- Capy.md
+- Celeboodle.md
+- Chickful A.md
+- Codename _Red Riding_.md
+- Coffin Zoge.md
+- Croakley.md
+- Dagshund.md
+- Dark Otter.md
+- Director Kurosawah.md
+- Dober P.D.md
+- Doge Base (Enemy Base).md
+- Doge Dark.md
+- Dolphina.md
+- Duche.md
+- Gabriel.md
+- Ginger Snache.md
+- Gory Dark.md
+- H. Nah.md
+- Hackey.md
+- Heavenly Hippoe.md
+- Henry.md
+- Idi_Re.md
+- Inumusha.md
+- J.K. Bun Bun.md
+- Kory.md
+- Le'noir.md
+- Li'l Bun Bun.md
+- Li'l Nyandam (Enemy).md
+- Lord Gravey.md
+- Master A.md
+- Mecha-Bun (Enemy).md
+- Metal Doge.md
+- Metal Hippoe.md
+- Metal One Horn.md
+- Miss Haka.md
+- Mr. Angel.md
+- Mr. Mole.md
+- Otta-smack-u.md
+- Owlbrow.md
+- Pigeon de Sable.md
+- Professor A.md
+- R.Ost.md
+- Rain D.md
+- Razorback.md
+- Relic Doge.md
+- Shadow Boxer K.md
+- Shy Boy.md
+- Sir Metal Seal.md
+- St. Pigge the 2nd.md
+- Sunfish Jones.md
+- Super Metal Hippoe.md
+- Tackey.md
+- THE SLOTH.md
+- Trolly Blogger.md
+- Two Can.md
+- UltraBaaBaa.md
+- Ururun Wolf (Enemy).md
+- Wall Doge.md
+- Winged Pigge.md
+- Youcan.md
+- Zackie Peng.md
+- Zamelle.md
+- Zang Roo.md
+- Zigge.md
+- Zir Zeal.md
+- Znache.md
+- Zoge.md
+- Zomboe.md
+- Zory.md
+- Zroco.md

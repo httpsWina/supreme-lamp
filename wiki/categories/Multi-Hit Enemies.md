@@ -1,0 +1,74 @@
+# Category: Multi-Hit Enemies (70 articles)
+
+Files in wiki/articles/:
+
+- Ackey.md
+- Akaza.md
+- Akuma (Enemy).md
+- Ancient Magamojoe.md
+- Awakened Bahamut Cat (Enemy).md
+- Bears Be Back.md
+- Beastly Nero (Enemy).md
+- Cala Maria.md
+- Casaurian Ahirujo.md
+- Casaurian Darkjo.md
+- Cat God.md
+- Cat Kart P (Enemy).md
+- Chun-Li (Enemy).md
+- Corrupted Moneko (Enemy).md
+- Crazed Moneko (Enemy).md
+- Crustaceous Scissorex.md
+- Dhalsim (Enemy).md
+- Doctor K.O.md
+- Duche.md
+- Easter Duche.md
+- EVA Unit-13 (Enemy).md
+- Everlord Wanwan.md
+- Final Boss Giga-God.md
+- Formicidaean Ariant.md
+- Gilgamesh (Enemy).md
+- Golem Sunfish.md
+- Great Ape Luza.md
+- Guile (Enemy).md
+- Hermit Cat (Enemy).md
+- Illyasviel (Enemy).md
+- Infernal Tyrant Nyandam.md
+- Iron Claw X (Enemy).md
+- J.J. Jackrabbit.md
+- Judgment (Enemy).md
+- Jumbo Jones.md
+- Juri (Enemy).md
+- Kang Roo.md
+- Kappy Kawano.md
+- Ken (Enemy).md
+- Killer Axe Cat Base (Enemy Base).md
+- King Doge.md
+- King Wahwah.md
+- Knuckles (Enemy).md
+- Kuromi (Enemy).md
+- Lord of Ruin Jagando.md
+- Madam the Savannah (Enemy).md
+- Masked Grandmaster Cat (Enemy).md
+- Mega Baa Baa.md
+- Naughty Woody (Enemy Base).md
+- Omens.md
+- Pokota (Enemy).md
+- Possessed King Doge.md
+- Poultrio.md
+- Raging Bahamut Cat.md
+- Ranma Saotome (M) (Enemy).md
+- Riceball Cat (Enemy).md
+- Sage of Selection Darvin.md
+- Sakura (Enemy).md
+- Shadow Boxer K.md
+- Shin Godzilla.md
+- Sojiro Seta (Enemy).md
+- SOL DAE ROKKER (Enemy).md
+- The Cat God.md
+- THE FOLIVOREAN.md
+- Titi Cat.md
+- Ultima Beast Naala.md
+- Vermilingua Rangmaster.md
+- Zang Roo.md
+- Zero Luza.md
+- Zuche.md

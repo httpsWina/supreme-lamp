@@ -1,0 +1,54 @@
+# Category: Cats with Strengthen ability (50 articles)
+
+Files in wiki/articles/:
+
+- Actress Cat (Special Cat).md
+- Akira (Uber Rare Cat).md
+- Belial (Super Rare Cat).md
+- Bora (Uber Rare Cat).md
+- Castle Guard (Rare Cat).md
+- Cat Tengu (Uber Rare Cat).md
+- Cutter Cat (Super Rare Cat).md
+- D'arktanyan (Uber Rare Cat).md
+- Dark Aegis Garu (Uber Rare Cat).md
+- Delinquent Cat (Super Rare Cat).md
+- Dioramos (Uber Rare Cat).md
+- EVA Unit-01 (Uber Rare Cat).md
+- EVA Unit-02 (Uber Rare Cat).md
+- Furiluga (Uber Rare Cat).md
+- Gilgamesh (Uber Rare Cat).md
+- Hearscht (Uber Rare Cat).md
+- Hevijak the Wicked (Uber Rare Cat).md
+- Ice Cat (Uber Rare Cat).md
+- Iz the Dancer (Uber Rare Cat).md
+- Iz the Dancer of Grief (Uber Rare Cat).md
+- Jamie Cat (Super Rare Cat).md
+- Kachi-Kachi (Uber Rare Cat).md
+- Keiji Claus (Uber Rare Cat).md
+- Kotomine & Gilgamesh Cats (Super Rare Cat).md
+- Kyojuro Rengoku (Uber Rare Cat).md
+- Lasvoss (Uber Rare Cat).md
+- Lesser Demon Cat (Uber Rare Cat).md
+- Lightmother Aset (Uber Rare Cat).md
+- Lone Moon Lunos (Uber Rare Cat).md
+- Maeda Keiji (Uber Rare Cat).md
+- Makoto Shishio (Uber Rare Cat).md
+- Mighty Bomburr (Uber Rare Cat).md
+- Mighty Thermae D-Lux (Uber Rare Cat).md
+- Miyabi Oyama (Uber Rare Cat).md
+- Nezuko Kamado (Uber Rare Cat).md
+- Sagat (Uber Rare Cat).md
+- Salaryman Cat (Rare Cat).md
+- Sanada Yukimura (Uber Rare Cat).md
+- Sayaka Cat (Rare Cat).md
+- Sayaka Miki (Uber Rare Cat).md
+- Sharpshooter Saki (Uber Rare Cat).md
+- Shining Amaterasu (Uber Rare Cat).md
+- Splendid Ganesha (Uber Rare Cat).md
+- Taitenki (Uber Rare Cat).md
+- Thief Cat (Rare Cat).md
+- Thundia (Uber Rare Cat).md
+- Togeluga (Uber Rare Cat).md
+- Valkyrie Cat (Special Cat).md
+- White Knight Cyclops (Uber Rare Cat).md
+- Windy (Uber Rare Cat).md

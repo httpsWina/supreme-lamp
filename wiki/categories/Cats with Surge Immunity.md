@@ -1,0 +1,76 @@
+# Category: Cats with Surge Immunity (72 articles)
+
+Files in wiki/articles/:
+
+- Actress Cat (Special Cat).md
+- Agent Staal (Uber Rare Cat).md
+- Amakusa Shiro (Uber Rare Cat).md
+- Ancient Egg_ N000 (Special Cat).md
+- Ancient Egg_ N003 (Special Cat).md
+- Ancient Egg_ N104 (Rare Cat).md
+- Ancient Egg_ N109 (Rare Cat).md
+- Ancient Egg_ N112 (Rare Cat).md
+- Anubis the Protector (Uber Rare Cat).md
+- Boogie Cat (Special Cat).md
+- Bowler Cat (Rare Cat).md
+- Brainwashed Bird Cat (Super Rare Cat).md
+- Brainwashed Titan Cat (Super Rare Cat).md
+- Bunny & Canard (Uber Rare Cat).md
+- Calligraphy Cat (Rare Cat).md
+- Child of Destiny Phono (Uber Rare Cat).md
+- Elder Beast Naala (Special Cat).md
+- Elder Mask Doron (Special Cat).md
+- Empress Chronos (Uber Rare Cat).md
+- Eternis the Voyager (Uber Rare Cat).md
+- EVA Unit-13 (Uber Rare Cat).md
+- Filibuster Cat X (Special Cat).md
+- Fuma Kotaro (Uber Rare Cat).md
+- Furiluga (Uber Rare Cat).md
+- Giga-Nyan Rex (Uber Rare Cat).md
+- Giyu Tomioka (Uber Rare Cat).md
+- Hades the Punisher (Uber Rare Cat).md
+- Hayabusa (Uber Rare Cat).md
+- Idi_N (Special Cat).md
+- Issun Boshi (Uber Rare Cat).md
+- Iz the Dancer of Grief (Uber Rare Cat).md
+- Izanami of Dusk (Legend Rare Cat).md
+- Jagando Jr. (Special Cat).md
+- Jamie Cat (Super Rare Cat).md
+- Kasli the Bane (Uber Rare Cat).md
+- Keiji Claus (Uber Rare Cat).md
+- Kenshin Himura (Uber Rare Cat).md
+- Killer Cat (Rare Cat).md
+- King of Doom Phono (Uber Rare Cat).md
+- Kuu (Uber Rare Cat).md
+- Lasvoss (Uber Rare Cat).md
+- Li'l Cow Cat (Special Cat).md
+- Li'l Lizard Cat (Special Cat).md
+- Lilith Cat (Uber Rare Cat).md
+- Lucifer the Fallen (Uber Rare Cat).md
+- Master Uril (Special Cat).md
+- Mighty Deth-Troy-R (Uber Rare Cat).md
+- Mighty Morta-Loncha (Uber Rare Cat).md
+- Mightycat (Rare Cat).md
+- Myrcia (Uber Rare Cat).md
+- Nekoluga (Uber Rare Cat).md
+- Night Oracle Rei (Uber Rare Cat).md
+- Ninja Girl Tomoe (Uber Rare Cat).md
+- Papaluga (Uber Rare Cat).md
+- Paperboy Cat (Rare Cat).md
+- Raclesa (Uber Rare Cat).md
+- Raiden (Uber Rare Cat).md
+- Ranma Saotome (Leotard) (Uber Rare Cat).md
+- Rugby Cat (Rare Cat).md
+- Sakura Sonic (Uber Rare Cat).md
+- Shitakiri Sparrow (Uber Rare Cat).md
+- Squire Luno (Uber Rare Cat).md
+- Stone Cat (Rare Cat).md
+- Summoner Satoru (Uber Rare Cat).md
+- Taitenki (Uber Rare Cat).md
+- Tanjiro Kamado (Uber Rare Cat).md
+- Tekachi (Uber Rare Cat).md
+- Thunder Jack (Uber Rare Cat).md
+- Vornado (Uber Rare Cat).md
+- Warlock and Pierre (Uber Rare Cat).md
+- White Butler Vigler (Uber Rare Cat).md
+- Yuletide Nurse (Uber Rare Cat).md

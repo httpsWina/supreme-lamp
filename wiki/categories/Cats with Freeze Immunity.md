@@ -1,0 +1,87 @@
+# Category: Cats with Freeze Immunity (83 articles)
+
+Files in wiki/articles/:
+
+- Agent Staal (Uber Rare Cat).md
+- Akane Tendo (Uber Rare Cat).md
+- Akuma (Legend Rare Cat).md
+- Amakusa Shiro (Uber Rare Cat).md
+- Ancient Egg_ N005 (Special Cat).md
+- Ancient Egg_ N112 (Rare Cat).md
+- Baby Cat (Uber Rare Cat).md
+- Bakery Cat (Rare Cat).md
+- Brainwashed Axe Cat (Super Rare Cat).md
+- Brainwashed Lizard Cat (Super Rare Cat).md
+- Bunny & Canard (Uber Rare Cat).md
+- Carpenter Cat (Rare Cat).md
+- Cat Giraffe Modoki (Special Cat).md
+- Cat Maid (PC Uber Rare Cat).md
+- Catman (Uber Rare Cat).md
+- Coppermine (Uber Rare Cat).md
+- Curling Cat (Rare Cat).md
+- Dark Mitama (Uber Rare Cat).md
+- Daybreaker Izanagi (Legend Rare Cat).md
+- Delinquent Cat (Super Rare Cat).md
+- Elder Mask Doron (Special Cat).md
+- Empress Chronos (Uber Rare Cat).md
+- Gacha Cat (Special Cat).md
+- Glass Cat (Rare Cat).md
+- Goddess of Light Sirius (Uber Rare Cat).md
+- Hanzo the Betrothed (Uber Rare Cat).md
+- Hell Warden Emma (Uber Rare Cat).md
+- High Lord Babel (Legend Rare Cat).md
+- Holy Knight Alibaba (Super Rare Cat).md
+- Inosuke Hashibira (Uber Rare Cat).md
+- Issun Boshi (Uber Rare Cat).md
+- Iz the Dancer (Uber Rare Cat).md
+- Iz the Dancer of Grief (Uber Rare Cat).md
+- Izanami of Dusk (Legend Rare Cat).md
+- Jeanne (Legend Rare Cat).md
+- Kabuto Cat (Special Cat).md
+- Kaoru Hanayama (Uber Rare Cat).md
+- Kenshin Himura (Uber Rare Cat).md
+- Kung Fu Cat (Special Cat).md
+- Lasvoss (Uber Rare Cat).md
+- Legeluga (Legend Rare Cat).md
+- Li'l Tank Cat (Special Cat).md
+- Li'l Valkyrie (Uber Rare Cat).md
+- Lightmother Aset (Uber Rare Cat).md
+- Lilith Cat (Uber Rare Cat).md
+- Lone Cat and Kitten (Rare Cat).md
+- Lone Moon Lunos (Uber Rare Cat).md
+- Maeda Keiji (Uber Rare Cat).md
+- Maiden Cat (Rare Cat).md
+- Maize Cat (Rare Cat).md
+- Mari Illustrious (Super Rare Cat).md
+- Metal Maiden Koneko (Uber Rare Cat).md
+- Mighty Deth-Troy-R (Uber Rare Cat).md
+- Miko Mitama (Uber Rare Cat).md
+- Mr. (Special Cat).md
+- Netherworld Nymph Lunacia (Uber Rare Cat).md
+- Nobiluga (Uber Rare Cat).md
+- One-Eyed Asuka (Uber Rare Cat).md
+- Pegasa (Uber Rare Cat).md
+- Phantom Cat (Rare Cat).md
+- Ranma Saotome (M) (Uber Rare Cat).md
+- Saber the Cat (Special Cat).md
+- Sakura Matou (Uber Rare Cat).md
+- Sanosuke Sagara (Uber Rare Cat).md
+- Sarukani (Uber Rare Cat).md
+- Sea Maiden Ruri (Uber Rare Cat).md
+- Shirou Emiya (Uber Rare Cat).md
+- Sonic (Uber Rare Cat).md
+- Splendid Ganesha (Uber Rare Cat).md
+- Squid (Special Cat).md
+- Squire Luno (Uber Rare Cat).md
+- Stealth Cat (Special Cat).md
+- Stone Cat (Rare Cat).md
+- Sumo Cat (Special Cat).md
+- Super Zeus (Uber Rare Cat).md
+- Terun (Uber Rare Cat).md
+- The 4th Angel (Uber Rare Cat).md
+- Thunder Jack (Uber Rare Cat).md
+- Voli (Uber Rare Cat).md
+- Wafer Cat (Special Cat).md
+- Warlock and Pierre (Uber Rare Cat).md
+- White Knight Cyclops (Uber Rare Cat).md
+- Zenitsu Agatsuma (Uber Rare Cat).md

@@ -1,0 +1,57 @@
+# Category: Cats with different Attack Types (53 articles)
+
+Files in wiki/articles/:
+
+- Akio Yabe (Rare Cat).md
+- Ancient Egg_ N000 (Special Cat).md
+- Ancient Egg_ N101 (Rare Cat).md
+- Ancient Egg_ N102 (Rare Cat).md
+- Ancient Egg_ N104 (Rare Cat).md
+- Ancient Egg_ N105 (Rare Cat).md
+- Ancient Egg_ N106 (Rare Cat).md
+- Ancient Egg_ N107 (Rare Cat).md
+- Ancient Egg_ N109 (Rare Cat).md
+- Ancient Egg_ N202 (Special Cat).md
+- Ancient Egg_ N207 (Special Cat).md
+- Apple Cat (Super Rare Cat).md
+- Asiluga (Uber Rare Cat).md
+- Bakery Cat (Rare Cat).md
+- Balaluga (Uber Rare Cat).md
+- Baozi Cat (Special Cat).md
+- Bishop Cat (Rare Cat).md
+- Cabaret Cat (Special Cat).md
+- Catburger (Special Cat).md
+- Crazed Baozi Cat (Special Cat).md
+- Dragon League Swordsman (Rare Cat).md
+- Flower Cat (Special Cat).md
+- Furiluga (Uber Rare Cat).md
+- Healer (Special Cat).md
+- Hijiri Rokudo (Super Rare Cat).md
+- Kaoluga (Uber Rare Cat).md
+- Kaworu & Cat (Special Cat).md
+- Koi Cat (Rare Cat).md
+- Kyubey Cat (Rare Cat).md
+- Legeluga (Legend Rare Cat).md
+- Li'l Clops Cat Egg (Special Cat).md
+- Li'l Homura (Special Cat).md
+- Li'l Madoka (Rare Cat).md
+- Marauder Cat (Uber Rare Cat).md
+- Masked Cat (Special Cat).md
+- Mer-Cat (Rare Cat).md
+- Mimiluga (PC Uber Rare Cat).md
+- Mob Cat (Special Cat).md
+- Neko-Musume (Rare Cat).md
+- Nekoluga (Uber Rare Cat).md
+- Nerd Cat (Super Rare Cat).md
+- Nobiluga (Uber Rare Cat).md
+- Otaku Geek Cat (Super Rare Cat).md
+- Panties Cat (Special Cat).md
+- Papaluga (Uber Rare Cat).md
+- Reindeer Fish Cat (Rare Cat).md
+- Salaryman Cat (Rare Cat).md
+- Summerluga (Uber Rare Cat).md
+- Thief Cat (Rare Cat).md
+- Togeluga (Uber Rare Cat).md
+- Viking Cat (Rare Cat).md
+- Yankee Cat (Rare Cat).md
+- Zombie Cat (Special Cat).md

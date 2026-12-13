@@ -1,0 +1,53 @@
+# Category: Uncanny Legends Chapters (49 articles)
+
+Files in wiki/articles/:
+
+- A New Legend.md
+- Abyss Gazers.md
+- Ancient Forest Labyrinth.md
+- Ancient Mountains.md
+- Barking Bay.md
+- Battle in the Bath.md
+- Bazaar of the Pirate King.md
+- Behemoth's Peak.md
+- Between Truth and Lies.md
+- Bikura, Harbor of Evil.md
+- Castle of the Sentinels.md
+- Cat-Chasing Village.md
+- Cherry Isles.md
+- Coup de Chat.md
+- Dawn of the Beginning.md
+- Dead Heat Land.md
+- Depths of My Heart.md
+- Diver's City.md
+- DNA Plantation.md
+- Drunken Foundry.md
+- Exile's Resort.md
+- Forgotten Graves.md
+- Ghost Sea.md
+- Heaven's Back Alley.md
+- Here Be Dragons.md
+- Humanity Catified.md
+- Imminent Disaster.md
+- In the Sleeping Forest.md
+- Laboratory Island.md
+- Law of the Wildlands.md
+- Marine Ministry.md
+- Moodist Beach.md
+- Morningstar Isle.md
+- Nasi-Go-Round.md
+- Neo-Necropolis.md
+- Pararila Peninsula.md
+- Primeval Currents.md
+- Pumping Titanium.md
+- Realm of Whyworry.md
+- Roads of Torment.md
+- Rose-Colored Road.md
+- Sacred Forest.md
+- Spacetime Distortion.md
+- The Devils' Academy.md
+- The Endless Wood.md
+- The Gelatin Mines.md
+- The Happy Lucky Temple.md
+- Theatre of Fear.md
+- Unearthed Artifacts.md

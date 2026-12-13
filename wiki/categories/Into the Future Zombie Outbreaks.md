@@ -1,0 +1,52 @@
+# Category: Into the Future Zombie Outbreaks (48 articles)
+
+Files in wiki/articles/:
+
+- Alaska (Into the Future)_Outbreak.md
+- Argentina (Into the Future)_Outbreak.md
+- Australia (Into the Future)_Outbreak.md
+- Bermuda (Into the Future)_Outbreak.md
+- Brazil (Into the Future)_Outbreak.md
+- Cambodia (Into the Future)_Outbreak.md
+- Canada (Into the Future)_Outbreak.md
+- China (Into the Future)_Outbreak.md
+- Colombia (Into the Future)_Outbreak.md
+- Denmark (Into the Future)_Outbreak.md
+- Dubai (Into the Future)_Outbreak.md
+- Easter Island (Into the Future)_Outbreak.md
+- Egypt (Into the Future)_Outbreak.md
+- Floating Continent (Into the Future)_Outbreak.md
+- France (Into the Future)_Outbreak.md
+- Germany (Into the Future)_Outbreak.md
+- Ghana (Into the Future)_Outbreak.md
+- Greece (Into the Future)_Outbreak.md
+- Greenland (Into the Future)_Outbreak.md
+- Hollywood (Into the Future)_Outbreak.md
+- India (Into the Future)_Outbreak.md
+- Italy (Into the Future)_Outbreak.md
+- Jamaica (Into the Future)_Outbreak.md
+- Japan (Into the Future)_Outbreak.md
+- Kenya (Into the Future)_Outbreak.md
+- Korea (Into the Future)_Outbreak.md
+- Las Vegas (Into the Future)_Outbreak.md
+- Machu Picchu (Into the Future)_Outbreak.md
+- Madagascar (Into the Future)_Outbreak.md
+- Mexico (Into the Future)_Outbreak.md
+- Monaco (Into the Future)_Outbreak.md
+- Mongolia (Into the Future)_Outbreak.md
+- Moon (Into the Future)_Outbreak.md
+- NASA (Into the Future)_Outbreak.md
+- Nepal (Into the Future)_Outbreak.md
+- New York (Into the Future)_Outbreak.md
+- Norway (Into the Future)_Outbreak.md
+- Philippines (Into the Future)_Outbreak.md
+- Russia (Into the Future)_Outbreak.md
+- Sahara (Into the Future)_Outbreak.md
+- Saudi Arabia (Into the Future)_Outbreak.md
+- Singapore (Into the Future)_Outbreak.md
+- South Africa (Into the Future)_Outbreak.md
+- Spain (Into the Future)_Outbreak.md
+- Thailand (Into the Future)_Outbreak.md
+- The Great Abyss (Into the Future)_Outbreak.md
+- Turkey (Into the Future)_Outbreak.md
+- United Kingdom (Into the Future)_Outbreak.md

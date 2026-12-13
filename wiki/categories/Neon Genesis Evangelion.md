@@ -1,0 +1,79 @@
+# Category: Neon Genesis Evangelion (75 articles)
+
+Files in wiki/articles/:
+
+- AAA Wunder (Uber Rare Cat).md
+- Annihilation Lv.1.md
+- Annihilation Lv.2.md
+- Annihilation Lv.3.md
+- Annihilation Lv.4.md
+- Annihilation Lv.5.md
+- Annihilation Lv.6.md
+- Annihilation Lv.7.md
+- Annihilation Lv.8.md
+- Asuka Cat (Rare Cat).md
+- Asuka Langley (Super Rare Cat).md
+- Asuka On Board (Easy).md
+- Asuka On Board (Expert).md
+- Don't Say Farewell.md
+- EVA Unit-00 (Uber Rare Cat).md
+- EVA Unit-01 (Uber Rare Cat).md
+- EVA Unit-02 (Uber Rare Cat).md
+- EVA Unit-08 (Uber Rare Cat).md
+- EVA Unit-13 (Enemy).md
+- EVA Unit-13 (Uber Rare Cat).md
+- EVA Unit-13 Strikes!.md
+- Finale Base (Enemy Base).md
+- Finale.md
+- Futagoyama Fortress.md
+- Gendo & Fuyutsuki Cats (Special Cat).md
+- Giraffe Unit-01 (Rare Cat).md
+- Grow Up, Shinji.md
+- Heralds of The End.md
+- Heralds of The End_WARNING Lv.1~20.md
+- High-Order Energy.md
+- I Mustn't Run Away.md
+- It's Not Your Fault (Veteran).md
+- Kaworu & Cat (Special Cat).md
+- Kaworu Cat (Rare Cat).md
+- Mari Cat (Rare Cat).md
+- Mari Illustrious (Super Rare Cat).md
+- Mass Production EVA (Enemy).md
+- Mass Production EVA (Uber Rare Cat).md
+- Mass Production EVA Strikes!.md
+- Misato Katsuragi (Super Rare Cat).md
+- Moon Operators (Uber Rare Cat).md
+- Moonshade Kaworu (Legend Rare Cat).md
+- Neon Genesis Evangelion Collaboration Event.md
+- Neon Genesis Evangelion Collaboration Event_2018 Collab.md
+- Neon Genesis Evangelion Collaboration Event_2019 Collab.md
+- Neon Genesis Evangelion Collaboration Event_2021 Collab.md
+- Neon Genesis Evangelion Collaboration Event_2023 Collab.md
+- Neon Genesis Evangelion Collaboration Event_2025 Collab.md
+- NERV.md
+- Night Oracle Rei (Uber Rare Cat).md
+- One-Eyed Asuka (Uber Rare Cat).md
+- Pre-fire Sequence.md
+- Refusal Type (Hard).md
+- Refusal Type (Merciless).md
+- Rei Ayanami (___) (Super Rare Cat).md
+- Rei Ayanami (Super Rare Cat).md
+- Rei Cat (Rare Cat).md
+- Ritsuko Akagi (Super Rare Cat).md
+- Shinji & Cat (Rare Cat).md
+- Shinji Cat (Uber Rare Cat).md
+- Something I Must Do.md
+- Start by Smiling.md
+- State of Emergency.md
+- The 10th Angel (Enemy).md
+- The 10th Angel (Uber Rare Cat).md
+- The 4th Angel (Enemy).md
+- The 4th Angel (Uber Rare Cat).md
+- The 6th Angel (Enemy).md
+- The 6th Angel (Uber Rare Cat).md
+- The 9th Angel (Enemy).md
+- The 9th Angel (Uber Rare Cat).md
+- This is the End!.md
+- Unit-13 Strikes! (Removed).md
+- Unit-13's False Evolution.md
+- We'll Meet Again (Merciless).md

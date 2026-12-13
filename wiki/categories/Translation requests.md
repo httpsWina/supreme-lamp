@@ -1,0 +1,153 @@
+# Category: Translation requests (149 articles)
+
+Files in wiki/articles/:
+
+- Anniversary_10 1_2 Year.md
+- Anniversary_11 1_2 Year.md
+- Anniversary_12th Year.md
+- Anniversary_14th Year.md
+- Anniversary_8 1_2 Year.md
+- Anniversary_9 1_2 Year.md
+- Bikkuriman Collaboration Event.md
+- Bikkuriman Collaboration Event_2019 Collab.md
+- BitSummit Collaboration Event.md
+- Boat Race Championship Collaboration Event.md
+- Bodhisattva Cat (Super Rare Cat).md
+- Cammy (Uber Rare Cat).md
+- Castle & Dragon Collaboration Event.md
+- Castle & Dragon Collaboration Event_2016 Collab.md
+- Castle & Dragon Collaboration Event_2017 Collab.md
+- Castle & Dragon Collaboration Event_2018 Collab.md
+- Castle & Dragon Collaboration Event_2019 Collab.md
+- Castle & Dragon Collaboration Event_2020 Collab.md
+- Castle & Dragon Collaboration Event_2022 Collab.md
+- Cat (Normal Cat).md
+- Cat (Normal Cat)_Existence Elsewhere.md
+- Cat Busters Collaboration Event.md
+- Cat Machine (Uber Rare Cat).md
+- Chocolate Collaboration Event.md
+- Chocolate Collaboration Event_2017 Collab.md
+- Coppermine (Uber Rare Cat).md
+- Dot Heroes Collaboration Event.md
+- Dragon League Collaboration Event.md
+- Dragon Poker Collaboration Event.md
+- EVA Unit-13 Strikes!.md
+- Fate_Stay Night_ Heaven's Feel Collaboration Event_2017 Collab.md
+- Fiendish Nero (Super Rare Cat).md
+- Fight Club Collaboration Event.md
+- Final Boss Strikes_! Collaboration Event_2014 Collab.md
+- Final Boss Strikes_! Collaboration Event_2016 Collab.md
+- Fish Cat (Normal Cat).md
+- Get On! Kyoto City Subway Collaboration Event.md
+- Get On! Kyoto City Subway Collaboration Event_2018 Collab.md
+- Good-Luck Ebisu (Super Rare Cat).md
+- Google Android Collaboration Event.md
+- Google Android Collaboration Event_2014 Collab.md
+- Google Android Collaboration Event_2015 Collab.md
+- Gross Cat (Normal Cat).md
+- Gross Cat (Normal Cat)_Existence Elsewhere.md
+- Gudetama Collaboration Event.md
+- Gudetama Collaboration Event_2017 Collab.md
+- Hanzo the Betrothed (Uber Rare Cat).md
+- Hikakin Collaboration Event.md
+- Hiroshi Mihara (Rare Cat).md
+- Hiroshi Mihara Collaboration Event.md
+- Hiroshi Mihara Collaboration Event_2017 Collab.md
+- Hometown Self-Defense Force Collaboration Event.md
+- Hometown Self-Defense Force Collaboration Event_2013 Collab.md
+- Honey Toast Café Akihabara Collaboration Event.md
+- Iz the Dancer (Uber Rare Cat).md
+- JRA Collaboration Event.md
+- JRA Collaboration Event_2021 Collab (Version 10.10).md
+- Juri (Uber Rare Cat).md
+- Justice Strikes Back! Dark Heroes (Gacha Event).md
+- K.R.T. Girls Collaboration Event.md
+- Kaohsiung Rapid Transit Collaboration Event.md
+- Kasa Jizo (Uber Rare Cat).md
+- Kasli the Bane (Uber Rare Cat).md
+- Kasli the Scourge (Uber Rare Cat).md
+- Kenshin Himura (Uber Rare Cat).md
+- Kitaro Cat & Nezumi-Otoko Cat (PC Uber Rare Cat).md
+- Knuckles (Uber Rare Cat).md
+- Lasvoss (Uber Rare Cat).md
+- Lizard Cat (Normal Cat).md
+- Madoka Cat & Homura (Uber Rare Cat).md
+- Madoka Kaname (Uber Rare Cat).md
+- Maji Cat & Cat Tour Group (Rare Cat).md
+- Maji Island Tour Collaboration Event.md
+- Manager Cat & Clerk Cat (Special Cat).md
+- Merc Storia Collaboration Event_2014 Collab.md
+- Merc Storia Collaboration Event_2015 Collab.md
+- Merc Storia Collaboration Event_2017 Collab.md
+- Merc Storia Collaboration Event_2018 Collab.md
+- Merc Storia Collaboration Event_2019 Collab.md
+- Merc Storia Collaboration Event_2020 Collab (Version 9.10).md
+- Mighty Thermae D-Lux (Uber Rare Cat).md
+- Miko Mitama (Uber Rare Cat).md
+- Million Arthur Collaboration Event.md
+- Million Downloads Event_93 Million.md
+- Million Downloads Event_96 Million.md
+- Million Downloads Event_98 Million.md
+- Minna de Nyanko Daisensou_King Natsun.md
+- Minna de Nyanko Daisensou_Thermae Romae Gacha.md
+- Monster Hunter Collaboration Event.md
+- Nazousagi Collaboration Event.md
+- Ninja Girl Tomoe (Uber Rare Cat).md
+- Nissin U.F.O. Collaboration Event.md
+- Nissin U.F.O. Collaboration Event_2020 Collab (May).md
+- No Longer MOMOTARO Collaboration Event.md
+- Oda Nobunaga (Uber Rare Cat).md
+- Pachi-Slot Nyanko Daisensou BIGBANG Collaboration Event.md
+- Physical Exorcism (Combo).md
+- Princess Punt Sweets Collaboration Event.md
+- Princess Punt Sweets Collaboration Event_2013 (Version 2.1)~2014 Collab.md
+- Princess Punt Sweets Collaboration Event_2015~2016 Collab.md
+- Princess Punt Sweets Collaboration Event_2017 Collab.md
+- Princess Punt Sweets Collaboration Event_2018 Collab.md
+- Princess Punt Sweets Collaboration Event_2019 Collab.md
+- Princess Punt Sweets Collaboration Event_2020 Collab.md
+- Princess Punt Sweets Collaboration Event_2021 Collab.md
+- Princess Punt Sweets Collaboration Event_2023 Collab (10th Anniversary).md
+- Puella Magi Madoka Magica Collaboration Event_2016 Collab.md
+- Puella Magi Madoka Magica Collaboration Event_2018 Collab.md
+- Puzzle Bonanza! Nyanko Village Collaboration Event.md
+- Puzzle Bonanza! Nyanko Village.md
+- Radiant Aphrodite (Uber Rare Cat).md
+- Raiden (Uber Rare Cat).md
+- Rurouni Kenshin Collaboration Event.md
+- Shadow (Uber Rare Cat).md
+- Shadow Cat (Rare Cat).md
+- Shin Japan Heroes Universe Collaboration Event.md
+- Shining Amaterasu (Uber Rare Cat).md
+- Shoumetsu Toshi Collaboration Event.md
+- Shoumetsu Toshi Collaboration Event_2015 Collab.md
+- Shoumetsu Toshi Collaboration Event_2016 Collab.md
+- Shoumetsu Toshi Collaboration Event_2017 Collab.md
+- Shoumetsu Toshi Collaboration Event_2018 Collab.md
+- Shoumetsu Toshi Collaboration Event_2019 Collab.md
+- Sodom (Uber Rare Cat).md
+- Sonic Cat (Rare Cat).md
+- Tails (Uber Rare Cat).md
+- Tails Cat (Special Cat).md
+- Tank Cat (Normal Cat).md
+- Tank Cat (Normal Cat)_Existence Elsewhere.md
+- Teacher Bun Bun.md
+- Teacher Bun Bun_Existence Elsewhere.md
+- The Invisible Cat (Special Cat).md
+- Thundia (Uber Rare Cat).md
+- Titan Cat (Normal Cat).md
+- Titan Cat (Normal Cat)_Existence Elsewhere.md
+- Tricycle Cat (Special Cat).md
+- Uesugi Kenshin (Uber Rare Cat).md
+- Voluptuous Peony - Daji (Uber Rare Cat).md
+- Warlock and Pierre (Uber Rare Cat).md
+- Welcome to the Nyanko Daishoten!.md
+- Y! Mobile Collaboration Event.md
+- Yakuza Apocalypse Collaboration Event.md
+- Yuru-i GeGeGe no Kitarou_ Youkai Dotabata Daisensou Collaboration Event.md
+- Yuru-i GeGeGe no Kitarou_ Youkai Dotabata Daisensou Collaboration Event_2019 Collab (Version 8.1).md
+- Yuru-i GeGeGe no Kitarou_ Youkai Dotabata Daisensou Collaboration Event_2019 Collab (Version 8.5).md
+- Yurudrasil Collaboration Event.md
+- Yurudrasil Collaboration Event_2015 Collab.md
+- 地獄の国盗り (Combo).md
+- 脱獄物語.md

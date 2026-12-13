@@ -1,0 +1,164 @@
+# Category: Gacha Event (160 articles)
+
+Files in wiki/articles/:
+
+- 100M DL Celebration (Removed Gacha Event).md
+- 10th Memorial (Event Gacha).md
+- 30 Million Downloads Miracle Chance (Removed Gacha Event).md
+- 30 Million Downloads Ultra Selection (Removed Gacha Event).md
+- 90 Million DL Special Capsules (Removed Gacha Event).md
+- AIR BUSTERS (Gacha Event).md
+- Ancient Heroes ULTRA SOULS (Gacha Event).md
+- Ancient Heroes ULTRA SOULS (Gacha Event)_3DS Version.md
+- Baki Hanma Collaboration Event_Event Gacha.md
+- Baki Hanma Collaboration Event_Gacha Drop.md
+- Best of the Best (Gacha Event).md
+- Best of the Best (Gacha Event)_10 Year Special.md
+- Best of the Best (Gacha Event)_11 Year Special.md
+- Best of the Best (Gacha Event)_12 Year Special.md
+- Best of the Best (Gacha Event)_3 Year Special.md
+- Best of the Best (Gacha Event)_5 Year Special.md
+- Best of the Best (Gacha Event)_6 Year Special.md
+- Best of the Best (Gacha Event)_7 Year Special.md
+- Best of the Best (Gacha Event)_8 Year Special.md
+- Best of the Best (Gacha Event)_9 Year Special.md
+- Best of the Best (Gacha Event)_Initial Release.md
+- Best of the Best (Gacha Event)_Lunar New Year 2025.md
+- Best of the Best (Gacha Event)_Lunar New Year 2026.md
+- Best of the Best Milestone Edition (Gacha Event).md
+- Best of the Best Milestone Edition (Gacha Event)_100 Million.md
+- Best of the Best Milestone Edition (Gacha Event)_110 Million.md
+- Best of the Best Milestone Edition (Gacha Event)_111,111,111 Million.md
+- Bikkuriman Collaboration Event_Gacha Drop.md
+- BUSTERFEST (Gacha Event).md
+- Capsule Clearance (Gacha Event).md
+- Celebrate 2016 (Gacha Event).md
+- Colossus Busters (Gacha Event).md
+- Crash Fever Collaboration Event_Gacha Drop.md
+- Cyber Academy Galaxy Gals (Gacha Event).md
+- Cyber Academy Galaxy Gals (Gacha Event)_3DS Version.md
+- Demon Slayer_ Kimetsu no Yaiba Collaboration Event_Gacha Drop.md
+- Download Celebration! (Event Gacha).md
+- Dragon Poker Collaboration Event_Gacha Drop.md
+- Dynasty Fest (Gacha Event).md
+- Easter Carnival (Gacha Event).md
+- EPICFEST (Gacha Event).md
+- Excellent 4 Selection (Gacha Event).md
+- Excellent Selection (Removed Gacha Event).md
+- Excellent Selection (Removed Gacha Event)_10 Year Special.md
+- Excellent Selection (Removed Gacha Event)_7 Year Special.md
+- Excellent Selection (Removed Gacha Event)_8 Year Special.md
+- Excellent Selection (Removed Gacha Event)_9 Year Special.md
+- Fate_Stay Night_ Heaven's Feel Collaboration Event_Gacha Drop.md
+- Frontline Assault IRON LEGION (Gacha Event).md
+- Gals of Summer (Removed Gacha Event).md
+- Gals of Summer Blue Ocean (Gacha Event).md
+- Gals of Summer Sunshine (Gacha Event).md
+- Girls & Monsters_ Angels of Terror (Gacha Event).md
+- Good Riddance 2016 (Gacha Event).md
+- Good Riddance 2017 (Gacha Event).md
+- Good Riddance 2018 (Gacha Event).md
+- Good Riddance 2019 (Gacha Event).md
+- Gudetama Collaboration Event_Gacha Drop.md
+- Halloween Capsules (Gacha Event).md
+- Halloween Party! (Event Gacha).md
+- Hatsune Miku Collaboration Event_Gacha Drop.md
+- Heartbeat Catcademy (Event Gacha).md
+- June Bride (Gacha Event).md
+- June Bride of the Devil (Event Gacha).md
+- Justice Strikes Back! Dark Heroes (Gacha Event).md
+- Legend Capsules (Gacha Event).md
+- Lords of Destruction DRAGON EMPERORS (Gacha Event).md
+- Lords of Destruction DRAGON EMPERORS (Gacha Event)_3DS Version.md
+- Lunar New Year (Event Gacha).md
+- Lunar New Year's Capsules (Gacha Event).md
+- Lunar New Year's Capsules (Gacha Event)_2024.md
+- Medal King's Palace (Event Gacha).md
+- Merc Storia Collaboration Event_Gacha Drop.md
+- METAL BUSTERS (Gacha Event).md
+- Metal Slug Collaboration Event_Gacha Drop.md
+- Million Arthur Collaboration Event_Gacha Drop.md
+- Minna de Nyanko Daisensou_Lunar Seiko Collection (Gacha Event).md
+- Miracle 4 Selection (Gacha Event).md
+- Miracle Selection (Removed Gacha Event).md
+- Miracle Selection (Removed Gacha Event)_10 Year Special.md
+- Miracle Selection (Removed Gacha Event)_5 Year Special.md
+- Miracle Selection (Removed Gacha Event)_6 Year Special.md
+- Miracle Selection (Removed Gacha Event)_7 Year Special.md
+- Miracle Selection (Removed Gacha Event)_8 Year Special.md
+- Miracle Selection (Removed Gacha Event)_9 Year Special.md
+- Nature's Guardians ELEMENTAL PIXIES (Gacha Event).md
+- NEO Best of the Best (Gacha Event).md
+- NEO Best of the Best (Gacha Event)_10 Year Special.md
+- NEO Best of the Best (Gacha Event)_11 Year Special.md
+- NEO Best of the Best (Gacha Event)_12 Year Special.md
+- NEO Best of the Best (Gacha Event)_5 Year Special.md
+- NEO Best of the Best (Gacha Event)_6 Year Special.md
+- NEO Best of the Best (Gacha Event)_7 Year Special.md
+- NEO Best of the Best (Gacha Event)_8 Year Special.md
+- NEO Best of the Best (Gacha Event)_9 Year Special.md
+- NEO Best of the Best (Gacha Event)_Lunar New Year 2026.md
+- Neon Genesis Evangelion Collaboration Event_2nd Gacha Drop.md
+- Neon Genesis Evangelion Collaboration Event_Gacha Drop.md
+- Nyanko Rangers (Event Gacha).md
+- PAC-MAN Collaboration Event_Event Gacha.md
+- Platinum Capsules (Gacha Event).md
+- Power Pro Baseball Collaboration Event_Gacha Drop.md
+- Premium Fair (Event Gacha).md
+- Princess Punt Sweets Collaboration Event_Gacha Drop.md
+- Puella Magi Madoka Magica Collaboration Event_Gacha Drop.md
+- Ranma 1_2 Collaboration Event_Gacha Drop.md
+- RED BUSTERS (Gacha Event).md
+- River City Clash Capsules Dark Team.md
+- River City Clash Capsules Red Team.md
+- River City Clash Capsules White Team.md
+- River City Clash Capsules.md
+- RoyalFest (Gacha Event).md
+- Rurouni Kenshin Collaboration Event_Gacha Drop.md
+- Sengoku Wargods Vajiras (Gacha Event).md
+- Sengoku Wargods Vajiras (Gacha Event)_3DS Version.md
+- Shoumetsu Toshi Collaboration Event_Gacha Drop.md
+- Sonic the Hedgehog Collaboration Event_Gacha Drop.md
+- Street Fighter Collaboration Event_Blue Team Gacha Drop.md
+- Street Fighter Collaboration Event_Gacha Drop.md
+- Street Fighter Collaboration Event_Red Team Gacha Drop.md
+- Summer Break Cats (Event Gacha).md
+- Summer Break Cats Castaway (Event Gacha).md
+- Summer Break Cats Paradise (Event Gacha).md
+- SUPERFEST (Gacha Event).md
+- SUPERFEST (Gacha Event)_New Years Special.md
+- SUPERFEST (Gacha Event)_Switch Version.md
+- Survive! Mola Mola! Collaboration Event_Gacha Drop.md
+- Tales of the Nekoluga (Gacha Event).md
+- The Almighties The Majestic Zeus (Gacha Event).md
+- THE DYNAMITES (Gacha Event).md
+- THE DYNAMITES (Gacha Event)_3DS Version.md
+- Tower of Saviors Collaboration Event_Gacha Drop.md
+- UBERFEST (Gacha Event).md
+- UBERFEST (Gacha Event)_BCPC Version.md
+- UBERFEST (Gacha Event)_Lunar New Years Special.md
+- UBERFEST (Gacha Event)_New Years Special.md
+- UBERFEST (Gacha Event)_Switch Version.md
+- Ultra 4 Selection (Gacha Event).md
+- Ultra Selection (Removed Gacha Event).md
+- Ultra Selection (Removed Gacha Event)_10 Year Special.md
+- Ultra Selection (Removed Gacha Event)_5 Year Special.md
+- Ultra Selection (Removed Gacha Event)_6 Year Special.md
+- Ultra Selection (Removed Gacha Event)_7 Year Special.md
+- Ultra Selection (Removed Gacha Event)_8 Year Special.md
+- Ultra Selection (Removed Gacha Event)_9 Year Special.md
+- Valentine Gals (Gacha Event).md
+- WAVE BUSTERS (Gacha Event).md
+- Welcome to 2017 (Gacha Event).md
+- Welcome to 2018 (Gacha Event).md
+- Welcome to 2019 (Gacha Event).md
+- Welcome to 2020 (Gacha Event).md
+- Welcome to 2021 (Gacha Event).md
+- Welcome to 2022 (Gacha Event).md
+- Welcome to 2023 (Gacha Event).md
+- Welcome to 2026 (Gacha Event).md
+- What's in the Box (Event Gacha).md
+- White Day Capsules (Gacha Event).md
+- Xmas Gals (Gacha Event).md
+- Year's End Bash (Gacha Event).md
+- Yurudrasil Collaboration Event_Gacha Drop.md
