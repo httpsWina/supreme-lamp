@@ -1,0 +1,61 @@
+---
+title: "Cat Army, Unite!"
+source: https://battlecats.miraheze.org/wiki/Cat_Army%2C_Unite%21
+last_edited: 2026-06-14T22:51:46Z
+categories: ["Event Stages"]
+---
+
+# Cat Army, Unite!
+
+{{EnemiesAppearing|Doge|Snache|Those Guys|Jackie Peng|Mooth}}
+'''Cat Army, Unite!''' is the second stage in [[Anniversary/10th Year#Pt. 5: Musical Parade|Pt. 5: Musical Parade]]. This stage is an exact copy of [[Rich Cat (Normal)]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 100
+|enemy castle hp = 40,000 HP
+|enemies = {{Magnification|Doge|200%
+|Snache|200%
+|Those Guys|200%
+|Jackie Peng|100%}}
+|boss = {{Magnification|Mooth|400%}}
+|enemies2 = {{Magnification|Doge|300%
+|Snache|300%
+|Those Guys|300%
+|Jackie Peng|150%}}
+|boss2 = {{Magnification|Mooth|600%}}
+|enemies3 = {{Magnification|Doge|400%
+|Snache|400%
+|Those Guys|400%
+|Jackie Peng|200%}}
+|boss3 = {{Magnification|Mooth|800%}}
+|treasure = - 50,000 XP (100%, 1 time)<br>
+- 25,000 XP (20%, unlimited)
+|XP = 10,000 XP
+|width = 4,000
+|max enemies = 7
+|star = 3
+|event-chapter = [[Anniversary/10th Year#Pt. 5: Musical Parade|Pt. 5: Musical Parade]]
+|difficulty = ★3
+|prev stage = [[Beginning of the Invasion]]
+|next stage = [[Deployment]]
+}}
+
+==Battleground==
+*Infinite [[Doge]]s spawn, delay 2~12 seconds<sup>60f~360f</sup>.
+*Infinite [[Snache]]s spawn, delay 2~12 seconds<sup>60f~360f</sup>.
+*Infinite [[Those Guys]] spawn, delay 2~12 seconds<sup>60f~360f</sup>.
+*4 [[Jackie Peng]]s spawn, delay 6~12 seconds<sup>180f~360f</sup>.
+*When the base reaches 60% HP:
+**1 [[Mooth]] spawns as the boss.
+**Infinite [[Those Guys]] spawn, delay 1~4 seconds<sup>30f~120f</sup>.
+
+==Strategy==
+A very easy stage any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s01323-02.html
+
+{{Anniversary}}

@@ -1,0 +1,54 @@
+---
+title: "2016 Debut"
+source: https://battlecats.miraheze.org/wiki/2016_Debut
+last_edited: 2026-06-14T22:48:49Z
+categories: ["Event Stages", "Timed Score Stages"]
+---
+
+# 2016 Debut
+
+{{EnemiesAppearing|Vendor El|Zoge|Zory|Festive Otter|Zomboe|Ritual Drum Doge}}
+'''2016 Debut''' is the fifth stage in [[Pt. 2: Enemy Maneuvers]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 120
+|enemy castle hp = 240,000 HP
+|enemies = {{Magnification|Vendor El|100%
+|Zoge|50%
+|Zory|50%
+|Festive Otter|150%
+|Zomboe|50%}}
+|boss = {{Magnification|Ritual Drum Doge|150%}}
+|score reward = '''5,500''': [[Catamin]] [A] +1<br>
+'''4,500''': [[Battle Items#Speed Up|Speed Up]] +1<br>
+'''500''': [[Cat Capsule|Cat Ticket]] +1
+|XP = 2,280 XP
+|width = 3,600
+|max enemies = 12
+|star = 1
+|event-chapter = [[Pt. 2: Enemy Maneuvers]]
+|difficulty = ★5
+|prev stage = [[2015 Debut]]
+|next stage = [[2017 Debut]]
+}}
+
+==Battleground==
+*1 [[Vendor El]] spawns after 6.67 seconds<sup>200f</sup>.
+*Infinite [[Zoge]]s spawn, delay 20~30 seconds<sup>600f~900f</sup>.
+*When the base reaches 99% HP:
+**1 [[Ritual Drum Doge]] spawns as the boss.
+**2 [[Vendor El]]s spawn, delay 33.33 seconds<sup>1,000f</sup>.
+**3 [[Zory|Zories]] spawn, delay 20~26.67 seconds<sup>600f~800f</sup>.
+**3 [[Festive Otter]]s spawn, delay 20 seconds<sup>600f</sup>.
+**2 [[Zomboe]]s spawn, delay 30 seconds<sup>900f</sup>.
+
+==Strategy==
+The problem in this stage comes from how hard it is to stall for cash. Try your best to spam meatshields at the Vendor El, however, the Zoge makes this quite a bit tricky, so you can't stall forever. Try to get [[Bahamut Cat (Special Cat)|Bahamut]] as soon as you can, for it makes dealing with the rest quite a bit easier. The zombies from base hit are incredibly annoying, especially the Zories, but thankfully, you can send rushers out to trigger a base hit while Bahamut is in the back. If you can meatshield spam past the Vendor Els, Zories, and the Festive Otters, the Ritual Drum Doge falls easily.
+
+==Reference==
+*https://battlecats-db.com/stage/s01322-05.html
+
+{{Anniversary}}

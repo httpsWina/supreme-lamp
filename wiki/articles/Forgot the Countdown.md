@@ -1,0 +1,60 @@
+---
+title: "Forgot the Countdown"
+source: https://battlecats.miraheze.org/wiki/Forgot_the_Countdown
+last_edited: 2026-06-09T19:16:53Z
+categories: ["Event Stages", "Happy New Year? Stages", "Monthly Stages"]
+---
+
+# Forgot the Countdown
+
+{{EnemiesAppearing|Doge Dark|Those Guys|Gory Dark|Lione Hippoe}}
+'''Forgot the Countdown''' is the sixth stage in [[Happy New Year? (Monthly Event)|Happy New Year?]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 95
+|enemy castle hp = 160,000 HP
+|enemies = {{Magnification|Doge Dark|100%
+|Those Guys|400%
+|Gory Dark|100%}}
+|boss = {{Magnification|Lione Hippoe|100%}}
+|enemies2 = {{Magnification|Doge Dark|150%
+|Those Guys|600%
+|Gory Dark|150%}}
+|boss2 = {{Magnification|Lione Hippoe|150%}}
+|enemies3 = {{Magnification|Doge Dark|200%
+|Those Guys|800%
+|Gory Dark|200%}}
+|boss3 = {{Magnification|Lione Hippoe|200%}}
+|enemies4 = {{Magnification|Doge Dark|300%
+|Those Guys|1,200%
+|Gory Dark|300%}}
+|boss4 = {{Magnification|Lione Hippoe|300%}}
+|treasure = - [[Adult Cat (Rare Cat)|Adult Cat]] (6%, 1 time)
+|XP = 2,850 XP
+|width = 6,000
+|max enemies = 10
+|star = 4
+|event-chapter = [[Happy New Year? (Monthly Event)|Happy New Year?]]
+|difficulty = ★4
+|prev stage = [[After After Party]]
+|next stage = [[Blackout]]
+}}
+
+==Battleground==
+*10 [[Doge Dark]]s spawn after 13.33 seconds<sup>400f</sup>, delay 6~10 seconds<sup>180f~300f</sup>.
+*When the base reaches 90% HP:
+**1 [[Lione Hippoe]] spawns as the boss.
+**16 [[Those Guys]] spawn, delay 0.07~4 seconds<sup>2f~120f</sup>.
+**1 [[Gory Dark]] spawns.
+**2 [[Doge Dark]]s spawn, delay 10~20 seconds<sup>300f~600f</sup>.
+
+==Strategy==
+This stage is quite simple. Just use meatshields and a good [[:Category:Area Attack Cats|Area Attacker]] and you shouldn't have much trouble.
+
+==Reference==
+*https://battlecats-db.com/stage/s01011-06.html
+
+{{Monthly}}

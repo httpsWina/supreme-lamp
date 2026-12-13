@@ -1,0 +1,67 @@
+---
+title: "Shakedown Shuffle"
+source: https://battlecats.miraheze.org/wiki/Shakedown_Shuffle
+last_edited: 2026-12-09T13:47:56Z
+categories: ["Sub-chapter 136 Stages", "Zero Legends Stages"]
+---
+
+# Shakedown Shuffle
+
+{{EnemiesAppearing|Dogenstein|Mr. Angel|Mistress Celeboodle|LeMurr|Bun Bun Symbiote|Great Angel Chibinel|Tarsiriel|Winged Pigge}}
+'''Shakedown Shuffle''' is the fifth stage in [[Boogie Boroughs]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 210
+|enemy castle hp = 1,500,000 HP
+|enemies = {{Magnification|Dogenstein|100%
+|Mr. Angel|360%
+|Mistress Celeboodle|1,800%
+|LeMurr|2,880%
+|Great Angel Chibinel|240%
+|Tarsiriel|100%
+|Winged Pigge|180%}}
+|boss = {{Magnification|Bun Bun Symbiote|480%}}
+|treasure = - [[Battle Items#Speed Up|Speed Up]] +1 (1%, unlimited)
+|XP = 11,970 XP
+|width = 5,000
+|max enemies = 20
+|star = 1
+|sub-chapter = [[Boogie Boroughs]]
+|prev stage = [[Hip-Hop Congress]]
+|next stage = [[Sleepless Samba]]
+}}
+
+==Battleground==
+*1 [[Dogenstein]] spawns after 6.67 seconds<sup>200f</sup>.
+*Infinite [[Mr. Angel]]s spawn after 13.33 seconds<sup>400f</sup>, delay 33.33~40 seconds<sup>1,000f~1,200f</sup>.
+*3 [[Mistress Celeboodle]]s spawn after 20 seconds<sup>600f</sup>, delay 66.67 seconds<sup>2,000f</sup>.
+*1 [[LeMurr]] spawns after 26.67 seconds<sup>800f</sup>.
+*1 [[Mistress Celeboodle]] spawns after 36.67 seconds<sup>1,100f</sup>.
+*2 [[Dogenstein]]s spawn after 36.67 seconds<sup>1,100f</sup>, delay 6.67~13.33 seconds<sup>200f~400f</sup>.
+*5 [[Mr. Angel]]s spawn after 40 seconds<sup>1,200f</sup>, delay 10~13.33 seconds<sup>300f~400f</sup>.
+*1 [[Bun Bun Symbiote]] spawns as the boss after 40 seconds<sup>1,200f</sup>.
+*1 [[Great Angel Chibinel]] spawns after 40 seconds<sup>1,200f</sup>.
+*1 [[Tarsiriel]] spawns after 70 seconds<sup>2,100f</sup>.
+*7 [[Dogenstein]]s spawn after 93.33 seconds<sup>2,800f</sup>, delay 6.67~10 seconds<sup>200f~300f</sup>.
+*1 [[Winged Pigge]] spawns after 100 seconds<sup>3,000f</sup>.
+*2 [[LeMurr]]s spawn after 106.67 seconds<sup>3,200f</sup>, delay 86.67 seconds<sup>2,600f</sup>.
+
+==Strategy==
+Kill the Mistress Celeboodles with [[Hip Hop Cat (Super Rare Cat)|Can Can Cat]] to get some extra money from it. Then send out [[Master of Selection Darvin (Special Cat)|Master of Selection Darvin]], [[Master of Logic Newtone (Special Cat)|Master of Logic Newtone]], and [[Master Uril (Special Cat)|Esoteric Uril]] to begin steadily controlling Bun Bun Symbiote whilst chipping it down. There's plenty of cash to go around here, so prepare your [[Phantom Cat (Rare Cat)|Bubble Cats]], [[Kotatsu Cat (Super Rare Cat)|Octopus Cats]], and [[Swimmer Cat (Super Rare Cat)|Fishman Cats]] to quickly whittle Bun Bun Symbiote down before Winged Pigge spawns. If you want to speed this process up, [[Talents|Talented]] [[Bahamut Cat (Special Cat)|Awakened Bahamut Cat]] survives a hit from weakened Bun Bun Symbiote, so he can get some heavy damage in and hopefully kill it if dealing with both Bun Bun Symbiote and Winged Pigge at the same time isn't an option.
+
+If you happen to own [[Talents|Talented]] [[Nymph Cat (Super Rare Cat)|Fiend Cat]], he can be a great secondary LD attacker in this stage, knocking back Winged Pigge even if Bun Bun Symbiote is still on the field and momentarily relieving frontline pressure. 
+
+==='''Recommended Ubers'''===
+*[[Dioramos (Uber Rare Cat)|Ascendant Dioramos]]: Targeting both angel and alien and possessing great crowd control abilities, it can keep both Bun Bun Symbiote and Winged Pigge at bay while doing serious damage to them and the peons.
+*[[The Grateful Crane (Uber Rare Cat)|Supernova Cosmo]]: Deals great damage and can keep both Winged Pigge and Bun Bun Symbiote frozen while also getting rid of the pesky Chibinel and Tarsiriels.
+
+== Trivia ==
+Shakedown Shuffle may have been specifically designed for [[Kalisa (Uber Rare Cat)|Ultimate Kalisa X]], the [[Ultra Form]] added in [[Version 16.0 Update|Version 16.0]] alongside Boogie Boroughs. Ultimate Kalisa X deals massive damage against the [[Angel]] enemies, which is further amplified with her [[Explosion|Explosions]]. She is also immune to the [[Weaken]] inflected by [[Mr. Angel]], [[LeMurr]], [[Great Angel Chibinel]], and [[Winged Pigge]] as well as the [[Wave Attack|Wave Attacks]] from [[Bun Bun Symbiote]].  
+
+==Reference==
+*https://battlecats-db.com/stage/s34037-05.html
+
+{{LegendStages}}

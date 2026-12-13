@@ -1,0 +1,76 @@
+---
+title: "Sign of the Cat"
+source: https://battlecats.miraheze.org/wiki/Sign_of_the_Cat
+last_edited: 2025-04-22T21:38:20Z
+categories: ["Stories of Legend Stages", "Sub-chapter 27 Stages"]
+---
+
+# Sign of the Cat
+
+{{EnemiesAppearing|Calamary|Alpacky|Imperator Sael|Baa Baa|Cyberhorn}}
+'''Sign of the Cat''' is the fifth stage in [[Body & Soul]]. [[Calamary]] and [[Alpacky]] make their first appearance in [[Legend Stages|Stories of Legend]] here.
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 95
+|enemy castle hp = 540,000 HP
+|enemies = {{Magnification|Calamary|100%
+|Imperator Sael|1,200%
+|Baa Baa|800%
+|Cyberhorn|500%}}
+|boss = {{Magnification|Alpacky|300%}}
+|enemies2 = {{Magnification|Calamary|120%
+|Imperator Sael|1,440%
+|Baa Baa|960%
+|Cyberhorn|600%}}
+|boss2 = {{Magnification|Alpacky|360%}}
+|enemies3 = {{Magnification|Calamary|140%
+|Imperator Sael|1,680%
+|Baa Baa|1,120%
+|Cyberhorn|700%}}
+|boss3 = {{Magnification|Alpacky|420%}}
+|treasure = - 180,500 XP (10%, 1 time)<br>
+- [[Battle Items#Speed Up|Speed Up]] +1 (1%, unlimited)
+|XP = 1,805 XP
+|width = 3,600
+|max enemies = 15
+|star = 4
+|sub-chapter = [[Body & Soul]]
+|difficulty = ★8
+|prev stage = [[Cursed Blizzards]]
+|next stage = [[Out of Despair]]
+}}
+
+==Battleground==
+*1 [[Calamary]] spawns after 10 seconds<sup>300f</sup>.
+*1 [[Alpacky]] spawns as the boss after 20 seconds<sup>600f</sup>.
+*1 [[Calamary]] spawns after 26.67 seconds<sup>800f</sup>.
+*1 [[Calamary]] spawns after 50 seconds<sup>1,500f</sup>.
+*Infinite [[Calamary|Calamaries]] spawn after 100 seconds<sup>3,000f</sup>, delay 50~100 seconds<sup>1,500f~3,000f</sup>.
+*1 [[Imperator Sael]] spawns after 33.33 seconds<sup>1,000f</sup>.
+*Infinite [[Imperator Sael]]s spawn after 40 seconds<sup>1,200f</sup>, delay 66.67~100 seconds<sup>2,000f~3,000f</sup>.
+*Infinite [[Baa Baa]]s spawn after 56.67 seconds<sup>1,700f</sup>, delay 66~66.67 seconds<sup>1,980f~2,000f</sup>.
+*Infinite [[Baa Baa]]s spawn after 60 seconds<sup>1,800f</sup>, delay 66~66.67 seconds<sup>1,980f~2,000f</sup>.
+*Infinite [[Baa Baa]]s spawn after 63.33 seconds<sup>1,900f</sup>, delay 66~66.67 seconds<sup>1,980f~2,000f</sup>.
+*Infinite [[Baa Baa]]s spawn after 66.67 seconds<sup>2,000f</sup>, delay 66~66.67 seconds<sup>1,980f~2,000f</sup>.
+*1 [[Cyberhorn]] spawns after 80 seconds<sup>2,400f</sup>.
+
+==Strategy==
+Due to the abundance of backline enemies, the recommended way to go about this stage is to use [[:Category:Long Distance Cats|Long Distance]] and [[:Category:Wave Attack Cats|Wave units]] like [[Crazed Gross Cat (Super Rare Cat)|Crazed Sexy Legs Cat]] while protecting your stack with [[Tank Cat (Normal Cat)|dual]] [[Crazed Tank Cat (Super Rare Cat)|Erasers]] and [[Cat (Normal Cat)|dual]] [[Crazed Cat (Super Rare Cat)|Machos]]. The stream of Baa Baas provide cash for them, and due to that one should be able to clear the stage somewhat quickly.
+
+If you happen to have [[Radiant Aphrodite (Uber Rare Cat)|Radiant Aphrodite]], this stage becomes a joke. She outranges even the Alpacky and deals Massive Damage to the aliens in the stage.
+
+==Walkthrough==
+{{Walkthrough
+|xnR0qLaEppg|Evan c|[[True Form]]s
+}}
+
+==Trivia==
+*Sign of the Cat, or Neko no Akashi in Japanese, may be a reference to the book ''[https://www.amazon.com/%E3%81%B2%E3%81%A8%E3%81%AE%E3%81%82%E3%81%8B%E3%81%97/dp/486029372X Hito no Akashi = What Makes Us]'', a collection of poems by Japanese poet [[wikipedia:Jotaro Wakamatsu|Jotaro Wakamatsu]].
+
+==Reference==
+*https://battlecats-db.com/stage/s00026-05.html
+
+{{LegendStages}}

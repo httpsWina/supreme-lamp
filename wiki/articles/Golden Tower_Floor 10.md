@@ -1,0 +1,54 @@
+---
+title: "Golden Tower/Floor 10"
+source: https://battlecats.miraheze.org/wiki/Golden_Tower/Floor_10
+last_edited: 2026-06-12T22:56:14Z
+categories: ["Download Event Stages", "Golden Tower Floors"]
+---
+
+# Golden Tower/Floor 10
+
+{{EnemiesAppearing|Doge|Those Guys|Squire Rel|Duche|Lucky Sloth|Marching Kory|Sunny Celeboodle}}
+'''Floor 10''' is the 10th floor of [[Golden Tower]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 120
+|enemy castle hp = 100,000 HP
+|enemies = {{Magnification|Doge|400%
+|Those Guys|400%
+|Squire Rel|400%
+|Duche|100%
+|Lucky Sloth|100%
+|Marching Kory|100%}}
+|boss = {{Magnification|Sunny Celeboodle|200%}}
+|treasure = - [[Cat Capsule#Rare Capsule|Rare Ticket]] +2 (100%, 1 time)
+|XP = 2,280 XP
+|width = 4,200
+|max enemies = 8
+|star = 1
+|event-chapter = [[Golden Tower]]
+|difficulty = ★5
+|prev stage = [[Golden Tower/Floor 9|Floor 9]]
+|next stage = [[Golden Tower/Floor 11|Floor 11]]
+}}
+
+==Battleground==
+*Infinite [[Doge]]s spawn, delay 3.33~6.67 seconds<sup>100f~200f</sup>.
+*Infinite [[Those Guys]] spawn, delay 3.33~6.67 seconds<sup>100f~200f</sup>.
+*Infinite [[Squire Rel]]s spawn, delay 3.33~6.67 seconds<sup>100f~200f</sup>.
+*When the base reaches 99% HP:
+**1 [[Sunny Celeboodle]] spawns as the boss.
+**3 [[Duche]]s spawn, delay 4~10 seconds<sup>120f~300f</sup>.
+**Infinite [[Duche]]s spawn, delay 26.67~40 seconds<sup>800f~1,200f</sup>.
+**1 [[Lucky Sloth]] spawns.
+**1 [[Marching Kory]] spawns.
+
+==Strategy==
+:''This floor is identical to the corresponding Heavenly Tower floor. As such, see [[Heavenly Tower/Floor 10#Strategy|Floor 10]] for strategies.''
+
+==Reference==
+*https://battlecats-db.com/stage/s07010-10.html
+
+{{Downloads}}

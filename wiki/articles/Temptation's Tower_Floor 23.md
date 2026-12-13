@@ -1,0 +1,59 @@
+---
+title: "Temptation's Tower/Floor 23"
+source: https://battlecats.miraheze.org/wiki/Temptation%27s_Tower/Floor_23
+last_edited: 2026-12-08T17:27:28Z
+categories: ["Temptation's Tower Floors"]
+---
+
+# Temptation's Tower/Floor 23
+
+{{EnemiesAppearing|Kaijin Doge|Gabriel|Mr. Angel|Capy|Angelic Sleipnir|Archbaron Face}}
+'''Floor 23''' is the 23rd floor of [[Temptation's Tower]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 200
+|enemy castle hp = 550,000 HP
+|enemies = {{Magnification|Kaijin Doge|3,600%
+|Gabriel|300%
+|Mr. Angel|150%
+|Capy|100%
+|Angelic Sleipnir|200%}}
+|boss = {{Magnification|Archbaron Face|250%}}
+|treasure = - [[Catfruit|Red Catfruit]] +3 (100%, 1 time)
+|XP = 6,000 XP
+|width = 3,800
+|max enemies = 15
+|star = 1
+|event-chapter = [[Temptation's Tower]]
+|difficulty = ★9
+|prev stage = [[Temptation's Tower/Floor 22|Floor 22]]
+|next stage = [[Temptation's Tower/Floor 24|Floor 24]]
+}}
+
+==Rules==
+{{StageRule|13thAnni}}
+
+==Battleground==
+*1 [[Kaijin Doge]] spawns after 10 seconds<sup>300f</sup>.
+*1 [[Gabriel]] spawns after 10 seconds<sup>300f</sup>.
+*3 [[Kaijin Doge]]s spawn after 20 seconds<sup>600f</sup>, delay 1.67~5 seconds<sup>50f~150f</sup>.
+*3 [[Gabriel]]s spawn after 20 seconds<sup>600f</sup>, delay 1.67~5 seconds<sup>50f~150f</sup>.
+*When the base reaches 99% HP:
+**1 [[Archbaron Face]] spawns as the boss.
+**3 [[Gabriel]]s spawn after 46.67 seconds<sup>1,400f</sup>, delay 1.67~5 seconds<sup>50f~150f</sup>.
+**8 [[Mr. Angel]]s spawn after 5 seconds<sup>150f</sup>, delay 5~15 seconds<sup>150f~450f</sup>.
+**Infinite [[Kaijin Doge]]s spawn, delay 13.33~40 seconds<sup>400f~1,200f</sup>.
+**8 [[Gabriel]]s spawn, delay 10~16.67 seconds<sup>300f~500f</sup>.
+**2 [[Capy|Capies]] spawn, delay 30 seconds<sup>900f</sup>.
+**1 [[Angelic Sleipnir]] spawns.
+
+==Strategy==
+Stall the opening wave of Gabriels to allow your units to go off cooldown, then hit them with everything you have in the form of [[Goggles Cat (Special Cat)|Green Nyanko Rangers]], [[Barista Cat (Special Cat)|Silver Nyanko Rangers]], [[Ancient Egg: N101 (Rare Cat)|Courier Cats]], [[Crazed Gross Cat (Super Rare Cat)|Crazed Sexy Legs Cats]], and whatever other attackers you might want to include like [[Hip Hop Cat (Super Rare Cat)|Can Can Cat]] or [[Vaulter Cat (Super Rare Cat)|Housewife Cat]]. With a good line of meatshields, the enemies cannot break through at all, and you'll soon exhaust all the peons. At that point, either take care of Angelic Sleipnir or Archbaron Face Face, and claim your easy victory.
+
+==Reference==
+*https://battlecats-db.com/stage/s07011-23.html
+
+{{Anniversary}}

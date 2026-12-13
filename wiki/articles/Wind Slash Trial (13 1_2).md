@@ -1,0 +1,52 @@
+---
+title: "Wind Slash Trial (13 1/2)"
+source: https://battlecats.miraheze.org/wiki/Wind_Slash_Trial_%2813_1/2%29
+last_edited: 2026-12-08T03:51:39Z
+categories: ["Event Stages", "Timed Score Stages"]
+---
+
+# Wind Slash Trial (13 1/2)
+
+{{DISPLAYTITLE:Wind Training}}
+{{EnemiesAppearing|Dark Wind|Teacher Bear|White Wind|Red Wind}}
+:''Not to be confused with [[Wind Slash Trial]].''
+'''Wind Training''' is the second stage in [[Anniversary/13 1/2 Year#Ep. 4: Secret Training|Ep. 4: Secret Training]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 70
+|enemy castle hp = 50,000 HP
+|enemies = {{Magnification|Dark Wind|100%
+|Teacher Bear|200%
+|White Wind|100%
+|Red Wind|100%}}
+|score reward = '''7,500''': Funds +1,000<br>
+'''6,000''': Funds +1,500<br>
+'''500''': Funds +2,000
+|XP = 50,000 XP
+|width = 5,000
+|max enemies = 20
+|star = 1
+|event-chapter = [[Anniversary/13 1/2 Year#Ep. 4: Secret Training|Ep. 4: Secret Training]]
+|max clears = 1
+|difficulty = ★3
+|prev stage = [[Tree Strike Trial (13 1/2)|Tree Strike Trial]]
+|next stage = [[Iron Orb Trial (13 1/2)|Iron Orb Trial]]
+}}
+
+==Battleground==
+*Infinite [[Dark Wind]]s spawn after 13.33 seconds<sup>400f</sup>, delay 46.67~53.33 seconds<sup>1,400f~1,600f</sup>.
+*1 [[Teacher Bear]] spawns after 33.33 seconds<sup>1,000f</sup>.
+*1 [[White Wind]] spawns after 43.33 seconds<sup>1,300f</sup>.
+*1 [[Red Wind]] spawns after 73.33 seconds<sup>2,200f</sup>.
+*2 [[Dark Wind]]s spawn after 10,000 seconds<sup>300,000f</sup>, delay 46.67~53.33 seconds<sup>1,400f~1,600f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s01430-02.html
+
+{{Anniversary}}

@@ -1,0 +1,49 @@
+---
+title: "Road to Hiroshi Evolution (Normal)"
+source: https://battlecats.miraheze.org/wiki/Road_to_Hiroshi_Evolution_%28Normal%29
+last_edited: 2025-02-18T19:48:22Z
+categories: ["Awakening Stages", "Collaboration Stages", "Hiroshi Mihara", "Taiwanese Exclusive Content"]
+---
+
+# Road to Hiroshi Evolution (Normal)
+
+{{TWExclusive}}
+{{EnemiesAppearing|B.B.Bunny|Pigge|One Horn|Idol Mihara & Cat}}
+'''Road to Hiroshi Evolution (Normal)''' is the second stage in [[Hiroshi Mihara Awakens!]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 150
+|enemy castle hp = 33,333 HP
+|enemies = {{Magnification|B.B.Bunny|200%
+|Pigge|200%
+|One Horn|200%}}
+|boss = {{Magnification|Idol Mihara & Cat|150%}}
+|treasure = - [[Hiroshi Mihara (Rare Cat)|Hiroshi Mihara]]'s [[True Form]] (100%, 1 time)
+|XP = 4,000 XP
+|width = 3,700
+|max enemies = 4
+|star = 1
+|event = [[Hiroshi Mihara Collaboration Event]]
+|event-chapter = [[Hiroshi Mihara Awakens!]]
+|prev stage = [[Road to Hiroshi Evolution (Easy)]]
+|next stage = N/A
+}}
+
+==Battleground==
+*3 [[B.B.Bunny|B.B.Bunnies]] spawn after 3 seconds<sup>90f</sup>, delay 6~10 seconds<sup>180f~300f</sup>.
+*1 [[Pigge]] spawns after 10.67 seconds<sup>320f</sup>.
+*Infinite [[B.B.Bunny|B.B.Bunnies]] spawn after 16.67 seconds<sup>500f</sup>, delay 10~16.67 seconds<sup>300f~500f</sup>.
+*3 [[One Horn]]s spawn after 28 seconds<sup>840f</sup>, delay 28 seconds<sup>840f</sup>.
+*1 [[Pigge]] spawns after 15.33 seconds<sup>460f</sup>.
+*1 [[Idol Mihara & Cat (Enemy)|Idol Mihara & Cat]] spawns as the boss after 14 seconds<sup>420f</sup>.
+*1 [[B.B.Bunny]] spawns after 13.33 seconds<sup>400f</sup>.
+
+==Strategy==
+Just like the [[Road to Hiroshi Evolution (Easy)|previous level]] this level is also easy, all the enemies are very weak including [[Idol Mihara & Cat (Enemy)|Idol Mihara & Cat]], it only has 30,000 HP and 3,000 attack so once again your [[:Category:Normal Cats|Normal Cats]] are able to beat this level. The remaining enemies will help with getting money in this level.
+
+{{Hiroshi Mihara}}
+{{Awakening Stages}}
+{{CollaborationStages List}}

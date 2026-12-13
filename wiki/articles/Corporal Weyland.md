@@ -1,0 +1,163 @@
+---
+title: "Corporal Weyland"
+source: https://battlecats.miraheze.org/wiki/Corporal_Weyland
+last_edited: 2026-11-12T19:32:23Z
+categories: ["Alien Enemies", "Area Attack Enemies", "Cats of the Cosmos Enemies", "Enemies with Barriers", "Enemies with Warp ability", "Enemy Units", "Long Distance Enemies", "Starred Alien Enemies"]
+---
+
+# Corporal Weyland
+
+'''Corporal Weyland''' (キャプテン・モグー ''Kyaputen Mogū'', '''Captain Moguu''') is a [[:Category:Starred Alien Enemies|Starred Alien]] variant of [[Mr. Mole]] that appears in [[Cats of the Cosmos]], [[The Aku Realms]], and [[Legend Stages]]. He was added in [[Version 6.5 Update|Version 6.5]].
+
+{{Enemy Info
+|name = Corporal Weyland
+|image = E 365.png
+|first appearance = '''Aku Realms''': [[Hollywood (Aku Realm)|Hollywood/Aomori]] <br> '''CotC''': [[Deneb (Cats of the Cosmos)|Chapter 1 - Deneb]]<br>
+'''SoL''': [[Eat the Weak|Sub-chapter 44 - Eat the Weak]]
+|money drop = 750¢ - 2,962¢
+|latest appearance = '''ZL''': [[Burger Garden|Sub-chapter 10 - Burger Garden]]
+}}
+
+==Enemy==
+He has a long-ranged Area Attack with a 30% chance to warp Cats backwards by 250 range and is protected by an extremely weak [[Barrier]]. Thankfully, he's much weaker than his [[:Category:Traitless Enemies|Traitless]] [[Mr. Mole|counterpart]] due to his lower stats and attack rate, plus having a trait making him vulnerable to any [[:Category:Anti-Alien Cats|anti-Alien Cats]].
+
+==Strategy==
+If Corporal Weyland has no backup, it's a simple task to defeat him, since his standing range is equivalent to his minimum range and his Barrier is rather fragile. If he has backup, then he can be slightly problematic, as he can teleport groups of cats from a distance. The only caveat is that he has low attack power compared to other Starred Alien enemies, so usually he shouldn't pose a threat.
+
+Corporal Weyland's greatest asset is that he can constantly warp your longer-ranged slow-attacking units, making them nearly unusable. But because of his rather low HP for a backliner, he is highly susceptible to being sniped by [[:Category:Long Distance Cats|Long Distance]]/[[:Category:Omni Strike Cats|Omni Strike]]/[[:Category:Wave Attack Cats|Wave]]/[[:Category:Surge Attack Cats|Surge]]/[[:Category:Explosion Cats|Explosion]] cats, and is directly countered by [[Little Leaguer Cat (Super Rare Cat)|Major Leaguer Cat]]. [[:Category:Rusher-class Cats|Rushers]] (particularly [[Bahamut Cat (Special Cat)|Awakened Bahumut Cat]] and [[Express Cat (Super Rare Cat)|Maglev Cat]]) also work well against him, as they have shorter range, and can therefore creep into his blind spot, destroying him before he could hit them.
+
+==Description==
+{{Description
+|Mode = Enemy
+|Number = 365
+|Type = Alien
+|Image1 = Enemy icon 365.png
+|Name1 = Corporal Weyland
+|Desc1 = A proud soldier of the great Mole Army,<br>safeguarding peace and love throughout<br>the cosmos. His antimatter uppercut<br>catapults Cats to another dimension.
+}}
+
+==Encounters==
+{{Collapsible}}
+===[[Cats of the Cosmos]]===
+*Stage 1-23: [[Deneb (Cats of the Cosmos)|Deneb]] (100%)
+*Stage 1-26: [[Kaiou (Cats of the Cosmos)|Kaiou]] (100%)
+*Stage 1-29: [[Moskandag (Cats of the Cosmos)|Moskandag]] (100%)
+*Stage 1-38: [[Somolon (Cats of the Cosmos)|Somolon]] (100%)
+*Stage 1-41: [[Skelling (Cats of the Cosmos)|Skelling]] (100%)
+*Stage 1-47: [[Black Hole (Cats of the Cosmos)|Black Hole]] (100%)
+*Stage 2-7: [[Sun (Cats of the Cosmos)|Sun]] (150%)
+*Stage 2-26: [[Kaiou (Cats of the Cosmos)|Kaiou]] (250%)
+*Stage 2-29: [[Moskandag (Cats of the Cosmos)|Moskandag]] (250%)
+*Stage 2-41: [[Skelling (Cats of the Cosmos)|Skelling]] (300%)
+*Stage 2-47: [[Black Hole (Cats of the Cosmos)|Black Hole]] (300%)
+*Stage 3-7: [[Sun (Cats of the Cosmos)|Sun]] (400%)
+*Stage 3-19: [[Canopus (Cats of the Cosmos)|Canopus]] (500%)
+*Stage 3-29: [[Moskandag (Cats of the Cosmos)|Moskandag]] (700%)
+*Stage 3-38: [[Somolon (Cats of the Cosmos)|Somolon]] (1,100%)
+*Stage 3-41: [[Skelling (Cats of the Cosmos)|Skelling]] (1,100%)
+
+===[[Cats of the Cosmos]] [[Zombie Outbreaks|Outbreaks]]===
+*Stage 1-23: [[Deneb (Cats of the Cosmos)/Outbreak|Deneb]] (200%)
+*Stage 1-26: [[Kaiou (Cats of the Cosmos)/Outbreak|Kaiou]] (200%)
+*Stage 1-29: [[Moskandag (Cats of the Cosmos)/Outbreak|Moskandag]] (200%)
+*Stage 1-38: [[Somolon (Cats of the Cosmos)/Outbreak|Somolon]] (300%)
+*Stage 1-41: [[Skelling (Cats of the Cosmos)/Outbreak|Skelling]] (300%)
+*Stage 1-47: [[Black Hole (Cats of the Cosmos)/Outbreak|Black Hole]] (300%)
+*Stage 2-7: [[Sun (Cats of the Cosmos)/Outbreak|Sun]] (400%)
+*Stage 2-26: [[Kaiou (Cats of the Cosmos)/Outbreak|Kaiou]] (600%)
+*Stage 2-29: [[Moskandag (Cats of the Cosmos)/Outbreak|Moskandag]] (600%)
+*Stage 2-41: [[Skelling (Cats of the Cosmos)/Outbreak|Skelling]] (1,200%)
+*Stage 2-47: [[Black Hole (Cats of the Cosmos)/Outbreak|Black Hole]] (1,200%)
+*Stage 3-7: [[Sun (Cats of the Cosmos)/Outbreak|Sun]] (2,500%)
+*Stage 3-19: [[Canopus (Cats of the Cosmos)/Outbreak|Canopus]] (2,500%)
+*Stage 3-29: [[Moskandag (Cats of the Cosmos)/Outbreak|Moskandag]] (2,500%)
+*Stage 3-38: [[Somolon (Cats of the Cosmos)/Outbreak|Somolon]] (2,500%)
+*Stage 3-41: [[Skelling (Cats of the Cosmos)/Outbreak|Skelling]] (2,500%)
+
+===[[The Aku Realms]]===
+*Stage 46: [[Hollywood (Aku Realm)|Hollywood]] (2,500%)
+
+===[[Stories of Legend]]===
+*Stage 44-1: [[Eat the Weak]] (200%)
+*Stage 44-5: [[Electrosafari]] (200%)
+
+===[[Uncanny Legends]]===
+*Stage 11-6: [[Supervolcano]] (400%)
+*Stage 14-1: [[Holiday Atonement]] (2,500%)
+*Stage 20-4: [[Principal's Rebellion]] (2,500%)
+*Stage 24-3: [[Raise Your Torches]] (2,500%)
+*Stage 31-5: [[Chapel Transfer]] (2,500%)
+*Stage 42-1: [[Speechless Tongues]] (2,500%)
+*Stage 47-3: [[Warning of the Setting Sun]] (2,500%)
+
+===[[Zero Legends]]===
+*Stage 10-3: [[Burger Garden]] (2,500%)
+*Stage 33-2: [[Bridge of Forgotten Sporks]] (3,000%)
+*Stage 35-3: [[Obsess-illoscope]] (3,000%)
+
+===[[Special Events|Event Stages]]===
+*Blue Impact: [[Puffer Planet (Merciless)]] (2,400%)
+*[[Typhoon Nihil]]: [[Extinction's Vortex (Merciless)]] (2,500%)
+*[[The Proving Grounds]]: [[Last Round: Dusk (Merciless)]] (1,100%)
+*[[The Dead & The Bloated]]: [[Puffer Planet (Merciless) (Dead & Bloated)|Puffer Planet (Merciless)]] (2,400%)
+*[[Anniversary/12 1/2 Year#Arrival of the Blue Ship|Arrival of the Blue Ship]]: [[The Blue Ship Meets its End]] (2,500%)
+*[[Azure Annihilation]]: [[Pufferfish Pulsar (Merciless)]] (2,400%)
+*[[Heavenly Tower]]: [[Heavenly Tower/Floor 43|Floor 43]] (2,500%)
+*[[Infernal Tower]]: [[Infernal Tower/Floor 23|Floor 23]] (2,500%)
+*[[Golden Tower]]: [[Golden Tower/Floor 43|Floor 43]] (2,500%)
+*[[Horrorpotamus]]: [[Horrorpotamus/Frontier Wilderness (Merciless)|Frontier Wilderness (Merciless)]] (2,300%)
+*[[Island of Hidden Treasure]]: [[Azure Refuge]] (1,200%)
+*[[Ashvini Desert]]: [[Burning Sands Area 7]] (200%)
+*[[Otherworld Colosseum#Only One Rarity|Otherworld Colosseum]]: [[Round 4 (Only One Rarity)|Round 4]] (2,500%)
+*[[Otherworld Colosseum#Half-Off: S. Rare|Otherworld Colosseum]]: [[Round 2 (Half-Off: S. Rare)|Round 2]] (2,500%)
+*[[Otherworld Colosseum#Dirt Cheap 2|Otherworld Colosseum]]: [[Round 4 (Dirt Cheap 2)|Round 4]] (2,500%)
+*[[Anniversary/14th Year#逃がさずの森|逃がさずの森]]: [[生暖かい風]] (200%)
+*[[Anniversary/14th Year#脱獄王への道|脱獄王への道]]: [[生暖かい風 (脱獄王への道)|生暖かい風]] (3,500%)
+
+===[[Underground Labyrinth]]===
+*[[Underground Labyrinth/Stage 52|Stage 52]] (300%)
+*[[Underground Labyrinth/Stage 66|Stage 66]] (1,100%)
+
+===[[Enigma Stages]]===
+*Cosmic Frontier: [[Frontier Shrine (Merciless)/Alien|Frontier Shrine (Merciless)]] (1,200%)
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = Corporal Weyland
+|Health = 16000
+|Attack Power = 222
+|Attack Range = 300
+|Attack Type = Area
+|Time Between Attacks = 180
+|Movement Speed = 6
+|Knockback = 6
+|Foreswing = 61
+|Backswing = 45
+|Ability = {{AbilityIcon|Long Distance}} [[Long Distance]] (Effective range: 300~600)<br>
+{{AbilityIcon|Barrier}} [[Barrier]] (Limit: 2,500)<br>
+{{AbilityIcon|Warp}} 30% chance to [[Warp|warp]] Cat Units back by 250 range for 40f <sub>1.33 seconds</sub>
+|Element = StarredAlien
+}}
+
+{{UnitViewer|enemy}}
+
+==Gallery==
+
+==Trivia==
+*He has the weakest [[Barrier]] in the game, to the point where even the default [[Cat Cannon]] can destroy it.
+*His English name is a reference to the Weyland Corporation which appears in the ''[[wikipedia:Alien (franchise)|Alien]]'' franchise.
+*His Japanese name, Captain Moguu, is a combination of two of the readings of the word 土竜 (meaning "mole"): ''mogura'' and ''doryū/doryuu''.
+*Without the star symbol, his helmet would essentially be a white version of Captain Ultra's helmet from the tokusatsu series ''[[wikipedia:Captain Ultra (TV series)|Captain Ultra]]'', which is also alluded to by his "safeguarding love and peace throughout the cosmos" and the "Captain" in his Japanese name.
+*Since Mr. Mole references ''[[wikipedia:Street Fighter|Street Fighter]]'', the "Iron Fist of Justice" (正義の鉄拳 ''Seigi no Tekken'') in Corporal Weyland's Japanese description might reference ''[[wikipedia:Tekken|Tekken]]'' (鉄拳, "Iron Fist"), another fighting game series.
+*The undercover investigation in his Japanese description may allude to one of the other meanings of the word ''mole'': a double agent.
+*As it says in his Japanese description, his attack comes with a warning: the emergency light on his helmet turns on right before he goes underground.
+
+==Reference==
+*https://battlecats-db.com/enemy/367.html
+
+----
+{{EnemyNav|Project A|Spacefish Jones}}
+----
+
+{{Enemies}}

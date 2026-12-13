@@ -1,0 +1,55 @@
+---
+title: "Light Overflowing"
+source: https://battlecats.miraheze.org/wiki/Light_Overflowing
+last_edited: 2026-06-29T21:19:42Z
+categories: ["Event Stages", "Gauntlets"]
+---
+
+# Light Overflowing
+
+{{EnemiesAppearing|Ghost Doge|Ghost Snache|Ghost Baa Baa|Jackie Peng|Mooth}}
+'''Light Overflowing''' is the third stage in [[Summer Break Cats (Gauntlet)|Summer Break Cats]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 40
+|enemy castle hp = 12,000 HP
+|enemies = {{Magnification|Ghost Doge|100%
+|Ghost Snache|100%
+|Ghost Baa Baa|100%
+|Jackie Peng|100%}}
+|boss = {{Magnification|Mooth|100%}}
+|treasure = - [[Summer Break Cats Castaway (Event Gacha)|Legend Trap]] +1 (42%, unlimited)
+|XP = 760 XP
+|width = 4,000
+|max enemies = 10
+|star = 1
+|event-chapter = [[Summer Break Cats (Gauntlet)|Summer Break Cats]]
+|max clears = 3
+|difficulty = ★2
+|prev stage = [[Sundown Chorus]]
+|next stage = [[Hidden Treehouse]]
+}}
+
+==Battleground==
+*7 [[Ghost Doge]]s spawn, delay 6.67~13.33 seconds<sup>200f~400f</sup>.
+*5 [[Ghost Snache]]s spawn after 5 seconds<sup>150f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+*1 [[Ghost Baa Baa]] spawns after 33.33 seconds<sup>1,000f</sup>.
+*1 [[Ghost Baa Baa]] spawns after 50 seconds<sup>1,500f</sup>.
+*1 [[Ghost Baa Baa]] spawns after 60 seconds<sup>1,800f</sup>.
+*When the base reaches 99% HP:
+**1 [[Mooth]] spawns as the boss.
+**Infinite [[Ghost Doge]]s spawn, delay 13.33~20 seconds<sup>400f~600f</sup>.
+**Infinite [[Ghost Snache]]s spawn, delay 20~30 seconds<sup>600f~900f</sup>.
+**3 [[Ghost Baa Baa]]s spawn, delay 16.67~20 seconds<sup>500f~600f</sup>.
+**4 [[Jackie Peng]]s spawn, delay 10~13.33 seconds<sup>300f~400f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s24019-03.html
+
+{{Seasonal}}

@@ -1,0 +1,49 @@
+---
+title: "VS BLANKA (Easy)"
+source: https://battlecats.miraheze.org/wiki/VS_BLANKA_%28Easy%29
+last_edited: 2026-10-08T16:40:52Z
+categories: ["Collaboration Stages", "Street Fighter"]
+---
+
+# VS BLANKA (Easy)
+
+{{EnemiesAppearing|Snache|Those Guys|One Horn|Blanka}}
+'''VS BLANKA (Easy)''' is one of the [[Street Fighter Collaboration Event#New Challenger|New Challenger]] stages.
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 100
+|enemy castle hp = 40,000 HP
+|enemies = {{Magnification|Snache|100%
+|Those Guys|100%}}
+|boss = {{Magnification|One Horn|100%
+|Blanka|3%}}
+|treasure = - 100,000 XP (100%, 1 time)
+|XP = 12,000 XP
+|width = 6,000
+|max enemies = 20
+|star = 1
+|event = [[Street Fighter Collaboration Event]]
+|event-chapter = [[Street Fighter Collaboration Event/New Challenger|New Challenger]]
+|difficulty = ★2
+|prev stage = N/A
+|next stage = N/A
+}}
+
+==Battleground==
+*5 [[Snache]]s spawn, delay 3.33~6.67 seconds<sup>100f~200f</sup>.
+*5 [[Those Guys]] spawn, delay 3.33~6.67 seconds<sup>100f~200f</sup>.
+*When the base reaches 99% HP:
+**1 [[One Horn]] spawns as the boss.
+**1 [[Blanka (Enemy)|Blanka]] spawns as the boss.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s02238-01.html
+
+{{Street Fighter}}
+{{CollaborationStages List}}

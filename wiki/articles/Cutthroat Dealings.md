@@ -1,0 +1,52 @@
+---
+title: "Cutthroat Dealings"
+source: https://battlecats.miraheze.org/wiki/Cutthroat_Dealings
+last_edited: 2026-10-08T16:40:48Z
+categories: ["Event Stages", "Gauntlets"]
+---
+
+# Cutthroat Dealings
+
+{{EnemiesAppearing|Owlbrow|Angelic Gory|Dober P.D}}
+'''Cutthroat Dealings''' is the eighth stage in [[Bargain Battlefield]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 90
+|enemy castle hp = 300,000 HP
+|enemies = {{Magnification|Owlbrow|400%
+|Angelic Gory|150%}}
+|boss = {{Magnification|Dober P.D|100%}}
+|treasure = One of the following (unlimited):<br>
+- [[Premium Fair (Event Gacha)|Legendary Basket]] +1 (75%)<br>
+- [[Premium Fair (Event Gacha)|Legendary Basket]] +2 (25%)
+|XP = 2,700 XP
+|width = 4,300
+|max enemies = 20
+|star = 1
+|event-chapter = [[Bargain Battlefield]]
+|max clears = 3
+|difficulty = ★7
+|prev stage = [[Scattered Coupons]]
+|next stage = [[Cleaning House]]
+}}
+
+==Battleground==
+*3 [[Owlbrow]]s spawn after 3.33 seconds<sup>100f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.
+*1 [[Angelic Gory]] spawns after 20 seconds<sup>600f</sup>.
+*When the base reaches 99% HP:
+**1 [[Dober P.D]] spawns as the boss.
+**5 [[Owlbrow]]s spawn after 3.33 seconds<sup>100f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.
+**3 [[Angelic Gory|Angelic Gories]] spawn after 10 seconds<sup>300f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.
+
+==Strategy==
+Bringing a wave blocker like [[Kotatsu Cat (Super Rare Cat)|Octopus Cat]] or using [[Immune to Waves|wave-immune]] attackers such as talented [[Kung Fu Cat (Special Cat)|Dancer Cat]] or [[Miyamoku Musashi (Special Cat)|Miyamoku Musashi]] can counter the [[Dober P.D]].
+
+[[Salon Cat (Rare Cat)|Paris Cat]] is an effective attacker to stall the [[Owlbrow|Owlbrows]], as well as outranging the [[Angelic Gory|Angelic Gories]].
+
+==Reference==
+*https://battlecats-db.com/stage/s24070-08.html
+
+{{Seasonal}}

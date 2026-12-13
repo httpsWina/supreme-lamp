@@ -1,0 +1,63 @@
+---
+title: "Hoshi Grandmarnier (Enemy)"
+source: https://battlecats.miraheze.org/wiki/Hoshi_Grandmarnier_%28Enemy%29
+last_edited: 2025-10-06T18:51:31Z
+categories: ["Area Attack Enemies", "Collaboration Event Enemies", "Enemy Units", "Japanese Exclusive Content", "Kishidan", "Traitless Enemies"]
+---
+
+# Hoshi Grandmarnier (Enemy)
+
+{{JPExclusive}}
+:''For the Cat Unit, see [[Hoshi Grandmarnier (Special Cat)]]. For the stage, see [[Hoshi Grandmarnier]].''
+'''Hoshi Grandmarnier''' (星 グランマニエ ''Hoshi Guranmanie'') is a [[:Category:Traitless Enemies|Traitless]] enemy that appears in the [[Kishidan Collaboration Event]]. He was added in [[Version 3.4 Update|Version 3.4]].
+
+{{Enemy Info
+|name = Hoshi Grandmarnier
+|image = E 144.png
+|appearance = [[Kishidan Collaboration Event]]
+|money drop = 460円 - 1,817円
+}}
+
+==Enemy==
+An extremely weak enemy with low health and pathetic damage, but relatively high range. Like the other enemies in this collaboration event, using ranged attackers is the key to dealing with this enemy.
+
+==Strategy==
+He won't be a threat since he has low attack power, range, and health. Even at [[Super Clash!! Kishidan!!]], his extremely low attack power makes it so your attackers will take almost no damage from his attacks, or your meatshields. This combined with his long attack animation means you can just spam all your ranged attackers that you have until he is defeated.
+
+==Encounters==
+{{Collapsible}}
+===[[Collaboration Events|Collaboration Stages]]===
+*[[Kishidan Collaboration Event#Super Clash!! Kishidan|Super Clash!! Kishidan]]:
+**[[Hoshi Grandmarnier]] (100%)
+**[[Super Clash!! Kishidan!!]] (3,600%)
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = Hoshi Grandmarnier
+|Health = 4000
+|Attack Power = 350
+|Attack Range = 330
+|Attack Type = Area
+|Time Between Attacks = 163
+|Movement Speed = 4
+|Knockback = 8
+|Foreswing = 2
+|Backswing = 50
+|Ability = -
+|Element = Traitless
+}}
+
+{{UnitViewer|enemy}}
+
+==Gallery==
+
+==Reference==
+*https://battlecats-db.com/enemy/146.html
+
+----
+{{EnemyNav|Hitomi Saionji|Shouchikubai Shiratori}}
+----
+
+{{Kishidan}}
+{{Enemies}}

@@ -1,0 +1,95 @@
+---
+title: "Round 5 (Half-Off+: Special)"
+source: https://battlecats.miraheze.org/wiki/Round_5_%28Half-Off%2B%3A_Special%29
+last_edited: 2026-12-02T17:54:28Z
+categories: ["Event Stages", "No Continue Stages", "Otherworld Colosseum", "Restriction Stages"]
+---
+
+# Round 5 (Half-Off+: Special)
+
+{{DISPLAYTITLE:Round 5}}
+{{EnemiesAppearing|Sunfish Jones|Doge Dark|Relic Doge|Dark Otter|Mr. Angel|Crocodylidae Kurocroc|Celeboodle|Oldhorn|Ragin' Gory|Loris}}
+'''Round 5''' is the fifth and final stage in [[Otherworld Colosseum#Half-Off+: Special|Otherworld Colosseum]]. This is a [[No Continues]] stage.
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 200
+|enemy castle hp = 2,000,000 HP
+|enemies = {{Magnification|Sunfish Jones|150%
+|Doge Dark|1,200%
+|Relic Doge|150%
+|Dark Otter|300%
+|Mr. Angel|200%
+|Celeboodle|1,000%
+|Oldhorn|100%
+|Ragin' Gory|100%
+|Loris|150%}}
+|boss = {{Magnification|Crocodylidae Kurocroc|100%}}
+|enemies2 = {{Magnification|Sunfish Jones|180%
+|Doge Dark|1,440%
+|Relic Doge|180%
+|Dark Otter|360%
+|Mr. Angel|240%
+|Celeboodle|1,200%
+|Oldhorn|120%
+|Ragin' Gory|120%
+|Loris|180%}}
+|boss2 = {{Magnification|Crocodylidae Kurocroc|120%}}
+|restriction = [[No Continues]]
+|XP = 3,800 XP
+|width = 6,000
+|max enemies = 20
+|star = 2
+|event-chapter = [[Otherworld Colosseum#Half-Off+: Special|Otherworld Colosseum]]
+|prev stage = [[Round 4 (Half-Off+: Special)|Round 4]]
+|next stage = N/A
+}}
+
+==Rules==
+{{ColosseumRule|Half-Off+: Special}}
+
+==Battleground==
+*1 [[Sunfish Jones]] spawns after 5 seconds<sup>150f</sup>.
+*1 [[Doge Dark]] spawns after 8 seconds<sup>240f</sup>.
+*1 [[Relic Doge]] spawns after 13.33 seconds<sup>400f</sup>.
+*1 [[Dark Otter]] spawns after 20 seconds<sup>600f</sup>.
+*2 [[Mr. Angel]]s spawn after 23.33 seconds<sup>700f</sup>, delay 2 seconds<sup>60f</sup>.
+*Infinite [[Mr. Angel]]s spawn after 40 seconds<sup>1,200f</sup>, delay 10~13.33 seconds<sup>300f~400f</sup>.
+*1 [[Crocodylidae Kurocroc]] spawns as the boss after 43.33 seconds<sup>1,300f</sup>.
+*Infinite [[Relic Doge]]s spawn after 43.33 seconds<sup>1,300f</sup>, delay 33.33~36.67 seconds<sup>1,000f~1,100f</sup>.
+*Infinite [[Doge Dark]]s spawn after 46.67 seconds<sup>1,400f</sup>, delay 16.67~23.33 seconds<sup>500f~700f</sup>.
+*Infinite [[Celeboodle]]s spawn after 53.33 seconds<sup>1,600f</sup>, delay 33.33~40 seconds<sup>1,000f~1,200f</sup>.
+*1 [[Oldhorn]] spawns after 66.67 seconds<sup>2,000f</sup>.
+*2 [[Ragin' Gory|Ragin' Gories]] spawn after 80 seconds<sup>2,400f</sup>, delay 66.67 seconds<sup>2,000f</sup>.
+*1 [[Loris]] spawns after 86.67 seconds<sup>2,600f</sup>.
+*2 [[Dark Otter]]s spawn after 106.67 seconds<sup>3,200f</sup>, delay 73.33~80 seconds<sup>2,200f~2,400f</sup>.
+
+==Strategy==
+Despite the scary-looking lineup of enemies, the pressure's off for a majority of the stage; there are hardly any noteworthy pushers here, making it very easy to hold out until the swarm of enemies dies down. Bring [[Jetpack Cat (Rare Cat)|Jetpack Cat]] and [[Sumo Cat (Special Cat)|Riceball Cat]] to handle the Darks, and just try to stockpile some reserves for when Oldhorn makes its way to the frontlines. [[Talents|Talented]] [[Bahamut Cat (Special Cat)|Awakened Bahamut Cat]] and [[Figure Skating Cats (Super Rare Cat)|Slapstick Cats]] will do great at sending Oldhorn on an all-expense-paid trip to heaven, at which point there's basically nothing dangerous that spawns. If you have Talented [[Cats in a Box (Special Cat)|Heavy Assault C.A.T.]] and/or [[Master Uril (Special Cat)|Esoteric Uril]], they will trivialize pretty much every aspect of this stage.
+
+==='''Strategy 1 (Rush/Cheese)'''===
+{{Lineup
+|Richest Cat
+|Wrestling Cat
+|Fishman Cat
+|Li'l Eraser Cat
+|Cameraman Cat
+|Riceball Cat|50
+|Bombercat
+|Can Can Cat|50
+|talent8 = Move Speed Up Lv. 10, Attack Buff Lv. 10
+|Awakened Bahamut Cat|40
+|talent9 = Explosion Lv. 10, Immune to Slow
+|Idi:N2|40
+|notes = Works in {{2c}}
+
+}}
+
+'''Battle:''' Wait until you hit 950¢, then send out Can Can Cat, Riceball Cat, and Bombercat in quick succession. Keep periodically sending out Riceball Cats, but don't overdo to where you're wasting needless amounts of cash. As soon as Can Can kills Doge Dark, use that money to immediately summon Awakened Bahamaut Cat and Idi:N2. If done correctly, this should lead to a sequence of events where Dark Otter gets frozen and subsequently knocked behind the enemy base, allowing Bahamut and Idi to beat the stage before Crocodylidae Kurocroc spawns. The damage window is fairly small, so if both Idis die during the setup, that usually begets a retry.
+
+==Reference==
+*https://battlecats-db.com/stage/s36026-05.html
+
+{{Otherworld Colosseum}}

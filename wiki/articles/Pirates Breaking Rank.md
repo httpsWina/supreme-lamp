@@ -1,0 +1,64 @@
+---
+title: "Pirates Breaking Rank"
+source: https://battlecats.miraheze.org/wiki/Pirates_Breaking_Rank
+last_edited: 2026-12-12T13:36:33Z
+categories: ["Sub-chapter 114 Stages", "Zero Legends Stages"]
+---
+
+# Pirates Breaking Rank
+
+{{EnemiesAppearing|Coffin Zoge|Doctor K.O.|Techn-Old Hyena|Celeboodle|Oldstrich}}
+'''Pirates Breaking Rank''' is the fifth stage in [[Cruise Ship Panic]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 180
+|enemy castle hp = 1,800,000 HP
+|enemies = {{Magnification|Coffin Zoge|400%
+|Doctor K.O.|100%
+|Techn-Old Hyena|100%
+|Celeboodle|1,000%}}
+|boss = {{Magnification|Oldstrich|100%}}
+|treasure = - [[Battle Items#Sniper the Cat|Sniper the Cat]] +1 (1%, unlimited)
+|XP = 10,260 XP
+|width = 4,500
+|max enemies = 20
+|star = 2
+|sub-chapter = [[Cruise Ship Panic]]
+|difficulty = ★11
+|prev stage = [[Automatic Avoidance]]
+|next stage = [[Smooth Docking]]
+|enemies2={{Magnification|Coffin Zoge|480%
+|Doctor K.O.|120%
+|Techn-Old Hyena|120%
+|Celeboodle|1,200%}}|boss2={{Magnification|Oldstrich|120%}}}}
+
+==Battleground==
+*1 [[Coffin Zoge]] spawns after 3.33 seconds<sup>100f</sup>.
+*2 [[Doctor K.O.]]s spawn after 13.33 seconds<sup>400f</sup>, delay 63.33 seconds<sup>1,900f</sup>.
+*1 [[Techn-Old Hyena]] spawns after 26.67 seconds<sup>800f</sup>.
+*1 [[Celeboodle]] spawns after 40 seconds<sup>1,200f</sup>.
+*When the base reaches 99% HP:
+**1 [[Oldstrich]] spawns as the boss after 0.07 seconds<sup>2f</sup>.
+**2 [[Doctor K.O.]]s spawn after 6.67 seconds<sup>200f</sup>, delay 63.33 seconds<sup>1,900f</sup>.
+**1 [[Techn-Old Hyena]] spawns after 20 seconds<sup>600f</sup>.
+**1 [[Celeboodle]] spawns after 40 seconds<sup>1,200f</sup>.
+
+==Strategy==
+The stage starts with Coffin Zoge, 2 Doctor K.O.s, Techn-Old Hyena and Celeboodle. The boss wave is the same, but replaces Coffin Zoge with Oldstrich.
+
+[[Wushu Cat (Rare Cat)|Shigong Cat]] can stall both of the two main threats in this stage, with any general meatshield being able to wall off Doctor K.O. as well. [[Vaulter Cat (Super Rare Cat)|Housewife Cat]] and/or [[Brainwashed Fish Cat (Super Rare Cat)|Brainwashed Island Cat]] works for Oldstrich, meanwhile any ranged attacker with a fast recharge can make quick work of Techn-Old Hyena. [[Talents|Talented]] [[Li'l Lizard Cat (Special Cat)|Li'l King Dragon Cat]] fits that role very nicely, and can't be warped by them thanks to his high knockback count. [[Hip Hop Cat (Super Rare Cat)|Can Can Cat]] and [[Ancient Egg: N101 (Rare Cat)|Courier Cat]] are enough to deal with the periodic waves of Doctor K.O.s.
+
+==Walkthrough==
+{{Walkthrough
+|-m599_BaJNU
+|slad
+|Starts at [https://www.youtube.com/watch?v&#61;-m599_BaJNU&t&#61;9m38s 9:38]
+}}
+
+==Reference==
+*https://battlecats-db.com/stage/s34015-05.html
+
+{{LegendStages}}

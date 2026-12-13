@@ -1,0 +1,138 @@
+---
+title: "Snache"
+source: https://battlecats.miraheze.org/wiki/Snache
+last_edited: 2026-12-12T21:00:48Z
+categories: ["Empire of Cats Enemies", "Enemy Units", "Single Attack Enemies", "Traitless Enemies"]
+---
+
+# Snache
+
+'''Snache''' (にょろ, ''Ni ~yoro'', '''Nyoro''') is a [[:Category:Traitless Enemies|Traitless]] enemy that appears in the [[Main Chapters Levels|Main Chapters]] and [[Legend Stages]]. It was added in [[Version 1.0 Update|Version 1.0]].
+
+{{Enemy Info
+|name = Snache
+|image = E 001.png
+|first appearance = '''EoC''': [[Mongolia (Empire of Cats)|Chapter 1 - Mongolia/Saga]]<br>
+'''ItF''': [[Japan (Into the Future)|Chapter 1 - Japan]]<br>
+'''CotC''': [[Mars (Cats of the Cosmos)|Chapter 1 - Mars]]<br>
+'''SoL''': [[Earthshaker|Sub-chapter 1 - Earthshaker]]
+|latest appearance = '''ZL''': [[Putrid Prison|Sub-chapter 13 - Putrid Prison]]
+|money drop = 30¢ - 119¢
+}}
+
+==Enemy==
+The second enemy introduced, Snache is almost as harmless as a [[Doge]]. It has slightly more health and almost twice the attack power, but considering Doge deals 8 damage, this is barely an improvement. Like Doge and [[Those Guys]], it is used as a meatshield for stronger enemies of all sorts in almost all stages it appears in.
+
+==Strategy==
+Almost anything can kill a Snache. Be wary of the 120,000% Snaches in [[The Noble Tribe]], but treat them as a free source of money anywhere else.
+
+In later encounters, the use of [[:Category:Wave Attack Cats|Wave Attackers]] like [[Crazed Gross Cat (Super Rare Cat)|Crazed Gross]] is recommended to clear waves of Snaches, in aid of [[:Category:Single Attack Cats|Single Target Cats]] or others who may miss because of a Snache getting in the way, although this is far from necessary.
+
+==Description==
+{{Description
+|Mode = Enemy
+|Number = 001
+|Type = [[:Category:Traitless Enemies|Traitless]]
+|Image1 = Enemy icon 001.png
+|Name1 = Snache
+|Desc1 = Serpent with uncanny resemblance to a snake.<br>Stripes are painted on with watercolor,<br>making them particularly weak to moisture.<br>Please note: This fact has no gameplay value.
+}}
+
+==Variants==
+{{Variant
+|original = Snache
+|Ghost Snache
+|A [[:Category:Floating Enemies|Floating]] variant of Snache introduced in the [[Ghostly Houseguests (Monthly Event)|Ghostly Houseguests]] event. Has double the health and damage of Snache.
+|Ginger Snache
+|A [[:Category:Red Enemies|Red]] variant of Snache commonly seen in Legend Stages. It has much higher health, movement speed, attack power and knockbacks.
+|Znache
+|A [[:Category:Zombie Enemies|Zombie]] variant of Snache. Stats are increased greatly, revives once, burrows extremely far and has Area Attacks.
+|Metal Snache
+|A [[:Category:Metal Enemies|Metal]] variant of Snache introduced in [[Silver Week]]. Very similar to [[Metal Doge]], but trades damage and Area Attack for almost double health.
+|Sinner Snache
+|An [[:Category:Aku Enemies|Aku]] variant of Snache. Deals high damage and has a 50% chance to create a Lv.1 [[Surge Attack|Surge]] upon death.
+}}
+
+==Encounters==
+{{Collapsible}}
+{{:Snache/Encounters}}
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = Snache
+|Health = 100
+|Attack Power = 15
+|Attack Range = 110
+|Attack Type = Single
+|Time Between Attacks = 37
+|Movement Speed = 8
+|Knockback = 3
+|Foreswing = 8
+|Backswing = 8
+|Ability = -
+|Element = Traitless
+}}
+
+{{UnitViewer|enemy}}
+
+==Existence Elsewhere==
+===[[Kumanchu Royale]]===
+Snache was one of the many returning enemies. Like the other returning enemies, it had a new description created specifically for this game:
+{| class="article-table" border="1" cellpadding="0" cellspacing="0" style="margin:auto;"
+|-
+! scope="row" colspan="2" style="text-align: center;"|にょろ (Ni ~yoro, Nyoro)
+|-
+| colspan="2" |
+|-
+! scope="col" style="text-align: center;"|Description
+! scope="col" style="text-align: center;"|Translation
+|-
+|ヘビのような形をしたヘビ。<br>体から放たれる異臭は間絶ものである。<br>だが、 この情報はゲームに関係無いので<br>注意が必要である。
+|A snake shaped like a snake.<br>Its body gives off an intermittent stench.<br>However, this information has nothing to do with the game,<br>so caution is necessary.
+|}
+
+===[[Nyanko Daibōsō]]===
+Snache appeared as a regular enemy.
+{| class="article-table" border="1" cellpadding="0" cellspacing="0" style="margin:auto;"
+|-
+|
+|}
+
+===[[Nyanko Defence Force]]===
+Bomb Snaches were a common enemy. If defeated, they would explode the current row of spaceships they were in. Some units had an ability unofficially known as Bomb Snache Charmer, which increased Bomb Snache's spawn rate by 60%.
+{| class="article-table" border="1" cellpadding="0" cellspacing="0" style="margin:auto;"
+|-
+! scope="row" style="text-align: center;"|Bomb Snache<br>(ボムにょろ ''Bomu Nyoro'')
+! scope="row" style="text-align: center;"|Bomb Snache Charmer skill<br>(ボムにょろホイホイ ''Bomu Nyoro Hoihoi'')
+|-
+|
+|
+|}
+</div>
+
+{{Gallery|Enemy icon 001}}
+
+==Trivia==
+*Snache's name may be derived from ''snake'' and ''ache'', ''blanche'' (French for white), ''[[wikipedia:Gouache|gouache]]'' (an opaque watercolor paint containing a white filler) or ''panache'' (a flamboyant and stylish way of doing things).
+*Snache is shaped like its Japanese namesake, ''Nyoro'' (にょろ), another name for a wave dash (〜) or tilde (~). In fact, a tilde appears depending on which version of Romaji is used to transliterate this Japanese name.
+*Snache has no stated gender in [[The Battle Cats]], but was referred to as male in its description from the first English version, [[Battle Cats (Removed Game)|Battle Cats]]: "He uses water colors for body painting. So, he hates water. This info has nothing to do with the game content."
+*Snache and most of its variants possess fourth-wall-breaking descriptions with emphasis on their use of watercolor paint or possible weakness to water attacks. However, only [[Metal Snache]], an event enemy with no description, is actually weak to [[Ototo Corps#Waterblast|water]].
+*The Japanese descriptions of Snache and all its non-event variants describe their shapes. Snache and [[Sinner Snache]] are snakes shaped like snakes, [[Ginger Snache]] is a snake shaped like a Snache, and [[Znache]] is a creature that is shaped like a Snache and can be mistaken for a [[wikipedia:Tsuchinoko|tsuchinoko]], but is academically closer to an earthworm.
+*In [[Yuru-i GeGeGe no Kitarou: Youkai Dotabata Daisensou|YuruGeGe]], [https://seesaawiki.jp/urugege/d/%A5%DF%A5%A4%A5%E9%C3%CB Miira-Otoko] (ミイラ男, "Mummy Man") had a similar description to Snache, explaining how his extreme dryness makes him weak to fire, only to then point out that the game doesn't have a fire trait.
+**Later, the game would receive a fire-related trait, [https://seesaawiki.jp/urugege/t/%A4%C7%A4%B9 Death], and a Death Miira-Otoko variant: [https://seesaawiki.jp/urugege/d/%A5%C7%A5%A3%A5%A8%A5%B9%A1%A6%A5%DF%A5%A3%A5%E9%A5%A8 Dies Miirae] (ディエス・ミィラエ), anxious and stressed about the addition of a fire trait to the game and unaware that it hasn't actually had much of an effect on him.
+*Prior to [[Version 16.0 Update|Version 16.0]], Snache's description read as follows:
+<pre>Snache
+Uses watercolours for body paint.
+So… naturally weak against water.
+This information has nothing to do
+with the game content whatsoever.</pre>
+
+==References==
+*https://battlecats-db.com/enemy/003.html
+
+----
+{{EnemyNav|Doge|Those Guys}}
+----
+
+{{Enemies}}

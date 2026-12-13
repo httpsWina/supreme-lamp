@@ -1,0 +1,53 @@
+---
+title: "Commemorating... what?"
+source: https://battlecats.miraheze.org/wiki/Commemorating..._what%3F
+last_edited: 2026-06-14T22:51:26Z
+categories: ["Event Stages", "No Continue Stages"]
+---
+
+# Commemorating... what?
+
+{{EnemiesAppearing|The Face|Hippoe|Metal Hippoe}}
+'''Commemorating... what?''' is the fifth stage in [[Q1. What's in the Box? Quiz]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 60
+|enemy castle hp = 60,000 HP
+|enemies = {{Magnification|Hippoe|200%
+|Metal Hippoe|100%}}
+|boss = {{Magnification|The Face|100%}}
+|treasure = - [[What's in the Box (Event Gacha)|Mystery Box]] +1 (100%, 1 time)<br>
+- [[What's in the Box (Event Gacha)|Mystery Box]] +1 (70%, unlimited)
+|restriction = [[No Continues]]
+|XP = 1,140 XP
+|width = 4,000
+|max enemies = 10
+|star = 1
+|event-chapter = [[Q1. What's in the Box? Quiz]]
+|max clears = 1
+|difficulty = ★3
+|prev stage = [[With Gratitude]]
+|next stage = [[Cat 2: Fortune's Feline?|Cat #2: Fortune's Feline?]]
+}}
+
+==Battleground==
+*1 [[The Face]] spawns as the boss after 3.33 seconds<sup>100f</sup>.
+*1 [[Hippoe]] spawns after 6.67 seconds<sup>200f</sup>.
+*1 [[Metal Hippoe]] spawns after 13.33 seconds<sup>400f</sup>.
+*1 [[Hippoe]] spawns after 26.67 seconds<sup>800f</sup>.
+*1 [[Hippoe]] spawns after 30 seconds<sup>900f</sup>.
+*1 [[Hippoe]] spawns after 36.67 seconds<sup>1,100f</sup>.
+*1 [[Metal Hippoe]] spawns after 50 seconds<sup>1,500f</sup>.
+*1 [[Metal Hippoe]] spawns after 53.33 seconds<sup>1,600f</sup>.
+*Infinite [[Hippoe]]s spawn after 66.67 seconds<sup>2,000f</sup>, delay 20~40 seconds<sup>600f~1,200f</sup>.
+
+==Strategy==
+A simple stage, use the [[:Category:Normal Cats|Normal Cats]] to easily beat it. [[Cow Cat (Normal Cat)|Giraffe Cat]] or any [[:Category:Critical Hit Cats|Critical Hit Cats]] can easily deal with the [[Metal Hippoe]]s that appear throughout the stage.
+
+==Reference==
+*https://battlecats-db.com/stage/s01282-05.html
+
+{{Anniversary}}

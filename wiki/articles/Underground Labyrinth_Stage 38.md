@@ -1,0 +1,43 @@
+---
+title: "Underground Labyrinth/Stage 38"
+source: https://battlecats.miraheze.org/wiki/Underground_Labyrinth/Stage_38
+last_edited: 2026-10-08T16:37:44Z
+categories: ["Underground Labyrinth stages"]
+---
+
+# Underground Labyrinth/Stage 38
+
+{{EnemiesAppearing|Cerberus Kids|Metal Doge|Le'Behemoth}}
+'''Stage 38''' is the 38th stage in [[Underground Labyrinth]].
+
+{{Stage Info
+|stage name = 
+|stage location = 
+|enemy castle hp = 600,000 HP
+|enemies = {{Magnification|Cerberus Kids|400%
+|Metal Doge|100%}}
+|boss = {{Magnification|Le'Behemoth|100%}}
+|width = 5,600
+|max enemies = 15
+|star = 1
+|event-chapter = [[Underground Labyrinth]]
+|prev stage = [[Underground Labyrinth/Stage 37|Stage 37]]
+|next stage = [[Underground Labyrinth/Stage 39|Stage 39]]
+}}
+
+==Battleground==
+*Infinite [[Cerberus Kids]] spawn after 10 seconds<sup>300f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.
+*2 [[Metal Doge]]s spawn after 20 seconds<sup>600f</sup>, delay 13.33~16.67 seconds<sup>400f~500f</sup>.
+*1 [[Le'Behemoth]] spawns as the boss after 50 seconds<sup>1,500f</sup>.
+*10 [[Cerberus Kids]] spawn after 50 seconds<sup>1,500f</sup>, delay 0.67~1 seconds<sup>20f~30f</sup>.
+*3 [[Metal Doge]]s spawn after 70 seconds<sup>2,100f</sup>, delay 33.33~36.67 seconds<sup>1,000f~1,100f</sup>.
+*10 [[Cerberus Kids]] spawn after 100 seconds<sup>3,000f</sup>, delay 0.67~1 seconds<sup>20f~30f</sup>.
+*10 [[Cerberus Kids]] spawn after 183.33 seconds<sup>5,500f</sup>, delay 0.67~1 seconds<sup>20f~30f</sup>.
+
+==Strategy==
+Despite the strength of Le'Behemoth, no Shield Pierce units are needed here, nor are crit units due to the relatively low amount of Metal Doges at low magnification. Still, you should bring a way to deal with the occasional 10 Cerberus Kid spam waves.
+
+==Reference==
+*https://battlecats-db.com/stage/s33000-38.html
+
+{{SpecialStages List}}

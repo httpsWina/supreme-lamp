@@ -1,0 +1,51 @@
+---
+title: "Faculty Change"
+source: https://battlecats.miraheze.org/wiki/Faculty_Change
+last_edited: 2026-06-09T19:17:42Z
+categories: ["Event Stages", "Monthly Stages", "Spring for Sensei Stages"]
+---
+
+# Faculty Change
+
+{{EnemiesAppearing|Pigge|B.B.Bunny|One Horn|Shy Boy|Ms. Madonna}}
+'''Faculty Change''' is the first stage in [[Spring for Sensei (Monthly Event)|Spring for Sensei]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 150
+|enemy castle hp = 150,000 HP
+|enemies = {{Magnification|Pigge|800%
+|B.B.Bunny|800%
+|One Horn|800%
+|Shy Boy|400%}}
+|boss = {{Magnification|Ms. Madonna|100%}}
+|treasure = - [[Cat Capsule#Lucky Capsule G|Lucky Ticket G]] +1 (100%, 1 time)<br>
+- [[Cat Capsule#Lucky Capsule G|Lucky Ticket G]] +1 (30%, unlimited)
+|XP = 2,850 XP
+|width = 3,600
+|max enemies = 8
+|star = 1
+|event-chapter = [[Spring for Sensei (Monthly Event)|Spring for Sensei]]
+|difficulty = ★6
+|prev stage = N/A
+|next stage = [[You in a Petri Dish]]
+}}
+
+==Battleground==
+*Infinite [[Pigge]]s spawn after 10 seconds<sup>300f</sup>, delay 16~32 seconds<sup>480f~960f</sup>.
+*Infinite [[B.B.Bunny|B.B.Bunnies]] spawn after 10 seconds<sup>300f</sup>, delay 8~16 seconds<sup>240f~480f</sup>.
+*1 [[One Horn]] spawns after 10 seconds<sup>300f</sup>.
+*When the base reaches 99% HP:
+**1 [[Ms. Madonna]] spawns as the boss.
+**12 [[B.B.Bunny|B.B.Bunnies]] spawn, delay 4~8 seconds<sup>120f~240f</sup>.
+**4 [[Shy Boy]]s spawn, delay 20 seconds<sup>600f</sup>.
+
+==Strategy==
+As this stage contains only of [[:Category:Red Enemies|Red]] enemies, you should bring some [[:Category:Anti-Red Cats|anti-Red units]]. As for Madonna herself, try not to meatshield in order to reduce the amount of [[Wave Attack]]s she is able to do.
+
+==Reference==
+*https://battlecats-db.com/stage/s01194-01.html
+
+{{Monthly}}

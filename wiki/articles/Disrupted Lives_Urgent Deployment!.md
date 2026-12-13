@@ -1,0 +1,53 @@
+---
+title: "Disrupted Lives/Urgent Deployment!"
+source: https://battlecats.miraheze.org/wiki/Disrupted_Lives/Urgent_Deployment%21
+last_edited: 2026-06-14T22:52:19Z
+categories: ["Event Stages", "Invasion Stages"]
+---
+
+# Disrupted Lives/Urgent Deployment!
+
+{{DISPLAYTITLE:Urgent Deployment!}}
+{{EnemiesAppearing|Kaijin Doge|Croco|B.B.Bunny|Pigge|Sir Seal|Teacher Bear}}
+'''Urgent Deployment!''' is the [[Invasion Stage]] available after clearing [[Disrupted Lives]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = N/A
+|enemy castle hp = 10,000 HP
+|enemies = {{Magnification|Kaijin Doge|150%
+|Croco|100%
+|B.B.Bunny|100%
+|Pigge|100%
+|Sir Seal|100%}}
+|boss = {{Magnification|Teacher Bear|100%}}
+|treasure = - [[Nyanko Rangers (Event Gacha)|Justice Heart]] +2 (100%, unlimited)
+|XP = 1,500 XP
+|width = 4,000
+|max enemies = 15
+|star = 1
+|event-chapter = [[Anniversary/13th Year#Ep. 1: Heroes of Justice!|Ep. 1: Heroes of Justice!]]
+|difficulty = ★2
+|prev stage = [[Disrupted Lives]]
+|next stage = N/A
+}}
+
+==Battleground==
+*6 [[Kaijin Doge]]s spawn after 6.67 seconds<sup>200f</sup>, delay 6.67~16.67 seconds<sup>200f~500f</sup>.
+*3 [[Croco]]s spawn after 10 seconds<sup>300f</sup>, delay 3.33~10 seconds<sup>100f~300f</sup>.
+*Infinite [[B.B.Bunny|B.B.Bunnies]] spawn after 12 seconds<sup>360f</sup>, delay 20~33.33 seconds<sup>600f~1,000f</sup>.
+*When the base reaches 99% HP:
+**1 [[Teacher Bear]] spawns as the boss.
+**30 [[Kaijin Doge]]s spawn, delay 10~16.67 seconds<sup>300f~500f</sup>.
+**1 [[Pigge]] spawns.
+**2 [[Sir Seal]]s spawn after 26.67 seconds<sup>800f</sup>, delay 26.67~33.33 seconds<sup>800f~1,000f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s04077-03.html
+
+{{Anniversary}}

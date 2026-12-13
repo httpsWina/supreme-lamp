@@ -1,0 +1,124 @@
+---
+title: "Raclesa (Uber Rare Cat)"
+source: https://battlecats.miraheze.org/wiki/Raclesa_%28Uber_Rare_Cat%29
+last_edited: 2026-11-28T15:44:24Z
+categories: ["Anti-Floating Cats", "Area Attack Cats", "Cat Units", "Cats with Curse Immunity", "Cats with Knockback Immunity", "Cats with Slow ability", "Cats with Strong ability", "Cats with Surge Immunity", "Cats with Toxic Immunity", "Cats with Weaken Immunity", "Crowd-Controller-class Cats", "Gacha Cats", "Midranger-class Cats", "Omni Strike Cats", "Tanker-class Cats", "Uber Rare Cats"]
+---
+
+# Raclesa (Uber Rare Cat)
+
+'''Raclesa''' is an [[:Category:Uber Rare Cats|Uber Rare Cat]] that can be obtained from the [[Cat Capsule#Rare Capsule|Rare Capsule]] during the [[Cyber Academy Galaxy Gals (Gacha Event)|Cyber Academy Galaxy Gals]] event. She was added in [[Version 15.0 Update|Version 15.0]].
+
+{{Cat Info
+|ID = 830
+|rarity = UR
+|name1 = Raclesa
+|name2 = Raclesa, type Σ
+}}
+
+==Evolution==
+Evolves into '''Raclesa, type Σ''' at level 10.
+
+==Strategy/Usage==
+A Floating Tank and DPS hybrid with very good stats across the board, this uber-strong gal has viable matchups against practically all enemies within her trait, and proves valuable even in the face of widely accessible anti-Floating options. Raclesa already hits for very high damage even against untargeted enemies; that said, her numbers are bumped up to 107,406 DPH through [[Strong Against]] when up against Floating adversaries, which translates to ~14,200 DPS at just Lv.30. The [[Omni Strike]] is just the icing on the cake; pesky peons won't be capable of intercepting her as easily because of it.
+
+Her attacks also have a guaranteed chance to [[Slow]] Floating, which is primarily useful for the enemies she doesn't immediately kill (Floating [[Teacher Bun Bun|Bun Buns]] and [[:Category:Cyclones|Cyclone]]s). The main issue in application is that she is outranged by a majority of her more notable targets like [[Lowkey]] and [[Cli-One]], rendering its activation irrelevant if they don't flinch to her attack. Regardless, it is still a very good control effect against various aggressive Floating pushers.
+
+While her foreswing is lengthy, it is not only mitigated with her Omni Strike, but also works to her benefit to juggle floating pushers. She will start her attack right when her slow effect ends, allowing enemies to enter her range where they will be hit again and again.
+
+Raclesa has an absurdly high effective HP of 420,750 (668,235 at Lv.50) against Floating enemies, which gives her more than enough bulk to tank even [[J.K. Bun Bun]]s head-on without even flinching. Thanks to her various immunities, she can even be used reliably against [[Gobble]]s and [[Zollow]]s, something that a majority of anti-Floating units fail to achieve. Her Curse Immunity even makes her a viable counter to Relic/Floating hybrids like [[Othom]] and [[Lowkey]], while giving her use in mixed [[Uncanny Legends]] stages and against the [[Relic Doge Base (Enemy Base)|Relic Doge Base]]. Do note Knockback Immunity may hinder her ability to reposition, although this does facilitate some favorable matchups.
+
+Even outside of Floating enemies, Raclesa can prove to be a solid generalist thanks to her above-average DPS for her range, quick cooldown, wide array of debuff immunities and colossal bulk, which help separate her from your standard [[Ururun Wolf (Special Cat)|Ururun Wolf]], and help her viability on mixed stages.
+
+All in all, while simple, Raclesa is a powerful [[:Category:Anti-Floating Cats|anti-Floating unit]] and provides good coverage for the entirety of her target trait, while also being a decent generalist.
+
+{{Job|Classification = Tanker & Crowd-Controller & Midranger}}
+
+==Description==
+{{Description
+|Mode = Cat
+|Number = 830
+|Type = [[:Category:Uber Rare Cats|Uber Rare Cat]]
+|Image1 = Uni830 f00.png
+|Image2 = Uni830 c00.png
+|Name1 = Raclesa
+|Desc1 = Mightiest woman of the academy who wrestles<br>weaklings less fit than her into submission.<br>Strong vs. Floating, Omnistrikes 100% Slow
+|Name2 = Raclesa, type Σ
+|Desc2 = The fierce aura of the galaxy's most swole<br>woman has inspired legions of gal devotees.<br>Strong vs. Floating, Omnistrikes 100% Slow
+}}
+
+==Cost==
+*Chapter 1: 3,300¢
+*Chapter 2: 4,950¢
+*Chapter 3: 6,600¢
+{{Upgrade Cost|UR}}
+
+==Stats==
+{{Cat Stats 1.2
+|Normal Name = Raclesa
+|Normal Base HP = 7900
+|Normal Base AP = 3110
+|Normal Range = 350
+|Normal Foreswing = 84
+|Normal Attack Cooldown = 143
+|Normal Attack Length = 173
+|Normal Speed = 10
+|Normal KB = 3
+|Normal Cost = 3300
+|Normal Recharge = 3110
+|Normal Attack Type = Area
+|Normal Targets = Floating
+|Normal Abilities = {{AbilityIcon|Omni Strike}} [[Omni Strike]] (Effective range: -100~450)<br>
+{{AbilityIcon|Strong Against}} [[Strong Against|Strong]] against target traits (Deals 1.5x damage, only takes 1/2 damage)<br>
+{{AbilityIcon|Slow}} 100% chance to [[Slow|slow]] target traits for 150f <sub>5 seconds</sub><br>
+{{AbilityIcon|Immune to Knockback|Immune to Weaken|Immune to Curse|Immune to Toxic|Immune to Surge}} [[Immune to Knockback]], [[Immune to Weaken|Weaken]], [[Immune to Curse|Curse]], [[Immune to Toxic|Toxic]] and [[Immune to Surge|Surge]]
+|Evolved Name = Raclesa, type Σ
+|Evolved Base HP = 9900
+|Evolved Base AP = 3510
+|Evolved Range = 350
+|Evolved Foreswing = 84
+|Evolved Attack Cooldown = 143
+|Evolved Attack Length = 173
+|Evolved Speed = 10
+|Evolved KB = 3
+|Evolved Cost = 3300
+|Evolved Recharge = 3110
+|Evolved Attack Type = Area
+|Evolved Targets = Floating
+|Evolved Abilities = {{AbilityIcon|Omni Strike}} [[Omni Strike]] (Effective range: -100~450)<br>
+{{AbilityIcon|Strong Against}} [[Strong Against|Strong]] against target traits (Deals 1.5x damage, only takes 1/2 damage)<br>
+{{AbilityIcon|Slow}} 100% chance to [[Slow|slow]] target traits for 150f <sub>5 seconds</sub><br>
+{{AbilityIcon|Immune to Knockback|Immune to Weaken|Immune to Curse|Immune to Toxic|Immune to Surge}} [[Immune to Knockback]], [[Immune to Weaken|Weaken]], [[Immune to Curse|Curse]], [[Immune to Toxic|Toxic]] and [[Immune to Surge|Surge]]
+|Lv.MAX = Lv.60+70
+|Scaling = 20x6,10x2,5x12
+|Orb = false
+}}
+
+{{UnitViewer|cat}}
+
+{{Gallery|Uni830 f00}}
+
+==Trivia==
+*Raclesa was first made obtainable in [[Nyanko Daisensou|BCJP]] on December 12th, 2025.
+**In [[The Battle Cats|BCEN]], she was first made obtainable on March 27th, 2026.
+*Even though Raclesa was added to [[The Battle Cats|BCEN]] in [[Version 15.0 Update|15.0]], she was removed from the [[Cat Guide]] in [[Version 15.1 Update|15.1]] and then later readded in [[Version 15.2 Update|Version 15.2]].
+*When first added to BCEN's files, Raclesa was named "Raclesa the Lioness", but then was later renamed to just "Raclesa" in Version 15.2.
+**The event info for and text beneath the [[Cyber Academy Galaxy Gals (Gacha Event)|Galaxy Gals]] banner both refer to her with her old title.
+*Prior to [[Version 15.3 Update|Version 15.3]], Her, [[Pegasa (Uber Rare Cat)|Pegasa]], [[Terun (Uber Rare Cat)|Terun]], [[Lilin (Uber Rare Cat)|Lilin]] and [[Jeanne (Legend Rare Cat)|Jeanne]]'s Evolved Forms were missing the ", type" part of their names that other Galaxy Gals had.
+*The Σ in her Evolved Form's name is the Greek letter "sigma".
+**Σ was originally assigned to [[Wise Empress Nobel (PC Uber Rare Cat)|Wise Empress Nobel]], a unit that was exclusive to the now-discontinued [[Minna de Nyanko Daisensou|PC Version]] of [[Nyanko Daisensou]].
+*Raclesa appears to be based on [[wikipedia:Heracles|Heracles]], a hero from Greek mythology who is known for his strength. The name ラクレス ''Rakuresu'' (Racles) is one syllable away from ヘラクレス ''Herakuresu'' (Heracles), and the "Lioness" title that she originally had could be a reference to the [[wikipedia:Nemean Lion|Nemean Lion]], whose pelt was worn by Heracles after he defeated it.
+*Although it literally translates to "silence even a crying child", the phrase 泣く子も黙る ''nakukomodamaru'' in Raclesa, type Σ's Japanese description is an idiom simply referring to how intimidating her presence is, not that she is literally good at making kids quiet down.
+*Raclesa's design may be a reference to [https://ultrakill.wiki.gg/wiki/V1 V1], the player character from the FPS game ''Ultrakill''. This is most evident during her attack animation, when the drones clustered around her shoulders become active.
+*Raclesa and [[Kai (Uber Rare Cat)|Kai]] are the only Galaxy Gals to not appear floating.
+*[[Jeanne (Legend Rare Cat)|Headmistress Jeanne]], [[Terun (Uber Rare Cat)|Huntress Terun]] and Raclesa the Lioness were the only Galaxy Gals to have titles in their English names, prior to Jeanne's and Raclesa's being removed in BCEN Version 15.2, and Terun's in Version 15.3.
+
+==Reference==
+*https://battlecats-db.com/unit/831.html
+
+----
+{{CatNav|Jamie Cat|Scarf Cat}}
+----
+
+{{Cats}}
+{{Nocomment|Consistent inappropriate remarks}}

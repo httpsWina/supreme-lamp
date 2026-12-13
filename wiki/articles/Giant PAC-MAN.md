@@ -1,0 +1,73 @@
+---
+title: "Giant PAC-MAN"
+source: https://battlecats.miraheze.org/wiki/Giant_PAC-MAN
+last_edited: 2026-12-05T12:48:46Z
+categories: ["Collaboration Event Enemies", "Enemy Units", "Pac-Man", "Single Attack Enemies", "Traitless Enemies"]
+---
+
+# Giant PAC-MAN
+
+'''Giant PAC-MAN''' (巨大パックマン, ''Kyodai Pakkuman'', '''Gigantic Pac-Man''') is a [[:Category:Traitless Enemies|Traitless]] enemy that appears in the [[PAC-MAN Collaboration Event]]. He was added in [[Version 15.5 Update|Version 15.5]].
+
+{{Enemy Info
+|name = Giant PAC-MAN
+|image = E 783.png
+|first appearance = [[PAC-MAN Collaboration Event]]
+|money drop = 4,000¢ - 15,800¢
+}}
+
+==Enemy==
+Don't scoff at this enemy. While easily defeated early on, his HP gets pretty high in later stages. In ROUND MAX, he has 2.4 million hp and 33333 dps, which can tear through your meatshields and tanks with ease, with his high speed making it easy for him to gain ground. Thankfully, Giant PAC-MAN is still hindered by his Single Attack despite his fast attack cycle, and primarily relies on other peons to actually push.
+
+==Strategy==
+Stalling Giant PAC-MAN and his support proves difficult and requires a near-constant line of small meatshields to hold the front. It's recommended to use [[Pogo Cat (Rare Cat)|Jiangshi Cat]] or [[Stone Cat (Rare Cat)|Boulder Cat]] on later rounds to stall Giant PAC-MAN for much longer and stack DPS units like  [[Mer-Cat (Rare Cat)|Cameraman Cat]] to try and kill him. Backliners that outrange him and do good damage will also be useful, as are anti-Traitless specialists and [[EPICFEST (Gacha Event)|EPICFEST]] exclusives, as he and his support are all Traitless.
+
+==Encounters==
+{{Collapsible}}
+===[[Collaboration Events|Collaboration Stages]]===
+*[[Giant PAC-MAN Strikes!]]:
+**[[Giant PAC-MAN Strikes!/ROUND 1~10#ROUND 1~5|ROUND 1]] (100%)
+**[[Giant PAC-MAN Strikes!/ROUND 1~10#ROUND 1~5|ROUND 2]] (450% HP/950% AP)
+**[[Giant PAC-MAN Strikes!/ROUND 1~10#ROUND 1~5|ROUND 3]] (800% HP/1,800% AP)
+**[[Giant PAC-MAN Strikes!/ROUND 1~10#ROUND 1~5|ROUND 4]] (1,150% HP/2,650% AP)
+**[[Giant PAC-MAN Strikes!/ROUND 1~10#ROUND 1~5|ROUND 5]] (1,500% HP/3,500% AP)
+**[[Giant PAC-MAN Strikes!/ROUND 1~10#ROUND 6~10|ROUND 6]] (1,800% HP/3,800% AP)
+**[[Giant PAC-MAN Strikes!/ROUND 1~10#ROUND 6~10|ROUND 7]] (2,100% HP/4,100% AP)
+**[[Giant PAC-MAN Strikes!/ROUND 1~10#ROUND 6~10|ROUND 8]] (2,400% HP/4,400% AP)
+**[[Giant PAC-MAN Strikes!/ROUND 1~10#ROUND 6~10|ROUND 9]] (2,700% HP/4,700% AP)
+**[[Giant PAC-MAN Strikes!/ROUND 1~10#ROUND 6~10|ROUND MAX]] (3,000% HP/5,000% AP)
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = Giant PAC-MAN
+|Health = 80000
+|Attack Power = 200
+|Attack Range = 250
+|Attack Type = Single
+|Time Between Attacks = 9
+|Movement Speed = 30
+|Knockback = 4
+|Foreswing = 5
+|Backswing = 4
+|Ability = -
+|Element = Traitless
+}}
+
+{{UnitViewer|enemy|bg=Bg267.png}}
+
+==Gallery==
+
+==Trivia==
+*While Giant PAC-MAN looks identical to normal [[PAC-MAN (Special Cat)|PAC-MAN]] besides size, he's based off the form you get when you eat the power pellets in the original Pac-Man, where you can eat the ghosts that were trying to hunt you down to get more score.
+*Unlike [[Kunio-kun (Uber Rare Cat)|Kunio-kun]] and [[High School Kingpin Riki (Uber Rare Cat)|High School Kingpin Riki]], Giant PAC-MAN's sprite in his knockback animation is rotated like a typical [[The Battle Cats|Battle Cats]] character instead of like an actual 8-bit sprite.
+
+==Reference==
+*https://battlecats-db.com/enemy/785.html
+
+----
+{{EnemyNav|Blinky Kory|Cherries}}
+----
+
+{{Pac-Man}}
+{{Enemies}}

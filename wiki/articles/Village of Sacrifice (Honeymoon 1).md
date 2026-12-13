@@ -1,0 +1,48 @@
+---
+title: "Village of Sacrifice (Honeymoon 1)"
+source: https://battlecats.miraheze.org/wiki/Village_of_Sacrifice_%28Honeymoon_1%29
+last_edited: 2026-06-13T00:26:31Z
+categories: ["Event Stages"]
+---
+
+# Village of Sacrifice (Honeymoon 1)
+
+{{DISPLAYTITLE:Village of Sacrifice}}
+{{EnemiesAppearing|Zoge|Zigge|Jackie Peng|THE SLOTH}}
+'''Village of Sacrifice''' is the first stage in [[June Bride of the Devil#Weekend Honeymoon #1|Weekend Honeymoon #1]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 100
+|enemy castle hp = 90,000 HP
+|enemies = {{Magnification|Zoge|30%
+|Zigge|30%
+|Jackie Peng|400%}}
+|boss = {{Magnification|THE SLOTH|100%}}
+|treasure = - [[June Bride of the Devil (Event Gacha)|Holy Water]] +5 (100%, 1 time)
+|XP = 3,000 XP
+|width = 4,000
+|max enemies = 20
+|star = 1
+|event-chapter = [[June Bride of the Devil#Weekend Honeymoon #1|Weekend Honeymoon #1]]
+|difficulty = ★5
+|prev stage = N/A
+|next stage = [[Offer Sacrifice to Leave (Honeymoon 1)|Offer Sacrifice to Leave]]
+}}
+
+==Battleground==
+*4 [[Zoge]]s spawn after 3.33 seconds<sup>100f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+*Infinite [[Zoge]]s spawn after 66.67 seconds<sup>2,000f</sup>, delay 26.67~40 seconds<sup>800f~1,200f</sup>.
+*4 [[Zigge]]s spawn after 20 seconds<sup>600f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.
+*8 [[Jackie Peng]]s spawn after 26.67 seconds<sup>800f</sup>, delay 10~16.67 seconds<sup>300f~500f</sup>.
+*1 [[THE SLOTH]] spawns as the boss after 5.33 seconds<sup>160f</sup>.
+
+==Strategy==
+Due to the very low magnifications of the enemies here, spamming tanky Cats like [[Fish Cat (Normal Cat)|Whale Cat]] and [[Titan Cat (Normal Cat)|Mythical Titan Cat]] will probably be enough to beat the stage.
+
+==Reference==
+*https://battlecats-db.com/stage/s01372-01.html
+
+{{Seasonal}}

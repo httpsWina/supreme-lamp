@@ -1,0 +1,60 @@
+---
+title: "Melancholy Damp"
+source: https://battlecats.miraheze.org/wiki/Melancholy_Damp
+last_edited: 2025-10-13T15:34:11Z
+categories: ["Stories of Legend Stages", "Sub-chapter 1 Stages"]
+---
+
+# Melancholy Damp
+
+{{EnemiesAppearing|Baa Baa|Those Guys|St. Pigge the 2nd}}
+'''Melancholy Damp''' is the fourth stage in [[The Legend Begins]]. [[St. Pigge the 2nd]] is introduced here.
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 60
+|enemy castle hp = 80,000 HP
+|enemies = {{Magnification|Baa Baa|400%
+|Those Guys|400%}}
+|boss = {{Magnification|St. Pigge the 2nd|100%}}
+|enemies2 = {{Magnification|Baa Baa|600%
+|Those Guys|600%}}
+|boss2 = {{Magnification|St. Pigge the 2nd|150%}}
+|enemies3 = {{Magnification|Baa Baa|800%
+|Those Guys|800%}}
+|boss3 = {{Magnification|St. Pigge the 2nd|200%}}
+|enemies4 = {{Magnification|Baa Baa|1,200%
+|Those Guys|1,200%}}
+|boss4 = {{Magnification|St. Pigge the 2nd|300%}}
+|treasure = - [[Battle Items#Speed Up|Speed Up]] +1 (1%, unlimited)
+|XP = 1,140 XP
+|width = 5,200
+|max enemies = 4
+|star = 4
+|sub-chapter = [[The Legend Begins]]
+|difficulty = ★2
+|prev stage = [[Sunset Blues]]
+|next stage = [[Bouncy Park]]
+}}
+
+==Battleground==
+*Infinite [[Baa Baa]]s spawn after 40 seconds<sup>1,200f</sup>, delay 20~40 seconds<sup>600f~1,200f</sup>.
+*1 [[Baa Baa]] spawns.
+*Infinite [[Those Guys]] spawn, delay 3~20 seconds<sup>90f~600f</sup>.
+*When the base reaches 50% HP:
+**1 [[St. Pigge the 2nd]] spawns as the boss.
+
+==Strategy==
+Using any [[:Category:Anti-Red Cats|anti-Red cats]] can make this level very easy. Use cats like [[Tank Cat (Normal Cat)|Wall Cat]] to stall St. Pigge the 2nd and to protect the anti-Reds.
+
+==Walkthrough==
+{{Walkthrough
+|IrWTAzzcurQ|Game Movie.net|
+}}
+
+==Reference==
+*https://battlecats-db.com/stage/s00000-04.html
+
+{{LegendStages}}

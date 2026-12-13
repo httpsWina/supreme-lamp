@@ -1,0 +1,65 @@
+---
+title: "Shakurel Doge"
+source: https://battlecats.miraheze.org/wiki/Shakurel_Doge
+last_edited: 2025-10-06T18:59:02Z
+categories: ["Collaboration Event Enemies", "Enemy Units", "English Exclusive Content", "Shakurel Planet", "Single Attack Enemies", "Traitless Enemies"]
+---
+
+# Shakurel Doge
+
+{{ENExclusive}}
+'''Shakurel Doge''' is a [[:Category:Traitless Enemies|Traitless]] enemy that appears in the [[Shakurel Planet Collaboration Event]] and the [[Catclaw Dojo]]. It was added in [[Version 8.8 Update|Version 8.8]].
+
+{{Enemy Info
+|name = Shakurel Doge
+|image = E 470.png
+|appearance = [[Shakurel Planet Collaboration Event]]<br>
+[[Arena of Honor/Attack of the Shakurels|Attack of the Shakurels]]
+|money drop = 15¢ - 59¢
+}}
+
+==Enemy==
+The Shakurel variant of [[Doge]]. About as easy as one, requiring barely anything to defeat.
+
+==Strategy==
+Treat this enemy as you would a [[Doge]], spam [[Cat (Normal Cat)|Macho Cat]] to easily defeat it.
+
+==Encounters==
+{{Collapsible}}
+===[[Collaboration Events|Collaboration Stages]]===
+*[[Shakurel Planet Collaboration Event#Shakurel Planet|Shakurel Planet]]:
+**[[The Jaws of Nature]] (100%)
+**[[Gnawin' Bones]] (150%)
+**[[Munchin' Rocks]] (600%)
+**[[The Future Is Chins]] (900%)
+
+===[[Catclaw Dojo]]===
+*[[Arena of Honor]]: [[Arena of Honor/Attack of the Shakurels|Attack of the Shakurels]] (100%, 400%, 1,800%, 2,400%, 3,000%, 3,600%, 4,200%)
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = Shakurel Doge
+|Health = 180
+|Attack Power = 16
+|Attack Range = 110
+|Attack Type = Single
+|Time Between Attacks = 47
+|Movement Speed = 5
+|Knockback = 3
+|Foreswing = 8
+|Backswing = 10
+|Ability = -
+|Element = Traitless
+}}
+
+{{UnitViewer|enemy}}
+
+==Gallery==
+
+----
+{{EnemyNav|The Thrillerz|Shakurel Gory}}
+----
+
+{{Shakurel Planet}}
+{{Enemies}}

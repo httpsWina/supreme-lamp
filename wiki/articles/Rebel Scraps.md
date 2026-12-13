@@ -1,0 +1,59 @@
+---
+title: "Rebel Scraps"
+source: https://battlecats.miraheze.org/wiki/Rebel_Scraps
+last_edited: 2025-08-12T00:12:45Z
+categories: ["Sub-chapter 71 Stages", "Uncanny Legends Stages"]
+---
+
+# Rebel Scraps
+
+{{EnemiesAppearing|Squire Rel|Kang Roo|Rain D.|M. Ost|Oldhorn}}
+'''Rebel Scraps''' is the fifth stage in [[Drunken Foundry]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 195
+|enemy castle hp = 880,000 HP
+|enemies = {{Magnification|Squire Rel|4,000%
+|Kang Roo|4,000%
+|Rain D.|500%
+|M. Ost|100%}}
+|boss = {{Magnification|Oldhorn|100%}}
+|enemies2 = {{Magnification|Squire Rel|5,200%
+|Kang Roo|5,200%
+|Rain D.|650%
+|M. Ost|130%}}
+|boss2 = {{Magnification|Oldhorn|130%}}
+|enemies3 = {{Magnification|Squire Rel|6,800%
+|Kang Roo|6,800%
+|Rain D.|850%
+|M. Ost|170%}}
+|boss3 = {{Magnification|Oldhorn|170%}}
+|treasure = - [[Battle Items#Rich Cat|Rich Cat]] +1 (1%, unlimited)
+|XP = 7,410 XP
+|width = 4,500
+|max enemies = 5
+|star = 4
+|sub-chapter = [[Drunken Foundry]]
+|difficulty = ★10
+|prev stage = [[VIP Warehouse]]
+|next stage = [[Smokestack to Heaven]]
+}}
+
+==Battleground==
+*Infinite [[Squire Rel]]s spawn, delay 6.67~10 seconds<sup>200f~300f</sup>.
+*2 [[Kang Roo]]s spawn after 6.67 seconds<sup>200f</sup>, delay 13.33 seconds<sup>400f</sup>.
+*When the base reaches 99% HP:
+**1 [[Oldhorn]] spawns as the boss.
+**3 [[Rain D.|Rain Ds]] spawn, delay 20 seconds<sup>600f</sup>.
+**1 [[M. Ost]] spawns.
+
+==Strategy ==
+Defeat the 2 Kang Roos with a cat with the Double Bounty talent, so as to fill your wallet quickly. Use [[:Category:Anti-Relic Cats|anti-Relics]] such as [[Cat Gunslinger (Rare Cat)|Rodeo Cat]] with Target Relic talents and [[Figure Skating Cats (Super Rare Cat)|Slapstick Cats]] against the Relic enemies. Also, bring some other attackers like [[Nerd Cat (Super Rare Cat)|Cyberpunk Cat]] to deal with Rain D. There is no backliner support so this stage is straightforward.
+
+==Reference==
+*https://battlecats-db.com/stage/s13021-05.html
+
+{{LegendStages}}

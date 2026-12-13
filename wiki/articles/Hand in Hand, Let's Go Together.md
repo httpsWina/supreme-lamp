@@ -1,0 +1,50 @@
+---
+title: "Hand in Hand, Let's Go Together"
+source: https://battlecats.miraheze.org/wiki/Hand_in_Hand%2C_Let%27s_Go_Together
+last_edited: 2025-02-18T19:47:32Z
+categories: ["Collaboration Stages", "Maji Island Tour", "Taiwanese Exclusive Content"]
+---
+
+# Hand in Hand, Let's Go Together
+
+{{TWExclusive}}
+{{EnemiesAppearing|Squire Rel|Croco|One Horn|Fireworks Guys (High-Yield)|Fireworks Guys (Low-Yield)|Maji Cat & Cat Tour Group}}
+'''Hand in Hand, Let's Go Together''' is the third and final stage in [[Maji Island Tour Collaboration Event#List of Levels|Qibao Island - With Maji Cat]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 100
+|enemy castle hp = 20,000 HP
+|enemies = {{Magnification|Squire Rel|100%
+|Croco|100%
+|One Horn|100%
+|Fireworks Guys (High-Yield)|100%
+|Fireworks Guys (Low-Yield)|100%}}
+|boss = {{Magnification|Maji Cat & Cat Tour Group|100%}}
+|treasure = - [[Maji Cat & Cat Tour Group (Rare Cat)|Maji Cat & Cat Tour Group]] (50%, 1 time)
+|XP = 3,000 XP
+|width = 4,500
+|max enemies = 20
+|star = 1
+|event = [[Maji Island Tour Collaboration Event]]
+|event-chapter = [[Maji Island Tour Collaboration Event#List of Levels|Qibao Island - With Maji Cat]]
+|difficulty = Hard
+|prev stage = [[Anywhere is Good...Let's Go!]]
+|next stage = N/A
+}}
+
+==Battleground==
+*6 [[Squire Rel]]s spawn after 1 second<sup>30f</sup>, delay 2~3 seconds<sup>60f~90f</sup>.
+*Infinite [[Croco]]s spawn, delay 6~8 seconds<sup>180f~240f</sup>.
+*1 [[One Horn]] spawns after 35.33 seconds<sup>1,060f</sup>.
+*5 [[Fireworks Guys (High-Yield)]] spawn after 20 seconds<sup>600f</sup>, delay 10~20 seconds<sup>300f~600f</sup>.
+*5 [[Fireworks Guys (Low-Yield)]] spawn after 21.67 seconds<sup>650f</sup>, delay 10~20 seconds<sup>300f~600f</sup>.
+*1 [[Maji Cat & Cat Tour Group (Enemy)|Maji Cat & Cat Tour Group]] spawns as the boss after 25.33 seconds<sup>760f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+{{Maji Island Tour}}
+{{CollaborationStages List}}

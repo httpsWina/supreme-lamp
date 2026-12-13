@@ -1,0 +1,67 @@
+---
+title: "Horrorpotamus/Summit Wilderness (Merciless)"
+source: https://battlecats.miraheze.org/wiki/Horrorpotamus/Summit_Wilderness_%28Merciless%29
+last_edited: 2025-09-16T11:55:45Z
+categories: ["Continuation Stages"]
+---
+
+# Horrorpotamus/Summit Wilderness (Merciless)
+
+{{DISPLAYTITLE:Summit Wilderness (Merciless)}}
+{{EnemiesAppearing|Hyppoh|Imperator Sael|Scissoroo|Elizabeth the LVIth|Bun Bun Symbiote|Elder Sloth}}
+'''Summit Wilderness (Merciless)''' is one of three [[Continuation Stage]]s the player can try whenever they beat a stage in the [[Horrorpotamus]] [[Gauntlet]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = N/A
+|enemy castle hp = 600,000 HP
+|enemies = {{Magnification|Hyppoh|1,400%
+|Imperator Sael|1,400%
+|Scissoroo|800%
+|Elizabeth the LVIth|1,000%
+|Bun Bun Symbiote|200%}}
+|boss = {{Magnification|Elder Sloth|300%}}
+|treasure = One of the following (unlimited):<br>
+- Strong Effect Up C [[Talent Orbs|Orb]]: Alien +1 (20%)<br>
+- Strong Effect Up B [[Talent Orbs|Orb]]: Alien +1 (5%)<br>
+- Massive Damage Up C [[Talent Orbs|Orb]]: Alien +1 (20%)<br>
+- Massive Damage Up B [[Talent Orbs|Orb]]: Alien +1 (5%)<br>
+- Resistant Effect Up C [[Talent Orbs|Orb]]: Alien +1 (20%)<br>
+- Resistant Effect Up B [[Talent Orbs|Orb]]: Alien +1 (5%)<br>
+- Attack Up C [[Talent Orbs|Orb]]: Alien +1 (10%)<br>
+- Attack Up B [[Talent Orbs|Orb]]: Alien +1 (2.5%)<br>
+- Defense Up C [[Talent Orbs|Orb]]: Alien +1 (10%)<br>
+- Defense Up B [[Talent Orbs|Orb]]: Alien +1 (2.5%)
+|stage type = [[Continuation Stage]]
+|XP = 4,000 XP
+|width = 4,000
+|max enemies = 10
+|star = 1
+|event-chapter = [[Horrorpotamus]]
+|difficulty = ★9
+|prev stage = Any stage in [[Horrorpotamus]]
+|next stage = N/A
+}}
+
+==Battleground==
+*1 [[Hyppoh]] spawns after 10 seconds<sup>300f</sup>.
+*1 [[Hyppoh]] spawns after 11.33 seconds<sup>340f</sup>.
+*1 [[Hyppoh]] spawns after 13.33 seconds<sup>400f</sup>.
+*1 [[Imperator Sael]] spawns after 30 seconds<sup>900f</sup>.
+*1 [[Imperator Sael]] spawns after 31.33 seconds<sup>940f</sup>.
+*1 [[Imperator Sael]] spawns after 33.33 seconds<sup>1,000f</sup>.
+*When the base reaches 99% HP:
+**1 [[Elder Sloth]] spawns as the boss.
+**4 [[Scissoroo]]s spawn, delay 13.33~16.67 seconds<sup>400f~500f</sup>.
+**2 [[Elizabeth the LVIth]]s spawn, delay 30~33.33 seconds<sup>900f~1,000f</sup>.
+**1 [[Bun Bun Symbiote]] spawns.
+
+==Strategy==
+This stage can be somewhat difficult, as the combination of Elder Sloth, Bun Bun Symbiote, and Elizabeth the LVIth can push rather hard together. However, none of them appear until the base is hit. This effectively allows the player to use the starting enemies for cash and stacking, as a combination of crowd-controllers and strong anti-Alien offense should withstand and crush even the combined forces of some of the toughest Unstarred Alien enemies. Also, if any Anti-Wave Cats can fit in a lineup to beat the regular Horrorpotamus stages, they can seriously help, though any units that can beat [[Super Hyppoh]] can generally provide the offenses needed here.
+
+==Reference==
+*https://battlecats-db.com/stage/s04046-02.html
+
+{{SpecialStages List}}

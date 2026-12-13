@@ -1,0 +1,23 @@
+---
+title: "Wicked Flames (Combo)"
+source: https://battlecats.miraheze.org/wiki/Wicked_Flames_%28Combo%29
+last_edited: 2026-06-09T21:28:03Z
+categories: ["3-Slot Combos", "Cat Combos", "Combos affecting Stats", "Combos including Rare Cats", "Combos including Uber Rare Cats", "M Combos"]
+---
+
+# Wicked Flames (Combo)
+
+'''Wicked Flames''' (邪龍黒炎波, ''Jaryū Kokuenha'', '''Wicked Dragon Black Flame Wave''') is a 3-slot [[Cat Combo]]. It was added in [[Version 12.3 Update|Version 12.3]] and is unlocked after completing [[Into the Future]] Chapter 3.
+
+==Effect==
+Unit Defense UP (M): Cats' health increases by 20%.
+
+==Combo==
+{{Combos
+|{{CatCombo|Wicked Flames|Unit Defense Up (M)|God-Emperor Hevijak|Gas Mask Cat|Radical Cat|jpname=邪龍黒炎波}}
+}}
+
+==Trivia==
+*All of the kanji in Wicked Flames' Japanese name (邪龍黒炎波 ''Jaryū Kokuenha'', "Wicked Dragon Black Flame Wave") are also present in the Japanese name of [[wikia:yuyuhakusho:Dragon of the Darkness Flame|Dragon of the Darkness Flame]] (邪王炎殺黒龍波 ''Jaō Ensatsu Kokuryūha'', "Wicked King Immolation Black Dragon Wave"), a technique used by [[wikia:yuyuhakusho:Hiei|Hiei]] in the manga and anime ''[[wikipedia:YuYu Hakusho|YuYu Hakusho]]''.
+
+{{ComboNav}}

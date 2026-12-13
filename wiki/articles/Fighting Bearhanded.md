@@ -1,0 +1,91 @@
+---
+title: "Fighting Bearhanded"
+source: https://battlecats.miraheze.org/wiki/Fighting_Bearhanded
+last_edited: 2026-10-08T17:35:46Z
+categories: ["Bears be Bare Stages", "Event Stages", "Monthly Stages"]
+---
+
+# Fighting Bearhanded
+
+{{EnemiesAppearing|Those Guys|Squire Rel|Gory Dark|Gory|Celeboodle|Bears Be Bare|Rain D.|Doge Dark}}
+'''Fighting Bearhanded''' is the seventh stage in [[Bears be Bare (Monthly Event)|Bears be Bare]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 100
+|enemy castle hp = 150,000 HP
+|enemies = {{Magnification|Those Guys|1,200%
+|Squire Rel|800%
+|Gory Dark|100%
+|Gory|400%
+|Celeboodle|100%
+|Bears Be Bare|150%
+|Rain D.|100%
+|Doge Dark|200%
+|Bears Be Bare|200%}}
+|boss = {{Magnification|Doge Dark|100%}}
+|enemies2 = {{Magnification|Those Guys|1,800%
+|Squire Rel|1,200%
+|Gory Dark|150%
+|Gory|600%
+|Celeboodle|150%
+|Bears Be Bare|225%
+|Rain D.|150%
+|Doge Dark|300%
+|Bears Be Bare|300%}}
+|boss2 = {{Magnification|Doge Dark|150%}}
+|enemies3 = {{Magnification|Those Guys|2,400%
+|Squire Rel|1,600%
+|Gory Dark|200%
+|Gory|800%
+|Celeboodle|200%
+|Bears Be Bare|300%
+|Rain D.|200%
+|Doge Dark|400%
+|Bears Be Bare|400%}}
+|boss3 = {{Magnification|Doge Dark|200%}}
+|enemies4 = {{Magnification|Those Guys|3,600%
+|Squire Rel|2,400%
+|Gory Dark|300%
+|Gory|1,200%
+|Celeboodle|300%
+|Bears Be Bare|450%
+|Rain D.|300%
+|Doge Dark|600%
+|Bears Be Bare|600%}}
+|boss4 = {{Magnification|Doge Dark|300%}}
+|treasure = - [[Doll Cats (Rare Cat)|Doll Cats]] (7%, 1 time)
+|XP = 3,000 XP
+|width = 5,200
+|max enemies = 10
+|star = 4
+|event-chapter = [[Bears be Bare (Monthly Event)|Bears be Bare]]
+|difficulty = ★5
+|prev stage = [[Going Bipolar]]
+|next stage = [[Can't Bear Anymore]]
+}}
+
+==Battleground==
+*Infinite [[Those Guys]] spawn, delay 3~20 seconds<sup>90f~600f</sup>.
+*20 [[Squire Rel]]s spawn after 3.33 seconds<sup>100f</sup>, delay 0.67~1.33 seconds<sup>20f~40f</sup>.
+*3 [[Gory Dark]]s spawn after 80 seconds<sup>2,400f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.
+*4 [[Gory|Gories]] spawn after 13.33 seconds<sup>400f</sup>, delay 3.33~6.67 seconds<sup>100f~200f</sup>.
+*3 [[Celeboodle]]s spawn after 60 seconds<sup>1,800f</sup>, delay 3.33~6.67 seconds<sup>100f~200f</sup>.
+*1 [[Bears Be Bare]] (150%) spawns after 26.67 seconds<sup>800f</sup>.
+*When the base reaches 99% HP:
+**1 [[Doge Dark]] (100%) spawns as the boss.
+**2 [[Rain D.|Rain Ds]] spawn, delay 1.33~4 seconds<sup>40f~120f</sup>.
+**3 [[Rain D.|Rain Ds]] spawn, delay 8~13.33 seconds<sup>240f~400f</sup>.
+**100 [[Doge Dark]]s (200%) spawn, delay 33.33~40 seconds<sup>1,000f~1,200f</sup>.
+**1 [[Doge Dark]] (200%) spawns.
+**2 [[Bears Be Bare]]s (200%) spawn, delay 53.33 seconds<sup>1,600f</sup>.
+
+==Strategy==
+Using cats like [[Lizard Cat (Normal Cat)|Dragon Cat]] with meatshields such as [[Tank Cat (Normal Cat)|Wall Cat]] can help deal with the Dark Enemies. Other than that, Using [[Bahamut Cat (Special Cat)|Crazed Bahamut Cat]] can help deal with them. If bahamut is not owned, you can use [[Valkyrie Cat (Special Cat)|True Valkyrie Cat]].
+
+==Reference==
+*https://battlecats-db.com/stage/s01013-07.html
+
+{{Monthly}}

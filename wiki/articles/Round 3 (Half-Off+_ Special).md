@@ -1,0 +1,66 @@
+---
+title: "Round 3 (Half-Off+: Special)"
+source: https://battlecats.miraheze.org/wiki/Round_3_%28Half-Off%2B%3A_Special%29
+last_edited: 2026-12-02T14:44:23Z
+categories: ["Event Stages", "No Continue Stages", "Otherworld Colosseum", "Restriction Stages"]
+---
+
+# Round 3 (Half-Off+: Special)
+
+{{DISPLAYTITLE:Round 3}}
+{{EnemiesAppearing|Squire Rel|J.J. Jackrabbit|Wild Doge|Elephantidae Papaou|Red EnerG|Raynard|Dolphina}}
+'''Round 3''' is the third stage in [[Otherworld Colosseum#Half-Off+: Special|Otherworld Colosseum]]. This is a [[No Continues]] stage.
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 200
+|enemy castle hp = 1,600,000 HP
+|enemies = {{Magnification|Squire Rel|4,000%
+|J.J. Jackrabbit|200%
+|Wild Doge|200%
+|Red EnerG|100%
+|Raynard|100%
+|Dolphina|100%}}
+|boss = {{Magnification|Elephantidae Papaou|100%}}
+|enemies2 = {{Magnification|Squire Rel|4,800%
+|J.J. Jackrabbit|240%
+|Wild Doge|240%
+|Red EnerG|120%
+|Raynard|120%
+|Dolphina|120%}}
+|boss2 = {{Magnification|Elephantidae Papaou|120%}}
+|restriction = [[No Continues]]
+|XP = 3,800 XP
+|width = 4,500
+|max enemies = 20
+|star = 2
+|event-chapter = [[Otherworld Colosseum#Half-Off+: Special|Otherworld Colosseum]]
+|prev stage = [[Round 2 (Half-Off+: Special)|Round 2]]
+|next stage = [[Round 4 (Half-Off+: Special)|Round 4]]
+}}
+
+==Rules==
+{{ColosseumRule|Half-Off+: Special}}
+
+==Battleground==
+*8 [[Squire Rel]]s spawn after 6.67 seconds<sup>200f</sup>, delay 2~6 seconds<sup>60f~180f</sup>.
+*2 [[J.J. Jackrabbit]]s spawn after 13.33 seconds<sup>400f</sup>, delay 20~23.33 seconds<sup>600f~700f</sup>.
+*2 [[Wild Doge]]s spawn after 20 seconds<sup>600f</sup>, delay 13.33 seconds<sup>400f</sup>.
+*When the base reaches 99% HP:
+**1 [[Elephantidae Papaou]] spawns as the boss.
+**Infinite [[Squire Rel]]s spawn, delay 2~6 seconds<sup>60f~180f</sup>.
+**Infinite [[J.J. Jackrabbit]]s spawn after 3.33 seconds<sup>100f</sup>, delay 30~36.67 seconds<sup>900f~1,100f</sup>.
+**8 [[Wild Doge]]s spawn after 6.67 seconds<sup>200f</sup>, delay 20~23.33 seconds<sup>600f~700f</sup>.
+**3 [[Red EnerG]]s spawn after 13.33 seconds<sup>400f</sup>, delay 46.67~50 seconds<sup>1,400f~1,500f</sup>.
+**1 [[Raynard]] spawns after 33.33 seconds<sup>1,000f</sup>.
+**1 [[Dolphina]] spawns after 66.67 seconds<sup>2,000f</sup>.
+
+==Strategy==
+The relentless assault from Raynard, Red EnerG, and Elephantidae Papaou automatically denies most short-ranged attackers entirely. Your best bet is to use either disposable long-ranged units like [[Talents|Talented]] [[Li'l Lizard Cat (Special Cat)|Li'l King Dragon Cat]], or piercing attackers such as [[Ancient Egg: N101 (Rare Cat)|Courier Cat]]. Fortunately, you have many stellar meatshielding options this time around: [[Ancient Egg: N001 (Special Cat)|Haniwa Cat]], [[Ancient Egg: N003 (Special Cat)|Cat Cactus]], and [[Li'l Tank Cat (Special Cat)|Li'l Eraser Cat]] all survive fair few hits from the main threats here. However, be wary, as they tend to clog up the cat limit which can prevent you from standing your ground and pivotal moments. Additionally, a few [[Uncanny Legends]] [[:Category:Mythic Cats|Mythic Cats]] do spectacularly here! Namely [[Elder Mask Doron (Special Cat)|Cat Mask Doron]], [[Elder Beast Naala (Special Cat)|Awakened Naala]], and [[Dogumaru (Special Cat)|Reborn Warrior Doguemon]].
+
+==Reference==
+*https://battlecats-db.com/stage/s36026-03.html
+
+{{Otherworld Colosseum}}

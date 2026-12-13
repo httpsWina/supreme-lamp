@@ -1,0 +1,62 @@
+---
+title: "Reality vs Fiction."
+source: https://battlecats.miraheze.org/wiki/Reality_vs_Fiction.
+last_edited: 2025-05-16T17:53:49Z
+categories: ["Collaboration Stages", "Japanese Exclusive Content", "Shin Japan Heroes Universe", "Timed Score Stages"]
+---
+
+# Reality vs Fiction.
+
+{{JPExclusive}}
+{{EnemiesAppearing|B.B.Bunny|Sir Seal|Pigge|Bore}}
+'''Reality vs Fiction.''' is the fifth and final stage in [[Shin Japan Heroes Universe Collaboration Event#Rescue! Godzilla Cat|Rescue! Godzilla Cat]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 150
+|enemy castle hp = 240,000 HP
+|enemies = {{Magnification|B.B.Bunny|600%
+|Sir Seal|600%
+|Pigge|600%}}
+|boss = {{Magnification|Bore|150%}}
+|enemies2 = {{Magnification|B.B.Bunny|900%
+|Sir Seal|900%
+|Pigge|900%}}
+|boss2 = {{Magnification|Bore|225%}}
+|enemies3 = {{Magnification|B.B.Bunny|1,200%
+|Sir Seal|1,200%
+|Pigge|1,200%}}
+|boss3 = {{Magnification|Bore|300%}}
+|treasure = - [[Cat Godzilla (Rare Cat)|Cat Godzilla]] (50%, 1 time)
+|score reward = '''7,000''': [[Battle Items#Sniper the Cat|Sniper the Cat]] +1<br>
+'''5,900''': [[Battle Items#Rich Cat|Rich Cat]] +1<br>
+'''500''': [[Cat Capsule|Cat Ticket]] +1
+|XP = 22,500 XP
+|width = 4,500
+|max enemies = 10
+|star = 3
+|event = [[Shin Japan Heroes Universe Collaboration Event]]
+|event-chapter = [[Shin Japan Heroes Universe Collaboration Event#Rescue! Godzilla Cat|Rescue! Godzilla Cat]]
+|difficulty = ★6
+|prev stage = [[Destroy as Much as Possible]]
+|next stage = N/A
+}}
+
+==Battleground==
+*Infinite [[B.B.Bunny|B.B.Bunnies]] spawn after 2 seconds<sup>60f</sup>, delay 6.67~13.33 seconds<sup>200f~400f</sup>.
+*Infinite [[B.B.Bunny|B.B.Bunnies]] spawn after 3.33 seconds<sup>100f</sup>, delay 20 seconds<sup>600f</sup>.
+*3 [[Sir Seal]]s spawn after 10 seconds<sup>300f</sup>, delay 20 seconds<sup>600f</sup>.
+*When the base reaches 99% HP:
+**1 [[Bore]] spawns as the boss.
+**Infinite [[Pigge]]s spawn, delay 26.67~40 seconds<sup>800f~1,200f</sup>.
+
+==Strategy==
+Since this stage is filled with just [[:Category:Red Enemies|Red Enemies]], using any of the [[:Category:Anti-Red Cats|Anti-Red Cats]] will easily clear this stage.
+
+==Reference==
+*https://battlecats-db.com/stage/s02200-05.html
+
+{{Shin Japan Heroes Universe}}
+{{CollaborationStages List}}

@@ -1,0 +1,72 @@
+---
+title: "Li'l Gau (form 2) (Enemy)"
+source: https://battlecats.miraheze.org/wiki/Li%27l_Gau_%28form_2%29_%28Enemy%29
+last_edited: 2025-10-06T18:53:29Z
+categories: ["Area Attack Enemies", "Collaboration Event Enemies", "Enemy Units", "Princess Punt Sweets", "Traitless Enemies"]
+---
+
+# Li'l Gau (form 2) (Enemy)
+
+{{DISPLAYTITLE:Li'l Gau (Enemy)}}
+:''For the Cat Unit, see [[Li'l Gau (Rare Cat)]]. For the other form, see [[Li'l Gau (form 1) (Enemy)]].''
+'''Li'l Gau''' (ガウガウ gaugau, '''Gaugau''') is a [[:Category:Traitless Enemies|Traitless]] enemy that appears in the [[Princess Punt Sweets Collaboration Event]]. It has higher stats compared to its previous form as well as a bigger size. It was added in [[Version 1.4 Update|Version 1.4]].
+
+{{Enemy Info
+|name = Li'l Gau
+|image = E 029.png
+|appearance = [[Princess Punt Sweets Collaboration Event]]
+|money drop = 1,200¢ - 4,740¢
+}}
+
+==Enemy==
+Contrary to its previous form, this Li'l Gau can actually pose a threat: it has increased health, attack power and range and can become a very good tank for powerful backliners like [[Kerihime (form 2) (Enemy)|Princess Punt]].
+
+==Strategy==
+Even though it has a range increase it is so minimal to a point [[Bahamut Cat (Special Cat)|Awakened Bahamut Cat]] can attack it without the fear of clipping into its range, other high melee attackers can also be powerful like [[Crazed Fish Cat (Super Rare Cat)|Crazed Whale]]. As for ubers units with high DPS are perfect counters like [[Lesser Demon Cat (Uber Rare Cat)|Balrog]] or [[Sanada Yukimura (Uber Rare Cat)|Yukimura]].
+
+==Encounters==
+{{Collapsible}}
+===[[Collaboration Events|Collaboration Stages]]===
+*[[Princess Punt Sweets Collaboration Event#Alluring Princess|Alluring Princess]]: [[High Heels and Chamomile]] (400%)
+*[[Princess Punt Sweets Collaboration Event#Princess Punt|Princess Punt]]: [[Princess Punt Has Arrived! (Expert)]] (400%)
+*[[Princess Punt Awakens!]]: [[Way of Princess Punt (Veteran)]] (200%)
+*[[Princess Punt Sweets Collaboration Event#Teachings of the Kicking Kingdom|Teachings of the Kicking Kingdom]]:
+**[[Kicks Over Flowers]] (400%)
+**[[The Kicked Get Kicked More]] (700%)
+**[[Ineffective Kick]] (600%)
+**[[Laughter Brings Kicks]] (500%)
+*[[Princess Punt Sweets Collaboration Event#To Battle! The Great Sweets War!|To Battle! The Great Sweets War!]]: [[The Best Medicine is Sweet]] (700%)
+
+===[[Catclaw Dojo]]===
+*[[Arena of Honor]]: [[Arena of Honor/Princess Punt's Army|Princess Punt's Army]] (80%)
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = Li'l Gau
+|Health = 80000
+|Attack Power = 3000
+|Attack Range = 130
+|Attack Type = Area
+|Time Between Attacks = 112
+|Movement Speed = 6
+|Knockback = 4
+|Foreswing = 56
+|Backswing = 56
+|Ability = -
+|Element = Traitless
+}}
+
+{{UnitViewer|enemy|spritesheet=026 e.png}}
+
+==Gallery==
+
+==Reference==
+*https://battlecats-db.com/enemy/031.html
+
+----
+{{EnemyNav|Swordsman (form 2)|Kerihime (form 2)}}
+----
+
+{{Princess Punt}}
+{{Enemies}}

@@ -1,0 +1,29 @@
+---
+title: "King and Queen (Combo)"
+source: https://battlecats.miraheze.org/wiki/King_and_Queen_%28Combo%29
+last_edited: 2026-06-09T21:26:58Z
+categories: ["2-Slot Combos", "Cat Combos", "Combos affecting Abilities", "Combos affecting Skills", "Combos including Normal Cats", "Combos including Uber Rare Cats", "Sm Combos"]
+---
+
+# King and Queen (Combo)
+
+'''King and Queen''' (キング ＆ クイーン, ''Kingu Ando Kuīn'', '''King & Queen''') is a 2-slot [[Cat Combo]]. It was added in [[Version 4.0 Update|Version 4.0]] and is unlocked after completing [[Into the Future]] Chapter 1.
+
+==Effect==
+'''Current Version''': Worker Cat Start Level UP (Sm): Worker Cat's initial level starts with +1.
+
+'''Pre 4.7''': Freeze Effect UP (Sm): Freeze duration is increased by 10%.
+
+==Combo==
+<tabber>
+Current Version=
+{{Combos
+|{{CatCombo|King and Queen|Worker Start Level Up (Sm)|King Dragon Cat|Ice Queen Cat|jpname=キング ＆ クイーン}}
+}}
+|-|Pre 4.7=
+{{Combos
+|{{CatCombo|King and Queen|"Freeze" Effects Up (Sm)|King Dragon Cat|Ice Queen Cat|jpname=キング ＆ クイーン}}
+}}
+</tabber>
+
+{{ComboNav}}

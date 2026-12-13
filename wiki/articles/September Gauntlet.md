@@ -1,0 +1,58 @@
+---
+title: "September Gauntlet"
+source: https://battlecats.miraheze.org/wiki/September_Gauntlet
+last_edited: 2025-12-10T06:23:55Z
+categories: ["Event Stages", "Gauntlets"]
+---
+
+# September Gauntlet
+
+{{PageBanner|September gauntlet banner.png|event}}
+'''September Gauntlet''' (9月強襲！, ''9 Gatsu Kyōshū ！'', '''September Assault!''') is a [[Gauntlet]] that only appears during September and was added in the [[Version 10.8 Update]]. It features enemies from the [[Old Guys About Town (Monthly Event)|Old Guys About Town]] event.
+
+==Overview==
+===About===
+The September Gauntlet contains a total of 10 [[No Continues]] stages, called '''About Town Lvs''' (老神 Lvs.). After beating three stages, the player must wait for 90 minutes before they may proceed to the next one (30 minutes for one available). Rewards for the first completion of an About Town Lv can include [[Battle Items]], one Platinum Fragment and [[Ototo Corps|Catamins]]. The rewards reset with every appearance of the event.
+
+===Stage Battlegrounds===
+:''See [[September Gauntlet/About Town Lv.1~10]].''
+
+==Play Requirements==
+*September Gauntlet is unlocked after clearing [[Old Guys About Town (Monthly Event)|Old Guys About Town]].
+
+==List of Stages==
+{| border="0" cellpadding="1" cellspacing="1" class="article-table"
+|-
+! rowspan="2" scope="row" |
+! rowspan="2" scope="col" | 
+! rowspan="2" scope="col" | 
+! colspan="2" scope="col" style="text-align: center; min-width: 210px; line-height: 20px;" |'''Difficulty'''<br>{{Stars|240}}
+|-
+! scope="col" | Translation
+! scope="col" | Energy
+|-
+! scope="row"|[[September Gauntlet/About Town Lv.1~10|Stages 1~10]]
+|
+|
+|Old God Lv.1~10
+|60~100 {{EnergyIcon}}
+|}
+
+==First Appearance==
+*September 1st, 2021 to September 16th, 2021
+
+==Gallery==
+<tabber>
+English=
+|-|
+Japanese=
+|-|
+Taiwanese=
+|-|
+Korean=
+</tabber>
+
+==Reference==
+*https://battlecats-db.com/stage/s24023.html
+
+{{SpecialStages List}}

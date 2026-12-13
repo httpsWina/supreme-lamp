@@ -1,0 +1,50 @@
+---
+title: "Disrupted Lives"
+source: https://battlecats.miraheze.org/wiki/Disrupted_Lives
+last_edited: 2026-10-02T21:22:06Z
+categories: ["Event Stages"]
+---
+
+# Disrupted Lives
+
+{{EnemiesAppearing|Pigge|Kaijin Doge|Kang Roo|One Horn}}
+:''For the [[Invasion Stage]], see [[Disrupted Lives/Urgent Deployment!|here]].''
+'''Disrupted Lives''' is the third stage in [[Anniversary/13th Year#Ep. 1: Heroes of Justice!|Ep. 1: Heroes of Justice!]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 50
+|enemy castle hp = 20,000 HP
+|enemies = {{Magnification|Pigge|100%
+|Kaijin Doge|150%
+|Kang Roo|100%}}
+|boss = {{Magnification|One Horn|100%}}
+|treasure = - [[Nyanko Rangers (Event Gacha)|Justice Heart]] +1 (60%, unlimited)
+|XP = 1,500 XP
+|width = 4,500
+|max enemies = 10
+|star = 1
+|event-chapter = [[Anniversary/13th Year#Ep. 1: Heroes of Justice!|Ep. 1: Heroes of Justice!]]
+|difficulty = ★2
+|prev stage = [[City in Crisis]]
+|next stage = [[Panicked Populace]]
+}}
+
+==Battleground==
+*1 [[Pigge]] spawns after 6.67 seconds<sup>200f</sup>.
+*1 [[Pigge]] spawns after 21.67 seconds<sup>650f</sup>.
+*When the base reaches 99% HP:
+**1 [[One Horn]] spawns as the boss.
+**Infinite [[Kaijin Doge]]s spawn, delay 15~30 seconds<sup>450f~900f</sup>.
+**8 [[Kaijin Doge]]s spawn after 6.67 seconds<sup>200f</sup>, delay 5~10 seconds<sup>150f~300f</sup>.
+**1 [[Kang Roo]] spawns after 16.67 seconds<sup>500f</sup>.
+
+==Strategy==
+Spam [[Ninja Cat (Special Cat)|Frog Ninja Cat]].
+
+==Reference==
+*https://battlecats-db.com/stage/s01412-03.html
+
+{{Anniversary}}

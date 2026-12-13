@@ -1,0 +1,53 @@
+---
+title: "Adept Finals"
+source: https://battlecats.miraheze.org/wiki/Adept_Finals
+last_edited: 2026-10-08T16:30:07Z
+categories: ["Event Stages", "Gauntlets", "Restriction Stages", "Tag Arena Stages"]
+---
+
+# Adept Finals
+
+{{EnemiesAppearing|Elizabeth the LVIth|Otta-smack-u|Assassin Bear}}
+'''Adept Finals''' is the ninth stage in [[Tag Arena Challenge]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 200
+|enemy castle hp = 150,000 HP
+|enemies = {{Magnification|Otta-smack-u|100%
+|Assassin Bear|1,000%}}
+|boss = {{Magnification|Elizabeth the LVIth|100%}}
+|treasure = - [[Cat Capsule#Rare Capsule|Rare Ticket]] +1 (100%, 1 time)
+|restriction = Max # of Deployable Cats: 2
+|XP = 3,800 XP
+|width = 4,500
+|max enemies = 2
+|star = 1
+|event-chapter = [[Tag Arena Challenge]]
+|difficulty = ★6
+|prev stage = [[Adept Semifinals]]
+|next stage = [[Pro Quarterfinals]]
+}}
+
+==Restrictions==
+Max # of Deployable Cats: 2
+
+==Battleground==
+*1 [[Elizabeth the LVIth]] spawns as the boss after 6.67 seconds<sup>200f</sup>.
+*4 [[Otta-smack-u]]s spawn after 16.67 seconds<sup>500f</sup>, delay 16.67 seconds<sup>500f</sup>.
+*1 [[Assassin Bear]] spawns after 900 seconds<sup>27,000f</sup>.
+
+==Strategy==
+Bring [[Bahamut Cat (Special Cat)|Awakened Bahamut Cat]] and [[Surfer Cat (Super Rare Cat)|Seafarer Cat]] to deal with the Elizabeth the LVIth. Awakened Bahamut should easily take care of the Otters that spawn in the stage.
+
+==Walkthrough==
+{{Walkthrough
+|IgqmAnX4reo|JaxonM|
+}}
+
+==Reference==
+*https://battlecats-db.com/stage/s24054-09.html
+
+{{SpecialStages List}}

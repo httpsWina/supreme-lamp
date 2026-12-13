@@ -1,0 +1,55 @@
+---
+title: "General Purpose Humanoid Battle Weapon"
+source: https://battlecats.miraheze.org/wiki/General_Purpose_Humanoid_Battle_Weapon
+last_edited: 2025-05-16T17:43:31Z
+categories: ["Collaboration Stages", "Japanese Exclusive Content", "Shin Japan Heroes Universe", "Timed Score Stages"]
+---
+
+# General Purpose Humanoid Battle Weapon
+
+{{JPExclusive}}
+{{EnemiesAppearing|Those Guys}}
+'''General Purpose Humanoid Battle Weapon''' is the first stage in [[Shin Japan Heroes Universe Collaboration Event#Rescue! Evangelion Cat|Rescue! Evangelion Cat]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 30
+|enemy castle hp = 1,500 HP
+|enemies = {{Magnification|Those Guys|100%}}
+|boss = {{Magnification|Those Guys|100%}}
+|enemies2 = {{Magnification|Those Guys|150%}}
+|boss2 = {{Magnification|Those Guys|150%}}
+|enemies3 = {{Magnification|Those Guys|200%}}
+|boss3 = {{Magnification|Those Guys|200%}}
+|treasure = - [[Evangelion Cat (Rare Cat)|Evangelion Cat]] (5%, 1 time)
+|score reward = '''9,000''': 50,000 XP<br>
+'''6,000''': 25,000 XP<br>
+'''500''': 10,000 XP
+|XP = 2,700 XP
+|width = 3,600
+|max enemies = 20
+|star = 3
+|event = [[Shin Japan Heroes Universe Collaboration Event]]
+|event-chapter = [[Shin Japan Heroes Universe Collaboration Event#Rescue! Evangelion Cat|Rescue! Evangelion Cat]]
+|difficulty = ★1
+|prev stage = N/A
+|next stage = [[Runs Wild When Danger Approaches]]
+}}
+
+==Battleground==
+*10 [[Those Guys]] spawn after 10 seconds<sup>300f</sup>, delay 10~16.67 seconds<sup>300f~500f</sup>.
+*When the base reaches 99% HP:
+**1 [[Those Guys]] spawns as the boss.
+**10 [[Those Guys]] spawn after 4 seconds<sup>120f</sup>, delay 3.33~5 seconds<sup>100f~150f</sup>.
+**5 [[Those Guys]] spawn after 2 seconds<sup>60f</sup>, delay 6.67~10 seconds<sup>200f~300f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s02201-01.html
+
+{{Shin Japan Heroes Universe}}
+{{CollaborationStages List}}

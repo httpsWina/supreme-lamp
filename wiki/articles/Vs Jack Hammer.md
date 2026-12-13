@@ -1,0 +1,49 @@
+---
+title: "Vs Jack Hammer"
+source: https://battlecats.miraheze.org/wiki/Vs_Jack_Hammer
+last_edited: 2025-05-26T01:26:00Z
+categories: ["Baki Hanma", "Collaboration Stages", "Gauntlets"]
+---
+
+# Vs Jack Hammer
+
+:''For other uses, see [[Jack (disambiguation)]].''
+'''Vs Jack Hammer''' (VSジャック・ハンマー, ''VS Jakku・Hanmā'', '''VS Jack Hammer''') is a [[Baki Hanma Collaboration Event|Hanma Baki: Son of Ogre]] collaboration stage added in the [[Version 14.3 Update]]. The boss of this [[Gauntlet]] is [[Jack Hammer (Enemy)|Jack Hammer]].
+
+==Overview==
+===About===
+Vs Jack Hammer contains a total of 10 [[No Continues]] levels, called '''Bite for Bite Lvs'''. After beating three stages, the player must wait for 90 minutes before they may proceed to the next one (30 minutes for one available). Rewards for the first completion of a Bite for Bite Lv. can include [[Cat Capsule|Tickets]], [[Catamin]]s and Legend Dumbbells. The rewards reset with every appearance of the event.
+
+===Stage Battlegrounds===
+:''See [[Vs Jack Hammer/Bite for Bite Lv.1~10]].''
+
+==Play Requirements==
+*Vs Jack Hammer is unlocked after clearing [[Empire of Cats]] Chapter 3.
+
+==List of Stages==
+'''Vs Jack Hammer''' (VSジャック・ハンマー, ''VS Jakku・Hanmā'', '''VS Jack Hammer''')
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|-
+! rowspan="2" scope="row" |
+! rowspan="2" scope="col" | 
+! rowspan="2" scope="col" | 
+! colspan="2" scope="col" style="text-align: center; min-width: 210px; line-height: 20px;" |'''Difficulty'''<br>{{Stars|2046}}
+|-
+! scope="col" | Translation
+! scope="col" | Energy
+|-
+! scope="row" |Stage 1~10
+|
+|
+|Devouring Each Other Lv.1~10
+|50~200 {{EnergyIcon}}
+|}
+
+==First Schedule==
+*?
+
+==Reference==
+*https://battlecats-db.com/stage/s27021.html
+
+{{Baki Hanma}}
+{{CollaborationStages List}}

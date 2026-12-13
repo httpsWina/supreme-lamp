@@ -1,0 +1,53 @@
+---
+title: "Red, White and Beast"
+source: https://battlecats.miraheze.org/wiki/Red%2C_White_and_Beast
+last_edited: 2026-10-08T17:15:51Z
+categories: ["Enigma Stages"]
+---
+
+# Red, White and Beast
+
+{{EnemiesAppearing|Those Guys|B.B.Bunny|Pigge|Sir Seal|One Horn|Le'boin}}
+'''Red, White and Beast''' is one of the many [[Enigma Stages]]. It was added in [[Version 14.5 Update|Version 14.5]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 10
+|enemy castle hp = 99,999 HP
+|enemies = {{Magnification|Those Guys|100%
+|B.B.Bunny|100%
+|Pigge|100%
+|Sir Seal|100%
+|One Horn|100%}}
+|boss = {{Magnification|Le'boin|100%}}
+|treasure = - [[Cat Capsule#Rare Capsule|Rare Ticket]] +1 (100%, unlimited)
+|score reward =
+|XP = 300 XP
+|width = 4,800
+|max enemies = 4
+|star = 1
+|event =
+|event-chapter = Map to Reunion
+|max clears = 1
+|difficulty = ★2
+|prev stage = N/A
+|next stage = N/A
+}}
+
+==Battleground==
+*Infinite [[Those Guys]] spawn, delay 10~13.33 seconds<sup>300f~400f</sup>.
+*Infinite [[B.B.Bunny|B.B.Bunnies]] spawn after 6.67 seconds<sup>200f</sup>, delay 6.67~13.33 seconds<sup>200f~400f</sup>.
+*5 [[Pigge]]s spawn, delay 63.33~73.33 seconds<sup>1,900f~2,200f</sup>.
+*Infinite [[Sir Seal]]s spawn after 60 seconds<sup>1,800f</sup>, delay 66.67~73.33 seconds<sup>2,000f~2,200f</sup>.
+*1 [[One Horn]] spawns after 1,200 seconds<sup>36,000f</sup>.
+*1 [[Le'boin]] spawns as the boss after 33.33 seconds<sup>1,000f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s25070-01.html
+
+{{EnigmaStages}}

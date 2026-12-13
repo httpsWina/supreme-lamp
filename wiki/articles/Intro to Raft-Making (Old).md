@@ -1,0 +1,56 @@
+---
+title: "Intro to Raft-Making (Old)"
+source: https://battlecats.miraheze.org/wiki/Intro_to_Raft-Making_%28Old%29
+last_edited: 2026-04-08T17:52:35Z
+categories: ["Event Stages", "Gauntlets", "Removed Content"]
+---
+
+# Intro to Raft-Making (Old)
+
+{{RemovedContent}}
+{{EnemiesAppearing|Snache|Jackie Peng|Duche|St. Pigge the 2nd|Bore}}
+'''Intro to Raft-Making''' is the seventh stage in [[Summer Break Cats Castaway (Gauntlet)|Summer Break Cats Castaway]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 80
+|enemy castle hp = 300,000 HP
+|enemies = {{Magnification|Snache|1,200%
+|Jackie Peng|1,200%
+|Duche|200%
+|St. Pigge the 2nd|400%
+|Bore|100%}}
+|boss = {{Magnification|Bore|100%}}
+|treasure = One of the following (unlimited):<br>
+- [[Summer Break Cats Castaway (Event Gacha)|Legend Trap]] +1 (80%)<br>
+- [[Summer Break Cats Castaway (Event Gacha)|Legend Trap]] +2 (20%)
+|XP = 2,400 XP
+|width = 4,800
+|max enemies = 20
+|star = 1
+|event-chapter = [[Summer Break Cats Castaway (Gauntlet)|Summer Break Cats Castaway]]
+|max clears = 3
+|difficulty = ★6
+|prev stage = [[Successful Hunt! (Old)|Successful Hunt!]]
+|next stage = [[Departure At Last (Old)|Departure At Last]]
+}}
+
+==Battleground==
+*Infinite [[Snache]]s spawn after 6.67 seconds<sup>200f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+*5 [[Jackie Peng]]s spawn after 10 seconds<sup>300f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+*1 [[Duche]] spawns after 13.33 seconds<sup>400f</sup>.
+*1 [[St. Pigge the 2nd]] spawns after 23.33 seconds<sup>700f</sup>.
+*When the base reaches 99% HP:
+**1 [[Bore]] spawns as the boss.
+**3 [[St. Pigge the 2nd]]s spawn after 10 seconds<sup>300f</sup>, delay 26.67~33.33 seconds<sup>800f~1,000f</sup>.
+**5 [[Duche]]s spawn after 3.33 seconds<sup>100f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+**1 [[Bore]] spawns after 23.33 seconds<sup>700f</sup>.
+**1 [[Bore]] spawns after 25.33 seconds<sup>760f</sup>.
+**1 [[Bore]] spawns after 26.67 seconds<sup>800f</sup>.
+
+==Reference==
+*https://battlecats-db.com/stage/s24067-07.html
+
+{{SpecialStages List}}

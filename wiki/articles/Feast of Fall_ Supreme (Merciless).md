@@ -1,0 +1,63 @@
+---
+title: "Feast of Fall: Supreme (Merciless)"
+source: https://battlecats.miraheze.org/wiki/Feast_of_Fall%3A_Supreme_%28Merciless%29
+last_edited: 2026-11-22T20:28:46Z
+categories: ["Articles needing strategies", "Event Stages"]
+---
+
+# Feast of Fall: Supreme (Merciless)
+
+{{StrategyNeeded}}
+{{EnemiesAppearing|Chief Peng|Master Da Xun|Henry|Mighty Gui Zuli|Hermit Peng|Pigge Back}}
+'''Feast of Fall: Supreme (Merciless)''' is the fifth and final stage in [[Total War: Fall Special]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 200
+|enemy castle hp = 900,000 HP
+|enemies = {{Magnification|Chief Peng|700%
+|Master Da Xun|600%
+|Mighty Gui Zuli|800%
+|Hermit Peng|800%
+|Pigge Back|1,600%}}
+|boss = {{Magnification|Henry|150%}}
+|treasure = - [[Cat Capsule#Rare Capsule|Rare Ticket]] +1 (100%, 1 time)
+|XP = 3,800 XP
+|width = 5,000
+|max enemies = 8
+|star = 1
+|event-chapter = [[Total War: Fall Special]]
+|difficulty = ★10
+|prev stage = [[Feast of Fall: Exalted (Merciless)]]
+|next stage = N/A
+}}
+
+==Battleground==
+*Infinite [[Chief Peng]]s spawn after 6.67 seconds<sup>200f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.
+*1 [[Master Da Xun]] spawns after 13.33 seconds<sup>400f</sup>.
+*1 [[Henry]] spawns as the boss after 13.33 seconds<sup>400f</sup>.
+*1 [[Mighty Gui Zuli]] spawns after 23.33 seconds<sup>700f</sup>.
+*5 [[Hermit Peng]]s spawn after 43.33 seconds<sup>1,300f</sup>, delay 20~23.33 seconds<sup>600f~700f</sup>.
+*1 [[Master Da Xun]] spawns after 66.67 seconds<sup>2,000f</sup>.
+*2 [[Pigge Back]]s spawn after 80 seconds<sup>2,400f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+*2 [[Pigge Back]]s spawn after 140 seconds<sup>4,200f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+
+==Strategy==
+Don't be scared by the Merciless title, as with good timing and the right units, this stage can become trivial. As the enemies will continuously push, ground is an incredibly valuable resource here. Any units that are [[Immune to Freeze]] or counter Traitless will help by quite a margin here.
+
+==='''Recommended Units'''===
+*[[Li'l Tank Cat (Special Cat)|Li'l Eraser Cat]]: Being one of the only meatshields with immunity to Freeze will come in handy here as you will not need timing to hold the frontline.
+*[[Ancient Egg: N101 (Rare Cat)|Courier Cat]]: His high speed and decent range allow him to evade Henry's Freeze and deal great chip damage to all enemies present in the stage.
+*Any [[:Category:Rusher-class Cats|Rushers]] or units with high speed that can sneak past Henry's attacks.
+
+==Walkthrough==
+{{Walkthrough
+|dxp99GBoJJk|Pan Dango|No Ubers
+}}
+
+==Reference==
+*https://battlecats-db.com/stage/s01236-05.html
+
+{{SpecialStages List}}

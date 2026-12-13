@@ -1,0 +1,63 @@
+---
+title: "Guard Emperor Nyandam"
+source: https://battlecats.miraheze.org/wiki/Guard_Emperor_Nyandam
+last_edited: 2026-12-12T00:01:17Z
+categories: ["Area Attack Enemies", "Enemies with Freeze ability", "Enemies with Knockback ability", "Enemies with Slow ability", "Enemies with Weaken ability", "Enemy Units", "Event Enemies", "Limited Content", "Mini-Surge Enemies", "Red Enemies"]
+---
+
+# Guard Emperor Nyandam
+
+{{LimitedContent}}
+{{Stub}}
+'''Guard Emperor Nyandam''' (看守帝王ニャンダム, ''Kanshu Teiō Nyandamu'', '''Guard Emperor Nyandam''') is a [[:Category:Red Enemies|Red]] variant of [[Evil Emperor Nyandam]] that appears in [[Anniversary/14th Year|14th Anniversary]] stages. He was added in [[Version 16.0 Update|Version 16.0]].
+
+{{Enemy Info
+|name = Guard Emperor Nyandam
+|image = E 796.png
+|first appearance = ?
+|money drop = 6,000¢ - 23,700¢
+}}
+
+==Enemy==
+-
+
+==Strategy==
+-
+
+==Encounters==
+{{Collapsible}}
+?
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = Guard Emperor Nyandam
+|Health = 2000000
+|Attack Power = 9500
+|Attack Range = 500
+|Attack Type = Area
+|Time Between Attacks = 183
+|Movement Speed = 3
+|Knockback = 3
+|Foreswing = 104
+|Backswing = 29
+|Ability = {{AbilityIcon|Knockback}} 75% chance to [[Special Abilities#Knockback|knockback]] Cat Units<br>
+{{AbilityIcon|Freeze}} 75% chance to [[Special Abilities#Freeze|freeze]] Cat Units for 120f <sub>4 seconds</sub><br>
+{{AbilityIcon|Slow}} 75% chance to [[Special Abilities#Slow|slow]] Cat Units for 120f <sub>4 seconds</sub><br>
+{{AbilityIcon|Weaken}} 75% chance to [[Special Abilities#Weaken|weaken]] Cat Units to 50% for 120f <sub>4 seconds</sub><br>
+{{AbilityIcon|Mini-Surge}} 100% chance to create a level 3 [[Surge Attack#Mini-Surge|Mini-Surge]] between 400 and 900 range
+|Element = Red
+}}
+
+{{UnitViewer|enemy}}
+
+==Gallery==
+
+==Reference==
+*https://battlecats-db.com/enemy/798.html
+
+----
+{{EnemyNav|Chief Guard Big Doge|Head Guard Celeboodle}}
+----
+
+{{Enemies}}

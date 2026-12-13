@@ -1,0 +1,139 @@
+---
+title: "Sir Metal Seal"
+source: https://battlecats.miraheze.org/wiki/Sir_Metal_Seal
+last_edited: 2026-12-10T14:54:03Z
+categories: ["Area Attack Enemies", "Enemy Units", "Metal Enemies", "Stories of Legend Enemies"]
+---
+
+# Sir Metal Seal
+
+'''Sir Metal Seal''' (メタルゴマさま, ''Metaru Goma-sama'', '''Sir Metal Goma''') is a [[:Category:Metal Enemies|Metal]] variant of [[Sir Seal]] that appears in [[Legend Stages]]. He was added in the [[Version 2.3 Update|Version 2.3]].
+
+{{Enemy Info
+|name = Sir Metal Seal
+|image = E 059.png
+|first appearance = '''SoL''': [[Dead Falls|Sub-chapter 18 - Dead Falls]]
+|money drop = 1,155¢ - 4,562¢
+|latest appearance = '''ZL''': [[Floating Bus Stop|Sub-chapter 19 - Floating Bus Stop]]
+}}
+
+==Enemy==
+Sir Metal Seal has medium movement speed, a faster attack rate than [[Sir Seal]], higher attack power and very high health for a Metal enemy (2.75 times that of [[Super Metal Hippoe]]). Like all Metal enemies, Sir Metal Seal only takes one damage from all attacks except for [[Critical Hit]]s, making him incredibly tanky and difficult to neutralize.
+
+==Strategy==
+Sir Metal Seal's high health can often allow him to take a beating and push easily. [[Space Cat (Rare Cat)|Space Cat]] works great in earlier encounters because he has decent range and can easily be stacked, but tougher Sir Metal Seals will require more advanced units such as [[Jurassic Cat (Rare Cat)|Catasaurus]], [[Catornado (Super Rare Cat)|Hurricat]], [[Cheerleader Cat (Super Rare Cat)|Waitress Cat]] and [[Volley Cat (Rare Cat)|Ballet Cat]] to take down.
+
+As Sir Metal Seal has immense stats for a Metal enemy, crowd-controllers such as [[Clockwork Cat (Rare Cat)|Puppetmaster Cat]], [[Drumcorps Cat (Rare Cat)|Banner Cat]] and [[Hoop Cat (Rare Cat)|Showoff Cat]] are highly recommended to help keep Sir Metal Seal from advancing forward, thus buying more time and opportunities for your Critical Hitters to attack. Later in the game, you can also use specialist meatshields like [[Stone Cat (Rare Cat)|Boulder Cat]] or [[Primordial Cat (Rare Cat)|Modern Cat]] to ensure he doesn't immediately destroy your [[:Category:Anti-Metal Cats|anti-Metal units]].
+
+Nearly any [[:Category:Uber Rare Cats|Uber]] or [[:Category:Legend Rare Cats|Legend Rare]] with Critical Hits or anti-Metal abilities is effective against Sir Metal Seal. [[Tecoluga (Uber Rare Cat)|Tesalan Pasalan]] is of particular note because his Critical Hit can OHKO Sir Metal Seal, though his Critical chance of 10% (20% in [[True Form]], 30% with maxed [[Talents]]) is too low for him to be relied upon as your only Critter in most scenarios.
+
+While [[Marauder Cat (Uber Rare Cat)|Paladin Cat]] is already good against Sir Metal Seal in his own right, his level 1 Attack Buff Talent gives a level 50 Paladin Cat just enough damage to knockback a 300% Sir Metal Seal with one Crit. Unlock this Talent if you often struggle with Sir Metal Seal in late-game stages, but do not invest more than 1 level into it.
+
+==Description==
+{{Description
+|Mode = Enemy
+|Number = 059
+|Type = [[:Category:Metal Enemies|Metal]]
+|Image1 = Enemy icon 059.png
+|Name1 = Sir Metal Seal
+|Desc1 = A seal who traveled to the city,<br>dreaming of superstardom.<br>Wanted more attention so<br>he decided to go full cyborg.
+}}
+
+==Encounters==
+{{Collapsible}}
+===[[Stories of Legend]]===
+*Stage 18-4: [[Dead Falls]] (100%)
+*Stage 20-2: [[Utopia is Over There]] (100%)
+*Stage 35-2: [[Bionic Seaweed]] (200%)
+*Stage 39-1: [[Electric Bath]] (100%)
+*Stage 46-5: [[Blockchain Twilight]] (300%)
+*Stage 47-3: [[Final Tower]] (200%)
+
+===[[Uncanny Legends]]===
+*Stage 3-2: [[Shallow Sea Green]] (300%)
+*Stage 15-6: [[Total Myopia]] (300%)
+*Stage 19-3: [[Triton's Cave]] (300%)
+*Stage 26-4: [[Planetarium Love]] (300%)
+*Stage 33-2: [[Ironsand Beach]] (300%)
+*Stage 36-3: [[Re-Leaf Towers]] (300%)
+*Stage 42-4: [[Cloak of Hiding]] (300%)
+*Stage 47-2: [[Master of Demon Keep]] (300%)
+
+===[[Zero Legends]]===
+*Stage 11-1: [[Meandering Road]] (300%)
+*Stage 14-5: [[Private Beach]] (300%)
+*Stage 19-1: [[Floating Bus Stop]] (300%)
+*Stage 21-2: [[22:22 Clockwatching]] (360%)
+*Stage 22-5: [[Nata de Coco Way]] (360%)
+*Stage 28-2: [[Mermaid Lounge]] (360%)
+*Stage 34-5: [[Thunderous Trilby]] (360%)
+
+===[[Special Events|Event Stages]]===
+*Sweet Irony: [[Attack on Titanium (Insane)]] (100%)
+*[[Growing Strange]]: [[Clash of Steel (Merciless)]] (300%)
+*[[Bitter Irony]]: [[Wrath of Titanium (Deadly)]] (100%)
+*[[Dead by Encore]]: [[March to Death (Merciless)]] (300%)
+*[[The Proving Grounds]]: [[Last Round: Dusk (Merciless)]] (300%)
+*[[Empress' Report 2]]: [[Aku Studies 201: Methods]] (100%)
+*[[Machines in Revolt]]: [[Hard Restart Lv.MAX]] (300%)
+*The Malevolent Fish: [[Adrift in Fear (Merciless)]] (300%)
+*[[Heavenly Tower]]: [[Heavenly Tower/Floor 28|Floor 28]] (200%)
+*[[Infernal Tower]]: [[Infernal Tower/Floor 28|Floor 28]] (200%)
+*[[Golden Tower]]: [[Golden Tower/Floor 28|Floor 28]] (200%)
+*[[Temptation's Tower]]: [[Temptation's Tower/Floor 26|Floor 26]] (200%)
+*[[Island of Hidden Treasure]]:
+**[[Adamantine Apex]] (200%)
+**[[Adamantine Refuge]] (300%)
+*[[Otherworld Colosseum#Cooldown Equality|Otherworld Colosseum]]: [[Round 2 (Cooldown Equality)|Round 2]] (300%)
+*[[Otherworld Colosseum#Cheap Labor|Otherworld Colosseum]]: [[Round 4 (Cheap Labor)|Round 4]] (300%)
+*[[Otherworld Colosseum#Plus One: Special|Otherworld Colosseum]]: [[Round 2 (Plus One: Special)|Round 2]] (300%)
+*[[Otherworld Colosseum#Uber Clearance|Otherworld Colosseum]]: [[Round 4 (Uber Clearance)|Round 4]] (300%)
+*[[Otherworld Colosseum#Uber Clearance 2|Otherworld Colosseum]]: [[Round 3 (Uber Clearance 2)|Round 3]] (300%)
+*[[Otherworld Colosseum#Half-Off: S. Rare|Otherworld Colosseum]]: [[Round 3 (Half-Off: S. Rare)|Round 3]] (300%)
+
+===[[Underground Labyrinth]]===
+*[[Underground Labyrinth/Stage 64|Stage 64]] (100%)
+
+===[[Collaboration Events|Collaboration Stages]]===
+*[[Fate/Stay Night: Heaven's Feel Collaboration Event#Holy War: Gilgamesh|Holy War: Gilgamesh]]: [[King of Heroes (Deadly)]] (100%)
+
+===[[Enigma Stages]]===
+*Ticket Hunter G: [[Monster's Nest (Deadly)]] (200%)
+*Steel Summit: [[Summit Shrine (Merciless)/Metal|Summit Shrine (Merciless)]] (200%)
+*Steel Frontier: [[Frontier Shrine (Merciless)/Metal|Frontier Shrine (Merciless)]] (300%)
+
+===[[:Category:Removed Content|Removed Stages]]===
+*[[Fate/Stay Night: Heaven's Feel Collaboration Event#Holy War: Gilgamesh|Holy War: Gilgamesh]]: [[King of Heroes (Deadly)]] (100%)
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = Sir Metal Seal
+|Health = 22000
+|Attack Power = 6699
+|Attack Range = 150
+|Attack Type = Area
+|Time Between Attacks = 18
+|Movement Speed = 10
+|Knockback = 3
+|Foreswing = 8
+|Backswing = 10
+|Ability = -
+|Element = Metal
+}}
+
+{{UnitViewer|enemy}}
+
+==Gallery==
+
+==Trivia==
+*Like [[Sir Seal]], his Japanese description's mention of his coming to Tokyo out of admiration for a more popular seal references the famous seal [[wikipedia:Tama-chan|Tama-chan]].
+
+==Reference==
+*https://battlecats-db.com/enemy/061.html
+
+----
+{{EnemyNav|CyberFace|Yurinchi}}
+----
+
+{{Enemies}}

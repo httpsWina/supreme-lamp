@@ -1,0 +1,48 @@
+---
+title: "Lunar New Year Already?"
+source: https://battlecats.miraheze.org/wiki/Lunar_New_Year_Already%3F
+last_edited: 2026-06-13T00:17:46Z
+categories: ["Event Stages", "Gauntlets"]
+---
+
+# Lunar New Year Already?
+
+{{EnemiesAppearing|Fireworks Guys (High-Yield)|Fireworks Guys (Low-Yield)|Firecracker}}
+'''Lunar New Year Already?''' is the first stage in [[Festival Cats: Lunar New Year's]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 50
+|enemy castle hp = 1,500 HP
+|enemies = {{Magnification|Fireworks Guys (High-Yield)|100%
+|Fireworks Guys (Low-Yield)|100%
+|Firecracker|60%}}
+|treasure = - [[Lunar New Year (Event Gacha)|Legendary Charm]] +1 (100%, 1 time)<br>
+- [[Lunar New Year (Event Gacha)|Legendary Charm]] +1 (50%, unlimited)
+|XP = 1,500 XP
+|width = 4,800
+|max enemies = 30
+|star = 1
+|event-chapter = [[Festival Cats: Lunar New Year's]]
+|max clears = 3
+|difficulty = ★1
+|prev stage = N/A
+|next stage = [[Flashy Fireworks Display]]
+}}
+
+==Battleground==
+*Infinite [[Fireworks Guys (High-Yield)]] spawn, delay 10~16.67 seconds<sup>300f~500f</sup>.
+*Infinite [[Fireworks Guys (Low-Yield)]] spawn after 5 seconds<sup>150f</sup>, delay 10~16.67 seconds<sup>300f~500f</sup>.
+*1 [[Firecracker]] spawns after 16.67 seconds<sup>500f</sup>.
+*When the base reaches 99% HP:
+**3 [[Firecracker]]s spawn, delay 1.67 seconds<sup>50f</sup>.
+
+==Strategy==
+A super easy stage, just bring the [[:Category:Normal Cats|Normal Cats]] for an easy win.
+
+==Reference==
+*https://battlecats-db.com/stage/s24041-01.html
+
+{{Seasonal}}

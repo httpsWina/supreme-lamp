@@ -1,0 +1,54 @@
+---
+title: "Kinetic Power"
+source: https://battlecats.miraheze.org/wiki/Kinetic_Power
+last_edited: 2026-09-05T17:01:31Z
+categories: ["Event Stages"]
+---
+
+# Kinetic Power
+
+{{EnemiesAppearing|Large Red Ball}}
+'''Kinetic Power''' is the second stage in [[River City Stages#River City Ball-Rolling|River City Ball-Rolling]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 50
+|enemy castle hp = 30,000 HP
+|enemies = {{Magnification|Large Red Ball|100%}}
+|boss = {{Magnification|Large Red Ball|1%}}
+|enemies2 = {{Magnification|Large Red Ball|150%}}
+|boss2 = {{Magnification|Large Red Ball|1%}}
+|enemies3 = {{Magnification|Large Red Ball|200%}}
+|boss3 = {{Magnification|Large Red Ball|2%}}
+|enemies4 = {{Magnification|Large Red Ball|300%}}
+|boss4 = {{Magnification|Large Red Ball|3%}}
+|treasure = One of the following (unlimited):<br>
+- 35,000 XP (40%)<br>
+- 23,000 XP (60%)
+|XP = 1,500 XP
+|width = 4,500
+|max enemies = 20
+|star = 4
+|event = [[River City Stages]]
+|event-chapter = [[River City Stages#River City Ball-Rolling|River City Ball-Rolling]]
+|difficulty = ★3
+|prev stage = [[Runaway Ball]]
+|next stage = [[Special 100kg Ball]]
+}}
+
+==Battleground==
+*1 [[Large Red Ball]] (100%) spawns after 13.33 seconds<sup>400f</sup>.
+*When the base reaches 99% HP:
+**1 [[Large Red Ball]] (1%) spawns as the boss.
+**2 [[Large Red Ball]]s (100%) spawn, delay 20 seconds<sup>600f</sup>.
+**4 [[Large Red Ball]]s (100%) spawn, delay 10~11.67 seconds<sup>300f~350f</sup>.
+
+==Strategy==
+An easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s01260-02.html
+
+{{Seasonal}}

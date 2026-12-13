@@ -1,0 +1,59 @@
+---
+title: "Slumbering Cavern"
+source: https://battlecats.miraheze.org/wiki/Slumbering_Cavern
+last_edited: 2026-12-12T14:09:17Z
+categories: ["Articles needing strategies", "Sub-chapter 78 Stages", "Uncanny Legends Stages"]
+---
+
+# Slumbering Cavern
+
+{{StrategyNeeded}}
+{{EnemiesAppearing|Coffin Zoge|Lowkey|Big Sal|Relic Doge|Zir Zeal}}
+'''Slumbering Cavern''' is the first stage in [[Forgotten Graves]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 190
+|enemy castle hp = 800,000 HP
+|enemies = {{Magnification|Coffin Zoge|400%
+|Big Sal|250%
+|Relic Doge|100%
+|Zir Zeal|300%}}
+|boss = {{Magnification|Lowkey|100%}}
+|enemies2 = {{Magnification|Coffin Zoge|520%
+|Big Sal|325%
+|Relic Doge|130%
+|Zir Zeal|390%}}
+|boss2 = {{Magnification|Lowkey|130%}}
+|enemies3 = {{Magnification|Coffin Zoge|680%
+|Big Sal|425%
+|Relic Doge|170%
+|Zir Zeal|510%}}
+|boss3 = {{Magnification|Lowkey|170%}}
+|treasure = - [[Battle Items#Cat CPU|Cat CPU]] +1 (1%, unlimited)
+|XP = 7,220 XP
+|width = 5,000
+|max enemies = 8
+|star = 4
+|sub-chapter = [[Forgotten Graves]]
+|difficulty = ★10
+|prev stage = N/A
+|next stage = [[Cozy Corpses]]
+}}
+
+==Battleground==
+*Infinite [[Coffin Zoge]]s spawn after 10 seconds<sup>300f</sup>, delay 26.67~30 seconds<sup>800f~900f</sup>.
+*1 [[Lowkey]] spawns as the boss after 20 seconds<sup>600f</sup>.
+*1 [[Big Sal]] spawns after 20 seconds<sup>600f</sup>.
+*12 [[Relic Doge]]s spawn after 30 seconds<sup>900f</sup>, delay 13.33~16 seconds<sup>400f~480f</sup>.
+*3 [[Zir Zeal]]s spawn after 53.33 seconds<sup>1,600f</sup>, delay 36.67~40 seconds<sup>1,100f~1,200f</sup>.
+
+==Strategy==
+[[Meditation Cat (Special Cat)|Paragon Cat]] is very good in this stage since it can knockback both the Big Sal and the Zir Zeals. General Anti-Zombie units like [[Vaulter Cat (Super Rare Cat)|Housewife]] or [[Ancient Egg: N107 (Rare Cat)|Chief]] can easily kill the Zeals and Coffin Zoges, just make sure to bring Anti-Relic units like [[Figure Skating Cats (Super Rare Cat)|Slapsticks]] or [[Hermit Cat (Special Cat)|Masked Grandmaster Cat]] to kill Lowkey faster.
+
+==Reference==
+*https://battlecats-db.com/stage/s13028-01.html
+
+{{LegendStages}}

@@ -1,0 +1,52 @@
+---
+title: "VS E. HONDA (Easy)"
+source: https://battlecats.miraheze.org/wiki/VS_E._HONDA_%28Easy%29
+last_edited: 2026-04-11T02:09:17Z
+categories: ["Collaboration Stages", "Street Fighter"]
+---
+
+# VS E. HONDA (Easy)
+
+{{EnemiesAppearing|Squire Rel|Kang Roo|Croco|Mooth|E. Honda}}
+'''VS E. HONDA (Easy)''' is one of the [[Street Fighter Collaboration Event#New Challenger|New Challenger]] stages.
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 100
+|enemy castle hp = 15,000 HP
+|enemies = {{Magnification|Squire Rel|100%
+|Kang Roo|100%
+|Croco|100%
+|Mooth|100%}}
+|boss = {{Magnification|E. Honda|4%}}
+|treasure = - 100,000 XP (100%, 1 time)
+|XP = 12,000 XP
+|width = 4,400
+|max enemies = 10
+|star = 1
+|event = [[Street Fighter Collaboration Event]]
+|event-chapter = [[Street Fighter Collaboration Event/New Challenger|New Challenger]]
+|difficulty = ★2
+|prev stage = N/A
+|next stage = N/A
+}}
+
+==Battleground==
+*12 [[Squire Rel]]s spawn after 10 seconds<sup>300f</sup>, delay 3.33~10 seconds<sup>100f~300f</sup>.
+*1 [[Kang Roo]] spawns after 40 seconds<sup>1,200f</sup>.
+*When the base reaches 99% HP:
+**1 [[E. Honda (Enemy)|E. Honda]] spawns as the boss.
+**Infinite [[Croco]]s spawn, delay 33.33~40 seconds<sup>1,000f~1,200f</sup>.
+**1 [[Mooth]] spawns.
+**6 [[Squire Rel]]s spawn, delay 16.67~20 seconds<sup>500f~600f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s02244-01.html
+
+{{Street Fighter}}
+{{CollaborationStages List}}

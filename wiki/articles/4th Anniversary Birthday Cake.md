@@ -1,0 +1,60 @@
+---
+title: "4th Anniversary Birthday Cake"
+source: https://battlecats.miraheze.org/wiki/4th_Anniversary_Birthday_Cake
+last_edited: 2025-10-06T18:44:03Z
+categories: ["Area Attack Enemies", "Enemy Units", "Event Enemies", "Metal Enemies"]
+---
+
+# 4th Anniversary Birthday Cake
+
+:''This enemy's official name is unknown.''
+'''4th Anniversary Birthday Cake''' (4周年記念ケーキわんこ) is a [[:Category:Metal Enemies|Metal]] enemy that appears in [[Anniversary|Birthday Present!]] It was added in [[Version 5.6 Update|Version 5.6]].
+
+{{Enemy Info
+|name = 4th Anniversary Birthday Cake
+|image = E 297.png
+|appearance = [[Four Years of Fun!!|Birthday Present!]]
+|money drop = 4¢ - 15¢
+}}
+
+==Enemy==
+This enemy appears to be three [[Doge]]s carrying a small-size birthday cake that stands on a can of Cat Food. The Doges remain hidden under the can but can be seen during its attack animation. Although it may not look like one, it is actually a Metal enemy.
+
+==Strategy==
+[[Cow Cat (Normal Cat)|Cow Cat]] and any other fast attacking characters such as [[Mr. (Special Cat)|Mr.]] can kill this enemy very easily. It deals pretty much no damage per hit, so there's no need to worry about it at all.
+
+==Encounters==
+{{Collapsible}}
+This enemy has always appeared at 600% strength magnification.
+===[[Special Events|Event Stages]]===
+*Birthday Present!: [[Four Years of Fun!!]]
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = 4th Anniversary Birthday Cake
+|Health = 50
+|Attack Power = 1
+|Attack Range = 110
+|Attack Type = Area
+|Time Between Attacks = 31
+|Movement Speed = 4
+|Knockback = 5
+|Foreswing = 20
+|Backswing = 11
+|Ability = -
+|Element = Metal
+}}
+
+{{UnitViewer|enemy}}
+
+==Gallery==
+
+==Reference==
+*https://battlecats-db.com/enemy/299.html
+
+----
+{{EnemyNav|Mega Cat EX|Niconico TV}}
+----
+
+{{Enemies}}

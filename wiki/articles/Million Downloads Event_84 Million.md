@@ -1,0 +1,47 @@
+---
+title: "Million Downloads Event/84 Million"
+source: https://battlecats.miraheze.org/wiki/Million_Downloads_Event/84_Million
+last_edited: 2026-06-12T23:02:25Z
+categories: ["Download Event Stages", "Event"]
+---
+
+# Million Downloads Event/84 Million
+
+{{PageBanner|eve l 145 en.png}}
+
+==Event Information==
+The Battle Cats has soared to a cool 84 MILLION downloads worldwide, and it's time to celebrate!<br>
+{{Color|#FF00FF|'''On between October 2nd (11:00am) and October 16th (10:59am)!'''}}
+
+{{Color|#FF6600|'''● Cat Food presents every day!'''}}<br>
+Visit the Battle Cats app to collect a reward of 20 Cat Food each day of the campaign!
+
+Don't miss a day for maximum Cat Food profit!
+
+==Stamp Rewards==
+{{Stamps|Cat Food|"[[Cat Food]]" +20
+|Cat Food|"[[Cat Food]]" +20
+|Cat Food|"[[Cat Food]]" +20
+|Cat Food|"[[Cat Food]]" +20
+|Cat Food|"[[Cat Food]]" +20
+|Cat Food|"[[Cat Food]]" +20
+|Cat Food|"[[Cat Food]]" +20
+|Cat Food|"[[Cat Food]]" +20
+|Cat Food|"[[Cat Food]]" +20
+|Cat Food|"[[Cat Food]]" +20
+|Cat Food|"[[Cat Food]]" +20
+|Cat Food|"[[Cat Food]]" +20
+|Cat Food|"[[Cat Food]]" +20
+|Cat Food|"[[Cat Food]]" +20
+}}
+
+==Appears==
+===English Version===
+*October 2nd, 2023 to October 16th, 2023
+
+===Japanese Version===
+*August 4th, 2023 to August 18th, 2023
+
+{{Gallery|BCCake|page=Million Downloads Event}}
+
+{{Downloads}}

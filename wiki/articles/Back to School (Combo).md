@@ -1,0 +1,33 @@
+---
+title: "Back to School (Combo)"
+source: https://battlecats.miraheze.org/wiki/Back_to_School_%28Combo%29
+last_edited: 2026-06-09T21:26:26Z
+categories: ["3-Slot Combos", "Cat Combos", "Combos affecting Abilities", "Combos affecting Skills", "Combos including Normal Cats", "Combos including Rare Cats", "Combos including Super Rare Cats", "Sm Combos"]
+---
+
+# Back to School (Combo)
+
+'''Back to School''' (お魚天国, ''Osakana Tengoku'', '''Fish Heaven''') is a 3-slot [[Cat Combo]]. It was added in [[Version 4.0 Update|Version 4.0]].
+
+==Effect==
+'''Current Version''': Worker Cat Max Up (Sm): Wallet size is increased by 10%.
+
+'''Pre 4.7''': Slow Effect Up (Sm): The effect of this ability is increased by 10%.
+
+==Combo==
+<tabber>
+Current Version=
+{{Combos
+|{{CatCombo|Back to School|Worker Max Up (Sm)|Fish Cat|Crazed Fish Cat|Reindeer Fish Cat|jpname=お魚天国}}
+}}
+|-|Pre 4.7=
+{{Combos
+|{{CatCombo|Back to School|Slow Effects Up (Sm)|Fish Cat|Crazed Fish Cat|Reindeer Fish Cat|jpname=お魚天国}}
+}}
+</tabber>
+
+==Trivia==
+*Back to School is a pun on the double meaning of the word ''school'': a place for education or a large group of fish.
+*Back to School's Japanese namesake is "[https://youtu.be/ynCOyUufcEY Osakana Tengoku]" ("Fish Heaven"), a famous song that lists the names of different species of fish.
+
+{{ComboNav}}

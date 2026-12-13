@@ -1,0 +1,67 @@
+---
+title: "Red Tuna Coast"
+source: https://battlecats.miraheze.org/wiki/Red_Tuna_Coast
+last_edited: 2026-12-12T00:49:25Z
+categories: ["Stories of Legend Stages", "Sub-chapter 7 Stages"]
+---
+
+# Red Tuna Coast
+
+{{EnemiesAppearing|Doge|Snache|Doge Dark|Evil Emperor Nyandam}}
+'''Red Tuna Coast''' is the first stage in [[Sea of Tuna]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 70
+|enemy castle hp = 200,000 HP
+|enemies = {{Magnification|Doge|800%
+|Snache|800%
+|Doge Dark|200%}}
+|boss = {{Magnification|Evil Emperor Nyandam|400%}}
+|enemies2 = {{Magnification|Doge|1,200%
+|Snache|1,200%
+|Doge Dark|300%}}
+|boss2 = {{Magnification|Evil Emperor Nyandam|600%}}
+|enemies3 = {{Magnification|Doge|1,600%
+|Snache|1,600%
+|Doge Dark|400%}}
+|boss3 = {{Magnification|Evil Emperor Nyandam|800%}}
+|enemies4 = {{Magnification|Doge|2,400%
+|Snache|2,400%
+|Doge Dark|600%}}
+|boss4 = {{Magnification|Evil Emperor Nyandam|1,200%}}
+|treasure = - [[Battle Items#Speed Up|Speed Up]] +1 (1%, unlimited)
+|XP = 1,330 XP
+|width = 3,600
+|max enemies = 4
+|star = 4
+|sub-chapter = [[Sea of Tuna]]
+|difficulty = ★5
+|prev stage = N/A
+|next stage = [[Fresh Wharf]]
+}}
+
+==Battleground==
+*Infinite [[Doge]]s spawn, delay 3~20 seconds<sup>90f~600f</sup>.
+*Infinite [[Snache]]s spawn, delay 3~20 seconds<sup>90f~600f</sup>.
+*Infinite [[Doge Dark]]s spawn after 40 seconds<sup>1,200f</sup>, delay 12~22 seconds<sup>360f~660f</sup>.
+*2 [[Doge Dark]]s spawn after 40 seconds<sup>1,200f</sup>, delay 0.07 seconds<sup>2f</sup>.
+*1 [[Evil Emperor Nyandam]] spawns as the boss after 6 seconds<sup>180f</sup>.
+
+==Strategy==
+Using [[:Category:Anti-Red Cats|anti-Red cats]] and meatshields such as [[Tank Cat (Normal Cat)|Wall Cat]] and [[Cat (Normal Cat)|Macho Cat]] can definitely make this level easier. If you have [[Pirate Cat (Rare Cat)|Pirate Cat]], this level is very easy. With enough support to knockback the Doge Darks, a good stack of Pirate Cats can completely take Evil Emperor Nyandam out of the game, constantly knocking him back when he's about to strike.
+
+==Walkthrough==
+{{Walkthrough
+|zc3vTaondP8|Nurse Wuffa|
+}}
+
+==Trivia==
+*Red Tuna Coast's Japanese name, Benimaguro Kaigan (ベニマグロ海岸, "Crimson Tuna Coast"), may be a reference to the song "[https://youtu.be/FYGsrNesnDw Subarashiki Benimaguro no Sekai]" (素晴らしき紅マグロの世界, "A Wonderful World of Crimson Tuna") by [[wikipedia:ja:谷山浩子|Hiroko Taniyama]].
+
+==Reference==
+*https://battlecats-db.com/stage/s00006-01.html
+
+{{LegendStages}}

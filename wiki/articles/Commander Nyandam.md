@@ -1,0 +1,64 @@
+---
+title: "Commander Nyandam"
+source: https://battlecats.miraheze.org/wiki/Commander_Nyandam
+last_edited: 2026-12-12T12:49:13Z
+categories: ["Area Attack Enemies", "Enemy Units", "Event Enemies", "Red Enemies"]
+---
+
+# Commander Nyandam
+
+'''Commander Nyandam''' (武将ニャンダム, ''Bushō Nyandamu'', '''Commander Nyandam''') is a [[:Category:Red Enemies|Red]] variant of [[Evil Emperor Nyandam]] introduced in 12th Anniversary stages. He was added in [[Version 14.0 Update|Version 14.0]].
+
+{{Enemy Info
+|name = Commander Nyandam
+|image = E 704.png
+|first appearance = [[The Red General (Normal)]]
+|money drop = 6,000¢ - 23,700¢
+}}
+
+==Enemy==
+An Evil Emperor Nyandam wearing a crown and holding a [[wikipedia:Gunbai|Gunbai]]. The demon heads on his throne look more dog-like, and his minions wear [[wikipedia:Kasa (hat)|Kasa]] and are holding spears.
+
+==Strategy==
+This variant of Nyandam still isn't very threatening, as he retains the long attack animation of his other variants, and his attacks are too slow for his 100% knockback to matter.
+
+==Encounters==
+{{Collapsible}}
+===[[Special Events|Event Stages]]===
+*[[Road to Unification#Engage! Commander Nyandam|Engage! Commander Nyandam]]:
+**[[The Red General (Normal)]] (100%)
+**[[The Red General (Veteran)]] (600%)
+**[[The Red General (Insane)]] (1,400%)
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = Commander Nyandam
+|Health = 77777
+|Attack Power = 1200
+|Attack Range = 500
+|Attack Type = Area
+|Time Between Attacks = 343
+|Movement Speed = 2
+|Knockback = 4
+|Foreswing = 104
+|Backswing = 29
+|Ability = {{AbilityIcon|Knockback}} 100% chance to [[Knockback|knockback]] Cat Units
+|Element = Red
+}}
+
+{{UnitViewer|enemy|bg=Bg233.png}}
+
+==Gallery==
+
+==Trivia==
+*The text on Commander Nyandam's [[wikipedia:Gunbai|gunbai]] is 風林火山 (''[[wikipedia:Fūrinkazan|fūrinkazan]]''), a phrase that was used on war banners by the warlord [[wikipedia:Takeda Shingen|Takeda Shingen]].
+
+==Reference==
+*https://battlecats-db.com/enemy/706.html
+
+----
+{{EnemyNav|Commander Face|Commander Hannya}}
+----
+
+{{Enemies}}

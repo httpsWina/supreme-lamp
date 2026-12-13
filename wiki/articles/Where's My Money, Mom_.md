@@ -1,0 +1,51 @@
+---
+title: "Where's My Money, Mom?"
+source: https://battlecats.miraheze.org/wiki/Where%27s_My_Money%2C_Mom%3F
+last_edited: 2026-06-13T00:27:00Z
+categories: ["Event Stages"]
+---
+
+# Where's My Money, Mom?
+
+{{EnemiesAppearing|Large Iron Ball}}
+'''Where's My Money, Mom?''' is the third stage in [[New Year's Bling]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 120
+|enemy castle hp = 60,000 HP
+|enemies = {{Magnification|Large Iron Ball|100%}}
+|boss = {{Magnification|Large Iron Ball|10%}}
+|enemies2 = {{Magnification|Large Iron Ball|150%}}
+|boss2 = {{Magnification|Large Iron Ball|15%}}
+|enemies3 = {{Magnification|Large Iron Ball|200%}}
+|boss3 = {{Magnification|Large Iron Ball|20%}}
+|treasure = - 100,000 XP (100%, 1 time)<br>
+- 50,000 XP (20%, unlimited)
+|XP = 13,400 XP
+|width = 3,200
+|max enemies = 20
+|star = 3
+|event-chapter = [[New Year's Bling]]
+|difficulty = ★4
+|prev stage = [[Today Only: Sociable]]
+|next stage = [[Brotherly Income Gap]]<br>
+[[Lucky! New Year's Loot!]] (''Continuation Stage'', 1%)
+}}
+
+==Battleground==
+*1 [[Large Iron Ball]] (100%) spawns after 10 seconds<sup>300f</sup>.
+*When the base reaches 99% HP:
+**1 [[Large Iron Ball]] (10%) spawns as the boss.
+**2 [[Large Iron Ball]]s (100%) spawn, delay 16.67~20 seconds<sup>500f~600f</sup>.
+**3 [[Large Iron Ball]]s (100%) spawn, delay 10 seconds<sup>300f</sup>.
+
+==Strategy==
+Use fast attackers such as [[Cow Cat (Normal Cat)|Giraffe Cat]] and its [[Crazed Cow Cat (Super Rare Cat)|crazed version]] to kill the Metal Balls.
+
+==Reference==
+*https://battlecats-db.com/stage/s01286-03.html
+
+{{Seasonal}}

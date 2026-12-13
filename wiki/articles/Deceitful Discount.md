@@ -1,0 +1,53 @@
+---
+title: "Deceitful Discount"
+source: https://battlecats.miraheze.org/wiki/Deceitful_Discount
+last_edited: 2026-06-13T00:16:06Z
+categories: ["Event Stages", "Gauntlets"]
+---
+
+# Deceitful Discount
+
+{{EnemiesAppearing|Doge|Snache|Jackie Peng|Metal Hippoe|Doge Dark}}
+'''Deceitful Discount''' is the fourth stage in [[Bargain Battlefield]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 65
+|enemy castle hp = 55,000 HP
+|enemies = {{Magnification|Doge|400%
+|Snache|400%
+|Jackie Peng|400%
+|Metal Hippoe|100%
+|Doge Dark|100%}}
+|treasure = - [[Premium Fair (Event Gacha)|Legendary Basket]] +1 (80%, unlimited)
+|XP = 1,950 XP
+|width = 4,200
+|max enemies = 20
+|star = 1
+|event-chapter = [[Bargain Battlefield]]
+|max clears = 3
+|difficulty = ★4
+|prev stage = [[Bargain Berserker]]
+|next stage = [[Cost Vs. Quality]]
+}}
+
+==Battleground==
+*Infinite [[Doge]]s spawn, delay 13.33~26.67 seconds<sup>400f~800f</sup>.
+*Infinite [[Snache]]s spawn, delay 13.33~26.67 seconds<sup>400f~800f</sup>.
+*Infinite [[Jackie Peng]]s spawn after 3.33 seconds<sup>100f</sup>, delay 26.67~40 seconds<sup>800f~1,200f</sup>.
+*1 [[Metal Hippoe]] spawns after 6.67 seconds<sup>200f</sup>.
+*3 [[Doge Dark]]s spawn after 26.67 seconds<sup>800f</sup>, delay 2.67~6.67 seconds<sup>80f~200f</sup>.
+*1 [[Metal Hippoe]] spawns after 53.33 seconds<sup>1,600f</sup>.
+*1 [[Metal Hippoe]] spawns after 56.67 seconds<sup>1,700f</sup>.
+*1 [[Metal Hippoe]] spawns after 63.33 seconds<sup>1,900f</sup>.
+*5 [[Doge Dark]]s spawn after 93.33 seconds<sup>2,800f</sup>, delay 1.33~3.33 seconds<sup>40f~100f</sup>.
+
+==Strategy==
+Spam [[Giraffe Cat]] for the Metal Hippoes and use [[Dragon Cat]] for the Doge Darks.
+
+==Reference==
+*https://battlecats-db.com/stage/s24070-04.html
+
+{{Seasonal}}

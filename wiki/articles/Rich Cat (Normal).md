@@ -1,0 +1,51 @@
+---
+title: "Rich Cat (Normal)"
+source: https://battlecats.miraheze.org/wiki/Rich_Cat_%28Normal%29
+last_edited: 2026-06-09T13:18:31Z
+categories: ["Daily Stages", "Event Stages"]
+---
+
+# Rich Cat (Normal)
+
+{{EnemiesAppearing|Doge|Snache|Those Guys|Jackie Peng|Mooth}}
+'''Rich Cat (Normal)''' is the second stage in [[Monday Stage]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 80
+|enemy castle hp = 40,000 HP
+|enemies = {{Magnification|Doge|200%
+|Snache|200%
+|Those Guys|200%
+|Jackie Peng|100%}}
+|boss = {{Magnification|Mooth|400%}}
+|treasure = - [[Battle Items#Rich Cat|Rich Cat]] +1 (25%, unlimited)
+|XP = 1,520 XP
+|width = 4,000
+|max enemies = 7
+|star = 1
+|event-chapter = [[Monday Stage]]
+|difficulty = ★3
+|prev stage = [[Rich Cat (Easy)]]
+|next stage = [[Rich Cat (Hard)]]
+|occurrence = Every Monday
+}}
+
+==Battleground==
+*Infinite [[Doge]]s spawn, delay 2~12 seconds<sup>60f~360f</sup>.
+*Infinite [[Snache]]s spawn, delay 2~12 seconds<sup>60f~360f</sup>.
+*Infinite [[Those Guys]] spawn, delay 2~12 seconds<sup>60f~360f</sup>.
+*4 [[Jackie Peng]]s spawn, delay 6~12 seconds<sup>180f~360f</sup>.
+*When the base reaches 60% HP:
+**1 [[Mooth]] spawns as the boss.
+**Infinite [[Those Guys]] spawn, delay 1~4 seconds<sup>30f~120f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s01000-02.html
+
+{{Daily}}

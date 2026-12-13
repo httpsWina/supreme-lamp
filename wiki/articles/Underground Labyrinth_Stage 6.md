@@ -1,0 +1,42 @@
+---
+title: "Underground Labyrinth/Stage 6"
+source: https://battlecats.miraheze.org/wiki/Underground_Labyrinth/Stage_6
+last_edited: 2025-02-21T15:55:55Z
+categories: ["Underground Labyrinth stages"]
+---
+
+# Underground Labyrinth/Stage 6
+
+{{EnemiesAppearing|Trolly Blogger|Otta-smack-u|Teacher Bear}}
+'''Stage 6''' is the sixth stage in [[Underground Labyrinth]].
+
+{{Stage Info
+|stage name = 
+|stage location = 
+|enemy castle hp = 200,000 HP
+|enemies = {{Magnification|Trolly Blogger|100%
+|Otta-smack-u|200%
+|Teacher Bear|1,200%}}
+|boss = {{Magnification|Trolly Blogger|100%}}
+|width = 3,400
+|max enemies = 20
+|event-chapter = [[Underground Labyrinth]]
+|prev stage = [[Underground Labyrinth/Stage 5|Stage 5]]
+|next stage = [[Underground Labyrinth/Stage 7|Stage 7]]
+}}
+
+==Battleground==
+*Infinite [[Trolly Blogger]]s spawn after 10 seconds<sup>300f</sup>, delay 6.67~10 seconds<sup>200f~300f</sup>.
+*2 [[Otta-smack-u]]s spawn after 20 seconds<sup>600f</sup>, delay 16.67~20 seconds<sup>500f~600f</sup>.
+*When the base reaches 99% HP:
+**1 [[Trolly Blogger]] spawns as the boss.
+**5 [[Otta-smack-u]]s spawn, delay 10~16.67 seconds<sup>300f~500f</sup>.
+**2 [[Teacher Bear]]s spawn, delay 13.33~16.67 seconds<sup>400f~500f</sup>.
+
+==Strategy==
+This is a joke of a level and can be easily cleared with Labyrinth fodder units.
+
+==Reference==
+*https://battlecats-db.com/stage/s33000-06.html
+
+{{SpecialStages List}}

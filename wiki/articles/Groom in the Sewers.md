@@ -1,0 +1,49 @@
+---
+title: "Groom in the Sewers"
+source: https://battlecats.miraheze.org/wiki/Groom_in_the_Sewers
+last_edited: 2026-06-13T00:17:01Z
+categories: ["Event Stages", "Timed Score Stages"]
+---
+
+# Groom in the Sewers
+
+{{EnemiesAppearing|Doge|Snache|Hippoe|Clown Base}}
+'''Groom in the Sewers''' is the first stage in [[June Bride of the Devil##02 Banquet of Terror|#02 Banquet of Terror]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 30
+|enemy castle hp = 1,500 HP
+|base = {{Magnification|Clown Base|15,000%}}
+|enemies = {{Magnification|Doge|100%
+|Snache|100%}}
+|boss = {{Magnification|Hippoe|100%}}
+|score reward = '''8,200''': 50,000 XP<br>
+'''3,700''': Holy Water +1<br>
+'''500''': Holy Water +1
+|XP = 2,700 XP
+|width = 3,600
+|max enemies = 7
+|star = 1
+|event-chapter = [[June Bride of the Devil##02 Banquet of Terror|#02 Banquet of Terror]]
+|difficulty = ★1
+|prev stage = N/A
+|next stage = [[All You Can Eat Rancid Meat]]
+}}
+
+==Battleground==
+*The enemy base here is a [[Clown Base (Enemy Base)|Clown Base]].
+*Infinite [[Doge]]s spawn, delay 13.33~20 seconds<sup>400f~600f</sup>.
+*5 [[Snache]]s spawn after 3.33 seconds<sup>100f</sup>, delay 20 seconds<sup>600f</sup>.
+*When the base reaches 99% HP:
+**1 [[Hippoe]] spawns as the boss.
+
+==Strategy==
+A very easy stage any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s01343-01.html
+
+{{Seasonal}}

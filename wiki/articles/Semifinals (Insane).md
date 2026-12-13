@@ -1,0 +1,60 @@
+---
+title: "Semifinals (Insane)"
+source: https://battlecats.miraheze.org/wiki/Semifinals_%28Insane%29
+last_edited: 2026-06-06T12:57:30Z
+categories: ["Removed Content", "Restriction Stages", "Tag Arena Stages", "Timed Score Stages"]
+---
+
+# Semifinals (Insane)
+
+{{RemovedContent}}
+{{EnemiesAppearing|Cyberhorn|Zigge|Assassin Bear}}
+:''For the new stage, see [[Pro Semifinals]].''
+'''Semifinals (Insane)''' is the second stage in [[Tag Arena Stages#Tag Arena: Pro|Tag Arena: Pro]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 100
+|enemy castle hp = 250,000 HP
+|enemies = {{Magnification|Cyberhorn|100%
+|Zigge|150%
+|Assassin Bear|1,000%}}
+|restriction = Max # of Deployable Cats: 2
+|score reward = '''8,500''': 240,000 XP<br>
+'''4,500''': [[Battle Items#Treasure Radar|Treasure Radar]] +1<br>
+'''500''': 60,000 XP
+|XP = 3,000 XP
+|width = 4,800
+|max enemies = 2
+|star = 1
+|event = [[Tag Arena Stages]]
+|event-chapter = [[Tag Arena Stages#Tag Arena: Pro|Tag Arena: Pro]]
+|difficulty = ★7
+|prev stage = [[Quarterfinals (Expert)]]
+|next stage = [[Finals (Deadly)]]
+}}
+
+==Restrictions==
+Max # of Deployable Cats: 2
+
+==Battleground==
+*1 [[Cyberhorn]] spawns after 10 seconds<sup>300f</sup>.
+*2 [[Zigge]]s spawn after 40 seconds<sup>1,200f</sup>, delay 30~33.33 seconds<sup>900f~1,000f</sup>.
+*1 [[Assassin Bear]] spawns after 900 seconds<sup>27,000f</sup>.
+
+==Strategy==
+[[Anti-unstarred Alien Treasures]] from [[Into the Future]] are highly recommended, otherwise the Cyberhorn will have a gargantuan amount of health which will make it harder to defeat him. [[:Category:Anti-Zombie Cats|Anti-Zombie units]] such as [[Welterweight Cat (Rare Cat)|Heavyweight Cat]], [[Gardener Cat (Rare Cat)|Lumbercat]], or [[Vaulter Cat (Super Rare Cat)|Polevaulter Cat]] are highly recommended to deal with the Zigge.
+
+As with most of these stages, [[Bahamut Cat (Special Cat)|Awakened Bahamut]] can shred the Cyberhorn with all the aforementioned treasures, along with any Zigges that may get in his way.
+
+==Walkthrough==
+{{Walkthrough
+|CCcgmWI9vSs|Chuck|Requires Rich Cat
+}}
+
+==Reference==
+*https://battlecats-db.com/stage/s01241-02.html
+
+{{SpecialStages List}}

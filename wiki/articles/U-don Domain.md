@@ -1,0 +1,61 @@
+---
+title: "U-don Domain"
+source: https://battlecats.miraheze.org/wiki/U-don_Domain
+last_edited: 2026-08-26T15:49:14Z
+categories: ["Event Stages", "Timed Score Stages"]
+---
+
+# U-don Domain
+
+{{EnemiesAppearing|Croco|Snache|Hippoe|One Horn|Gory}}
+:''For the [[Invasion Stage]], see [[U-don Domain/Doge's Rebellion|here]].''
+'''U-don Domain''' is the sixth stage in [[Road to Unification#Road to Unification Pt. 1|Road to Unification Pt. 1]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 60
+|enemy castle hp = 48,000 HP
+|enemies = {{Magnification|Croco|200%
+|Snache|200%
+|Hippoe|200%
+|One Horn|200%
+|Gory|200%}}
+|treasure = - [[Road to Unification#Mechanics|War Funds]] +120 (100%, unlimited)
+|score reward = '''7,700''': [[Battle Items#Rich Cat|Rich Cat]] +1<br>
+'''6,500''': 45,000 XP<br>
+'''500''': 35,000 XP
+|XP = 1,140 XP
+|width = 3,600
+|max enemies = 20
+|star = 1
+|event-chapter = [[Road to Unification#Road to Unification Pt. 1|Road to Unification Pt. 1]]
+|difficulty = ★3
+|prev stage = [[Daidai Domain]]
+|next stage = [[Koyo Domain]]
+}}
+
+==Rules==
+{{StageRule|12thAnni}}
+
+==Battleground==
+*11 [[Croco]]s spawn after 10 seconds<sup>300f</sup>, delay 6.67~10 seconds<sup>200f~300f</sup>.
+*Infinite [[Snache]]s spawn after 13.33 seconds<sup>400f</sup>, delay 5.33~10 seconds<sup>160f~300f</sup>.
+*1 [[Hippoe]] spawns after 16.67 seconds<sup>500f</sup>.
+*1 [[Hippoe]] spawns after 23.33 seconds<sup>700f</sup>.
+*1 [[One Horn]] spawns after 33.33 seconds<sup>1,000f</sup>.
+*1 [[Gory]] spawns after 46.67 seconds<sup>1,400f</sup>.
+*1 [[Gory]] spawns after 53.33 seconds<sup>1,600f</sup>.
+
+==Strategy==
+You can beat this stage by spamming [[Super Mr.]]
+
+==Trivia==
+*U-Don Domain is named after [[wikipedia:Udon|udon]], a type of Japanese noodle.
+**In Japanese, U-Don Domain's name is different from how ''udon'' would normally be spelled. Rather than うどん or 饂飩, the stage uses 卯 (the rabbit zodiac sign) for ''u'' and 曇 (cloudy weather) for ''don''. These two kanji are part of the word 卯月曇 ''uzukigumori'' (cloudy weather during the month of the rabbit).
+
+==Reference==
+*https://battlecats-db.com/stage/s01385-06.html
+
+{{Anniversary}}

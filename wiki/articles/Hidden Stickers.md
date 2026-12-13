@@ -1,0 +1,53 @@
+---
+title: "Hidden Stickers"
+source: https://battlecats.miraheze.org/wiki/Hidden_Stickers
+last_edited: 2024-09-19T01:02:51Z
+categories: ["Bikkuriman", "Collaboration Stages"]
+---
+
+# Hidden Stickers
+
+{{EnemiesAppearing|Doge|Snache|Jackie Peng|Those Guys|Satanmaria}}
+'''Hidden Stickers''' is the first stage in [[Bikkuriman Collaboration Event#Bikkuriman Choco|Bikkuriman Choco]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 30
+|enemy castle hp = 4,500 HP
+|enemies = {{Magnification|Doge|100%
+|Snache|100%
+|Jackie Peng|100%
+|Those Guys|100%}}
+|boss = {{Magnification|Satanmaria|3%}}
+|treasure = - [[Bikkuriman Collaboration Event/Event Gacha|Bikkuriman Choco]] +1 (100%, 1 time)<br>
+- [[Bikkuriman Collaboration Event/Event Gacha|Bikkuriman Choco]] +1 (30%, unlimited)
+|XP = 900 XP
+|width = 3,600
+|max enemies = 9
+|star = 1
+|event = [[Bikkuriman Collaboration Event]]
+|event-chapter = [[Bikkuriman Collaboration Event#Bikkuriman Choco|Bikkuriman Choco]]
+|difficulty = ★1
+|prev stage = N/A
+|next stage = [[Devils & Angels]]
+}}
+
+==Battleground==
+*6 [[Doge]]s spawn, delay 6.67~13.33 seconds<sup>200f~400f</sup>.
+*3 [[Snache]]s spawn after 10 seconds<sup>300f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+*When the base reaches 99% HP:
+**1 [[Satanmaria (Enemy)|Satanmaria]] spawns as the boss.
+**2 [[Jackie Peng]]s spawn, delay 24 seconds<sup>720f</sup>.
+**Infinite [[Those Guys]] spawn, delay 10~20 seconds<sup>300f~600f</sup>.
+**8 [[Those Guys]] spawn, delay 3.33~6.67 seconds<sup>100f~200f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s02093-01.html
+
+{{Bikkuriman}}
+{{CollaborationStages List}}

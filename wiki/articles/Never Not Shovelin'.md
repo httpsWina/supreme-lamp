@@ -1,0 +1,57 @@
+---
+title: "Never Not Shovelin'"
+source: https://battlecats.miraheze.org/wiki/Never_Not_Shovelin%27
+last_edited: 2026-06-13T00:19:47Z
+categories: ["Event Stages", "The Midas Touch Stages"]
+---
+
+# Never Not Shovelin'
+
+{{EnemiesAppearing|Pure Gold R.Ost|Golden Doge|Doge Dark|Gold Hippoe}}
+'''Never Not Shovelin'''' is the fourth stage in [[GOLD RUSH#The Midas Touch|The Midas Touch]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 100
+|enemy castle hp = 120,000 HP
+|enemies = {{Magnification|Pure Gold R.Ost|100%
+|Golden Doge|400%
+|Doge Dark|100%
+|Gold Hippoe|200%}}
+|treasure = - [[Cat Capsule#Lucky Capsules|Lucky Ticket]] +2 (100%, 1 time)<br>
+- [[Cat Capsule#Lucky Capsules|Lucky Ticket]] +2 (40%, unlimited)<br>
+- [[Cat Capsule#Lucky Capsules|Lucky Ticket]] +1 (60%, unlimited)
+|XP = 1,900 XP
+|width = 5,000
+|max enemies = 30
+|star = 1
+|event = [[GOLD RUSH#The Midas Touch|Golden Week]]
+|event-chapter = [[GOLD RUSH#The Midas Touch|The Midas Touch]]
+|difficulty = ★5
+|prev stage = [[Golden Age's Dawn]]
+|next stage = [[Dreams Come False]]
+}}
+
+==Battleground==
+*1 [[Pure Gold R.Ost]] spawns after 33.33 seconds<sup>1,000f</sup>.
+*1 [[Pure Gold R.Ost]] spawns after 66.67 seconds<sup>2,000f</sup>.
+*1 [[Pure Gold R.Ost]] spawns after 100 seconds<sup>3,000f</sup>.
+*1 [[Pure Gold R.Ost]] spawns after 133.33 seconds<sup>4,000f</sup>.
+*1 [[Pure Gold R.Ost]] spawns after 166.67 seconds<sup>5,000f</sup>.
+*Infinite [[Golden Doge]]s spawn, delay 20~23.33 seconds<sup>600f~700f</sup>.
+*Infinite [[Golden Doge]]s spawn after 3.33 seconds<sup>100f</sup>, delay 20~23.33 seconds<sup>600f~700f</sup>.
+*Infinite [[Golden Doge]]s spawn after 10 seconds<sup>300f</sup>, delay 6.67~13.33 seconds<sup>200f~400f</sup>.
+*Infinite [[Doge Dark]]s spawn after 50 seconds<sup>1,500f</sup>, delay 30~33.33 seconds<sup>900f~1,000f</sup>.
+*1 [[Gold Hippoe]] spawns after 60 seconds<sup>1,800f</sup>.
+*1 [[Gold Hippoe]] spawns after 100 seconds<sup>3,000f</sup>.
+*1 [[Gold Hippoe]] spawns after 133.33 seconds<sup>4,000f</sup>.
+
+==Strategy==
+Meatshields and fast attacking mid-rangers are all that's needed. Thus, this stage can easily be completed with meatshields and [[Catornado (Super Rare Cat)|Hurricat]] or another alternative such as [[Cheerleader Cat (Super Rare Cat)|Cheerleader Cat]] or [[Hayabusa (Uber Rare Cat)|Hayabusa]].
+
+==Reference==
+*https://battlecats-db.com/stage/s01140-04.html
+
+{{Seasonal}}

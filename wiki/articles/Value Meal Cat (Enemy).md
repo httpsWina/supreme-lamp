@@ -1,0 +1,62 @@
+---
+title: "Value Meal Cat (Enemy)"
+source: https://battlecats.miraheze.org/wiki/Value_Meal_Cat_%28Enemy%29
+last_edited: 2025-12-27T06:40:16Z
+categories: ["Area Attack Enemies", "Enemy Cats", "Enemy Units", "English Exclusive Content", "Event Enemies", "Removed Content", "Traitless Enemies"]
+---
+
+# Value Meal Cat (Enemy)
+
+{{RemovedContent}}
+{{ENExclusive}}
+:''This article is about the enemy. For the Cat Unit, see [[Catburger (Special Cat)]].''
+'''Value Meal Cat''' is a [[:Category:Traitless Enemies|Traitless]] enemy that appears in the stage [[Catburger Awakens!]] It was added in [[Version 6.3 Update|Version 6.3]].
+
+{{Enemy Info
+|name = Value Meal Cat
+|image = E 357.png
+|appearance = [[Catburger Awakens!]]
+|money drop = 2,000¢ - 7,900¢
+}}
+
+==Enemy==
+This cat-like consumable is not very strong, with its stats paling in comparison to your typical Awakened Cat. It can be taken out relatively easily with units like [[Titan Cat (Normal Cat)|Titan Cat]].
+
+==Strategy==
+Value Meal Cat isn't much of a threat and can be taken out with ease. New players might have a bit of trouble with this delicious enemy, but late-game players will be able to breeze right through this pushover and acquire the [[True Form]] of [[Catburger (Special Cat)|Catburger]].
+
+==Encounters==
+{{Collapsible}}
+This enemy has always appeared at 100% strength magnification.
+===[[Special Events|Event Stages]]===
+*[[Catburger Awakens!]]: [[Value Ordeal (Normal)]]
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = Value Meal Cat
+|Health = 100000
+|Attack Power = 3000
+|Attack Range = 360
+|Attack Type = Area
+|Time Between Attacks = 59
+|Movement Speed = 6
+|Knockback = 3
+|Foreswing = 18
+|Backswing = 40
+|Ability = -
+|Element = Traitless
+}}
+
+{{UnitViewer|enemy}}
+
+==Gallery==
+
+==Trivia==
+*Even though this enemy is exclusive to [[The Battle Cats|BCEN]], there is an empty space for it between [[Gary Gory]] and [[Metal Snache]] in [[Nyanko Daisensou|BCJP]]'s [[Enemy Guide]].
+
+----
+{{EnemyNav|Gary Gory|Metal Snache}}
+----
+
+{{Enemies}}

@@ -1,0 +1,45 @@
+---
+title: "Underground Labyrinth/Stage 73"
+source: https://battlecats.miraheze.org/wiki/Underground_Labyrinth/Stage_73
+last_edited: 2026-10-08T16:37:50Z
+categories: ["Underground Labyrinth stages"]
+---
+
+# Underground Labyrinth/Stage 73
+
+{{EnemiesAppearing|Shibalien Elite|Star Peng|Project A|Le'Solar}}
+'''Stage 73''' is the 73rd stage in [[Underground Labyrinth]].
+
+{{Stage Info
+|stage name = 
+|stage location = 
+|enemy castle hp = 800,000 HP
+|enemies = {{Magnification|Shibalien Elite|2,300%
+|Star Peng|2,300%
+|Project A|2,300%}}
+|boss = {{Magnification|Le'Solar|2,300%}}
+|width = 5,000
+|max enemies = 20
+|star = 1
+|event-chapter = [[Underground Labyrinth]]
+|prev stage = [[Underground Labyrinth/Stage 72|Stage 72]]
+|next stage = [[Underground Labyrinth/Stage 74|Stage 74]]
+}}
+
+==Battleground==
+*3 [[Shibalien Elite]]s spawn after 16.67 seconds<sup>500f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.
+*2 [[Shibalien Elite]]s spawn after 43.33 seconds<sup>1,300f</sup>, delay 6.67~13.33 seconds<sup>200f~400f</sup>.
+*When the base reaches 99% HP:
+**1 [[Le'Solar]] spawns as the boss.
+**3 [[Shibalien Elite]]s spawn, delay 20~23.33 seconds<sup>600f~700f</sup>.
+**1 [[Star Peng]] spawns after 16.67 seconds<sup>500f</sup>.
+**Infinite [[Shibalien Elite]]s spawn after 100 seconds<sup>3,000f</sup>, delay 26.67~30 seconds<sup>800f~900f</sup>.
+**1 [[Project A]] spawns.
+
+==Strategy==
+This stage has very little threat. Remember to bring Breakerblast for Le'Solar if none of your units can break its Barrier outright.
+
+==Reference==
+*https://battlecats-db.com/stage/s33000-73.html
+
+{{SpecialStages List}}

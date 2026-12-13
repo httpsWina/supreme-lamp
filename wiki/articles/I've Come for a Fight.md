@@ -1,0 +1,60 @@
+---
+title: "I've Come for a Fight"
+source: https://battlecats.miraheze.org/wiki/I%27ve_Come_for_a_Fight
+last_edited: 2025-05-16T17:45:36Z
+categories: ["Collaboration Stages", "Rurouni Kenshin", "Timed Score Stages"]
+---
+
+# I've Come for a Fight
+
+{{EnemiesAppearing|Doge|Snache|Baa Baa|Gory|Sanosuke Sagara}}
+'''I've Come for a Fight''' is the first stage in [[Rurouni Kenshin Collaboration Event#Sanosuke Sagara, Fighter for Hire|Sanosuke Sagara, Fighter for Hire]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 60
+|enemy castle hp = 20,000 HP
+|enemies = {{Magnification|Doge|200%
+|Snache|200%
+|Baa Baa|200%
+|Gory|200%}}
+|boss = {{Magnification|Sanosuke Sagara|15%}}
+|enemies2 = {{Magnification|Doge|300%
+|Snache|300%
+|Baa Baa|300%
+|Gory|300%}}
+|boss2 = {{Magnification|Sanosuke Sagara|22%}}
+|score reward = '''7,500''': 15,000 XP<br>
+'''5,000''': [[Battle Items#Speed Up|Speed Up]] +1<br>
+'''500''': [[Battle Items#Rich Cat|Rich Cat]] +1
+|XP = 1,800 XP
+|width = 5,000
+|max enemies = 20
+|star = 2
+|event = [[Rurouni Kenshin Collaboration Event]]
+|event-chapter = [[Rurouni Kenshin Collaboration Event#Sanosuke Sagara, Fighter for Hire|Sanosuke Sagara, Fighter for Hire]]
+|max clears = 1
+|difficulty = ★3
+|prev stage = N/A
+|next stage = [[Zanbato, the Giant Sword]]
+}}
+
+==Battleground==
+*Infinite [[Doge]]s spawn, delay 13.33~26.67 seconds<sup>400f~800f</sup>.
+*Infinite [[Snache]]s spawn, delay 13.33~26.67 seconds<sup>400f~800f</sup>.
+*Infinite [[Baa Baa]]s spawn after 10 seconds<sup>300f</sup>, delay 26.67~40 seconds<sup>800f~1,200f</sup>.
+*Infinite [[Gory|Gories]] spawn after 20 seconds<sup>600f</sup>, delay 39.33~40 seconds<sup>1,180f~1,200f</sup>.
+*Infinite [[Gory|Gories]] spawn after 36.67 seconds<sup>1,100f</sup>, delay 39.33~40 seconds<sup>1,180f~1,200f</sup>.
+*Infinite [[Gory|Gories]] spawn after 40 seconds<sup>1,200f</sup>, delay 39.33~40 seconds<sup>1,180f~1,200f</sup>.
+*1 [[Sanosuke Sagara (Enemy)|Sanosuke Sagara]] spawns as the boss after 5 seconds<sup>150f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s02218-01.html
+
+{{Rurouni Kenshin}}
+{{CollaborationStages List}}

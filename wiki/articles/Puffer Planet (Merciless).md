@@ -1,0 +1,281 @@
+---
+title: "Puffer Planet (Merciless)"
+source: https://battlecats.miraheze.org/wiki/Puffer_Planet_%28Merciless%29
+last_edited: 2026-11-19T04:58:04Z
+categories: ["Advent Stages", "Event Stages", "No Continue Stages"]
+---
+
+# Puffer Planet (Merciless)
+
+{{EnemiesAppearing|Puffsley's Comet|Corporal Weyland|Project A|Star Peng}}
+'''Puffer Planet (Merciless)''' is an [[:Category:Advent Stages|Advent Stage]] that was added in [[Version 8.10 Update|Version 8.10]] and appears on the '''13th''', '''14th''', '''27th''', and '''28th''' of every month. When clearing this stage, the player has a chance to unlock [[Mightycat (Rare Cat)|Mightycat]]. Unlike other Advent Stages, it is only unlocked after clearing Chapter 2 of [[Cats of the Cosmos]]. This is a [[No Continues]] stage.
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 200
+|catamins = [[Catamin]] [B] x1
+|enemy castle hp = 999,999 HP
+|enemies = {{Magnification|Corporal Weyland|2,400%
+|Project A|2,400%
+|Star Peng|2,400%}}
+|boss = {{Magnification|Puffsley's Comet|100%}}
+|treasure = - [[Mightycat (Rare Cat)|Mightycat]] (30%, 1 time)
+|restriction = [[No Continues]]
+|XP = 3,800 XP
+|abyssal reward = '''2 Clears:''' [[Catseye]] [Uber Rare] +10<br>
+'''3 Clears:''' [[Catseye]] [Uber Rare] +15<br>
+'''4 Clears:''' [[Catseye]] [Dark] +3<br>
+'''5 Clears:''' [[Catseye]] [Dark] +3
+|width = 5,000
+|max enemies = 12
+|star = 1
+|event-chapter = Blue Impact
+|difficulty = ★9
+|prev stage = N/A
+|next stage = N/A
+|require = Complete [[Cats of the Cosmos]] Chapter 2
+|occurrence = The 13th, 14th, 27th and 28th of any month
+}}
+
+==Battleground==
+*1 [[Puffsley's Comet]] spawns as the boss after 20 seconds<sup>600f</sup>.
+*3 [[Corporal Weyland]]s spawn after 50 seconds<sup>1,500f</sup>, delay 40~50 seconds<sup>1,200f~1,500f</sup>.
+*1 [[Project A]] spawns after 80 seconds<sup>2,400f</sup>.
+*4 [[Star Peng]]s spawn after 26.67 seconds<sup>800f</sup>, delay 16.67~20 seconds<sup>500f~600f</sup>.
+*4 [[Star Peng]]s spawn after 100 seconds<sup>3,000f</sup>, delay 13.33~16.67 seconds<sup>400f~500f</sup>.
+*4 [[Star Peng]]s spawn after 160 seconds<sup>4,800f</sup>, delay 10~13.33 seconds<sup>300f~400f</sup>.
+*Infinite [[Star Peng]]s spawn after 206.67 seconds<sup>6,200f</sup>, delay 40~50 seconds<sup>1,200f~1,500f</sup>.
+
+==Strategy==
+Even though Puffer Planet is unlocked after clearing [[Cats of the Cosmos]] Chapter 2, don't attempt it immediately, as you will end up facing Star Pengs with up to 15,000% stats depending on your [[Anti-Starred Alien Treasures]]. It's theoretically beatable without all Treasures, but it is not worth the trouble compared to the amount of effort you will have to put in.
+
+The boss of this Advent stage is Puffsey's Comet, an Alien rusher with a low 200 standing range but a huge Omni-Strike to 500 range, alongside high damage and speed. Puffsley also has 400 Knockbacks, meaning even a low damage attack can force a Puffsley rebound and send him rolling straight into your units. Puffsley's main weakness as a boss is his below average health, so using units that naturally have high damage per hit like Can Can, you can minimize the amount of times Puffsley rebounds.
+
+To counter this, this stage spams Star Pengs, with the stage having 12 that appear pretty closely to one another alongside infinite Star Pengs later in the stage. Star Pengs already don't drop too much cash, and without peons like Shibalien or Doge Dark, you'll find yourself very hard pressed for cash, especially when Puffsley wipes out a bunch of your units in one hit. The stage also has three Corporal Weylands and a Project A, which have the range and damage to get damage knockbacks on some of your more fragile units. Making your second priority in this stage killing these enemies is good not only to relieve some pressure, but also to gain money. 
+
+The main strategy to beat this stage is to simply endure the stage out, by quickly killing each Star Peng before they take up too much of your time. Try to be on the offensive throughout the fight, since being defensive will result in Star Pengs stacking up and obliterating anything you send out. While you risk severe cash droughts by going all out, Star Pengs do drop a decent amount of money, so try to be aggressive. 
+
+===Key Units===
+*[[Rover Cat (Rare Cat)|Catellite]]: A boosted Catellite will be your best friend, being Immune to Warp and having high stats against Aliens. Make sure it's above level 36 so that it can tank a Puffsley hit.
+*[[Hip Hop Cat (Super Rare Cat)|Can Can Cat]]: Can Can is vital to this stage, having extremely high stats as well as being able to get Money Up kills off Star Peng. You don't need Can Can's Target Alien Talent, but it helps considerably against Puffsley and sole Pengs.
+*[[Nerd Cat (Super Rare Cat)|Cyberpunk Cat]]: Cyberpunk is vital to have in this stage thanks to his high range and powerful Slow against Puffsley or hordes of Star Pengs. While Cyberpunk only has one damage knockback and has a long cooldown, while Cyberpunk is up you can have more breathing room for a longer portion of the battle. You need Cyberpunk’s Slow Up Talent to make him worth deploying, as all sending a non-talented Cyber does is make Puffsley attack two seconds earlier than he normally does. 
+*[[Surfer Cat (Super Rare Cat)|Seafarer Cat]]: Seafarer has pretty decent generalist stats, but more importantly has a high chance to Freeze Aliens as well as a guaranteed Survive, making him very cost effective for Star Peng swarms. Getting Seafarer's Freeze Up Talent increases his chance to Freeze by 20%, making him even more reliable.
+===Useful Units===
+*[[Bahamut Cat (Special Cat)|Awakened Bahamut Cat]]: Due to Puffer Planet's severe cash drought, you will rarely have the opportunity to send Bahamut out against a Weyland / the Project A. You should try to use him mainly for nuking two or three Star Pengs at once, although Bahamut will die very easily if unprotected. 
+*[[Wheel Cat (Rare Cat)|Chill Cat]]: Chill has extremely high DPS against Aliens, but suffers from being a huge cash drain regardless of whether or not you own Chill's Cost Down Talent. If you're going to use Chill, try to boost him to 40 so that he can actually deal some damage. A level 42 Chill is able to tank a Star Peng hit, though this is a decent commitment into an otherwise mediocre unit. 
+*[[Slime Cat (Rare Cat)|Slime Cat]]: Slime needs a meatshield to connect onto Star Peng, but its Waves reach far and do huge damage. Having Slime's True Form makes it even more effective, although the Wave level increase can hit Puffsley and cause a damage knockback.
+*[[Miter Saw Cat (Super Rare Cat)|Neo Saw Cat]]: Neo Saw has extremely high stats against Aliens, both offensively and defensively. Alongside its Warp Immunity, Saw is able to shred through a good portion of the stage. 
+*[[Express Cat (Super Rare Cat)|Bullet Train Cat]]: Bullet Train has high damage and Money Up, but recharges somewhat slowly. If you're not sure what to put in an empty slot, Bullet Train is a fine option.
+===Niche Units===
+*[[Cossack Cat (Rare Cat)|Royal Guard Cat]]: At level 50 with a Defense Up (Sm) combo, Royal Guard can survive a Puffsley hit, which makes him incredibly powerful alongside Research Combos. While he can beat the entire stage with just a bunch of Research Combos, using him in a normal lineup is not recommended due to him being a massive cash drain for most lineups. Especially considering the lack of reliable cash supplies here, it is best to use Guard only if you are seeking to spam solely him to beat this stage.
+*[[Stone Cat (Rare Cat)|Stone Cat]]: Rock is fairly powerful in this stage as an essentially immortal meatshield that can stall hordes of Star Pengs, but Rock is fairly ineffective without Research combos to decrease its cooldown. In addition, try not to send out Rock liberally, as Stone has enough damage to knockback Puffsley and cause him to start rolling into your units. 
+
+===Recommended Ubers===
+*Since this is a mono-Alien stage, anti-Alien Ubers will obviously work here. You’ll want to use anti-Alien Ubers with high stats either offensively or defensively against Aliens, as CC options without any defensive value will just be wastes of cash. Examples include [[Bora (Uber Rare Cat)|Bazibastra]], [[Voli (Uber Rare Cat)|Gigavolta]], [[Gravi (Uber Rare Cat)|Gravolodon]], [[Lumina (Legend Rare Cat)|Luminalia]], [[Radiant Aphrodite (Uber Rare Cat)|Megaphrodite]], [[Warlock and Pierre (Uber Rare Cat)|Mad Doctor Klay]], [[Ganglion (Uber Rare Cat)|Ganglion the Unleashed]], [[Sharpshooter Saki (Uber Rare Cat)|Sharpshooter Saki]], [[Doktor Heaven (Legend Rare Cat)|Professor Abyss]], [[Celestial Child Luna (Uber Rare Cat)|Salvation’s Daughter Lunacia]], [[Lone Moon Lunos (Uber Rare Cat)|Lunos the Eclipsed]], or [[Daybreaker Izanagi (Legend Rare Cat)|Dawnbringer Izanagi]].
+*Melee Ubers can also work here, though you’ll need to pay attention to your cash. Examples include [[Lesser Demon Cat (Uber Rare Cat)|Greater Balrog Cat]] or [[Baby Cat (Uber Rare Cat)|Cats in the Cradle]]. While [[Tecoluga (Uber Rare Cat)|Lufalan Pasalan]] isn’t a melee Uber, he also works here as a unit with high range and single-target damage.
+
+==='''Lineup 1'''===
+{{Lineup
+|UFO Cat
+|Crazed UFO Cat
+|Flying Ninja Cat
+|Drone Cat
+|Manic Eraser Cat|34
+|Catellite|40
+|Can Can Cat|36
+|Bullet Train Cat|39
+|Chill Cat|40
+|Awakened Bahamut Cat|30
+|cannon = Breakerblast 1
+|powerups = Rich Cat
+|talent7 = Move Speed Up 10, Extra Bounties
+|talent9 = Cost Down 10
+|name = Chill Endurance Strategy
+|items = Rich Cat
+|notes = [https://www.youtube.com/watch?v=_8msVPBzuWk Reference video]. 
+}}
+
+'''Battle''': Send Bullet Train immediately at the start of the battle. Once Puffsley and the first Star Peng spawns, go all-out with Catellite, Can Can, and Bullet Train. Try to sparsely use Chill early on to save money. Once Weyland comes, play aggressively and spam. As a general rule of thumb, if there’s more than two Star Pengs on screen, you should be good to spam Chill. Note that the stage still has an infinite Star Peng spawn, so try not to go overboard during cleanup. 
+
+==='''Lineup 2'''===
+{{Lineup
+|Necro-Dancer Cat
+|Skelecat
+|Hyper Mr.
+|Catellite|40
+|Slime Cat|40
+|Can Can Cat|40
+|Maglev Cat|40
+|Seafarer Cat|40
+|Cyberpunk Cat|30
+|Awakened Bahamut Cat|30
+|cannon = Breakerblast 1
+|items = Rich Cat
+|talent6 = Move Speed Up 10, Extra Bounties
+|talent8 = Freeze Up 10
+|talent9 = Slow Up 10
+|name = Slime Endurance Strategy
+|notes = [https://www.youtube.com/watch?v=gu3HQ-WRdow Reference video.]
+}}
+
+Battle: Similarly to the Chill Cat-focused strategy, you should start by sending Maglev immediately to pin Puffsley to the base. From there, go all-out with Catellite, Slime, Can Can, Maglev, and Seafarer to knock out each Peng that spawns. Because you’re not spamming Chill, you have quite a bit more cash at your disposal. Cyberpunk should be deployed when the Pengs start to rack up, as sending him early won’t let him get too much value. Bahamut should be used in case the Pengs start to push into Cyberpunk’s blindspot, and Maglev should be used mainly to hit a Weyland to get damage knockbacks on it and potentially to get Double Bounty kills. Other than that, playing aggressively at all times should be enough to beat this stage. 
+
+==='''Lineup 3'''===
+{{Lineup
+|Manic Mohawk Cat|20
+|Catellite|30
+|Stone Cat|30
+|Masai Cat
+|Li'l Dragon Cat|10
+|Can Can Cat|40
+|Courier Cat|40
+|Bullet Train Cat|38
+|Manic Lion Cat|30
+|Awakened Bahamut Cat|40
+|cannon = Breakerblast 1
+|talent6 = Move Speed Up 10, Extra Bounties
+|talent10 = Explosion 10
+|name = Talented Bahamut One-Chain
+|notes = [https://www.youtube.com/watch?v=1ECjaESTjtk Reference video].
+}}
+
+'''Battle:''' Lure Puffsley to your base, then spawn Bahamut and Manic Mohawk once he does. After the first Manic Mohawk dies, send another one. Spawn Stone when Bahamut is about to hit Puffsley for the third time to tank Star Peng, then spawn Manic Lion after Bahamut hits the Star Peng and takes a damage knockback in return. When Bahamut is about to start moving, send out Bullet Train. Once Bullet Train lands a hit on Puffsley, Puffsley should die to the outer part of Bahamut’s Explosion. From here, spam everything and win. Even if Bahamut dies to the Star Peng, you still have loads of units and money to deal with the Star Peng horde.
+
+==Abyssal Strategy==
+The following lineups are designed to work on their own; however, it is recommended and encouraged to add to them as you see fit. Certain [[:Category:Uber Rare Cats|Uber Rares]] can dramatically simplify the stage, so don't be afraid to include them alongside these strategies.
+
+{{Lineup
+|Miss Moneko
+|Miss NENEKO
+|Manic Mohawk Cat
+|Manic Lion Cat|40
+|Li'l Lion Cat|40
+|Awakened Bahamut Cat|40
+|talent6 = Explosions Lv. 10
+|name = Lineup 1
+|notes = <br>
+An Attack Up Cat Combo is not necessary if your Awakened Bahamut Cat is either Lv.50 or carrying any Attack Up vs. Alien Orb.
+}}
+
+'''Difficulty:''' ★★★★☆
+
+'''Battle:''' While tricky, it's possible to chain Puffsley's Comet to death and finish the stage before Project A even has a chance to spawn. Simply wait until Puffsley's Comet hits the base, spawn Awakened Bahamut Cat, then summon 3 Manic Mohawk Cats at a 2.5-second interval to keep Puffsley from getting pushed back too far (or hitting Bahamut). Once the first Star Peng makes its way to the frontlines, let Bahamut trade hits with it so that they both recoil, while simultaneously restarting the Manic Mohawk chain to prevent puffsley from killing Bahamut thereafter. Puffsley's Comet should die right as the second Star Peng appears. Take care to protect Bahamut here, since he cannot tank another attack from Star Peng; start spamming both Lion Cats as soon as Puffsley's dead, and you can claim the victory then and there.
+
+This is essentially a free clear, since you don't waste any anti-Aliens performing it. Try to pull it off to make resource allocation in later clears simpler!
+
+{{Lineup
+|Skelecat
+|Hyper Mr.
+|Necro-Dancer Cat
+|Li'l Jamiera Cat
+|Cyborg Cat
+|Catellite|50
+|talent6 = Defense Buff Lv.10
+|Chill Cat|50
+|talent7 = Cost Down Lv. 10
+|name = Lineup 2
+|cannon = Iron Wall
+|notes = Rich Cat is recommended.
+}}
+
+'''Difficulty:''' ★☆☆☆☆
+
+'''Battle:''' Start the stage by spamming Catellite and upgrading your wallet (if a Rich Cat isn't in play), then start spamming Chill Cats once you're at a good level. In tandem, these two cats are a good mix of offense and defense that keeps the battlefield in a stalemate up until the last Star Peng is exhausted. As soon as this happens, stop sending out Chill Cats (unless it's to deal with the occasional Star Peng), and just start spamming Catellite to slowly whittle down the Corporal Weylands. The supports cannot break through your wall of Catellites alone.
+
+{{Lineup
+|The Flying Cat
+|Manic Flying Cat
+|Flying Ninja Cat
+|Time Traveller Cat
+|Manic Eraser Cat|50
+|Boulder Cat |30
+|Royal Guard Cat|50
+|Macho Leg Cat|20+60
+|Green Shell Cat|50
+|name = Lineup 3
+|cannon = Iron Wall
+|items = Rich Cat
+}}
+
+'''Difficulty:''' ★☆☆☆☆
+
+'''Battle:''' Spam Royal Guard Cats. They have extremely rapid attack cycles, allowing them to pin Puffsley at the base and juggle him repeatedly without letup. The rest of his support can do basically nothing to intervene either. Even if you're unable to get him into this cycle, the rest of your cats help in holding off the onslaught until you're able to make a breakthrough.
+
+{{Lineup
+|Li'l King Dragon Cat
+|Jiangshi Cat
+|Ramen Cat
+|Quizmaster Cat
+|Lion Cat|20+60
+|Jetpack Cat|50
+|Can Can Cat|50
+|talent7 = Extra Bounties, Target Alien
+|Bullet Train Cat|50
+|Seafarer Cat|50
+|Golfer Cat|50
+|name = Lineup 4
+|cannon = Iron Wall
+|items = Rich Cat
+}}
+
+'''Difficulty:''' ★★☆☆☆
+
+'''Battle:''' Start the stage by sending out Jetpack Cats, Can Can Cats, and Seafarer Cats until you're able to secure a Double Bounty kill. Once you have enough cash, start sending out Golfer Cats too: your goal throughout this entire run is to kill the backliners as fast as humanly possible with Golfer Cat, retaining as much ground as possible in the process. This means abusing Star Peng's Warp to get two Bullet Train hits on them, saving Iron Wall for whenever Corporal Weyland/Project A warps everybody away, and managing resources to never run out of cash. When Project A gets his skull cracked open by golf balls, he'll leave behind oodles of money, so you can start spamming Lion Cats as an additional meatshield without having to worry about cash anymore. The biggest problem from then on is the frontline pressure, so do your best to defend as well as you can until things cool off.
+
+{{Lineup
+|Neo Cutter Cat
+|Li'l Dark Cat
+|Li'l Eraser Cat
+|Cameraman Cat
+|Jelly Dumpling Cat|50
+|Fried Chicken Cat|30
+|Catarzan|50
+|Soap Cat|50
+|Neo Saw Cat|50
+|name = Lineup 5
+}}
+
+'''Difficulty:''' ★★☆☆☆
+
+'''Battle:''' Spawn a Soap Cat as soon as you can: this will hold Puffsley's Comet off at the enemy base while letting the Star Pengs through. By doing this, you can easily farm up cash to start cycling Soap Cats, who will be your primary defense. They are practically immortal as long as you can consistently apply Curse on the Star Pengs using Fried Chicken Cat, thus inevitably building you a giant semi-impenetrable fortress of hygiene. Your offense comes in the form of Neo Saw Cat, Jelly Dumpling Cat and Catarzan. Out of all of them, you want to prioritize Neo Saw Cat, as they not only have insanely high DPS that shreds through Star Pengs in seconds, but also hold the lines better than your other attackers with their Warp Immunity and Resistance. Try not to run out of cash spamming Catarzans.
+
+==Missions==
+{{MissionTable
+|{{Mission|Limited Festival Invasion Missions<br>Clear the "Blue Impact" stage!|1 [[Cat Ticket]](s)|catticket|type = special}}
+|{{Mission|Limited Festival Invasion Missions<br>Clear "Blue Impact" 1 times using only 2nd Forms|3 [[Catseye]] [Legend](s)|legendeye|type = special}}
+}}
+
+==Walkthrough==
+{{Walkthrough
+|oKi3yn0Kwfc|Kartoffel|Uses a Rich Cat, Neo Saw Cat, and units above level 40 
+|3JShRaOszg4|WaffleCat|Variation of Lineup 1, uses level 50 units, Slow Beam, and has more Talents used
+}}
+
+==Gallery==
+
+==Trivia==
+*Blue Impact may be reference to the movie ''[[wikipedia:Deep Impact (film)|Deep Impact]]'' as they have similar names and for the fact that the movie features a meteorite which is very reminiscent of Puffsley's Comet.
+*Puffer Planet's Japanese name, River Pig Planet (リバーピッグプラネット), refers to how the Japanese word for pufferfish, 河豚 ''fugu'', literally translates to "river pig".
+**It may also be a reference to the video game series [[wikipedia:LittleBigPlanet|''LittleBigPlanet'']] (リトルビッグプラネット), whose name is quite similar in Japanese.
+*This stage was altered in [[Version 9.1 Update|Version 9.1]]. Before the update:
+**Puffsley's Comet spawned after 10 seconds;
+**Project A spawned after 1 minute;
+**The first wave of Star Pengs appeared after 3.3 seconds and had a delay of 20-23.3 seconds between each Star Peng;
+**The second wave of Star Pengs appeared after 90 seconds and had a delay of 16.7-20 seconds between each Star Peng;
+**The third wave of Star Pengs appeared after 163.3 seconds and had a delay of 13.3-6.7 seconds between each Star Peng;
+**The final wave of Star Pengs appeared after 223.3 seconds and had a delay of 33.3-40 seconds between each Star Peng.
+*For all intents and purposes, Puffer Planet is treated as a Deadly stage, despite being labeled Merciless.
+**The event poster (shown above) says, "Deadly Stage!"
+**It is the only Merciless [[:Category:Advent Stages|Advent Stage]] to award a gold [[Meow Medals|Meow Medal]] rather than platinum.
+**Its [[Stage Difficulties|star difficulty]] is ★9 like most of the Deadly Advent Stages, rather than ★10 or ★11 like the Merciless ones.
+**It is the only Merciless Advent Stage to be part of the limited [[Catnip Challenges]] that involve beating Advents with restrictions.
+**It is the only Merciless Advent Stage to be part of a Tier 1 [[:Category:Advent Stages#Sequential Advent Stages|Sequential Advent Stage]], appearing as a [[Continuation Stage]] in [[The Dead & The Bloated]].
+**Puffsley's Comet is the only Merciless [[:Category:Advent Bosses|Advent Boss]] to appear in [[Heavenly Tower]] and [[Infernal Tower]], which otherwise only contain the Deadly Advent Bosses.
+***The Merciless tag may be because of the [[:Category:Starred Alien Enemies|Starred Aliens]]' strength magnifications, as lowering them to meet the standards of a Deadly stage would have made it too easy with all [[Anti-Starred Alien Treasures]].
+
+==Reference==
+*https://battlecats-db.com/stage/s01215-01.html
+
+{{Advent}}

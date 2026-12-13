@@ -1,0 +1,57 @@
+---
+title: "Gold in a Coal Mine"
+source: https://battlecats.miraheze.org/wiki/Gold_in_a_Coal_Mine
+last_edited: 2026-06-13T00:16:28Z
+categories: ["Event Stages", "The Midas Touch Stages"]
+---
+
+# Gold in a Coal Mine
+
+{{EnemiesAppearing|Doge|Snache|Those Guys|Golden Doge}}
+'''Gold in a Coal Mine''' is the first stage in [[GOLD RUSH#The Midas Touch|The Midas Touch]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 30
+|enemy castle hp = 5,000 HP
+|enemies = {{Magnification|Doge|100%
+|Snache|100%
+|Those Guys|100%
+|Golden Doge|100%}}
+|boss = {{Magnification|Doge|10%}}
+|treasure = - [[Cat Capsule#Lucky Capsules|Lucky Ticket]] +1 (100%, 1 time)<br>
+- [[Cat Capsule#Lucky Capsules|Lucky Ticket]] +1 (30%, unlimited)
+|XP = 570 XP
+|width = 3,600
+|max enemies = 7
+|star = 1
+|event = [[GOLD RUSH#The Midas Touch|Golden Week]]
+|event-chapter = [[GOLD RUSH#The Midas Touch|The Midas Touch]]
+|difficulty = ★1
+|prev stage = N/A
+|next stage = [[I My Me Miner]]
+}}
+
+==Battleground==
+*Infinite [[Doge]]s (100%) spawn, delay 13.33~20 seconds<sup>400f~600f</sup>.
+*Infinite [[Snache]]s spawn, delay 13.33~26.67 seconds<sup>400f~800f</sup>.
+*5 [[Those Guys]] spawn after 13.33 seconds<sup>400f</sup>, delay 5~10 seconds<sup>150f~300f</sup>.
+*5 [[Those Guys]] spawn after 16.67 seconds<sup>500f</sup>, delay 10~20 seconds<sup>300f~600f</sup>.
+*When the base reaches 90% HP:
+**1 [[Doge]] (10%) spawns as the boss.
+**5 [[Golden Doge]]s spawn, delay 3.33~6.67 seconds<sup>100f~200f</sup>.
+**3 [[Golden Doge]]s spawn, delay 4~7.33 seconds<sup>120f~220f</sup>.
+**20 [[Those Guys]] spawn, delay 0.07 seconds<sup>2f</sup>.
+**2 [[Snache]]s spawn, delay 0.07 seconds<sup>2f</sup>.
+**2 [[Doge]]s (100%) spawn, delay 0.07 seconds<sup>2f</sup>.
+**1 [[Golden Doge]] spawns.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s01140-01.html
+
+{{Seasonal}}

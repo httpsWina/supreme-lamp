@@ -1,0 +1,71 @@
+---
+title: "The Commodore Demands a Decision (Merciless)"
+source: https://battlecats.miraheze.org/wiki/The_Commodore_Demands_a_Decision_%28Merciless%29
+last_edited: 2026-06-14T23:05:44Z
+categories: ["Articles needing strategies", "Event Stages", "Japanese Exclusive Content", "Stages with Base Barriers"]
+---
+
+# The Commodore Demands a Decision (Merciless)
+
+{{JPExclusive}}
+{{StrategyNeeded}}
+{{EnemiesAppearing|Aku Doge|General GreGory|Condemned Peng|Perry Duche|Commander Ostromeda}}
+'''The Commodore Demands a Decision (Merciless)''' is the fourth and final stage in [[Anniversary/12 1/2 Year#Please Open the Country|Please Open the Country]]. This is a [[No Continues]] stage.
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 200
+|enemy castle hp = 1,200,000 HP
+|enemies = {{Magnification|Aku Doge|500%
+|General GreGory|2,500%
+|Condemned Peng|400%
+|Commander Ostromeda|150%}}
+|boss = {{Magnification|Perry Duche|3,500%}}
+|enemies2 = {{Magnification|Aku Doge|1,000%
+|General GreGory|5,000%
+|Condemned Peng|800%
+|Commander Ostromeda|300%}}
+|boss2 = {{Magnification|Perry Duche|7,000%}}
+|treasure = - [[Road to Unification#Mechanics|War Funds]] +1,000 (100%, unlimited)
+|restriction = [[No Continues]]
+|score reward = '''1,700''': [[Catamin]] [C] +1<br>
+'''700''': 1,000,000 XP<br>
+'''500''': [[Catseye]] [Dark] +1
+|XP = 3,800 XP
+|width = 5,800
+|max enemies = 10
+|star = 2
+|event-chapter = [[Anniversary/12 1/2 Year#Please Open the Country|Please Open the Country]]
+|difficulty = ★10
+|prev stage = [[The Commodore Demands a Decision (Deadly)]]
+|next stage = N/A
+}}
+
+==Rules==
+{{StageRule|12thAnni}}
+
+==Battleground==
+*The enemy base is protected by a [[Base Barrier]] until the boss is defeated.
+*7 [[Aku Doge]]s spawn after 10 seconds<sup>300f</sup>, delay 10~16.67 seconds<sup>300f~500f</sup>.
+*1 [[General GreGory]] spawns after 16.67 seconds<sup>500f</sup>.
+*1 [[Condemned Peng]] spawns after 34.67 seconds<sup>1,040f</sup>.
+*When the base reaches 99% HP:
+**1 [[Perry Duche]] spawns as the boss.
+**1 [[Aku Doge]] spawns.
+**5 [[Aku Doge]]s spawn after 10 seconds<sup>300f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.
+**4 [[General GreGory|General GreGories]] spawn after 13.33 seconds<sup>400f</sup>, delay 26.67~33.33 seconds<sup>800f~1,000f</sup>.
+**2 [[Condemned Peng]]s spawn after 23.33 seconds<sup>700f</sup>, delay 46.67 seconds<sup>1,400f</sup>.
+**3 [[Aku Doge]]s spawn after 33.33 seconds<sup>1,000f</sup>, delay 33.33 seconds<sup>1,000f</sup>.
+**1 [[Commander Ostromeda]] spawns after 34.67 seconds<sup>1,040f</sup>.
+**1 [[Condemned Peng]] spawns after 46.67 seconds<sup>1,400f</sup>.
+**2 [[Aku Doge]]s spawn after 60 seconds<sup>1,800f</sup>, delay 10~20 seconds<sup>300f~600f</sup>.
+
+==Strategy==
+-
+
+==Reference==
+*https://battlecats-db.com/stage/s01401-04.html
+
+{{Anniversary}}

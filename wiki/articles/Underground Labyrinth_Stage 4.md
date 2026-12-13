@@ -1,0 +1,45 @@
+---
+title: "Underground Labyrinth/Stage 4"
+source: https://battlecats.miraheze.org/wiki/Underground_Labyrinth/Stage_4
+last_edited: 2026-10-08T16:48:07Z
+categories: ["Underground Labyrinth stages"]
+---
+
+# Underground Labyrinth/Stage 4
+
+{{EnemiesAppearing|Doge Dark|Mooth|Squire Rel|Shadow Boxer K}}
+'''Stage 4''' is the fourth stage in [[Underground Labyrinth]].
+
+{{Stage Info
+|stage name = 
+|stage location = 
+|enemy castle hp = 200,000 HP
+|enemies = {{Magnification|Doge Dark|200%
+|Mooth|1,200%
+|Squire Rel|1,200%
+|Shadow Boxer K|150%}}
+|boss = {{Magnification|Doge Dark|200%}}
+|width = 5,000
+|max enemies = 20
+|event-chapter = [[Underground Labyrinth]]
+|prev stage = [[Underground Labyrinth/Stage 3|Stage 3]]
+|next stage = [[Underground Labyrinth/Stage 5|Stage 5]]
+}}
+
+==Battleground==
+*3 [[Doge Dark]]s spawn after 13.33 seconds<sup>400f</sup>, delay 13.33~16.67 seconds<sup>400f~500f</sup>.
+*1 [[Mooth]] spawns after 23.33 seconds<sup>700f</sup>.
+*Infinite [[Squire Rel]]s spawn after 33.33 seconds<sup>1,000f</sup>, delay 6.67~10 seconds<sup>200f~300f</sup>.
+*When the base reaches 99% HP:
+**1 [[Doge Dark]] spawns as the boss.
+**1 [[Shadow Boxer K]] spawns after 6.67 seconds<sup>200f</sup>.
+**Infinite [[Doge Dark]]s spawn, delay 23.33~26.67 seconds<sup>700f~800f</sup>.
+**1 [[Mooth]] spawns.
+
+==Strategy==
+The Shadow Boxer K is at a pretty low magnification, so this shouldn't be too hard. Running a singular meatshield isn't too bad of an idea here.
+
+==Reference==
+*https://battlecats-db.com/stage/s33000-04.html
+
+{{SpecialStages List}}

@@ -1,0 +1,56 @@
+---
+title: "Super Smash Families"
+source: https://battlecats.miraheze.org/wiki/Super_Smash_Families
+last_edited: 2025-11-06T07:06:02Z
+categories: ["Malevolent Stages"]
+---
+
+# Super Smash Families
+
+'''Super Smash Families''' (大乱闘極悪ファミリーズ ''Dai Rantō Gokuaku Famirīzu'', '''Big Brawl Malevolent Families''') is a set of special stages that was added in [[Version 13.4 Update|Version 13.4]] and appears on the '''16th''' day of every month. It is unlocked after clearing all 9 [[:Category:Malevolent Stages|Malevolent Stages]], and serves as the Malevolent equivalent of [[Clan of the Maniacs]]. The 1st stage drops 1 [[Cat Capsule|Rare Ticket]] when cleared for the first time, while the 2nd stage drops 2 Rare Tickets on first clear.
+
+==List of Stages==
+{| border="0" cellpadding="1" cellspacing="1" class="article-table"
+|-
+! rowspan="2" scope="row" |
+! rowspan="2" scope="col" | 
+! rowspan="2" scope="col" | 
+! colspan="2" scope="col" style="text-align: center; min-width: 210px; line-height: 20px;" |'''Difficulty'''<br>{{Stars|2048}}
+|-
+! scope="col" | Translation
+! scope="col" | Energy
+|-
+! scope="row"|Stage 1
+|
+|
+|Heinous Injustice Godlike
+|100 {{EnergyIcon}}
+|-
+! scope="row"|Stage 2
+|
+|
+|Malevolent Cruelty Godlike
+|100 {{EnergyIcon}}
+|}
+
+==Appears==
+===English Version===
+*The 16th day in every month
+*First appearance: June 16th, 2024
+
+===Japanese Version===
+*The 16th day in every month
+*First appearance: May 16th, 2024
+
+==Trivia==
+*Super Smash Families is a reference to [[wikipedia:Super Smash Bros.|''Super Smash Bros.'']]
+**The event's Japanese name, Big Brawl Malevolent Families (大乱闘極悪ファミリーズ ''Dai Rantō Gokuaku Famirīzu''), instead references ''Big Brawl Smash Brothers'' (大乱闘スマッシュブラザーズ ''Dai Rantō Sumasshu Burazāzu''), the Japanese name of Super Smash Bros.
+*The "Road" in both stages' names appears to be the result of a mistranslation. The Japanese names of [[Treacherous Road (Brutal)|Treacherous Road]] (悪逆無道 ''Akugyaku Mudō'') and [[Heinous Road (Brutal)|Heinous Road]] (極悪非道 ''Gokuaku Hidō'') are four-kanji set phrases that refer to extreme evil and roughly translate to "Heinous Injustice" and "Malevolent Cruelty", respectively, but the words 無道 ''mudō'' (injustice) and 非道 ''hidō'' (cruelty; inhumanity) contain 道, the kanji for "path", "way" or "road", which seems to be where the "Road" in the stages' English names comes from.
+
+==See Also==
+*[[Clan of the Maniacs]]
+
+==Reference==
+*https://battlecats-db.com/stage/s01376.html
+
+{{SpecialStages List}}

@@ -1,0 +1,45 @@
+---
+title: "Underground Labyrinth/Stage 66"
+source: https://battlecats.miraheze.org/wiki/Underground_Labyrinth/Stage_66
+last_edited: 2025-02-24T07:22:16Z
+categories: ["Underground Labyrinth stages"]
+---
+
+# Underground Labyrinth/Stage 66
+
+{{EnemiesAppearing|Brollow|Cyberhorn|Corporal Weyland}}
+'''Stage 66''' is the 66th stage in [[Underground Labyrinth]].
+
+{{Stage Info
+|stage name = 
+|stage location = 
+|enemy castle hp = 800,000 HP
+|enemies = {{Magnification|Brollow|100%
+|Cyberhorn|800%}}
+|boss = {{Magnification|Corporal Weyland|1,100%}}
+|width = 5,400
+|max enemies = 10
+|star = 1
+|event-chapter = [[Underground Labyrinth]]
+|prev stage = [[Underground Labyrinth/Stage 65|Stage 65]]
+|next stage = [[Underground Labyrinth/Stage 67|Stage 67]]
+}}
+
+==Battleground==
+*3 [[Brollow]]s spawn after 16.67 seconds<sup>500f</sup>, delay 23.33~26.67 seconds<sup>700f~800f</sup>.
+*2 [[Brollow]]s spawn after 30 seconds<sup>900f</sup>, delay 16.67~20 seconds<sup>500f~600f</sup>.
+*2 [[Brollow]]s spawn after 56.67 seconds<sup>1,700f</sup>, delay 3.33~6.67 seconds<sup>100f~200f</sup>.
+*When the base reaches 99% HP:
+**1 [[Corporal Weyland]] spawns as the boss.
+**1 [[Cyberhorn]] spawns.
+**1 [[Brollow]] spawns after 13.33 seconds<sup>400f</sup>.
+**2 [[Brollow]]s spawn after 33.33 seconds<sup>1,000f</sup>, delay 2~4 seconds<sup>60f~120f</sup>.
+**2 [[Brollow]]s spawn after 66.67 seconds<sup>2,000f</sup>, delay 2~4 seconds<sup>60f~120f</sup>.
+
+==Strategy==
+As long as you have a decent way to deal with Cyberhorn here, the stage poses little additional threat.
+
+==Reference==
+*https://battlecats-db.com/stage/s33000-66.html
+
+{{SpecialStages List}}

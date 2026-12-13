@@ -1,0 +1,40 @@
+---
+title: "Suddenly 4th Place"
+source: https://battlecats.miraheze.org/wiki/Suddenly_4th_Place
+last_edited: 2025-12-29T12:20:43Z
+categories: ["Event Stages"]
+---
+
+# Suddenly 4th Place
+
+{{EnemiesAppearing|B.B.Bunny}}
+'''Suddenly 4th Place''' is the second stage in [[Lunar New Year#Top 5 Most Seen Enemies, 2023!|Top 5 Most Seen Enemies, 2023!]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 30
+|enemy castle hp = 5,000 HP
+|boss = {{Magnification|B.B.Bunny|100%}}
+|treasure = - 4 XP (100%, unlimited)
+|XP = 570 XP
+|width = 5,500
+|max enemies = 15
+|star = 1
+|event-chapter = [[Lunar New Year#Top 5 Most Seen Enemies, 2023!|Top 5 Most Seen Enemies, 2023!]]
+|difficulty = ★1
+|prev stage = [[Inadvertently 5th Place]]
+|next stage = [[Eternally 3rd Place]]
+}}
+
+==Battleground==
+*1 [[B.B.Bunny]] spawns as the boss after 3.33 seconds<sup>100f</sup>.
+
+==Strategy==
+An incredibly easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win, or simply any units in general.
+
+==Reference==
+*https://battlecats-db.com/stage/s01365-02.html
+
+{{SpecialStages List}}

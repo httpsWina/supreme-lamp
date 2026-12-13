@@ -1,0 +1,60 @@
+---
+title: "Shallow Sea Green"
+source: https://battlecats.miraheze.org/wiki/Shallow_Sea_Green
+last_edited: 2026-12-03T18:59:05Z
+categories: ["Sub-chapter 52 Stages", "Uncanny Legends Stages"]
+---
+
+# Shallow Sea Green
+
+{{EnemiesAppearing|Kroxo|Mistress Celeboodle|Sir Metal Seal}}
+'''Shallow Sea Green''' is the second stage in [[The Endless Wood]]. This stage is a remake of [[Deep Ocean Blue]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 175
+|enemy castle hp = 1,000,000 HP
+|enemies = {{Magnification|Kroxo|2,400%
+|Mistress Celeboodle|1,200%
+|Sir Metal Seal|300%}}
+|enemies2 = {{Magnification|Kroxo|3,600%
+|Mistress Celeboodle|1,800%
+|Sir Metal Seal|450%}}
+|enemies3 = {{Magnification|Kroxo|4,800%
+|Mistress Celeboodle|2,400%
+|Sir Metal Seal|600%}}
+|treasure = - [[Battle Items#Speed Up|Speed Up]] +1 (1%, unlimited)
+|XP = 6,650 XP
+|width = 4,800
+|max enemies = 8
+|star = 4
+|sub-chapter = [[The Endless Wood]]
+|difficulty = ★10
+|prev stage = [[Kosamin Ruins]]
+|next stage = [[Playing Bandits]]
+}}
+
+==Battleground==
+*Infinite [[Kroxo]]s spawn, delay 6.67~10 seconds<sup>200f~300f</sup>.
+*Infinite [[Kroxo]]s spawn after 20 seconds<sup>600f</sup>, delay 6.67~10 seconds<sup>200f~300f</sup>.
+*Infinite [[Mistress Celeboodle]]s spawn, delay 13.33~20 seconds<sup>400f~600f</sup>.
+*3 [[Sir Metal Seal]]s spawn after 40 seconds<sup>1,200f</sup>, delay 40~60 seconds<sup>1,200f~1,800f</sup>.
+
+==Strategy==
+All you need are 2-3 meatshields and 2-3 attackers for the peons and as many [[:Category:Anti-Metal Cats|anti-Metals]] as possible for the Sir Metal Seals. [[Crazed Gross Cat (Super Rare Cat)|Manic Macho Legs]] and [[:Category:Long Distance Cats|Long Distance Cats]] like [[Red Riding Mina (Special Cat)|Awakened Mina]] and others are particularly useful for hitting the peons before they reach the frontlines.
+
+While the alien supports seem to be hard to deal with, they are actually quite manageable. With there being no enemies over 201 range, [[Wheel Cat (Rare Cat)|Chill Cat]] can easily deal with them thanks to his high damage and quick attack rate if you are doing your best to prevent the Sir Metal Seals from pushing.
+
+On 4-Crown, it is possible to use a level 50 [[Bahamut Cat (Special Cat)|Awakened Bahamut Cat]] (recommended to be talented, but not needed) to rush this stage. Send out [[Rover Cat (Rare Cat)|Catellites]], have them take care of the Celeboodles, then send out Bahamut and spam all of your lineup to quickly destroy the enemy base before Sir Metal Seal manages to block the path.
+
+== Recommended Ubers: ==
+[[Princess Kaguya (Uber Rare Cat)|Ultra Kaguya:]]With her newfound [[Metal Killer]] ability kaguya can own this stage easily at even 3* difficulty thanks to metal killer being percantage based ability, thanks to her slow she can also stall sir metal seal if you get lucky homever she is more likely to outright kill it rather than slow it, its recommended to bring research combos to boost her spamability.
+
+[[Agent Staal (Uber Rare Cat)|Edgemaster Staal:]]Staal with his extremely fast attack speed,mini waves,slow and really good stats can help a lot here, thanks to his fast attack speed he can consistantly crit and slow metal seals while keeping the peons off himself, it is advised to bring critical rate up combos to increase his performance such as [[Miracle Performance (Combo)|Miracle performance]].
+
+==Reference==
+*https://battlecats-db.com/stage/s13002-02.html
+
+{{LegendStages}}

@@ -1,0 +1,55 @@
+---
+title: "Auto-Walk Labyrinth"
+source: https://battlecats.miraheze.org/wiki/Auto-Walk_Labyrinth
+last_edited: 2026-12-12T13:51:15Z
+categories: ["Sub-chapter 115 Stages", "Zero Legends Stages"]
+---
+
+# Auto-Walk Labyrinth
+
+{{EnemiesAppearing|Metal One Horn|Super Metal Hippoe|Prof. Owlbrowley|Diabrollow}}
+'''Auto-Walk Labyrinth''' is the third stage in [[En Garde Shrine]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 240
+|enemy castle hp = 1,200,000 HP
+|enemies = {{Magnification|Metal One Horn|300%
+|Prof. Owlbrowley|100%
+|Diabrollow|100%
+|Super Metal Hippoe|300%}}
+|boss = {{Magnification|Super Metal Hippoe|300%}}
+|treasure = - [[Battle Items#Cat Jobs|Cat Jobs]] +1 (1%, unlimited)
+|XP = 13,680 XP
+|width = 4,700
+|max enemies = 4
+|star = 2
+|sub-chapter = [[En Garde Shrine]]
+|difficulty = ★11
+|prev stage = [[Tender Trap]]
+|next stage = [[Cheerful Heretic]]
+|enemies2={{Magnification|Metal One Horn|360%
+|Prof. Owlbrowley|120%
+|Diabrollow|120%
+|Super Metal Hippoe|360%}}|boss2={{Magnification|Super Metal Hippoe|360%}}}}
+
+==Battleground==
+*1 [[Metal One Horn]] spawns after 3.33 seconds<sup>100f</sup>.
+*1 [[Super Metal Hippoe]] spawns as the boss after 40 seconds<sup>1,200f</sup>.
+*6 [[Prof. Owlbrowley]]s spawn after 53.33 seconds<sup>1,600f</sup>, delay 33.33~40 seconds<sup>1,000f~1,200f</sup>.
+*7 [[Diabrollow]]s spawn after 66.67 seconds<sup>2,000f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+*3 [[Super Metal Hippoe]]s spawn after 76.67 seconds<sup>2,300f</sup>, delay 33.33~40 seconds<sup>1,000f~1,200f</sup>.
+*When the base reaches 99% HP:
+**1 [[Prof. Owlbrowley]] spawns.
+
+==Strategy==
+This level probably would've been hard, but [[Cheerleader Cat (Super Rare Cat)|Soba Cat]] one-shots Super Metal Hippoe at level 44, drastically reducing the difficulty of this level. The name of the game here is being able to consistantly get Soba hits onto the Super Metal Hippoes as things get more chaotic over time. [[Kotatsu Cat (Super Rare Cat)|Octopus Cat]] is great here to block Diabrollow's knockback Mini-Waves, while [[Curling Cat (Rare Cat)|Green Shell Cat]] is a good option to stall everything at the front.
+
+The basic strategy is to just use [[Master Uril (Special Cat)|Esoteric Uril]] to kill the Diabrollows quickly, allowing Soba Cat to quickly Crit the Super Metal Hippoes.
+
+==Reference==
+*https://battlecats-db.com/stage/s34016-03.html
+
+{{LegendStages}}

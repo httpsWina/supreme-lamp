@@ -1,0 +1,445 @@
+---
+title: "Aku Researcher (Rare Cat)"
+source: https://battlecats.miraheze.org/wiki/Aku_Researcher_%28Rare_Cat%29
+last_edited: 2026-11-12T20:53:48Z
+rendered: true
+wikitext: articles/Aku Researcher (Rare Cat).md
+---
+
+# Aku Researcher (Rare Cat) (rendered)
+
+*Computed sections only (stats, costs, evolution, talents). Strategy, description and trivia are in the wikitext copy.*
+
+## Evolution
+
+Evolves into **Evil Aku Researcher** at level 10.
+
+Evolves into **Cat Researcher** when obtained from Fury of Hell (Merciless) (guaranteed to drop) and is level 20 or above.
+
+## Cost
+
+- Chapter 1: 360¢
+- Chapter 2: 540¢
+- Chapter 3: 720¢
+
+## Upgrade Cost
+
+| | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0x | 0 | 3,500 | 6,200 | 9,800 | 14,300 | 19,700 | 26,000 | 33,200 | 41,300 | 50,300 | 204,300 |
+| 1x | 4,000 | 7,000 | 12,400 | 19,600 | 28,600 | 39,400 | 52,000 | 66,400 | 82,600 | 100,600 | 412,600 |
+| 2x | 6,000 | 10,500 | 18,600 | 29,400 | 42,900 | 59,100 | 78,000 | 99,600 | 123,900 | 150,900 | 618,900 |
+| 3x | 7,000 | 12,250 | 21,700 | 34,300 | 50,050 | 68,950 | 91,000 | 116,200 | 144,550 | 176,050 | 722,050 |
+| 4x | 8,000 | 14,000 | 24,800 | 39,200 | 57,200 | 78,800 | 104,000 | 132,800 | 165,200 | 201,200 | 825,200 |
+| Total XP Cost | | | | | | | | | | | 2,783,050 |
+
+- *Level 30-59 upgrades cost Catseyes: 30-44 and 50-54 = 1 Catseye, 45-49 and 55-59 = 2 Catseyes*
+
+## Stats
+
+**[Tab: Standard]**
+
+**Aku Researcher**
+
+Health
+
+200 HP
+
+Attack Power
+
+38 damage
+(32.57 DPS)
+
+Attack Range
+
+400
+
+Attack Frequency
+
+35f 1.17 seconds
+
+Movement Speed
+
+10
+
+Knockback
+
+100 times
+
+Attack Animation
+
+6f 0.2s
+(8f 0.27s backswing)
+
+Recharge Time
+
+28 ~ 19.2 seconds
+
+Health (Lv.30)
+
+3,400 HP
+
+Attack Power (Lv.30)
+
+645 damage
+(552.86 DPS)
+
+Attack Type
+
+[Single Attack]
+
+Special Abilities
+
+[Critical] 6% chance to perform a Critical Hit
+[Shield Piercing] 15% chance to instantly pierce Shields
+
+**Evil Aku Researcher**
+
+Health (Lv.30)
+
+6,800 HP
+
+Attack Power (Lv.30)
+
+885 damage
+(758.57 DPS)
+
+Attack Range
+
+400
+
+Attack Frequency
+
+35f 1.17 seconds
+
+Movement Speed
+
+10
+
+Knockback
+
+100 times
+
+Attack Animation
+
+6f 0.2s
+(8f 0.27s backswing)
+
+Recharge Time
+
+28 ~ 19.2 seconds
+
+Attack Type
+
+[Single Attack]
+
+Special Abilities
+
+[Critical] 6% chance to perform a Critical Hit
+[Shield Piercing] 15% chance to instantly pierce Shields
+
+**Cat Researcher**
+
+Health (Lv.30)
+
+10,200 HP
+
+Attack Power (Lv.30)
+
+885 damage
+(1,896.43 DPS)
+
+Attack Range
+
+400
+
+Attack Frequency
+
+14f 0.47 seconds
+
+Movement Speed
+
+33
+
+Knockback
+
+100 times
+
+Attack Animation
+
+6f 0.2s
+(8f 0.27s backswing)
+
+Recharge Time
+
+28 ~ 19.2 seconds
+
+Lv.MAX
+
+Lv.50
+
+Attack Type
+
+[Single Attack]
+
+Special Abilities
+
+[Critical] 6% chance to perform a Critical Hit
+[Shield Piercing] 15% chance to instantly pierce Shields
+
+**First stats are 1st form's initial; other stats include 300% Empire of Cats Treasures.*
+
+**Recharge time may vary based on Treasures and Research upgrades.*
+
+**Attack Frequency is time from the start of an attack to the start of the next attack. See Attack Timings for more information.*
+
+**For units with multi-hit attacks, attack animation is the part of the animation leading up to the first hit, and backswing is the part of the animation after the last hit.*
+
+**This only includes raw data. If you want to include extra modifiers such as Talents, Fruit Treasures and abilities then you should use the detailed tab or the Cat Stats Tool. See this section for how these stats are calculated.*
+
+**[Tab: Detailed]**
+
+| Stats Modifier | | | |
+| --- | --- | --- | --- |
+| Level | | Decimal Places **[DPS]** | |
+| Health Treasure | | Attack Treasure | |
+| Abilities | | Durations | |
+
+Aku Researcher
+
+Health Buff (%)
+
+Attack Buff (%)
+
+Level
+
+HP
+
+AP
+
+DPS
+
+Attack Cycle
+
+35
+
+Base
+
+200
+
+38
+
+32.57
+
+Foreswing
+
+6
+
+Backswing
+
+8
+
+30
+
+3,400
+
+645
+
+552.86
+
+Attack CD
+
+29
+
+Attack Type
+
+Knockbacks
+
+Range
+
+Speed
+
+Recharge
+
+Cost
+
+Single
+
+100
+
+400
+
+10
+
+28 ~ 19.2 seconds
+
+360/540/720¢
+
+Abilities
+
+[Critical] 6% chance to perform a Critical Hit
+[Shield Piercing] 15% chance to instantly pierce Shields
+
+Evil Aku Researcher
+
+Health Buff (%)
+
+Attack Buff (%)
+
+Level
+
+HP
+
+AP
+
+DPS
+
+Attack Cycle
+
+35
+
+Base
+
+400
+
+52
+
+44.57
+
+Foreswing
+
+6
+
+Backswing
+
+8
+
+30
+
+6,800
+
+885
+
+758.57
+
+Attack CD
+
+29
+
+Attack Type
+
+Knockbacks
+
+Range
+
+Speed
+
+Recharge
+
+Cost
+
+Single
+
+100
+
+400
+
+10
+
+28 ~ 19.2 seconds
+
+360/540/720¢
+
+Abilities
+
+[Critical] 6% chance to perform a Critical Hit
+[Shield Piercing] 15% chance to instantly pierce Shields
+
+Cat Researcher
+
+Health Buff (%)
+
+Attack Buff (%)
+
+Level
+
+HP
+
+AP
+
+DPS
+
+Attack Cycle
+
+14
+
+Base
+
+600
+
+52
+
+111.43
+
+Foreswing
+
+6
+
+Backswing
+
+8
+
+30
+
+10,200
+
+885
+
+1,896.43
+
+Attack CD
+
+0
+
+Attack Type
+
+Knockbacks
+
+Range
+
+Speed
+
+Recharge
+
+Cost
+
+Single
+
+100
+
+400
+
+33
+
+28 ~ 19.2 seconds
+
+360/540/720¢
+
+Abilities
+
+Lv.MAX
+
+[Critical] 6% chance to perform a Critical Hit
+[Shield Piercing] 15% chance to instantly pierce Shields
+
+Lv.50
+
+**Attack Cycle is time from the start of an attack to the start of the next attack. See Attack Timings for more information.*
+
+**Cost lists deploy costs in Chapters 1, 2 and 3 of Empire of Cats. Most other stages use Empire of Cats Chapter 2 costs.*
+
+**Health and Attack Buff apply percentage increases to their respective stats for effects such as Talents and Cat Combos.*
+
+**Defense Orb increases HP by the provided percentage, while Attack Orb adds a multiple of the unit's raw base damage. See Talent Orbs for more information on their effects.*
+
+**To calculate effective stats including abilities or to compare with other units, see the Cat Stats Tool.*

@@ -1,0 +1,66 @@
+---
+title: "Bone Dry Gardens"
+source: https://battlecats.miraheze.org/wiki/Bone_Dry_Gardens
+last_edited: 2024-10-11T03:22:45Z
+categories: ["Stories of Legend Stages", "Sub-chapter 2 Stages"]
+---
+
+# Bone Dry Gardens
+
+{{EnemiesAppearing|Doge|Snache|Those Guys|Doge Dark}}
+'''Bone Dry Gardens''' is the seventh stage in [[Passion Land]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 80
+|enemy castle hp = 150,000 HP
+|enemies = {{Magnification|Doge|400%
+|Snache|400%
+|Those Guys|100%
+|Doge Dark|100%}}
+|enemies2 = {{Magnification|Doge|600%
+|Snache|600%
+|Those Guys|150%
+|Doge Dark|150%}}
+|enemies3 = {{Magnification|Doge|800%
+|Snache|800%
+|Those Guys|200%
+|Doge Dark|200%}}
+|enemies4 = {{Magnification|Doge|1,200%
+|Snache|1,200%
+|Those Guys|300%
+|Doge Dark|300%}}
+|treasure = - 12,000 XP (5%, unlimited)
+|XP = 1,520 XP
+|width = 5,200
+|max enemies = 10
+|star = 4
+|sub-chapter = [[Passion Land]]
+|difficulty = ★3
+|prev stage = [[Churros Night]]
+|next stage = [[Tapas Desert]]
+}}
+
+==Battleground==
+*Infinite [[Doge]]s spawn, delay 3~20 seconds<sup>90f~600f</sup>.
+*Infinite [[Snache]]s spawn, delay 3~20 seconds<sup>90f~600f</sup>.
+*Infinite [[Those Guys]] spawn after 40 seconds<sup>1,200f</sup>, delay 3~20 seconds<sup>90f~600f</sup>.
+*Infinite [[Doge Dark]]s spawn after 20 seconds<sup>600f</sup>, delay 33.33~40 seconds<sup>1,000f~1,200f</sup>.
+*When the base reaches 99% HP:
+**Infinite [[Doge Dark]]s spawn, delay 20~26.67 seconds<sup>600f~800f</sup>.
+**3 [[Doge Dark]]s spawn, delay 0.67~2 seconds<sup>20f~60f</sup>.
+
+==Strategy==
+Use long-range attackers or cats that deal a lot of damage in a single hit ([[Lizard Cat (Normal Cat)|Dragon Cat/Lizard Cat]] for example) to be able to knockback the Doge Darks to hinder them from moving forward. Continue spawning ranged attackers and the base will be open to attacks once you have killed enough of the Doge Darks.
+
+==Walkthrough==
+{{Walkthrough
+|vfUFbXvj9A4|GameMovie.net|
+}}
+
+==Reference==
+*https://battlecats-db.com/stage/s00001-07.html
+
+{{LegendStages}}

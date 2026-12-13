@@ -1,0 +1,62 @@
+---
+title: "Funky"
+source: https://battlecats.miraheze.org/wiki/Funky
+last_edited: 2024-09-19T01:12:50Z
+categories: ["Betakkuma", "Collaboration Stages", "English Exclusive Content"]
+---
+
+# Funky
+
+{{ENExclusive}}
+{{EnemiesAppearing|Squire Rel|Betakkuma}}
+'''Funky''' is the third and final stage in [[Betakkuma Collaboration Event#Groove Like A Bear|Groove Like A Bear]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 100
+|enemy castle hp = 20,000 HP
+|enemies = {{Magnification|Squire Rel|100%
+|Betakkuma|75%}}
+|treasure = - [[Betakkuma (Rare Cat)|Betakkuma]] (50%, 1 time)
+|XP = 3,000 XP
+|width = 5,000
+|max enemies = 30
+|star = 1
+|event = [[Betakkuma Collaboration Event]]
+|event-chapter = [[Betakkuma Collaboration Event#Groove Like A Bear|Groove Like A Bear]]
+|difficulty = ★2
+|prev stage = [[Furious]]
+|next stage = N/A
+}}
+
+==Battleground==
+*10 [[Squire Rel]]s spawn, delay 2~6 seconds<sup>60~180f</sup>.
+*Infinite [[Squire Rel]]s spawn after 40 seconds<sup>1,200f</sup>, delay 6~12 seconds<sup>180~360f</sup>.
+*1 [[Betakkuma (Enemy)|Betakkuma]] spawns after 20 seconds<sup>600f</sup>.
+*1 [[Betakkuma (Enemy)|Betakkuma]] spawns after 20.12 seconds<sup>604f</sup>.
+*1 [[Betakkuma (Enemy)|Betakkuma]] spawns after 46.67 seconds<sup>1,400f</sup>.
+*1 [[Betakkuma (Enemy)|Betakkuma]] spawns after 46.80 seconds<sup>1,404f</sup>.
+*1 [[Betakkuma (Enemy)|Betakkuma]] spawns after 70 seconds<sup>2,100f</sup>.
+*1 [[Betakkuma (Enemy)|Betakkuma]] spawns after 70.13 seconds<sup>2,104f</sup>.
+*1 [[Betakkuma (Enemy)|Betakkuma]] spawns after 70.27 seconds<sup>2,108f</sup>.
+*1 [[Betakkuma (Enemy)|Betakkuma]] spawns after 90 seconds<sup>2,700f</sup>.
+*1 [[Betakkuma (Enemy)|Betakkuma]] spawns after 90.13 seconds<sup>2,704f</sup>.
+*1 [[Betakkuma (Enemy)|Betakkuma]] spawns after 90.27 seconds<sup>2,708f</sup>.
+*1 [[Betakkuma (Enemy)|Betakkuma]] spawns after 106.67 seconds<sup>3,200f</sup>.
+*1 [[Betakkuma (Enemy)|Betakkuma]] spawns after 106.80 seconds<sup>3,204f</sup>.
+*1 [[Betakkuma (Enemy)|Betakkuma]] spawns after 106.93 seconds<sup>3,208f</sup>.
+*1 [[Betakkuma (Enemy)|Betakkuma]] spawns after 107.07 seconds<sup>3,212f</sup>.
+*1 [[Betakkuma (Enemy)|Betakkuma]] spawns after 120 seconds<sup>3,600f</sup>.
+*1 [[Betakkuma (Enemy)|Betakkuma]] spawns after 120.13 seconds<sup>3,604f</sup>.
+*1 [[Betakkuma (Enemy)|Betakkuma]] spawns after 120.27 seconds<sup>3,608f</sup>.
+*1 [[Betakkuma (Enemy)|Betakkuma]] spawns after 120.40 seconds<sup>3,612f</sup>.
+*When the base reaches 99% HP:
+**Infinite [[Betakkuma (Enemy)|Betakkumas]] spawn, delay 20~30 seconds<sup>600~900f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+{{Betakkuma}}
+{{CollaborationStages List}}

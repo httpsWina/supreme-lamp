@@ -1,0 +1,93 @@
+---
+title: "Prisoner Tank Cat (Special Cat)"
+source: https://battlecats.miraheze.org/wiki/Prisoner_Tank_Cat_%28Special_Cat%29
+last_edited: 2026-12-08T03:12:17Z
+categories: ["Anti-Zombie Cats", "Area Attack Cats", "Cat Units", "Cats with Resistant ability", "Cats with Slow Immunity", "Limited Content", "Meatshield-class Cats", "Special Cats", "Zombie Killer Cats"]
+---
+
+# Prisoner Tank Cat (Special Cat)
+
+{{LimitedContent}}
+'''Prisoner Tank Cat''' is a [[:Category:Special Cats|Special Cat]] that can be obtained from the [[Catnip Challenges]] during the [[Anniversary/14th Year|14th Anniversary]]. It was added in [[Version 16.0 Update|Version 16.0]].
+
+{{Cat Info
+|ID = 884
+|rarity = EX
+|name1 = Prisoner Tank Cat
+|name2 = Jailbreak Wall Cat
+}}
+
+==Evolution==
+Evolves into '''Jailbreak Wall Cat''' at level 10.
+
+==Strategy/Usage==
+It's easy to look at Jailbreak Wall Cat's stats and abilities and immediately assume it to be entirely outclassed by [[Wushu Cat (Rare Cat)|Shigong Cat]]. While this is true to a degree, it actually works synergistically with Shigong to create a much thicker line of meatshields, the likes of which hordes of Zombies will find very difficult to penetrate. At only Lv.36 does Jailbreak Wall Cat's effective HP surpass the base HP of a Lv.20+90 [[Tank Cat (Normal Cat)|Eraser Cat]] (26,700 HP), and at Lv.50 it ends up with a very respectable 36,450 effective HP. This HP threshold is nothing to sneeze at, as it allows Jailbreak Wall Cat to survive a surprising amount of interactions, such as a hit from [[Death Angel Z-Onel]]/[[Daboo of the Dead]], two hits from 350% [[Cadaver Bear]], as well as many smaller attacks from peons like [[Zang Roo]], [[Zir Zeal]], and [[Zory]] to name a few. Jailbreak Wall Cat's only real weakness is its low base HP, which can sometimes make it an inferior pick to [[Talents|Talented]] [[Li'l Tank Cat (Special Cat)|Li'l Eraser Cat]] in certain mixed stages. Regardless, this convicted felon's not that bad when you get to know them.
+
+{{Job|Classification = Meatshield}}
+
+==Description==
+{{Description
+|Mode = Cat
+|Number = 884
+|Type = [[:Category:Special Cats|Special Cat]]
+|Image1 = Uni884 f00.png
+|Image2 = Uni884 c00.png
+}}
+
+==Cost==
+*Chapter 1: 100¢
+*Chapter 2: 150¢
+*Chapter 3: 200¢
+{{Upgrade Cost|EX1}}
+
+==Stats==
+{{Cat Stats 1.2
+|Normal Name = Prisoner Tank Cat
+|Normal Base HP = 220
+|Normal Base AP = 6
+|Normal Range = 110
+|Normal Foreswing = 8
+|Normal Attack Cooldown = 59
+|Normal Attack Length = 28
+|Normal Speed = 8
+|Normal KB = 1
+|Normal Cost = 100
+|Normal Recharge = 260
+|Normal Attack Type = Area
+|Normal Targets = Zombie
+|Normal Abilities = {{AbilityIcon|Resistant}} [[Special Abilities#Resistant|Resistant]] to target traits<br>
+{{AbilityIcon|Zombie Killer}} [[Special Abilities#Zombie Killer|Zombie Killer]] (stops [[:Category:Zombie Enemies|Zombies]] from reviving)<br>
+{{AbilityIcon|Immune to Slow}} [[Special Abilities#Immune to Slow|Immune to Slow]]
+|Evolved Name = Jailbreak Wall Cat
+|Evolved Base HP = 270
+|Evolved Base AP = 6
+|Evolved Range = 110
+|Evolved Foreswing = 8
+|Evolved Attack Cooldown = 59
+|Evolved Attack Length = 28
+|Evolved Speed = 8
+|Evolved KB = 1
+|Evolved Cost = 100
+|Evolved Recharge = 260
+|Evolved Attack Type = Area
+|Evolved Targets = Zombie
+|Evolved Abilities = {{AbilityIcon|Resistant}} [[Special Abilities#Resistant|Resistant]] to target traits<br>
+{{AbilityIcon|Zombie Killer}} [[Special Abilities#Zombie Killer|Zombie Killer]] (stops [[:Category:Zombie Enemies|Zombies]] from reviving)<br>
+{{AbilityIcon|Immune to Slow}} [[Special Abilities#Immune to Slow|Immune to Slow]]
+|Lv.MAX = Lv.50
+|Scaling = 20x6,10x14
+|Orb = false
+}}
+
+{{UnitViewer|cat}}
+
+{{Gallery|Uni884 f00}}
+
+==Reference==
+*https://battlecats-db.com/unit/885.html
+
+----
+{{CatNav|Prisoner Girl Cat|Li'l Prisoner Cat}}
+----
+
+{{Cats}}

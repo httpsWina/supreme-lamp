@@ -1,0 +1,31 @@
+---
+title: "True Form"
+source: https://battlecats.miraheze.org/wiki/True_Form
+last_edited: 2026-12-11T20:35:16Z
+categories: ["Game Features"]
+---
+
+# True Form
+
+'''True Form''', '''Third Form''', or '''Awakened Form''' for [[:Category:Special Cats|Special Cats]], is the third form of many [[Cat Units]]. When evolving into a True Form, a cat can have an improvement in stats and possibly changes in abilities. After beating [[Into the Future]], [[Talents]] become available for certain True Form Cats. As of [[Version 13.0 Update|Version 13.0]], certain level 60 True Form [[:Category:Uber Rare Cats|Uber Rare Cats]] can further evolve into their [[Ultra Form]]s using [[Catfruit|Catfruit/Behemoth Stones]] and XP.
+
+==The Battle Cats POP!==
+Normal Cats will evolve to their True Form at level 20 in The Battle Cats POP! No other True Forms are available.
+
+==Missions==
+{{MissionTable
+|{{Mission|Unlock the True Form of any Normal Cat!<br>(Evolve a Normal Cat level 30)|20 [[Cat Food]](s)|food|type = main}}
+}}
+
+==Gallery==
+
+==Trivia==
+*Hikakin is the first [[Serial Codes|Serial Code]] Cat to have a True Form upgrade and the only unit whose True Form does not alter stats nor [[Special Abilities|abilities]].
+*[[Droid Cat (Rare Cat)|Droid Cat]] is the first Rare Cat and the first Collaboration Event Cat to have a True Form upgrade.
+*One of the possible [[Cat Shrine#Cat Fortune|Cat Fortunes]] is "Time to evolve your True Form!"
+
+==See Also==
+*[[Talents]]
+*[[Ultra Form]]
+
+{{BC Navigation}}

@@ -1,0 +1,48 @@
+---
+title: "Tinpot Trophy (Old)"
+source: https://battlecats.miraheze.org/wiki/Tinpot_Trophy_%28Old%29
+last_edited: 2025-09-15T22:58:26Z
+categories: ["Event Stages", "Removed Content", "Sliming to Victory Stages"]
+---
+
+# Tinpot Trophy (Old)
+
+{{RemovedContent}}
+{{EnemiesAppearing|Red Slug|Black Slug}}
+'''Tinpot Trophy''' is the second stage in [[Sliming to Victory#Sliming to Victory 2|Sliming to Victory]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 100
+|enemy castle hp = 20,000 HP
+|enemies = {{Magnification|Red Slug|40%}}
+|boss = {{Magnification|Black Slug|40%}}
+|treasure = - [[Cat Capsule#Lucky Capsules|Lucky Ticket]] +1 (100%, 1 time)<br>
+- [[Cat Capsule#Lucky Capsules|Lucky Ticket]] +1 (45%, unlimited)
+|XP = 1,900 XP
+|width = 4,200
+|max enemies = 8
+|star = 1
+|event-chapter = [[Sliming to Victory#Sliming to Victory 2|Sliming to Victory]]
+|difficulty = ★2
+|prev stage = [[Rainy Day Races (Old)|Rainy Day Races]]
+|next stage = [[Stormcloud Stakes (Old)|Stormcloud Stakes]]
+}}
+
+==Battleground==
+*1 [[Red Slug]] spawns after 3.33 seconds<sup>100f</sup>.
+*1 [[Red Slug]] spawns after 40 seconds<sup>1,200f</sup>.
+*1 [[Red Slug]] spawns after 70 seconds<sup>2,100f</sup>.
+*When the base reaches 99% HP:
+**1 [[Black Slug]] spawns as the boss.
+**Infinite [[Red Slug]]s spawn, delay 50~60 seconds<sup>1,500f~1,800f</sup>.
+
+==Strategy==
+The Red Sluggy can easily be countered with [[Gross Cat (Normal Cat)|Gross Cat]] and [[Ninja Cat (Special Cat)|Ninja Cat]]. The Black Sluggy can be countered the exact same way, as it is barely stronger than the Red Sluggy.
+
+==Reference==
+*https://battlecats-db.com/stage/s01142-02.html
+
+{{SpecialStages List}}

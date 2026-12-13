@@ -1,0 +1,71 @@
+---
+title: "Mesmerizing Mage Mimon"
+source: https://battlecats.miraheze.org/wiki/Mesmerizing_Mage_Mimon
+last_edited: 2026-12-08T16:55:05Z
+categories: ["Angel Enemies", "Area Attack Enemies", "Enemies with Weaken ability", "Enemy Units", "Kaijin Enemies", "Long Distance Enemies", "Surge Attack Enemies"]
+---
+
+# Mesmerizing Mage Mimon
+
+'''Mesmerizing Mage Mimon''' (魅惑の魔導士ヴィボーン, ''Miwaku no Madōshi Vibōn'', '''Enchanting Mage Vibon''') is an [[:Category:Angel Enemies|Angel]]/[[:Category:Kaijin Enemies|Kaijin]] variant of [[Grand Mage Mimon]]. She was added in [[Version 15.3 Update|Version 15.3]].
+
+{{Enemy Info
+|name = Mesmerizing Mage Mimon
+|image = E 777.png
+|first appearance = [[Temptation's Tower/Floor 30|Temptation's Tower - Floor 30]]
+|money drop = 3,000¢ - 11,850¢
+}}
+
+==Enemy==
+This dastardly herald's [[Long Distance]] level 3 [[Surge Attack]]s create an area of denial that [[Weaken]]s all cat units to 50%. If this kit happens to ring a bell, it's because she operates as a souped up version of [[Kasli the Bane (Uber Rare Cat)|Kasli, Daughter of Chaos]].
+
+Her DPS is obscene, completely shredding anything in her way, to the point where not even [[Rocker Cat (Rare Cat)|Ramen Cats]] are able to withstand the sheer brutality of her attacks for very long. There's barely any downtime to launch a counter-attack either, basically forcing you to deal with all threats before you even think about approaching her. In many ways, she's giving the Cat Army a taste of their own medicine.
+
+==Strategy==
+:''See [[Temptation's Tower/Floor 30|Temptation's Tower Floor 30]] and [[Anniversary/13 1/2 Year#Battle for True Peace|Battle for True Peace]] for strategies.''
+
+==Encounters==
+{{Collapsible}}
+This enemy has always appeared at 100% strength magnification.
+===[[Special Events|Event Stages]]===
+*[[Anniversary/13 1/2 Year#Battle For True Peace|Battle For True Peace]]:
+**[[Last Gasp of Evil]]
+**[[Rainbow Justice Incarnate]]
+*[[Temptation's Tower]]: [[Temptation's Tower/Floor 30|Floor 30]]
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = Mesmerizing Mage Mimon
+|Health = 3200000
+|Attack Power = 30000
+|Attack Range = 450
+|Attack Type = Area
+|Time Between Attacks = 201
+|Movement Speed = 4
+|Knockback = 4
+|Foreswing = 58
+|Backswing = 143
+|Ability = {{AbilityIcon|Long Distance}} [[Long Distance]] (Effective range: 300~700)<br>
+{{AbilityIcon|Weaken}} 100% chance to [[Weaken|weaken]] Cat Units to 50% for 150f <sub>5 seconds</sub><br>
+{{AbilityIcon|Surge Attacks}} 100% chance to create a level 3 [[Surge Attack]] between 450 and 750 range
+|Element = Angel/Kaijin
+}}
+
+{{UnitViewer|enemy}}
+
+==Gallery==
+
+==Trivia==
+*The name Mimon in Japanese (ヴィボーン ''Vibōn'') may be derived from ''villain'', リボーン ''ribōn'' (reborn) and ''[[Grand Mage Mimon|Mimon]]''.
+*She has the highest base health and DPS of all [[:Category:Kaijin Enemies|Kaijin Enemies]].
+**She is currently the only Kaijin Enemy to be a trait other than [[:Category:Red Enemies|Red]], [[:Category:Dark Enemies|Dark]] or [[:Category:Aku Enemies|Aku]].
+
+==Reference==
+*https://battlecats-db.com/enemy/779.html
+
+----
+{{EnemyNav|Mind-Controlled Gold Ranger|True Assassin}}
+----
+
+{{Enemies}}

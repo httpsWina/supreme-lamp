@@ -1,0 +1,105 @@
+---
+title: "Lowkey"
+source: https://battlecats.miraheze.org/wiki/Lowkey
+last_edited: 2026-12-12T15:02:57Z
+categories: ["Area Attack Enemies", "Enemies with Curse ability", "Enemy Units", "Floating Enemies", "Relic Enemies", "Uncanny Legends Enemies"]
+---
+
+# Lowkey
+
+'''Lowkey''' (古我王, ''Ko-Gaō'') is a [[:Category:Relic Enemies|Relic]]/[[:Category:Floating Enemies|Floating]] variant of [[The Face]] that appears in [[Legend Stages]]. He was added in [[Version 7.3 Update|Version 7.3]].
+
+{{Enemy Info
+|name = Lowkey
+|image = E 423.png
+|first appearance = '''UL''': [[Languid Lakeside|Sub-chapter 6 - Languid Lakeside]]
+|latest appearance = '''ZL''': [[Proposal at Sea|Sub-chapter 16 - Proposal at Sea]]
+|money drop = 3,000¢ - 11,850¢
+}}
+
+==Enemy==
+Lowkey combines attributes of The Face, [[Shy Boy]] and [[Hannya]], with high health, rapid attacks, one knockback and long range, but isn't a threat on his own due to having extremely slow movement speed and relatively low damage. He has a 100% chance of inflicting [[Curse|curse]] for 10 seconds, which combined with his range of 500 can be deadly under the right circumstances as it has full uptime.
+
+==Strategy==
+Lowkey's range immediately invalidates many [[:Category:Anti-Relic Cats|anti-Relic]]/[[:Category:Anti-Floating Cats|Floating]] options since he'll just Curse them long before they could reach him if he didn't eliminate them outright. Those that should be used should either be [[Immune to Curse]], can outrange/snipe him ([[Nerd Cat (Super Rare Cat)|Cyberpunk Cat]], [[Red Riding Mina (Special Cat)|Awakened Mina]], [[Slime Cat (Rare Cat)|Jelly Dumpling]], [[The Grateful Crane (Uber Rare Cat)|Ultima Galaxy Cosmo]], etc), or can tank him long enough to deal substantial damage like [[Crazed Fish Cat (Super Rare Cat)|Manic Island Cat]], [[Titan Cat (Normal Cat)|Jamiera]] [[Crazed Titan Cat (Super Rare Cat)|Cat]] [[Li'l Titan Cat (Special Cat)|variants]] (even if Jamiera's Knockback is disabled by Curse) and [[Elder Beast Naala (Special Cat)|Naala]]. Later on, [[Elder Mask Doron (Special Cat)|Cat Mask Doron]] can be used Freeze him while rushers like [[Idi:N (Special Cat)|Idi:N2]], [[Swimmer Cat (Super Rare Cat)|Fishman]], [[Bahamut Cat (Special Cat)|Awakened Bahamut]] and [[Superfeline (Normal Cat)|True Superfeline]] quickly whittle down his HP if there's an opening.
+
+==Description==
+{{Description
+|Mode = Enemy
+|Number = 423
+|Type = [[:Category:Relic Enemies|Relic]]/[[:Category:Floating Enemies|Floating]]
+|Image1 = Enemy icon 423.png
+|Name1 = Lowkey
+|Desc1 = Lifeform whose purpose is to drive Cats extinct.<br>Thought destroyed a milennia ago during a<br>great battle with the original Cat Army.<br>Smallest and most beautiful of the Faceoids(?)
+}}
+
+==Encounters==
+{{Collapsible}}
+===[[Uncanny Legends]]===
+*Stage 6-6: [[Languid Lakeside]] (100%)
+*Stage 7-3: [[Paper Skyscraper]] (100%)
+*Stage 8-6: [[Revolver Ridge]] (100%)
+*Stage 10-1: [[Cricket Ideology]] (100%)
+*Stage 13-5: [[Quay of Camels]] (100%)
+*Stage 18-3: [[Rocky Surface]] (100%)
+*Stage 19-4: [[Nighttime Lure]] (100%)
+*Stage 22-6: [[Smokestack to Heaven]] (100%)
+*Stage 29-1: [[Slumbering Cavern]] (100%)
+*Stage 30-6: [[Buried Hypocrisy]] (100%)
+*Stage 40-3: [[Dried Fish Market]] (100%)
+*Stage 45-2: [[Local Harvest Forecast]] (100%)
+*Stage 47-6: [[Neverending Footsteps]] (100%)
+
+===[[Zero Legends]]===
+*Stage 7-3: [[Crag of Monte Cristo]] (100%)
+*Stage 16-3: [[Proposal at Sea]] (100%)
+*Stage 21-5: [[Clock Oubliette]] (120%)
+*Stage 26-1: [[Printed Waters]] (120%)
+*Stage 31-4: [[Tree of Strife]] (120%)
+
+===[[Special Events|Event Stages]]===
+*[[Infernal Tower]]: [[Infernal Tower/Floor 40|Floor 40]] (100%)
+*[[Relic Citadel]]: [[Relic Citadel/Floor 3|Floor 3]] (100%)
+*[[Otherworld Colosseum#Cheap Labor|Otherworld Colosseum]]: [[Round 5 (Cheap Labor)|Round 5]] (100%)
+*[[Otherworld Colosseum#Special Clearance|Otherworld Colosseum]]: [[Round 5 (Special Clearance)|Round 5]] (100%)
+*[[Otherworld Colosseum#Plus One: Special|Otherworld Colosseum]]: [[Round 5 (Plus One: Special)|Round 5]] (100%)
+
+===[[Enigma Stages]]===
+*Relic Frontier: [[Frontier Shrine (Merciless)/Relic|Frontier Shrine (Merciless)]] (100%)
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = Lowkey
+|Health = 1111111
+|Attack Power = 6000
+|Attack Range = 500
+|Attack Type = Area
+|Time Between Attacks = 41
+|Movement Speed = 2
+|Knockback = 1
+|Foreswing = 24
+|Backswing = 17
+|Ability = {{AbilityIcon|Curse}} 100% chance to [[Curse|curse]] Cat Units for 300f <sub>10 seconds</sub>
+|Element = Relic/Floating
+}}
+
+{{UnitViewer|enemy}}
+
+==Gallery==
+
+==Trivia==
+*Lowkey's name may be a play on ''[[wikipedia:Loki|Loki]]'' (the Norse god of trickery) and ''low key'' (relaxed, chill or [[Languid Lakeside|languid]]).
+*Lowkey's Japanese name, ''Ko-Gaō'' (古我王), is a pun on the word ''kogao'' (小顔), meaning "small face", which is mentioned in his description. The joke is that it is spelled using the kanji 古, meaning "old", and 王, which means "king" and is found in several other [[The Face|Face]] variants' Japanese names.
+*Since [[:Category:Relic Enemies|Relics]] are occasionally associated with trees or forests, Lowkey's peeling white skin may have been inspired by the [[wikipedia:Betula papyrifera|paper birch]], which has white bark that [https://newfs.s3.amazonaws.com/taxon-images-1000s1000/Betulaceae/betula-papyrifera-ba-dcameron-a.jpg peels] in a somewhat similar way. [[Paper Skyscraper]] could further allude to this.
+*Lowkey has the lowest movement speed of all Relics and is tied with [[Loris]] for the lowest attack power of all Relics.
+*Lowkey had 1,444,444 health before [[Version 7.4 Update|Version 7.4]].
+
+==Reference==
+*https://battlecats-db.com/enemy/425.html
+
+----
+{{EnemyNav|The Red Malice|M. Ost}}
+----
+
+{{Enemies}}

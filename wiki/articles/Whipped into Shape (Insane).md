@@ -1,0 +1,58 @@
+---
+title: "Whipped into Shape (Insane)"
+source: https://battlecats.miraheze.org/wiki/Whipped_into_Shape_%28Insane%29
+last_edited: 2026-11-23T22:03:59Z
+categories: ["Awakening Stages", "Event Stages", "The Dom Awakens!"]
+---
+
+# Whipped into Shape (Insane)
+
+{{EnemiesAppearing|Doge Dark|Gory Dark|Shadow Boxer K|Dark Otter|Dober P.D|Dark Lazer}}
+'''Whipped into Shape (Insane)''' is the second and final stage in [[The Dom Awakens!]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 150
+|enemy castle hp = 630,000 HP
+|enemies = {{Magnification|Doge Dark|300%
+|Gory Dark|150%
+|Shadow Boxer K|150%
+|Dark Otter|100%
+|Dober P.D|100%}}
+|boss = {{Magnification|Dark Lazer|150%}}
+|treasure = - [[Dom Cat (Special Cat)|Dom Cat]]'s [[True Form]] (100%, 1 time)
+|XP = 4,000 XP
+|width = 4,800
+|max enemies = 10
+|star = 1
+|event-chapter = [[The Dom Awakens!]]
+|difficulty = ★8
+|prev stage = [[Whipped into Shape (Expert)]]
+|next stage = N/A
+|require = Complete [[Empire of Cats]] Chapter 2
+|occurrence = The 1st day in any month (07:00-14:00)
+The 2nd day in any month (17:00-00:00)
+}}
+
+==Battleground==
+*2 [[Doge Dark]]s spawn after 12 seconds<sup>360f</sup>, delay 8~12 seconds<sup>240f~360f</sup>.
+*3 [[Gory Dark]]s spawn after 26.67 seconds<sup>800f</sup>, delay 0.67~5.33 seconds<sup>20f~160f</sup>.
+*2 [[Shadow Boxer K]]s spawn after 26.67 seconds<sup>800f</sup>, delay 0.67~5.33 seconds<sup>20f~160f</sup>.
+*Infinite [[Dark Otter]]s spawn after 133.33 seconds<sup>4,000f</sup>, delay 66.67~80 seconds<sup>2,000f~2,400f</sup>.
+*When the base reaches 99% HP:
+**1 [[Dark Lazer (Enemy)|Dark Lazer]] spawns as the boss.
+**Infinite [[Doge Dark]]s spawn, delay 15~20 seconds<sup>450f~600f</sup>.
+**Infinite [[Doge Dark]]s spawn, delay 15~20 seconds<sup>450f~600f</sup>.
+**Infinite [[Doge Dark]]s spawn, delay 15~20 seconds<sup>450f~600f</sup>.
+**2 [[Dober P.D]]s spawn, delay 46.67 seconds<sup>1,400f</sup>.
+
+==Strategy==
+It's recommended to use 3-4 meatshields, and stall for a high level Wallet as well as other Special Cats you might have, like [[Ururun Wolf (Special Cat)|Ururun Cat]] or [[Bahamut Cat (Special Cat)|Crazed Bahamut Cat]].
+Then, spam Dark crowd-control units such as [[Cat Gunslinger (Rare Cat)|Rodeo Cat]] and any other anti-Dark ubers you might have available. [[Weightlifter Cat (Super Rare Cat)|Ring Girl Cat/Pizza Cat]] is exceptionally useful for this stage, as are [[Wave Shield|Wave Blockers]] like [[Kotatsu Cat (Super Rare Cat)|Octopus Cat]] if you happen to own them.
+
+==Reference==
+*https://battlecats-db.com/stage/s01049-02.html
+
+{{Awakening Stages}}

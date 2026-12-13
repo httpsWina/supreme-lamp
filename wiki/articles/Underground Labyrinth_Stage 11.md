@@ -1,0 +1,43 @@
+---
+title: "Underground Labyrinth/Stage 11"
+source: https://battlecats.miraheze.org/wiki/Underground_Labyrinth/Stage_11
+last_edited: 2024-09-19T03:12:32Z
+categories: ["Underground Labyrinth stages"]
+---
+
+# Underground Labyrinth/Stage 11
+
+{{EnemiesAppearing|B.B.Bunny|Pigge|Sinner Snache|St. Pigge the 2nd}}
+'''Stage 11''' is the eleventh stage in [[Underground Labyrinth]].
+
+{{Stage Info
+|stage name = 
+|stage location = 
+|enemy castle hp = 350,000 HP
+|enemies = {{Magnification|B.B.Bunny|1,800%
+|Pigge|1,800%
+|Sinner Snache|300%
+|St. Pigge the 2nd|800%}}
+|width = 4,600
+|max enemies = 20
+|event-chapter = [[Underground Labyrinth]]
+|prev stage = [[Underground Labyrinth/Stage 10|Stage 10]]
+|next stage = [[Underground Labyrinth/Stage 12|Stage 12]]
+}}
+
+==Battleground==
+*Infinite [[B.B.Bunny|B.B.Bunnies]] spawn after 13.33 seconds<sup>400f</sup>, delay 13.33~16.67 seconds<sup>400f~500f</sup>.
+*10 [[Pigge]]s spawn after 13.33 seconds<sup>400f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+*6 [[Sinner Snache]]s spawn after 20 seconds<sup>600f</sup>, delay 13.33~16.67 seconds<sup>400f~500f</sup>.
+*8 [[B.B.Bunny|B.B.Bunnies]] spawn after 26.67 seconds<sup>800f</sup>, delay 2~4 seconds<sup>60f~120f</sup>.
+*2 [[St. Pigge the 2nd]]s spawn after 33.33 seconds<sup>1,000f</sup>, delay 40 seconds<sup>1,200f</sup>.
+*3 [[Sinner Snache]]s spawn after 53.33 seconds<sup>1,600f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.
+*8 [[B.B.Bunny|B.B.Bunnies]] spawn after 66.67 seconds<sup>2,000f</sup>, delay 2~4 seconds<sup>60f~120f</sup>.
+
+==Strategy==
+The only real threat on this stage is the early Sinner Snaches, as their surges can potentially destroy your attackers. Once these are disposed of, the stage essentially transforms into an early SOL stage.
+
+==Reference==
+*https://battlecats-db.com/stage/s33000-11.html
+
+{{SpecialStages List}}

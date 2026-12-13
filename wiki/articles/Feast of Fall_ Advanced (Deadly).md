@@ -1,0 +1,56 @@
+---
+title: "Feast of Fall: Advanced (Deadly)"
+source: https://battlecats.miraheze.org/wiki/Feast_of_Fall%3A_Advanced_%28Deadly%29
+last_edited: 2026-11-22T03:12:08Z
+categories: ["Event Stages"]
+---
+
+# Feast of Fall: Advanced (Deadly)
+
+{{EnemiesAppearing|Trolly Blogger|Two Can|Chief Peng|Pigge Back|Ginger Snache|Master Da Xun|Mighty Gui Zuli}}
+'''Feast of Fall: Advanced (Deadly)''' is the third stage in [[Total War: Fall Special]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 150
+|enemy castle hp = 700,000 HP
+|enemies = {{Magnification|Trolly Blogger|200%
+|Two Can|100%
+|Chief Peng|600%
+|Pigge Back|1,200%
+|Ginger Snache|300%
+|Master Da Xun|400%}}
+|boss = {{Magnification|Mighty Gui Zuli|600%}}
+|treasure = - [[Cat Capsule|Cat Ticket]] +3 (100%, 1 time)
+|XP = 2,850 XP
+|width = 4,300
+|max enemies = 20
+|star = 1
+|event-chapter = [[Total War: Fall Special]]
+|difficulty = ★9
+|prev stage = [[Feast of Fall: Standard (Deadly)]]
+|next stage = [[Feast of Fall: Exalted (Merciless)]]
+}}
+
+==Battleground==
+*Infinite [[Trolly Blogger]]s spawn after 10 seconds<sup>300f</sup>, delay 6.67~20 seconds<sup>200f~600f</sup>.
+*1 [[Two Can]] spawns after 13.33 seconds<sup>400f</sup>.
+*3 [[Chief Peng]]s spawn after 13.33 seconds<sup>400f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+*3 [[Pigge Back]]s spawn after 100 seconds<sup>3,000f</sup>, delay 33.33~40 seconds<sup>1,000f~1,200f</sup>.
+*Infinite [[Ginger Snache]]s spawn after 40 seconds<sup>1,200f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.
+*When the base reaches 99% HP:
+**1 [[Mighty Gui Zuli]] spawns as the boss.
+**Infinite [[Chief Peng]]s spawn, delay 20~26.67 seconds<sup>600f~800f</sup>.
+**2 [[Two Can]]s spawn, delay 46.67~53.33 seconds<sup>1,400f~1,600f</sup>.
+**2 [[Master Da Xun]]s spawn, delay 53.33 seconds<sup>1,600f</sup>.
+**2 [[Master Da Xun]]s spawn, delay 53.33 seconds<sup>1,600f</sup>.
+
+==Strategy==
+Bring your usual anti-Red attackers such as [[Ancient Egg: N101 (Rare Cat)|Courier Cat]] and [[Hip Hop Cat (Super Rare Cat)|Can Can Cat]] as well as a Wave Shield for the Two Can. Master Da Xun should be the only enemy you need to watch out for.
+
+==Reference==
+*https://battlecats-db.com/stage/s01236-03.html
+
+{{SpecialStages List}}

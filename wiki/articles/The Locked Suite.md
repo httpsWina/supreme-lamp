@@ -1,0 +1,65 @@
+---
+title: "The Locked Suite"
+source: https://battlecats.miraheze.org/wiki/The_Locked_Suite
+last_edited: 2026-12-12T13:31:37Z
+categories: ["Sub-chapter 114 Stages", "Zero Legends Stages"]
+---
+
+# The Locked Suite
+
+{{EnemiesAppearing|Zoge|UltraBaaBaa|Mistress Celeboodle|Elizabeth the LVIth|Zomboe|Oldstrich}}
+'''The Locked Suite''' is the second stage in [[Cruise Ship Panic]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 200
+|enemy castle hp = 1,400,000 HP
+|enemies = {{Magnification|Zoge|300%
+|UltraBaaBaa|1,200%
+|Mistress Celeboodle|1,500%
+|Elizabeth the LVIth|2,400%
+|Zomboe|400%}}
+|boss = {{Magnification|Oldstrich|100%}}
+|treasure = - [[Battle Items#Speed Up|Speed Up]] +1 (1%, unlimited)
+|XP = 11,400 XP
+|width = 4,200
+|max enemies = 20
+|star = 2
+|sub-chapter = [[Cruise Ship Panic]]
+|difficulty = ★11
+|prev stage = [[Mysterious Captain]]
+|next stage = [[Proposal at Sea]]
+|enemies2={{Magnification|Zoge|360%
+|UltraBaaBaa|1,440%
+|Mistress Celeboodle|1,800%
+|Elizabeth the LVIth|2,880%
+|Zomboe|480%}}|boss2={{Magnification|Oldstrich|120%}}}}
+
+==Battleground==
+*Infinite [[Zoge]]s spawn after 3.33 seconds<sup>100f</sup>, delay 40~46.67 seconds<sup>1,200f~1,400f</sup>.
+*6 [[UltraBaaBaa]]s spawn after 6.67 seconds<sup>200f</sup>, delay 40~46.67 seconds<sup>1,200f~1,400f</sup>.
+*4 [[Mistress Celeboodle]]s spawn after 13.33 seconds<sup>400f</sup>, delay 46.67~53.33 seconds<sup>1,400f~1,600f</sup>.
+*1 [[Elizabeth the LVIth]] spawns after 26.67 seconds<sup>800f</sup>.
+*When the base reaches 99% HP:
+**1 [[Oldstrich]] spawns as the boss.
+**6 [[UltraBaaBaa]]s spawn after 6.67 seconds<sup>200f</sup>, delay 40~46.67 seconds<sup>1,200f~1,400f</sup>.
+**2 [[Mistress Celeboodle]]s spawn after 13.33 seconds<sup>400f</sup>, delay 46.67~53.33 seconds<sup>1,400f~1,600f</sup>.
+**5 [[Zomboe]]s spawn after 6.67 seconds<sup>200f</sup>, delay 53.33~60 seconds<sup>1,600f~1,800f</sup>.
+**1 [[Elizabeth the LVIth]] spawns after 16.67 seconds<sup>500f</sup>.
+
+==Strategy==
+Use the UltraBaaBaas' Barriers to stack a large amount of [[Vaulter Cat (Super Rare Cat)|Housewife Cats]] to kill the Oldstrich before Elizabeth spawns. The [[Ototo Corps#Breakerblast|Breakerblast]] Cannon can give you the control needed to prevent too many UltraBaaBaas from stacking up and overrunning you. Once Oldstrich is dead, kill Elizabeth with a [[Talents|Talented]] [[Bahamut Cat (Special Cat)|Awakened Bahamut Cat]] and [[Hip Hop Cat (Super Rare Cat)|Can Can Cats]] to clear the stage.
+
+==Walkthrough==
+{{Walkthrough
+|-m599_BaJNU
+|slad
+|Starts at [https://www.youtube.com/watch?v&#61;-m599_BaJNU&t&#61;2m17s 2:17]
+}}
+
+==Reference==
+*https://battlecats-db.com/stage/s34015-02.html
+
+{{LegendStages}}

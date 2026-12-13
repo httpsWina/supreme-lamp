@@ -1,0 +1,69 @@
+---
+title: "Rabbit Doge"
+source: https://battlecats.miraheze.org/wiki/Rabbit_Doge
+last_edited: 2026-10-08T17:15:35Z
+categories: ["Enemy Units", "Event Enemies", "Single Attack Enemies", "Traitless Enemies"]
+---
+
+# Rabbit Doge
+
+:''This enemy has no official name.''
+'''Rabbit Doge''' is a [[:Category:Traitless Enemies|Traitless]] enemy that appeared in [[A Colossal New Year! (2022)|A Colossal New Year!]] during New Year's 2023. It was added in [[Version 12.0 Update|Version 12.0]].
+
+{{Enemy Info
+|name = Rabbit Doge
+|image = E 631.png
+|appearance = [[A Colossal New Year! (2022)|A Colossal New Year!]]
+|money drop = 150¢ - 592¢
+}}
+
+==Enemy==
+This enemy is a Doge wearing a rabbit costume. It moves as fast as a [[Doge Dark]] but has ''slightly'' lower stats than it, making it a bit more threatening than a regular Doge. However, in its final debut levels, it is buffed to a point comparable to [[Killer Cat (Enemy)|Killer Cat]], albeit without the [[:Category:Dark Enemies|Dark]] trait.
+
+==Strategy==
+:''For strategy, see [[A Colossal New Year! (2022)/Year of the Rabbit Lv.1~10|A Colossal New Year!/Year of the Rabbit Lv.1~10]].''
+
+==Encounters==
+{{Collapsible}}
+===[[Special Events|Event Stages]]===
+*[[A Colossal New Year! (2022)|A Colossal New Year!]]:
+**[[A Colossal New Year! (2022)/Year of the Rabbit Lv.1~10|Year of the Rabbit Lv.1]] (2%)
+**[[A Colossal New Year! (2022)/Year of the Rabbit Lv.1~10|Year of the Rabbit Lv.2]] (15%)
+**[[A Colossal New Year! (2022)/Year of the Rabbit Lv.1~10|Year of the Rabbit Lv.3]] (75%)
+**[[A Colossal New Year! (2022)/Year of the Rabbit Lv.1~10|Year of the Rabbit Lv.4]] (175%)
+**[[A Colossal New Year! (2022)/Year of the Rabbit Lv.1~10|Year of the Rabbit Lv.5]] (300%)
+**[[A Colossal New Year! (2022)/Year of the Rabbit Lv.1~10|Year of the Rabbit Lv.6]] (600%)
+**[[A Colossal New Year! (2022)/Year of the Rabbit Lv.1~10|Year of the Rabbit Lv.7]] (1,200%)
+**[[A Colossal New Year! (2022)/Year of the Rabbit Lv.1~10|Year of the Rabbit Lv.8]] (1,600%)
+**[[A Colossal New Year! (2022)/Year of the Rabbit Lv.1~10|Year of the Rabbit Lv.9]] (2,000%)
+**[[A Colossal New Year! (2022)/Year of the Rabbit Lv.1~10|Year of the Rabbit Lv.MAX]] (2,500%)
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = Rabbit Doge
+|Health = 3000
+|Attack Power = 600
+|Attack Range = 110
+|Attack Type = Single
+|Time Between Attacks = 18
+|Movement Speed = 25
+|Knockback = 3
+|Foreswing = 4
+|Backswing = 14
+|Ability = -
+|Element = Traitless
+}}
+
+{{UnitViewer|enemy|bg=bg002.png}}
+
+==Gallery==
+
+==Reference==
+*https://battlecats-db.com/enemy/633.html
+
+----
+{{EnemyNav|Metafilibuster|Origin Base}}
+----
+
+{{Enemies}}

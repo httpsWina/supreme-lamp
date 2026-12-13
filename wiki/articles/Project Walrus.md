@@ -1,0 +1,57 @@
+---
+title: "Project Walrus"
+source: https://battlecats.miraheze.org/wiki/Project_Walrus
+last_edited: 2026-04-03T00:32:14Z
+categories: ["Sub-chapter 58 Stages", "Uncanny Legends Stages"]
+---
+
+# Project Walrus
+
+{{EnemiesAppearing|Star Peng|Cala Maria|Ribbo|Squire Rel}}
+'''Project Walrus''' is the second stage in [[Pararila Peninsula]]. [[Ribbo]] makes his first Uncanny Legends appearance here.
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 175
+|enemy castle hp = 800,000 HP
+|enemies = {{Magnification|Star Peng|400%
+|Cala Maria|100%
+|Ribbo|200%}}
+|boss = {{Magnification|Squire Rel|10%}}
+|enemies2 = {{Magnification|Star Peng|600%
+|Cala Maria|150%
+|Ribbo|300%}}
+|boss2 = {{Magnification|Squire Rel|15%}}
+|enemies3 = {{Magnification|Star Peng|800%
+|Cala Maria|200%
+|Ribbo|400%}}
+|boss3 = {{Magnification|Squire Rel|20%}}
+|treasure = - [[Battle Items#Speed Up|Speed Up]] +1 (1%, unlimited)
+|XP = 6,650 XP
+|width = 3,600
+|max enemies = 10
+|star = 4
+|sub-chapter = [[Pararila Peninsula]]
+|difficulty = ★10
+|prev stage = [[Escolar Coast]]
+|next stage = [[Loach Breach]]
+}}
+
+==Battleground==
+*1 [[Star Peng]] spawns.
+*When the base reaches 99% HP:
+**1 [[Squire Rel]] spawns as the boss.
+**5 [[Star Peng]]s spawn, delay 16.67~23.33 seconds<sup>500f~700f</sup>.
+**1 [[Star Peng]] spawns.
+**3 [[Cala Maria]]s spawn, delay 6.67 seconds<sup>200f</sup>.
+**1 [[Ribbo]] spawns.
+
+==Strategy==
+This stage is very simple with [[Cats of the Cosmos]] [[Treasure]]s. If you do not have these, use at least four 75¢ meatshields and use units that can halt the [[Star Peng]]s such as [[Psychocat (Rare Cat)|Corrupted Psychocat]] and [[Surfer Cat (Super Rare Cat)|Seafarer Cat]]. Stacking [[Little Leaguer Cat (Super Rare Cat)|Major Leaguer Cat]] works very well for the [[Ribbo]], and if you have [[Cat God the Great (Special Cat)|Cat God the Great]], you can use him to synchronize the enemies. If not, then the normal [[Cat Cannon]] works.
+
+==Reference==
+*https://battlecats-db.com/stage/s13008-02.html
+
+{{LegendStages}}

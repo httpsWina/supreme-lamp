@@ -1,0 +1,83 @@
+---
+title: "PONOS Campaigns/5 Years of Battle Cats Comback Campaign!"
+source: https://battlecats.miraheze.org/wiki/PONOS_Campaigns/5_Years_of_Battle_Cats_Comback_Campaign%21
+last_edited: 2025-05-14T01:07:48Z
+categories: ["Event"]
+---
+
+# PONOS Campaigns/5 Years of Battle Cats Comback Campaign!
+
+==Event Information==
+<tabber>
+Start=
+5 Years of Battle Cats Comeback Campaign<br>
+September 20th - 30th
+
+Have a friend's who's on a break from Battle Cats?<br>
+Get 'em to give the game another try and help earn awesome prizes for everyone!
+
+The more returners, the bigger the rewards for everyone!<br>
+Plus, we'll choose a few lucky players who LIKE this post will win a bonus pack including a Rare Ticket and a set of useful battle items!
+
+☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆<br>
+Download Ver. 8.9 of #BattleCats at the links below!<br>
+<nowiki>----------------------------------------------</nowiki><br>
+iOS: https://apps.apple.com/us/app/the-battle-cats/id850057092<br>
+Android: https://play.google.com/store/apps/details?id=jp.co.ponos.battlecatsen<br>
+<nowiki>----------------------------------------------</nowiki><br>
+☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆
+|-|
+75,000 Comebacks=<p></p>
+<nowiki>#</nowiki>BattleCatsComeback Update!
+
+We've reached 75,000 returning players!<br>
+Everyone will collect 4 Cat Tickets and 50,000 XP on October 11!
+
+Only a few more returners to reach our goal of 125,000 before Sept. 30 and you'll unlock a Rare Ticket and another 50,000 XP!
+
+☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆<br>
+Download Ver. 8.9 of #BattleCats at the links below!<br>
+<nowiki>----------------------------------------------</nowiki><br>
+iOS: https://apps.apple.com/us/app/the-battle-cats/id850057092<br>
+Android: https://play.google.com/store/apps/details?id=jp.co.ponos.battlecatsen<br>
+<nowiki>----------------------------------------------</nowiki><br>
+☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆
+|-|
+125,000 Comebacks=<p></p>
+Thanks to everyone who's giving Battle Cats another go!<br>
+You helped us reach 125,000 comebacks and unlocked a Rare Ticket for everyone!
+
+On October 11th at the end of the 5th Year Celebration everyone will receive<br>
+・1 Rare Ticket<br>
+・3 Normal Tickets<br>
+・100,000 XP!
+
+We'll get in contact with the 20 winners of the additional prize pack, so hit LIKE on this post to give yourself another chance to earn those extra rewards!
+
+Keep an eye on this page for more awesome events coming up soon!
+
+☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆<br>
+Download Ver. 8.9 of #BattleCats at the links below!<br>
+<nowiki>----------------------------------------------</nowiki><br>
+iOS: https://apps.apple.com/us/app/the-battle-cats/id850057092<br>
+Android: https://play.google.com/store/apps/details?id=jp.co.ponos.battlecatsen<br>
+<nowiki>----------------------------------------------</nowiki><br>
+☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆
+</tabber>
+
+==Appears==
+===English Version===
+*September 20th, 2019 to September 30th, 2019
+
+===Japanese Version===
+*December 15th, 2017 to December 31st, 2017
+
+==Gallery==
+<tabber>
+English=
+|-|
+Japanese=
+</tabber>
+
+{{BC Navigation}}
+[[category:Event]]

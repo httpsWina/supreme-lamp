@@ -1,0 +1,20 @@
+---
+title: "Citadel/Floor 9"
+source: https://battlecats.miraheze.org/wiki/Citadel/Floor_9
+last_edited: 2026-04-21T09:57:02Z
+categories: ["Disambiguations"]
+---
+
+# Citadel/Floor 9
+
+{{DisambigPage|Citadel/Floor 9}}
+:''Not to be confused with the [[Heavenly Tower/Floor 9|Heavenly Tower]] or [[Infernal Tower/Floor 9|Infernal Tower]] versions of Floor 9.''
+Citadel Floor 9 can refer to:
+*[[Red Citadel/Floor 9|Red]]
+*[[Dark Citadel/Floor 9|Dark]]
+*[[Angel Citadel/Floor 9|Angel]]
+*[[Alien Citadel/Floor 9|Alien]]
+*[[Zombie Citadel/Floor 9|Zombie]]
+*[[Traitless Citadel/Floor 9|Traitless]]
+*[[Aku Citadel/Floor 9|Aku]]
+*[[Relic Citadel/Floor 9|Relic]]

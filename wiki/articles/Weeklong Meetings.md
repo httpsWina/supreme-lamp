@@ -1,0 +1,60 @@
+---
+title: "Weeklong Meetings"
+source: https://battlecats.miraheze.org/wiki/Weeklong_Meetings
+last_edited: 2026-12-12T01:21:30Z
+categories: ["Event Stages", "Loving Labour Stages", "Monthly Stages"]
+---
+
+# Weeklong Meetings
+
+{{EnemiesAppearing|Doge|Snache|Those Guys|Jackie Peng}}
+'''Weeklong Meetings''' is the first stage in [[Loving Labor (Monthly Event)|Loving Labor]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 30
+|enemy castle hp = 10,000 HP
+|enemies = {{Magnification|Doge|100%
+|Snache|100%
+|Those Guys|100%
+|Jackie Peng|100%}}
+|enemies2 = {{Magnification|Doge|150%
+|Snache|150%
+|Those Guys|150%
+|Jackie Peng|150%}}
+|enemies3 = {{Magnification|Doge|200%
+|Snache|200%
+|Those Guys|200%
+|Jackie Peng|200%}}
+|enemies4 = {{Magnification|Doge|300%
+|Snache|300%
+|Those Guys|300%
+|Jackie Peng|300%}}
+|treasure = - [[Salaryman Cat (Rare Cat)|Salaryman Cat]] (1%, 1 time)
+|XP = 900 XP
+|width = 4,000
+|max enemies = 5
+|star = 4
+|event-chapter = [[Loving Labor (Monthly Event)|Loving Labor]]
+|difficulty = ★1
+|prev stage = N/A
+|next stage = [[Co-workers don't work]]
+}}
+
+==Battleground==
+*Infinite [[Doge]]s spawn, delay 2~8 seconds<sup>60f~240f</sup>.
+*100 [[Snache]]s spawn after 10.67 seconds<sup>320f</sup>, delay 13.33~40 seconds<sup>400f~1,200f</sup>.
+*200 [[Those Guys]] spawn after 13.33 seconds<sup>400f</sup>, delay 20~40 seconds<sup>600f~1,200f</sup>.
+*When the base reaches 70% HP:
+**10 [[Those Guys]] spawn, delay 0.07~4 seconds<sup>2f~120f</sup>.
+**3 [[Jackie Peng]]s spawn, delay 0.07~1.33 seconds<sup>2f~40f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s01009-01.html
+
+{{Monthly}}

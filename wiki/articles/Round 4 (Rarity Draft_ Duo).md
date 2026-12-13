@@ -1,0 +1,60 @@
+---
+title: "Round 4 (Rarity Draft: Duo)"
+source: https://battlecats.miraheze.org/wiki/Round_4_%28Rarity_Draft%3A_Duo%29
+last_edited: 2026-10-04T10:46:37Z
+categories: ["Articles needing strategies", "Event Stages", "No Continue Stages", "Otherworld Colosseum", "Restriction Stages"]
+---
+
+# Round 4 (Rarity Draft: Duo)
+
+{{DISPLAYTITLE:Round 4}}
+{{StrategyNeeded}}
+{{EnemiesAppearing|Mistress Celeboodle|Shibalien Elite|Angelic Gory|Cruel Angel Clionel|Winged Pigge}}
+'''Round 4''' is the fourth stage in [[Otherworld Colosseum#Rarity Draft: Duo|Otherworld Colosseum]]. This is a [[No Continues]] stage.
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 200
+|enemy castle hp = 1,900,000 HP
+|enemies = {{Magnification|Mistress Celeboodle|1,500%
+|Shibalien Elite|2,500%
+|Angelic Gory|300%
+|Winged Pigge|150%}}
+|boss = {{Magnification|Cruel Angel Clionel|100%}}
+|enemies2 = {{Magnification|Mistress Celeboodle|1,800%
+|Shibalien Elite|3,000%
+|Angelic Gory|360%
+|Winged Pigge|180%}}
+|boss2 = {{Magnification|Cruel Angel Clionel|120%}}
+|restriction = [[No Continues]]
+|XP = 3,800 XP
+|width = 5,800
+|max enemies = 20
+|star = 2
+|event-chapter = [[Otherworld Colosseum#Rarity Draft: Duo|Otherworld Colosseum]]
+|prev stage = [[Round 3 (Rarity Draft: Duo)|Round 3]]
+|next stage = [[Round 5 (Rarity Draft: Duo)|Round 5]]
+}}
+
+==Rules==
+{{ColosseumRule|Rarity Draft: Duo}}
+
+==Battleground==
+*1 [[Mistress Celeboodle]] spawns after 6.67 seconds<sup>200f</sup>.
+*20 [[Shibalien Elite]]s spawn after 10 seconds<sup>300f</sup>, delay 20~23.33 seconds<sup>600f~700f</sup>.
+*1 [[Angelic Gory]] spawns after 23.33 seconds<sup>700f</sup>.
+*1 [[Cruel Angel Clionel]] spawns as the boss after 20 seconds<sup>600f</sup>.
+*3 [[Shibalien Elite]]s spawn after 53.33 seconds<sup>1,600f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.
+*1 [[Winged Pigge]] spawns after 60 seconds<sup>1,800f</sup>.
+*1 [[Mistress Celeboodle]] spawns after 80 seconds<sup>2,400f</sup>.
+*5 [[Angelic Gory|Angelic Gories]] spawn after 86.67 seconds<sup>2,600f</sup>, delay 53.33~60 seconds<sup>1,600f~1,800f</sup>.
+
+==Strategy==
+-
+
+==Reference==
+*https://battlecats-db.com/stage/s36027-04.html
+
+{{Otherworld Colosseum}}

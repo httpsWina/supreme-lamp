@@ -1,0 +1,49 @@
+---
+title: "Bunbun Hello Cat"
+source: https://battlecats.miraheze.org/wiki/Bunbun_Hello_Cat
+last_edited: 2024-09-19T01:07:00Z
+categories: ["Collaboration Stages", "Hikakin", "Japanese Exclusive Content"]
+---
+
+# Bunbun Hello Cat
+
+{{JPExclusive}}
+{{EnemiesAppearing|Hikakin|Doge|Snache}}
+'''Bunbun Hello Cat''' is the first stage in [[Hikakin Collaboration Event#Hikakin Advent|Hikakin Advent]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 50
+|enemy castle hp = 3,000 HP
+|enemies = {{Magnification|Doge|100%
+|Snache|100%}}
+|boss = {{Magnification|Hikakin|50%}}
+|treasure = - [[Hikakin (Special Cat)|Hikakin]] (20%, 1 time)
+|XP = 1,500 XP
+|width = 3,800
+|max enemies = 6
+|star = 1
+|event = [[Hikakin Collaboration Event]]
+|event-chapter = [[Hikakin Collaboration Event#Hikakin Advent|Hikakin Advent]]
+|difficulty = ★1
+|prev stage = N/A
+|next stage = [[It's Hikakin]]
+}}
+
+==Battleground==
+*6 [[Doge]]s spawn after 5.33 seconds<sup>160f</sup>, delay 10~16.67 seconds<sup>300f~500f</sup>.
+*3 [[Snache]]s spawn after 13.33 seconds<sup>400f</sup>, delay 10~26.67 seconds<sup>300f~800f</sup>.
+*Infinite [[Snache]]s spawn after 40 seconds<sup>1,200f</sup>, delay 40~46.67 seconds<sup>1,200f~1,400f</sup>.
+*When the base reaches 90% HP:
+**1 [[Hikakin (Enemy)|Hikakin]] spawns as the boss.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s02083-01.html
+
+{{Hikakin}}
+{{CollaborationStages List}}

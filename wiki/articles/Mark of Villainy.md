@@ -1,0 +1,64 @@
+---
+title: "Mark of Villainy"
+source: https://battlecats.miraheze.org/wiki/Mark_of_Villainy
+last_edited: 2026-04-23T16:41:05Z
+categories: ["Collaboration Stages", "Rurouni Kenshin", "Timed Score Stages"]
+---
+
+# Mark of Villainy
+
+{{EnemiesAppearing|Doge|Jackie Peng|Kang Roo|Gabriel|Heavenly Hippoe|Sanosuke Sagara}}
+'''Mark of Villainy''' is the third stage in [[Rurouni Kenshin Collaboration Event#Sanosuke Sagara, Fighter for Hire|Sanosuke Sagara, Fighter for Hire]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 120
+|enemy castle hp = 100,000 HP
+|enemies = {{Magnification|Doge|400%
+|Jackie Peng|400%
+|Kang Roo|400%
+|Gabriel|100%
+|Heavenly Hippoe|100%}}
+|boss = {{Magnification|Sanosuke Sagara|100%}}
+|enemies2 = {{Magnification|Doge|600%
+|Jackie Peng|600%
+|Kang Roo|600%
+|Gabriel|150%
+|Heavenly Hippoe|150%}}
+|boss2 = {{Magnification|Sanosuke Sagara|150%}}
+|score reward = '''7,000''': 40,000 XP<br>
+'''4,000''': [[Battle Items#Speed Up|Speed Up]] +1<br>
+'''500''': [[Cat Capsule|Cat Ticket]] +1
+|XP = 3,600 XP
+|width = 4,500
+|max enemies = 12
+|star = 2
+|event = [[Rurouni Kenshin Collaboration Event]]
+|event-chapter = [[Rurouni Kenshin Collaboration Event#Sanosuke Sagara, Fighter for Hire|Sanosuke Sagara, Fighter for Hire]]
+|max clears = 1
+|difficulty = ★5
+|prev stage = [[Zanbato, the Giant Sword]]
+|next stage = [[I Won't Be Beaten!]]
+}}
+
+==Battleground==
+*Infinite [[Doge]]s spawn after 6.67 seconds<sup>200f</sup>, delay 6.67~20 seconds<sup>200f~600f</sup>.
+*5 [[Jackie Peng]]s spawn after 6.67 seconds<sup>200f</sup>, delay 13.33~16.67 seconds<sup>400f~500f</sup>.
+*3 [[Kang Roo]]s spawn after 6.67 seconds<sup>200f</sup>, delay 20 seconds<sup>600f</sup>.
+*1 [[Gabriel]] spawns after 26.67 seconds<sup>800f</sup>.
+*When the base reaches 99% HP:
+**1 [[Sanosuke Sagara (Enemy)|Sanosuke Sagara]] spawns as the boss.
+**Infinite [[Jackie Peng]]s spawn after 10 seconds<sup>300f</sup>, delay 26.67~33.33 seconds<sup>800f~1,000f</sup>.
+**5 [[Gabriel]]s spawn, delay 13.33~16.67 seconds<sup>400f~500f</sup>.
+**3 [[Heavenly Hippoe]]s spawn, delay 26.67~30 seconds<sup>800f~900f</sup>.
+
+==Strategy==
+[[Lizard Cat (Normal Cat)|Dragon Cat]] handily outranges every enemy here, and can be used to whittle down both the boss and the supporting threats with good enough meatshielding.
+
+==Reference==
+*https://battlecats-db.com/stage/s02218-03.html
+
+{{Rurouni Kenshin}}
+{{CollaborationStages List}}

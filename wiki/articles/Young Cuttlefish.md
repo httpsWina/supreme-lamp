@@ -1,0 +1,77 @@
+---
+title: "Young Cuttlefish"
+source: https://battlecats.miraheze.org/wiki/Young_Cuttlefish
+last_edited: 2026-04-21T21:08:07Z
+categories: ["Sub-chapter 54 Stages", "Uncanny Legends Stages"]
+---
+
+# Young Cuttlefish
+
+{{EnemiesAppearing|Sir Seal|Gory Dark|Relic Doge|Ginger Snache|Zroco|Zigge|Dark Otter|Loris}}
+'''Young Cuttlefish''' is the sixth and final stage in [[Barking Bay]]. [[Loris]] debuts here.
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 200
+|enemy castle hp = 1,200,000 HP
+|enemies = {{Magnification|Sir Seal|4,000%
+|Gory Dark|300%
+|Relic Doge|100%
+|Ginger Snache|500%
+|Zroco|300%
+|Zigge|300%
+|Dark Otter|250%
+|Loris|100%}}
+|boss = {{Magnification|Ginger Snache|100%}}
+|enemies2 = {{Magnification|Sir Seal|6,000%
+|Gory Dark|450%
+|Relic Doge|150%
+|Ginger Snache|750%
+|Zroco|450%
+|Zigge|450%
+|Dark Otter|375%
+|Loris|150%}}
+|boss2 = {{Magnification|Ginger Snache|150%}}
+|enemies3 = {{Magnification|Sir Seal|8,000%
+|Gory Dark|600%
+|Relic Doge|200%
+|Ginger Snache|1,000%
+|Zroco|600%
+|Zigge|600%
+|Dark Otter|500%
+|Loris|200%}}
+|boss3 = {{Magnification|Ginger Snache|200%}}
+|treasure = - [[Battle Items#Cat Jobs|Cat Jobs]] +1 (1%, unlimited)
+|XP = 7,600 XP
+|width = 4,000
+|max enemies = 8
+|star = 4
+|sub-chapter = [[Barking Bay]]
+|difficulty = ★10
+|prev stage = [[Seahorse Siren]]
+|next stage = N/A
+}}
+
+==Battleground==
+*5 [[Sir Seal]]s spawn after 10 seconds<sup>300f</sup>, delay 10~20 seconds<sup>300f~600f</sup>.
+*3 [[Gory Dark]]s spawn after 50 seconds<sup>1,500f</sup>, delay 3.33~6.67 seconds<sup>100f~200f</sup>.
+*When the base reaches 99% HP:
+**1 [[Ginger Snache]] (100%) spawns as the boss.
+**Infinite [[Relic Doge]]s spawn, delay 20~40 seconds<sup>600f~1,200f</sup>.
+**10 [[Ginger Snache]]s (500%) spawn, delay 6.67~13.33 seconds<sup>200f~400f</sup>.
+**10 [[Zroco]]s spawn, delay 13.33~20 seconds<sup>400f~600f</sup>.
+**2 [[Zigge]]s spawn, delay 50 seconds<sup>1,500f</sup>.
+**5 [[Dark Otter]]s spawn, delay 20 seconds<sup>600f</sup>.
+**3 [[Loris|Lorises]] spawn, delay 40 seconds<sup>1,200f</sup>.
+
+==Strategy==
+With a bit of luck involving the Sir Seals' spawn times, you can take advantage of the limited number of enemies at the start to stack [[:Category:Long Distance Cats|Long Distance Cats]], or more specifically [[Nerd Cat (Super Rare Cat)|Cyberpunk Cats]]. Merely reduce the number of enemies until only one Sir Seal is left and then stall using [[Tank Cat (Normal Cat)|Eraser Cats]]. Units that can freeze the Sir Seal without killing him too quickly can also work. However, such units won't be of much use during the boss fight.
+
+The [[:Category:Zombie Enemies|Zombies]] are the enemies' primary means of gaining ground, so it would be a good idea to to cancel Zigge's burrow with the [[Cat Cannon]].
+
+==Reference==
+*https://battlecats-db.com/stage/s13004-06.html
+
+{{LegendStages}}

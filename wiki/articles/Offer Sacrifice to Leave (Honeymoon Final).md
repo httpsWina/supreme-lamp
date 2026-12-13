@@ -1,0 +1,52 @@
+---
+title: "Offer Sacrifice to Leave (Honeymoon Final)"
+source: https://battlecats.miraheze.org/wiki/Offer_Sacrifice_to_Leave_%28Honeymoon_Final%29
+last_edited: 2026-06-13T00:21:21Z
+categories: ["Event Stages"]
+---
+
+# Offer Sacrifice to Leave (Honeymoon Final)
+
+{{DISPLAYTITLE:Offer Sacrifice to Leave}}
+{{EnemiesAppearing|Znache|Cerberus Kids|Celeboodle|Zory|Aku Gory}}
+'''Offer Sacrifice to Leave''' is the second stage in [[June Bride of the Devil#Weekend Honeymoon: Final|Weekend Honeymoon: Final]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 125
+|enemy castle hp = 300,000 HP
+|enemies = {{Magnification|Znache|150%
+|Cerberus Kids|200%
+|Celeboodle|200%
+|Zory|150%
+|Aku Gory|100%}}
+|boss = {{Magnification|Cerberus Kids|200%}}
+|treasure = - [[June Bride of the Devil (Event Gacha)|Holy Water]] +5 (100%, 1 time)
+|XP = 3,750 XP
+|width = 5,200
+|max enemies = 20
+|star = 1
+|event-chapter = [[June Bride of the Devil#Weekend Honeymoon: Final|Weekend Honeymoon: Final]]
+|difficulty = ★7
+|prev stage = [[Village of Sacrifice (Honeymoon Final)|Village of Sacrifice]]
+|next stage = [[Bridegroom Offering]]
+}}
+
+==Battleground==
+*Infinite [[Znache]]s spawn after 3.33 seconds<sup>100f</sup>, delay 20~23.33 seconds<sup>600f~700f</sup>.
+*Infinite [[Cerberus Kids]] spawn after 6.67 seconds<sup>200f</sup>, delay 6.67~13.33 seconds<sup>200f~400f</sup>.
+*Infinite [[Celeboodle]]s spawn after 26.67 seconds<sup>800f</sup>, delay 24~30 seconds<sup>720f~900f</sup>.
+*When the base reaches 99% HP:
+**1 [[Cerberus Kids]] spawns as the boss.
+**3 [[Zory|Zories]] spawn, delay 33.33 seconds<sup>1,000f</sup>.
+**3 [[Aku Gory|Aku Gories]] spawn, delay 30 seconds<sup>900f</sup>.
+
+==Strategy==
+There's actually no threat here that generic Area Attackers like [[Salon Cat (Rare Cat)|Paris Cat]], [[Surfer Cat (Super Rare Cat)|Castaway Cat]] or [[Ururun Wolf (Special Cat)|Ururun Cat]] can't deal with. Just bring a good amount of meatshields, [[Ototo Corps#Holy Blast|Holy Blast]] to unburrow the first and third Zories, and winning is inevitable.
+
+==Reference==
+*https://battlecats-db.com/stage/s01374-02.html
+
+{{Seasonal}}

@@ -1,0 +1,50 @@
+---
+title: "Off to Doge Castle"
+source: https://battlecats.miraheze.org/wiki/Off_to_Doge_Castle
+last_edited: 2026-06-14T23:00:11Z
+categories: ["Event Stages", "Gauntlets"]
+---
+
+# Off to Doge Castle
+
+{{EnemiesAppearing|Those Guys|Pigge|Jackie Peng|Sir Seal|St. Pigge the 2nd}}
+'''Off to Doge Castle''' is the fourth stage in [[Shadows over Doge Kingdom]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 60
+|enemy castle hp = 40,000 HP
+|enemies = {{Magnification|Those Guys|400%
+|Pigge|400%
+|Jackie Peng|400%
+|Sir Seal|400%}}
+|boss = {{Magnification|St. Pigge the 2nd|200%}}
+|treasure = - [[Battle Items#Rich Cat|Rich Cat]] +1 (100%, 1 time)
+|XP = 1,140 XP
+|width = 4,000
+|max enemies = 10
+|star = 1
+|event-chapter = [[Shadows over Doge Kingdom]]
+|max clears = 3
+|difficulty = ★4
+|prev stage = [[Old Man Roadblock]]
+|next stage = [[A Vile Presence]]
+}}
+
+==Battleground==
+*Infinite [[Those Guys]] spawn after 0.67 seconds<sup>20f</sup>, delay 6.67~12.67 seconds<sup>200f~380f</sup>.
+*1 [[Pigge]] spawns after 2 seconds<sup>60f</sup>.
+*3 [[Jackie Peng]]s spawn after 20 seconds<sup>600f</sup>, delay 13.33~16.67 seconds<sup>400f~500f</sup>.
+*When the base reaches 99% HP:
+**1 [[St. Pigge the 2nd]] spawns as the boss.
+**3 [[Sir Seal]]s spawn, delay 30 seconds<sup>900f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s24066-04.html
+
+{{Anniversary}}

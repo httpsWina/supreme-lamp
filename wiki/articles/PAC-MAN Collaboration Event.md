@@ -1,0 +1,328 @@
+---
+title: "PAC-MAN Collaboration Event"
+source: https://battlecats.miraheze.org/wiki/PAC-MAN_Collaboration_Event
+last_edited: 2026-11-26T03:27:34Z
+categories: ["Collaboration Events", "Event", "Pac-Man"]
+---
+
+# PAC-MAN Collaboration Event
+
+{{PageBanner|Clb l 021 1 en.png|event}}
+A collaboration event between [[Nyanko Daisensou]] and the popular arcade game known as '''PAC-MAN''' (パックマン, ''Pakkuman'', '''Pac-Man''') was originally held from July 6th, 2026 to July 21st, 2026. The collaboration includes an exclusive Event Gacha, stages, [[Catnip Challenges]] and stamps going on during collaboration period.<br>
+The game is published by [[wikipedia:Namco|Namco]].
+
+==Event Information==
+The Battle Cats & "PAC-MAN" collab event!<br>
+On from:<br>
+{{Color|#B45F06|'''November 26 (11:00 AM) until December 11, 2026 (10:59 AM)!'''}}
+
+{{Color|#B45F06|'''・Limited Special unit PAC-MAN on sale!'''}}<br>
+Limited Special unit PAC-MAN is now available!<br>
+Activate the {{Color|#FF9900|'''powerful CatCombo "PAC-MAN Fever"'''}} with only a single unit!<br>
+PAC-MAN grants your army the "Resistant" Effect Up (Sm) effect!<br>
+This hero is only available during the collab event from this limited sale pack including bonus items!
+
+<nowiki>*</nowiki> This unit can only be purchased once during the sale period.
+
+{{Color|#B45F06|'''・Collab stages come to The Battle Cats!'''}}<br>
+Limited collab stages that recreate the thrill of authentic "PAC-MAN" gameplay!<br>
+Visit the Legend Stages/Event Stages during this event to test your Cats in these limited maps!
+
+{{Color|#B45F06|'''・"PAC-MAN" collab stages!'''}}<br>
+Enemies from The Battle Cats get a "PAC-MAN" glow-up!<br>
+Clear a stage, and you might get a chance to challenge a Bonus Stage after!
+
+Rewards:<br>
+{{Color|#4A86E8|'''Power Pellet'''}}
+
+{{Color|#B45F06|'''・Starting Day 5 of the collab: "PAC-MAN & Cat"!'''}}<br>
+Beat back a relentless swarm of enemies!
+
+Rewards:<br>
+{{Color|#4A86E8|'''Rare Ticket, Cat Ticket, Power Pellet,'''}} and more!
+
+On from:<br>
+{{Color|#B45F06|'''November 30 (11:00 AM) until December 11, 2026 (10:59 AM)!'''}}
+
+<nowiki>*</nowiki> Tap the Timed Score button at the bottom left of the Map menu to check available rewards.
+
+{{Color|#B45F06|'''・Starting Day 8 of the collab: "Giant PAC-MAN Strikes"!'''}}<br>
+A giant PAC-MAN appears with an appetite for Cats!
+
+Rewards:<br>
+{{Color|#4A86E8|'''Rare Ticket, Catseye (EX, Rare, Super Rare, Uber Rare, Legend),'''}} and more!
+
+On from:<br>
+{{Color|#B45F06|'''December 3 (11:00 AM) until December 11, 2026 (10:59 AM)!'''}}
+
+<nowiki>*</nowiki> Once all stage attempts have been used, you will be able to retry after a certain amount of time has passed.<br>
+<nowiki>*</nowiki> Spend a Catamin A during the cooldown period to skip the waiting time and challenge the stage immediately.
+
+{{Color|#B45F06|'''・Limited Collab Event Capsules!'''}}<br>
+Visit the Cat Base now to try your luck at the {{Color|#FF9900|'''limited "PAC-MAN" Event Capsules'''}}!
+
+Featured units include Special heroes {{Color|#4A86E8|'''Blinky Cat'''}} and {{Color|#4A86E8|'''Inky Cat'''}}!<br>
+Other possible rewards include XP and battle items!<br>
+Collect Power Pellets for a chance to earn limited collab units!
+
+<nowiki>*</nowiki> The Event Capsules can only be used with campaign-specific Event Tickets earned in-game.<br>
+<nowiki>*</nowiki> Event Capsules will be unavailable after the event ends and Event Tickets will be unusable.<br>
+<nowiki>*</nowiki> Unused Event Tickets cannot be converted into items or XP.
+
+{{Color|#B45F06|'''●Limited Missions and Login Stamps!'''}}<br>
+Earn even more rewards from Limited Missions and Login Stamps!
+
+{{Color|#1155CC|'''"PAC-MAN" Special Missions'''}}<br>
+Rewards:<br>
+{{Color|#4A86E8|'''Rare Ticket, Cat Ticket, Leadership'''}}
+
+{{Color|#1155CC|'''Earn up to 15 "PAC-MAN" Collab Login Stamps!'''}}<br>
+Rewards:<br>
+{{Color|#4A86E8|'''Rare Ticket, Cat Ticket, Power Pellet'''}}
+
+<nowiki>*</nowiki> If Mission clear rewards are not collected before the event ends, they will be lost.
+
+Learn more about "PAC-MAN" here:<br>
+[https://www.pacman.com/en/ PAC-MAN Official Website]<br>
+[https://www.instagram.com/officialpacman/ PAC-MAN Official Instagram Account]<br>
+[https://x.com/officialpacman PAC-MAN Official X Account]
+
+PAC-MAN™& ©Bandai Namco Entertainment Inc.
+
+==Stamp Rewards==
+{{Stamps|bg=25
+|Power Pellet|Login Stamp No. 1!<br>You got 1 [[PAC-MAN Collaboration Event/Event Gacha|Power Pellet]]!
+|Power Pellet|Login Stamp No. 2!<br>You got 1 [[PAC-MAN Collaboration Event/Event Gacha|Power Pellet]]!
+|Cat Ticket|Login Stamp No. 3!<br>You got 1 [[Normal Cat Capsule|Cat Ticket]]!
+|Power Pellet|Login Stamp No. 4!<br>You got 1 [[PAC-MAN Collaboration Event/Event Gacha|Power Pellet]]!
+|Power Pellet|Login Stamp No. 5!<br>You got 1 [[PAC-MAN Collaboration Event/Event Gacha|Power Pellet]]!
+|Power Pellet|Login Stamp No. 6!<br>You got 1 [[PAC-MAN Collaboration Event/Event Gacha|Power Pellet]]!
+|Rare Ticket|Login Stamp No. 7!<br>You got 1 [[Cat Capsule#Rare Capsule|Rare Ticket]]!
+|Power Pellet|Login Stamp No. 8!<br>You got 1 [[PAC-MAN Collaboration Event/Event Gacha|Power Pellet]]!
+|Power Pellet|Login Stamp No. 9!<br>You got 1 [[PAC-MAN Collaboration Event/Event Gacha|Power Pellet]]!
+|Power Pellet|Login Stamp No. 10!<br>You got 1 [[PAC-MAN Collaboration Event/Event Gacha|Power Pellet]]!
+|Cat Ticket|Login Stamp No. 11!<br>You got 1 [[Normal Cat Capsule|Cat Ticket]]!
+|Power Pellet|Login Stamp No. 12!<br>You got 1 [[PAC-MAN Collaboration Event/Event Gacha|Power Pellet]]!
+|Power Pellet|Login Stamp No. 13!<br>You got 1 [[PAC-MAN Collaboration Event/Event Gacha|Power Pellet]]!
+|Power Pellet|Login Stamp No. 14!<br>You got 1 [[PAC-MAN Collaboration Event/Event Gacha|Power Pellet]]!
+|Power Pellet|Login Stamp No. 15!<br>You got 1 [[PAC-MAN Collaboration Event/Event Gacha|Power Pellet]]!
+}}
+
+==Missions==
+{{MissionTable
+|{{Mission|[PAC-MAN] Clear all Special Missions ① - ④<br>to earn 1 Rare Ticket!|1 [[Rare Ticket]](s)|rareticket|type = special}}
+|{{Mission|[PAC-MAN] Special Mission ①:<br>Obtain a Blinky Cat from the Event Capsules!|1 [[Cat Ticket]](s)|catticket|type = special}}
+|{{Mission|[PAC-MAN] Special Mission ②:<br>Obtain an Inky Cat from the Event Capsules!|1 [[Cat Ticket]](s)|catticket|type = special}}
+|{{Mission|[PAC-MAN] Special Mission ③:<br>Obtain 3 Blinky Cats from the Event Capsules!|1 [[Cat Ticket]](s)|catticket|type = special}}
+|{{Mission|[PAC-MAN] Special Mission ④:<br>Obtain 3 Inky Cats from the Event Capsules!|1 [[Cat Ticket]](s)|catticket|type = special}}
+|{{Mission|[PAC-MAN] <br>Clear the "PAC-MAN & Cat" map.|1 [[Leadership]](s)|leadership|type = special}}
+|{{Mission|[PAC-MAN] <br>Clear "Giant PAC-MAN Strikes!" map.|1 [[Leadership]](s)|leadership|type = special}}
+}}
+
+==[[PAC-MAN Collaboration Event/Event Gacha|Gacha]]==
+{{GachaBanner|PAC-MAN|event = 52 en|color = linear-gradient(#3731FF, #000000, #000000, #000000, #3731FF)|units =
+Blinky Cat
+Inky Cat
+}}
+
+==List of Stages==
+===PAC-MAN Appears!===
+'''PAC-MAN Appears!''' (パックマン登場！, ''Pakkuman Tōjō!'', '''Pac-Man is Here!''')
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|-
+! rowspan="2" scope="row" |
+! rowspan="2" scope="col" | 
+! rowspan="2" scope="col" | 
+! colspan="2" scope="col" style="text-align: center; min-width: 210px; line-height: 20px;" |'''Difficulty'''<br>{{Stars|127}}
+|-
+! scope="col" | Translation
+! scope="col" | Energy
+|-
+! scope="row" |Stage 1
+|
+|
+|Cookies Lined Up In a Maze
+|30 {{EnergyIcon}}
+|-
+! scope="row" |Stage EX
+|
+|
+|Bonus Stage
+|0 {{EnergyIcon}}
+|-
+! scope="row" |Stage 2
+|
+|
+|Eat All the Cookies!
+|50 {{EnergyIcon}}
+|-
+! scope="row" |Stage EX
+|
+|
+|Bonus Stage
+|0 {{EnergyIcon}}
+|-
+! scope="row" |Stage 3
+|
+|
+|Don't Get Caught by The Ghost
+|70 {{EnergyIcon}}
+|-
+! scope="row" |Stage EX
+|
+|
+|Bonus Stage
+|0 {{EnergyIcon}}
+|-
+! scope="row" |Stage 4
+|
+|
+|High Score for Fruit
+|90 {{EnergyIcon}}
+|-
+! scope="row" |Stage EX
+|
+|
+|Bonus Stage
+|0 {{EnergyIcon}}
+|-
+! scope="row" |Stage 5
+|
+|
+|The Tables Have Turned! Power Cookie
+|110 {{EnergyIcon}}
+|-
+! scope="row" |Stage EX
+|
+|
+|Bonus Stage
+|0 {{EnergyIcon}}
+|-
+! scope="row" |Stage 6
+|
+|
+|Chase the Vulnerable Ghost
+|130 {{EnergyIcon}}
+|-
+! scope="row" |Stage EX
+|
+|
+|Bonus Stage
+|0 {{EnergyIcon}}
+|-
+! scope="row" |Stage 7
+|
+|
+|Aim For 256 Stages
+|150 {{EnergyIcon}}
+|-
+! scope="row" |Stage EX
+|
+|
+|Bonus Stage
+|0 {{EnergyIcon}}
+|}
+
+===PAC-MAN & Cat===
+'''PAC-MAN & Cat''' (パックマンとネコ, ''Pakkuman to Neko'', '''Pac-Man and Cat''')
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|-
+! rowspan="2" scope="row" |
+! rowspan="2" scope="col" | 
+! rowspan="2" scope="col" | 
+! colspan="2" scope="col" style="text-align: center; min-width: 210px; line-height: 20px;" |'''Difficulty'''<br>{{Stars|254}}
+|-
+! scope="col" | Translation
+! scope="col" | Energy
+|-
+! scope="row" |Stage 1
+|
+|
+|Once You Start Moving You Can't Stop
+|30 {{EnergyIcon}}
+|-
+! scope="row" |Stage 2
+|
+|
+|The Other Side of The Warp Tunnel
+|40 {{EnergyIcon}}
+|-
+! scope="row" |Stage 3
+|
+|
+|Defeat the Ghost
+|50 {{EnergyIcon}}
+|-
+! scope="row" |Stage 4
+|
+|
+|Aesthetics of Linear Movement
+|60 {{EnergyIcon}}
+|-
+! scope="row" |Stage 5
+|
+|
+|Where's the Power Cookie
+|80 {{EnergyIcon}}
+|-
+! scope="row" |Stage 6
+|
+|
+|Endless Picking And Eating
+|100 {{EnergyIcon}}
+|-
+! scope="row" |Stage 7
+|
+|
+|Rather than Running Away Stand Up
+|120 {{EnergyIcon}}
+|-
+! scope="row" |Stage 8
+|
+|
+|Invitation to High Score
+|150 {{EnergyIcon}}
+|-
+! scope="row" |Stage 9
+|
+|
+|Cookies or Cat Food
+|180 {{EnergyIcon}}
+|-
+! scope="row" |Stage 10
+|
+|
+|I Can't Eat Anymore
+|200 {{EnergyIcon}}
+|}
+
+===[[Giant PAC-MAN Strikes!]]===
+'''Giant PAC-MAN Strikes!''' (強襲！巨大パックマン, ''Kyōshū！ Kyodai Pakkuman'', '''Assault! Gigantic Pac-Man''')
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|-
+! rowspan="2" scope="row" |
+! rowspan="2" scope="col" | 
+! rowspan="2" scope="col" | 
+! colspan="2" scope="col" style="text-align: center; min-width: 210px; line-height: 20px;" |'''Difficulty'''<br>{{Stars|1020}}
+|-
+! scope="col" | Translation
+! scope="col" | Energy
+|-
+! scope="row" |Stage 1~10
+|
+|
+|ROUND 1~10
+|50~140 {{EnergyIcon}}
+|}
+
+==Appears==
+===English Version===
+*November 26th, 2026 to December 11th, 2026
+
+===Japanese Version===
+*July 6th, 2026 to July 21st, 2026
+
+{{Gallery|BCEN Pac-Man icon}}
+
+{{Pac-Man}}
+{{CollaborationStages List}}

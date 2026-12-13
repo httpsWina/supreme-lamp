@@ -1,0 +1,53 @@
+---
+title: "Ogo Domain/Doge's Rebellion"
+source: https://battlecats.miraheze.org/wiki/Ogo_Domain/Doge%27s_Rebellion
+last_edited: 2026-06-14T23:01:08Z
+categories: ["Event Stages", "Invasion Stages"]
+---
+
+# Ogo Domain/Doge's Rebellion
+
+{{DISPLAYTITLE:Doge's Rebellion}}
+{{EnemiesAppearing|Bannerman Doge|Doge Dark|Dagshund}}
+'''Doge's Rebellion''' is a stage that can be challenged after completing [[Ogo Domain]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = N/A
+|enemy castle hp = 95,000 HP
+|enemies = {{Magnification|Bannerman Doge|100%
+|Doge Dark|100%}}
+|boss = {{Magnification|Dagshund|100%}}
+|treasure = - [[Road to Unification#Mechanics|War Funds]] +500 (100%, unlimited)
+|stage type = [[Invasion Stage]]
+|XP = 1,900 XP
+|width = 3,800
+|max enemies = 10
+|star = 1
+|event-chapter = [[Road to Unification#Road to Unification Pt. 1|Road to Unification Pt. 1]]
+|difficulty = ★4
+|prev stage = [[Ogo Domain]]
+|next stage = N/A
+}}
+
+==Rules==
+{{StageRule|12thAnni}}
+
+==Battleground==
+*4 [[Bannerman Doge]]s spawn after 2 seconds<sup>60f</sup>, delay 6.67~10 seconds<sup>200f~300f</sup>.
+*3 [[Doge Dark]]s spawn after 10 seconds<sup>300f</sup>, delay 10~13.33 seconds<sup>300f~400f</sup>.
+*When the base reaches 99% HP:
+**1 [[Dagshund]] spawns as the boss.
+**1 [[Bannerman Doge]] spawns.
+**3 [[Doge Dark]]s spawn, delay 10~16.67 seconds<sup>300f~500f</sup>.
+**Infinite [[Bannerman Doge]]s spawn after 10 seconds<sup>300f</sup>, delay 20~33.33 seconds<sup>600f~1,000f</sup>.
+
+==Strategy==
+Let the Cat Base tank for a bit, then once the enemies begin gathering up, send out a [[Lizard Cat (Normal Cat)|Dragon Cat]] to start cleaning them up. Protect him with a few [[Cat (Normal Cat)|Macho Cats]], then get out a second one before they trigger the boss wave. Dagshund should hopefully die almost instantly your dragons move onto the enemy base for a swift victory.
+
+==Reference==
+*https://battlecats-db.com/stage/s04070-10.html
+
+{{Anniversary}}

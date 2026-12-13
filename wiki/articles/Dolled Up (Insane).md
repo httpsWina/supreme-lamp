@@ -1,0 +1,58 @@
+---
+title: "Dolled Up (Insane)"
+source: https://battlecats.miraheze.org/wiki/Dolled_Up_%28Insane%29
+last_edited: 2024-09-18T23:42:17Z
+categories: ["Awakening Stages", "Doll Cats Awake!", "Event Stages"]
+---
+
+# Dolled Up (Insane)
+
+{{EnemiesAppearing|Pigeon de Sable|Duche|Owlbrow|Baa Baa|Those Guys|Trolly Blogger|Nyalladin}}
+'''Dolled Up (Insane)''' is the second stage in [[Doll Cats Awake!]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 150
+|enemy castle hp = 750,000 HP
+|enemies = {{Magnification|Pigeon de Sable|100%
+|Duche|300%
+|Owlbrow|200%
+|Baa Baa|1,800%
+|Those Guys|1,800%
+|Trolly Blogger|100%}}
+|boss = {{Magnification|Nyalladin|200%}}
+|treasure = - [[Doll Cats (Rare Cat)|Doll Cats]]'s [[True Form]] (100%, 1 time)
+|XP = 4,000 XP
+|width = 4,800
+|max enemies = 10
+|star = 1
+|event-chapter = [[Doll Cats Awake!]]
+|difficulty = ★8
+|prev stage = [[Dolled Up (Expert)]]
+|next stage = N/A
+}}
+
+==Battleground==
+*3 [[Pigeon de Sable]]s spawn after 10 seconds<sup>300f</sup>, delay 10~20 seconds<sup>300f~600f</sup>.
+*3 [[Pigeon de Sable]]s spawn after 16.67 seconds<sup>500f</sup>, delay 16.67~33.33 seconds<sup>500f~1,000f</sup>.
+*1 [[Duche]] spawns after 26.67 seconds<sup>800f</sup>.
+*1 [[Owlbrow]] spawns after 40 seconds<sup>1,200f</sup>.
+*1 [[Owlbrow]] spawns after 45 seconds<sup>1,350f</sup>.
+*1 [[Owlbrow]] spawns after 50 seconds<sup>1,500f</sup>.
+*When the base reaches 99% HP:
+**1 [[Nyalladin (Enemy)|Nyalladin]] spawns as the boss.
+**Infinite [[Baa Baa]]s spawn, delay 13.33~20 seconds<sup>400f~600f</sup>.
+**Infinite [[Those Guys]] spawn, delay 5~10 seconds<sup>150f~300f</sup>.
+**15 [[Trolly Blogger]]s spawn, delay 5~10 seconds<sup>150f~300f</sup>.
+**3 [[Duche]]s spawn, delay 50 seconds<sup>1,500f</sup>.
+**5 [[Duche]]s spawn, delay 50 seconds<sup>1,500f</sup>.
+
+==Strategy==
+Bring [[Bishop Cat (Rare Cat)|Sanzo Cat]], [[Fortune Teller Cat (Rare Cat)|Doctor Cat]] and [[Shaman Cat (Rare Cat)|Necromancer Cat]] with any Research Up [[Cat Combo]] and a Cat capable of Area DPS (such as [[Mer-Cat (Rare Cat)|Cameraman Cat]] or [[Salon Cat (Rare Cat)|Paris Cat]]) and you'll win easily.
+
+==Reference==
+*https://battlecats-db.com/stage/s01085-02.html
+
+{{Awakening Stages}}

@@ -1,0 +1,65 @@
+---
+title: "Round 5 (Cheap Labor)"
+source: https://battlecats.miraheze.org/wiki/Round_5_%28Cheap_Labor%29
+last_edited: 2026-06-07T22:07:58Z
+categories: ["Articles needing strategies", "Event Stages", "No Continue Stages", "Otherworld Colosseum", "Restriction Stages"]
+---
+
+# Round 5 (Cheap Labor)
+
+{{DISPLAYTITLE:Round 5}}
+{{StrategyNeeded}}
+{{EnemiesAppearing|Oldhorn|Imperator Sael|Miss Haka|Sir Rel|Zuche|Lowkey|Haniwanwan}}
+'''Round 5''' is the fifth and final stage in [[Otherworld Colosseum#Cheap Labor|Otherworld Colosseum]]. This is a [[No Continues]] stage.
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 200
+|enemy castle hp = 2,000,000 HP
+|enemies = {{Magnification|Oldhorn|100%
+|Imperator Sael|2,400%
+|Sir Rel|150%
+|Zuche|200%
+|Lowkey|100%
+|Haniwanwan|100%}}
+|boss = {{Magnification|Miss Haka|300%}}
+|enemies2 = {{Magnification|Oldhorn|120%
+|Imperator Sael|2,880%
+|Sir Rel|180%
+|Zuche|240%
+|Lowkey|120%
+|Haniwanwan|120%}}
+|boss2 = {{Magnification|Miss Haka|360%}}
+|restriction = [[No Continues]]
+|XP = 3,800 XP
+|width = 5,500
+|max enemies = 20
+|star = 2
+|event-chapter = [[Otherworld Colosseum#Cheap Labor|Otherworld Colosseum]]
+|difficulty = ★11
+|prev stage = [[Round 4 (Cheap Labor)|Round 4]]
+|next stage = N/A
+}}
+
+==Rules==
+{{ColosseumRule|Cheap Labor}}
+
+==Battleground==
+*1 [[Oldhorn]] spawns.
+*5 [[Imperator Sael]]s spawn after 10 seconds<sup>300f</sup>, delay 20~23.33 seconds<sup>600f~700f</sup>.
+*1 [[Miss Haka]] spawns as the boss after 13.33 seconds<sup>400f</sup>.
+*Infinite [[Sir Rel]]s spawn after 30 seconds<sup>900f</sup>, delay 16.67~20 seconds<sup>500f~600f</sup>.
+*7 [[Zuche]]s spawn after 56.67 seconds<sup>1,700f</sup>, delay 20~23.33 seconds<sup>600f~700f</sup>.
+*1 [[Lowkey]] spawns after 66.67 seconds<sup>2,000f</sup>.
+*4 [[Haniwanwan]]s spawn after 66.67 seconds<sup>2,000f</sup>, delay 33.33~36.67 seconds<sup>1,000f~1,100f</sup>.
+*Infinite [[Imperator Sael]]s spawn after 113.33 seconds<sup>3,400f</sup>, delay 26.67~30 seconds<sup>800f~900f</sup>.
+
+==Strategy==
+-
+
+==Reference==
+*https://battlecats-db.com/stage/s36003-05.html
+
+{{Otherworld Colosseum}}

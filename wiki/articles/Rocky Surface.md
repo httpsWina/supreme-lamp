@@ -1,0 +1,56 @@
+---
+title: "Rocky Surface"
+source: https://battlecats.miraheze.org/wiki/Rocky_Surface
+last_edited: 2026-11-18T21:12:49Z
+categories: ["Sub-chapter 67 Stages", "Uncanny Legends Stages"]
+---
+
+# Rocky Surface
+
+{{EnemiesAppearing|Lowkey|Trolly Blogger|Two Can|Tackey}}
+'''Rocky Surface''' is the third stage in [[Ancient Mountains]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 170
+|enemy castle hp = 750,000 HP
+|enemies = {{Magnification|Trolly Blogger|300%
+|Two Can|300%
+|Tackey|200%}}
+|boss = {{Magnification|Lowkey|100%}}
+|enemies2 = {{Magnification|Trolly Blogger|420%
+|Two Can|420%
+|Tackey|280%}}
+|boss2 = {{Magnification|Lowkey|140%}}
+|enemies3 = {{Magnification|Trolly Blogger|540%
+|Two Can|540%
+|Tackey|360%}}
+|boss3 = {{Magnification|Lowkey|180%}}
+|treasure = - [[Battle Items#Cat Jobs|Cat Jobs]] +1 (1%, unlimited)
+|XP = 6,460 XP
+|width = 5,600
+|max enemies = 20
+|star = 4
+|sub-chapter = [[Ancient Mountains]]
+|difficulty = ★10
+|prev stage = [[The Night of Claws]]
+|next stage = [[Exaggeration Falls]]
+}}
+
+==Battleground==
+*1 [[Lowkey]] spawns as the boss after 1.67 seconds<sup>50f</sup>.
+*Infinite [[Trolly Blogger]]s spawn after 3.33 seconds<sup>100f</sup>, delay 3~12 seconds<sup>90f~360f</sup>.
+*1 [[Two Can]] spawns after 13.33 seconds<sup>400f</sup>.
+*2 [[Tackey]]s spawn after 26.67 seconds<sup>800f</sup>, delay 53.33 seconds<sup>1,600f</sup>.
+
+==Strategy==
+Since Tackey is in the stage, it is recommended to use mostly melee or midrange Units. [[:Category:Super Rare Cats|Super Rares]] such as [[Swimmer Cat (Super Rare Cat)|Fishman]], [[Hip Hop Cat (Super Rare Cat)|Can Can]], [[Weightlifter Cat (Super Rare Cat)|Pizza]] and [[Surfer Cat (Super Rare Cat)|Seafarer]] make for decent damage options. [[Kotatsu Cat (Super Rare Cat)|Octopus Cat]] can be used to block Two Can's Waves, and with curse immunity talent, can tank Lowkey's attacks.
+
+If you have him, [[Cossack Cat (Rare Cat)|Royal Guard Cat]]'s [[Immune to Waves|Wave Immunity]] and [[Massive Damage]] to Relics make him an ideal pick for this stage.
+
+==Reference==
+*https://battlecats-db.com/stage/s13017-03.html
+
+{{LegendStages}}

@@ -1,0 +1,52 @@
+---
+title: "VS CHUN-LI (Easy)"
+source: https://battlecats.miraheze.org/wiki/VS_CHUN-LI_%28Easy%29
+last_edited: 2026-04-08T17:47:04Z
+categories: ["Collaboration Stages", "Street Fighter"]
+---
+
+# VS CHUN-LI (Easy)
+
+{{EnemiesAppearing|Doge|Those Guys|Hippoe|Teacher Bear|Chun-Li}}
+'''VS CHUN-LI (Easy)''' is one of the [[Street Fighter Collaboration Event#New Challenger|New Challenger]] stages.
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 100
+|enemy castle hp = 20,000 HP
+|enemies = {{Magnification|Doge|100%
+|Those Guys|100%
+|Hippoe|100%
+|Teacher Bear|100%}}
+|boss = {{Magnification|Chun-Li|10%}}
+|treasure = - 100,000 XP (100%, 1 time)
+|XP = 12,000 XP
+|width = 4,400
+|max enemies = 20
+|star = 1
+|event = [[Street Fighter Collaboration Event]]
+|event-chapter = [[Street Fighter Collaboration Event/New Challenger|New Challenger]]
+|difficulty = ★2
+|prev stage = N/A
+|next stage = N/A
+}}
+
+==Battleground==
+*Infinite [[Doge]]s spawn after 3.33 seconds<sup>100f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.
+*Infinite [[Those Guys]] spawn after 3.33 seconds<sup>100f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+*1 [[Hippoe]] spawns after 0.07 seconds<sup>2f</sup>.
+*When the base reaches 99% HP:
+**1 [[Chun-Li (Enemy)|Chun-Li]] spawns as the boss.
+**2 [[Hippoe]]s spawn, delay 26.67 seconds<sup>800f</sup>.
+**1 [[Teacher Bear]] spawns.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s02232-01.html
+
+{{Street Fighter}}
+{{CollaborationStages List}}

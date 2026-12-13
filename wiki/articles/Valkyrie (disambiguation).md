@@ -1,0 +1,18 @@
+---
+title: "Valkyrie (disambiguation)"
+source: https://battlecats.miraheze.org/wiki/Valkyrie_%28disambiguation%29
+last_edited: 2025-03-06T03:13:06Z
+categories: ["Disambiguations"]
+---
+
+# Valkyrie (disambiguation)
+
+{{DisambigPage|Valkyrie Cat}}
+'''Valkyrie''' may refer to:
+*[[Valkyrie Cat (Special Cat)]], a [[:Category:Special Cats|Special Cat]] unlocked upon clearing [[Empire of Cats]] Ch. 2.
+*[[Corrupted Valkyrie]], an enemy seen on the [[Moon (Into the Future)|Moon]] in [[Into the Future]] Ch. 2.
+*[[Holy Valkyrie Cat (Enemy)]], an enemy seen in [[Valkyrie Cat's Trial]].
+*[[Li'l Valkyrie (Uber Rare Cat)]], an [[:Category:Uber Rare Cats|Uber Rare Cat]] from the [[Best of the Best (Gacha Event)/Lunar New Year 2025|Best of the Best]] event.
+*[[Li'l Valkyrie Dark (Uber Rare Cat)]], an Uber Rare Cat from the [[NEO Best of the Best (Gacha Event)|NEO Best of the Best]] event.
+*[[Junior God of Light - Valkyrie (Rare Cat)]], a [[:Category:Rare Cats|Rare Cat]] from the [[Yurudrasil Collaboration Event]].
+*[[Junior God of Light - Valkyrie (Enemy)]], an enemy from the Yurudrasil Collaboration Event.

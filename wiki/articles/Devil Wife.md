@@ -1,0 +1,179 @@
+---
+title: "Devil Wife"
+source: https://battlecats.miraheze.org/wiki/Devil_Wife
+last_edited: 2026-11-12T19:33:10Z
+categories: ["Aku Enemies", "Death Surge Enemies", "Enemy Units", "Single Attack Enemies", "Zero Legends Enemies"]
+---
+
+# Devil Wife
+
+'''Devil Wife''' (デヴィル夫人, ''Deviru Fujin'', '''Lady Devil''') is an [[:Category:Aku Enemies|Aku]] variant of [[Celeboodle]] that appears in [[Legend Stages]]. She was added in [[Version 12.2 Update|Version 12.2]].
+
+{{Enemy Info
+|name = Devil Wife
+|image = E 636.png
+|first appearance = [[Attack of the Omens]]
+'''ZL''': [[Muddy Fjord|Sub-chapter 3 - Muddy Fjord]]
+|latest appearance = '''ZL''': [[Cheerful Heretic|Sub-chapter 17 - Cheerful Heretic]]
+|money drop = 850¢ - 3,357¢
+}}
+
+==Enemy==
+This devil of a poodle is very similar to the [[Celeboodle|original]], being a single-target glass cannon with low range and a relatively high money drop. It is worth noting that her base attack power is almost ''double'' that of Celeboodle's, and while it matters little against meatshield, the Level 1 [[Death Surge]] gives her a pseudo-Area Attack that can nuke any oncoming units vulnerable to Surges in a matter of seconds.
+
+==Strategy==
+Treat Devil Wife as a shorter-ranged, single-target version of [[Condemned Peng]], but with lower health and higher damage. Her Surge spawn area doesn't reach as far as Condemned Peng's, but is still long enough to reach your backliners. Therefore it is best to bring plenty of [[:Category:Cats with Surge Immunity|Surge-immune units]] when you fight Devil Wife, especially in swarms. [[Ancient Egg: N003 (Special Cat)|Cat Cactus]] in particular is Strong Against Aku and Immune to Surges, able to survive long enough to finish her at higher levels.
+
+Much like Celeboodle and [[Mistress Celeboodle]], it's recommended to exploit her high money drop with [[:Category:Cats with Money Up ability|units that have the Money Up ability]], such as a [[Talents|Talented]] [[Hip Hop Cat (Super Rare Cat)|Can Can Cat]].
+
+==Description==
+{{Description
+|Mode = Enemy
+|Number = 636
+|Type = [[:Category:Aku Enemies|Aku]]
+|Image1 = Enemy icon 636.png
+|Name1 = Devil Wife
+|Desc1 = Influencer with the beauty and clout to attract<br>all kinds of attention. Leads a very luxurous life.<br>Famous for making waves with her fashion.<br>Donates all of her money to the less fortunate.
+}}
+
+==Encounters==
+{{Collapsible}}
+===[[Zero Legends]]===
+*Stage 3-4: [[Muddy Fjord]] (600%)
+*Stage 3-6: [[Hokey Pokey Forest]] (500%)
+*Stage 5-1: [[Interesting Inlet]] (600%)
+*Stage 6-3: [[Ominous Fin Alert]] (600%)
+*Stage 8-1: [[Pursuit of Understanding]] (600%)
+*Stage 10-2: [[Steps Great and Small]] (600%)
+*Stage 13-6: [[Heartful Homunculus]] (600%)
+*Stage 17-4: [[Cheerful Heretic]] (600%)
+*Stage 20-2: [[Logical Loneliness]] (600%)
+*Stage 25-4: [[Plaza of Queues]] (720%)
+*Stage 27-1: [[Insufficient Evidence]] (720%)
+*Stage 28-4: [[Fairy Disco]] (720%)
+*Stage 29-6: [[Side Chest Isle]] (720%)
+*Stage 30-5: [[Sluggish Sketching]] (720%)
+*Stage 33-5: [[Smoked Salmon Run]] (720%)
+*Stage 35-6: [[Distilled Devotion]] (720%)
+*Stage 37-1: [[Soup Stock Springs]] (720%)
+
+===[[Special Events|Event Stages]]===
+*[[Empress' Excavation 5]]: [[Archaeology 501: Methods]] (500%)
+*[[Reign of the Tyrant]]: [[Infernal Tyrant 3 (Merciless)]] (500%)
+*[[The Greatest Diablo]]: [[Fury of Hell (Merciless)]] (500%)
+*[[Summer Break Cats#End-of-Summer Homework|End-of-Summer Homework]]: [[8/31 Escape]] (500%)
+*The Malevolent Axe: [[Hyperberserker (Merciless)]] (600%)
+*[[Lunar New Year Sale Scuffle]]: [[Spendy Postage]] (400%)
+*[[Anniversary/11th Year#Calamity in Doge Kingdom|Calamity in Doge Kingdom]]: [[The Cats Allied]] (500%)
+*[[June Bride of the Devil#Weekend Honeymoon #2|Weekend Honeymoon #2]]:
+**[[Offer Sacrifice to Leave (Honeymoon 2)|Offer Sacrifice to Leave]] (200%)
+**[[Mother-In-Law Offering]] (200%)
+*[[June Bride of the Devil#Weekend Honeymoon: Final|Weekend Honeymoon: Final]]: [[Bridegroom Offering]] (500%)
+*[[Hunt for the Xenobeast]]: [[King of the Beasts: Final Bout (Brutal)]] (600%)
+*[[Jumbo Invasion]]: [[Aqua Saint II (Merciless)]] (500%)
+*[[Anniversary/13th Year#Ep. 5: The Archrivals' Return|Ep. 5: The Archrivals' Return]]: [[Climactic Showdown]] (500%)
+*[[Anniversary/13th Year#Finale: Evil's Last Stand|Finale: Evil's Last Stand]]: [[Clash with Darkness]] (400%)
+*[[Invasion of Poultrio]]: [[Feathergeddon III (Merciless)]] (500%)
+*[[Anniversary/13 1/2 Year#Ep. 5: The Archrivals' Return|Ep. 5: The Archrivals' Return]]: [[Climactic Showdown (13 1/2)|Climactic Showdown]] (500%)
+*[[Anniversary/13 1/2 Year#Finale: Evil's Last Stand|Finale: Evil's Last Stand]]: [[Clash with Darkness (13 1/2)|Clash with Darkness]] (400%)
+*[[Infernal Tower]]:
+**[[Infernal Tower/Floor 41|Floor 41]] (600%)
+**[[Infernal Tower/Floor 50|Floor 50]] (500%)
+*[[Aku Citadel]]:
+**[[Aku Citadel/Floor 2|Floor 2]] (200%)
+**[[Aku Citadel/Floor 4|Floor 4]] (200%)
+**[[Aku Citadel/Floor 6|Floor 6]] (400%)
+**[[Aku Citadel/Floor 7|Floor 7]] (500%)
+**[[Aku Citadel/Floor 9|Floor 9]] (600%)
+**[[Aku Citadel/Top Floor|Top Floor]] (600%)
+*[[Attack of the Omens]]:
+**[[Attack of the Omens/Cradle Wilderness (Deadly)|Cradle Wilderness (Deadly)]] (400%)
+**[[Attack of the Omens/Summit Wilderness (Merciless)|Summit Wilderness (Merciless)]] (500%)
+**[[Attack of the Omens/Frontier Wilderness (Merciless)|Frontier Wilderness (Merciless)]] (500%)
+*[[Part 1: Adventurer Cats]]: [[Save Data Not Found]] (200%)
+*[[Bargain Battlefield]]: [[Final Sale Gift]] (200%)
+*[[Summer Break Cats Castaway (Gauntlet)|Summer Break Cats Castaway]]: [[Departure At Last]] (200%)
+*[[Summer Break Cats: Paradise (Gauntlet)|Summer Break Cats: Paradise]]: [[Start from Scratch]] (200%)
+*[[Hidden Forest of Gapra]]: [[Stormrent Forest Area: Final]] (500%)
+*[[Jinfore Volcano]]: [[Erupting Cavern Area 18]] (500%)
+*[[Otherworld Colosseum#Cooldown Equality|Otherworld Colosseum]]: [[Round 4 (Cooldown Equality)|Round 4]] (500%)
+*[[Otherworld Colosseum#Deploy Limit|Otherworld Colosseum]]: [[Round 4 (Deploy Limit)|Round 4]] (500%)
+*[[Otherworld Colosseum#Special Clearance|Otherworld Colosseum]]: [[Round 4 (Special Clearance)|Round 4]] (500%)
+*[[Otherworld Colosseum#Limited Stock|Otherworld Colosseum]]: [[Round 3 (Limited Stock)|Round 3]] (500%)
+*[[Otherworld Colosseum#Grand Battle|Otherworld Colosseum]]: [[Round 3 (Grand Battle)|Round 3]] (500%)
+*[[Otherworld Colosseum#Uniform Motion 2|Otherworld Colosseum]]: [[Round 5 (Uniform Motion 2)|Round 5]] (500%)
+*[[Otherworld Colosseum#High Speed|Otherworld Colosseum]]: [[Round 3 (High Speed)|Round 3]] (500%)
+*[[Otherworld Colosseum#Inflation: Uber Rare|Otherworld Colosseum]]: [[Round 1 (Inflation: Uber Rare)|Round 1]] (500%)
+*[[Otherworld Colosseum#Cheap Labor 2|Otherworld Colosseum]]: [[Round 5 (Cheap Labor 2)|Round 5]] (500%)
+*[[Otherworld Colosseum#Cooldown Equality 3|Otherworld Colosseum]]: [[Round 3 (Cooldown Equality 3)|Round 3]] (500%)
+*[[Otherworld Colosseum#Rarity Draft: Duo|Otherworld Colosseum]]: [[Round 5 (Rarity Draft: Duo)|Round 5]] (500%)
+
+===[[Collaboration Events|Collaboration Stages]]===
+*[[Hatsune Miku Collaboration Event#Weekend Concert: Day 2|Weekend Concert: Day 2]]: [[Imagine With Me]] (200%)
+*[[Baki Hanma Collaboration Event#Strongest Things Alive|Strongest Things Alive]]: [[Champion of the Underground Arena]] (200%)
+*[[Rurouni Kenshin Collaboration Event#挑戦！飛天御剣流修業|挑戦！飛天御剣流修業]]: [[俺が教えられるのはここまでだ]] (720%)
+*[[Aoshi Shinomori Strikes!]]:
+**[[Aoshi Shinomori Strikes!/Oniwaban Group Lv.1~20#Oniwaban Group Lv.11~20|Oniwaban Group Lv.11]] (200%)
+**[[Aoshi Shinomori Strikes!/Oniwaban Group Lv.1~20#Oniwaban Group Lv.11~20|Oniwaban Group Lv.12]] (233%)
+**[[Aoshi Shinomori Strikes!/Oniwaban Group Lv.1~20#Oniwaban Group Lv.11~20|Oniwaban Group Lv.13]] (266%)
+**[[Aoshi Shinomori Strikes!/Oniwaban Group Lv.1~20#Oniwaban Group Lv.11~20|Oniwaban Group Lv.14]] (299%)
+**[[Aoshi Shinomori Strikes!/Oniwaban Group Lv.1~20#Oniwaban Group Lv.11~20|Oniwaban Group Lv.15]] (332%)
+**[[Aoshi Shinomori Strikes!/Oniwaban Group Lv.1~20#Oniwaban Group Lv.11~20|Oniwaban Group Lv.16]] (365%)
+**[[Aoshi Shinomori Strikes!/Oniwaban Group Lv.1~20#Oniwaban Group Lv.11~20|Oniwaban Group Lv.17]] (398%)
+**[[Aoshi Shinomori Strikes!/Oniwaban Group Lv.1~20#Oniwaban Group Lv.11~20|Oniwaban Group Lv.18]] (431%)
+**[[Aoshi Shinomori Strikes!/Oniwaban Group Lv.1~20#Oniwaban Group Lv.11~20|Oniwaban Group Lv.19]] (464%)
+**[[Aoshi Shinomori Strikes!/Oniwaban Group Lv.1~20#Oniwaban Group Lv.11~20|Oniwaban Group Lv.MAX]] (500%)
+*[[Akaza Strikes!]]:
+**[[Akaza Strikes!/Why Not Become a Demon? Lv.1~20#Why Not Become a Demon? Lv.11~20|Why Not Become a Demon? Lv.11]] (400%)
+**[[Akaza Strikes!/Why Not Become a Demon? Lv.1~20#Why Not Become a Demon? Lv.11~20|Why Not Become a Demon? Lv.12]] (411%)
+**[[Akaza Strikes!/Why Not Become a Demon? Lv.1~20#Why Not Become a Demon? Lv.11~20|Why Not Become a Demon? Lv.13]] (422%)
+**[[Akaza Strikes!/Why Not Become a Demon? Lv.1~20#Why Not Become a Demon? Lv.11~20|Why Not Become a Demon? Lv.14]] (433%)
+**[[Akaza Strikes!/Why Not Become a Demon? Lv.1~20#Why Not Become a Demon? Lv.11~20|Why Not Become a Demon? Lv.15]] (444%)
+**[[Akaza Strikes!/Why Not Become a Demon? Lv.1~20#Why Not Become a Demon? Lv.11~20|Why Not Become a Demon? Lv.16]] (456%)
+**[[Akaza Strikes!/Why Not Become a Demon? Lv.1~20#Why Not Become a Demon? Lv.11~20|Why Not Become a Demon? Lv.17]] (467%)
+**[[Akaza Strikes!/Why Not Become a Demon? Lv.1~20#Why Not Become a Demon? Lv.11~20|Why Not Become a Demon? Lv.18]] (478%)
+**[[Akaza Strikes!/Why Not Become a Demon? Lv.1~20#Why Not Become a Demon? Lv.11~20|Why Not Become a Demon? Lv.19]] (489%)
+**[[Akaza Strikes!/Why Not Become a Demon? Lv.1~20#Why Not Become a Demon? Lv.11~20|Why Not Become a Demon? Lv.MAX]] (500%)
+
+===[[Catclaw Dojo]]===
+*[[Arena of Destiny]]:
+**[[Arena of Destiny/Talent for Battle (Knockback 2)|Talent for Battle]] (400%, 500%, 600%)
+**[[Arena of Destiny/Talent Tournament (Freeze 2)|Talent Tournament]] (100%, 400%, 500%)
+*[[Catclaw Championships#Catclaw Championships Rank 11|Catclaw Championships Rank 11]]: [[Rank-Up Test 1 (Rank 11)|Rank-Up Test 1]] (500%)
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = Devil Wife
+|Health = 9500
+|Attack Power = 8000
+|Attack Range = 150
+|Attack Type = Single
+|Time Between Attacks = 41
+|Movement Speed = 18
+|Knockback = 2
+|Foreswing = 17
+|Backswing = 24
+|Ability = {{AbilityIcon|Death Surge}} 100% chance to create a level 1 [[Surge Attack]] between 200 and 800 range upon death
+|Element = Aku
+}}
+
+{{UnitViewer|enemy}}
+
+==Gallery==
+
+==Trivia==
+*Her [[Sinner Snache]]-like tail is a reference to the canine guardian of the underworld in Greek Mythology, [[wikipedia:Cerberus|Cerberus]], who is commonly depicted with a serpent for a tail.
+*In her Japanese name, Deviru Fujin (デヴィル夫人, "Lady Devil"), "Devil" is transliterated as デヴィル ''Deviru'' rather than デビル ''Debiru'' like in the names of other [[:Category:Aku Enemies|Aku]] enemies such as [[Aku Doge]] and [[Aku Cyclone]]. This is most likely a pun on Devi Fujin (デヴィ夫人, "Lady Dewi"), a nickname for Japanese-born Indonesian businesswoman, socialite, TV personality and philanthropist [[wikipedia:Dewi Sukarno|Dewi Sukarno]]. Like Devil Wife, Dewi has made many donations to the less fortunate.
+*"Famous for making waves with her fashion" refers to her [[Death Surge]] ability, whose Japanese name (デス烈波 ''Desu Reppa'') translates to "Death Intense Wave".
+*She is the only non-[[:Category:Colossus Enemies|Colossus]] enemy to have debuted in a Colossus [[Gauntlet]].
+*In [[Nyanko Daisensou|BCJP]], Devil Wife was introduced in [[Attack of the Omens]], but her first appearance in all other versions was in [[Muddy Fjord]], as Attack of the Omens was not released outside of Japan until May 22nd, 2023, while [[Cats Cradle Basin]] was made available worldwide on May 17th.
+
+==Reference==
+*https://battlecats-db.com/enemy/638.html
+
+----
+{{EnemyNav|Easter Egg Cat|Omens}}
+----
+
+{{Enemies}}

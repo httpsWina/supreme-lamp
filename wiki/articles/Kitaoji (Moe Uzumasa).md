@@ -1,0 +1,58 @@
+---
+title: "Kitaoji (Moe Uzumasa)"
+source: https://battlecats.miraheze.org/wiki/Kitaoji_%28Moe_Uzumasa%29
+last_edited: 2025-05-29T09:32:00Z
+categories: ["Collaboration Stages", "Get On! Kyoto City Subway", "Japanese Exclusive Content"]
+---
+
+# Kitaoji (Moe Uzumasa)
+
+{{DISPLAYTITLE:Kitaoji}}
+{{JPExclusive}}
+{{EnemiesAppearing|B.B.Bunny|Pigge|One Horn|Moe Uzumasa & Doge}}
+'''Kitaouji''' is the fourth stage in [[Get On! Kyoto City Subway Collaboration Event#Moe Uzumasa School Attendance|Moe Uzumasa School Attendance]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 90
+|enemy castle hp = 15,000 HP
+|enemies = {{Magnification|B.B.Bunny|100%
+|Pigge|100%
+|One Horn|100%}}
+|boss = {{Magnification|Moe Uzumasa & Doge|50%}}
+|enemies2 = {{Magnification|B.B.Bunny|150%
+|Pigge|150%
+|One Horn|150%}}
+|boss2 = {{Magnification|Moe Uzumasa & Doge|75%}}
+|enemies3 = {{Magnification|B.B.Bunny|200%
+|Pigge|200%
+|One Horn|200%}}
+|boss3 = {{Magnification|Moe Uzumasa & Doge|100%}}
+|treasure = - [[Moe Uzumasa & Cat (Rare Cat)|Moe Uzumasa & Cat]] (10%, 1 time)
+|XP = 2,700 XP
+|width = 5,600
+|max enemies = 20
+|star = 3
+|event = [[Get On! Kyoto City Subway Collaboration Event]]
+|event-chapter = [[Get On! Kyoto City Subway Collaboration Event#Moe Uzumasa School Attendance|Moe Uzumasa School Attendance]]
+|difficulty = ★2
+|prev stage = [[Torimaru Oike (Moe Uzumasa)|Torimaru Oike]]
+|next stage = [[Kitayama (Moe Uzumasa)|Kitayama]]
+}}
+
+==Battleground==
+*8 [[B.B.Bunny|B.B.Bunnies]] spawn, delay 16.67~23.33 seconds<sup>500f~700f</sup>.
+*1 [[Pigge]] spawns.
+*1 [[One Horn]] spawns after 6.67 seconds<sup>200f</sup>.
+*1 [[Moe Uzumasa & Doge]] spawns as the boss after 36.67 seconds<sup>1,100f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s02071-04.html
+
+{{Get On! Kyoto City Subway}}
+{{CollaborationStages List}}

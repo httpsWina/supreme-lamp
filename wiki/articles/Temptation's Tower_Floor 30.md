@@ -1,0 +1,67 @@
+---
+title: "Temptation's Tower/Floor 30"
+source: https://battlecats.miraheze.org/wiki/Temptation%27s_Tower/Floor_30
+last_edited: 2026-12-08T17:41:11Z
+categories: ["No Continue Stages", "Temptation's Tower Floors"]
+---
+
+# Temptation's Tower/Floor 30
+
+{{EnemiesAppearing|Kaijin Doge|Madam Peng|Angelic Gory|Mesmerizing Mage Mimon|Rain D.|Gabriel|Boraphim|Puffzerker}}
+'''Floor 30''' is the 30th and final floor of [[Temptation's Tower]]. This is a [[No Continues]] stage.
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 200
+|enemy castle hp = 1,550,000 HP
+|enemies = {{Magnification|Kaijin Doge|4,000%
+|Madam Peng|1,800%
+|Angelic Gory|300%
+|Rain D.|500%
+|Gabriel|500%
+|Boraphim|100%
+|Puffzerker|150%}}
+|boss = {{Magnification|Mesmerizing Mage Mimon|100%}}
+|treasure = - [[Catseye]] [Uber Rare] +3 (100%, 1 time)
+|restriction = [[No Continues]]
+|XP = 6,000 XP
+|width = 5,500
+|max enemies = 20
+|star = 1
+|event-chapter = [[Temptation's Tower]]
+|difficulty = ★10
+|prev stage = [[Temptation's Tower/Floor 29|Floor 29]]
+|next stage = N/A
+}}
+
+==Rules==
+{{StageRule|13thAnni}}
+
+==Battleground==
+*10 [[Kaijin Doge]]s spawn after 3.33 seconds<sup>100f</sup>, delay 6.67~10 seconds<sup>200f~300f</sup>.
+*1 [[Madam Peng]] spawns after 6.67 seconds<sup>200f</sup>.
+*2 [[Angelic Gory|Angelic Gories]] spawn after 10 seconds<sup>300f</sup>, delay 133.33~136.67 seconds<sup>4,000f~4,100f</sup>.
+*When the base reaches 99% HP:
+**1 [[Mesmerizing Mage Mimon]] spawns as the boss.
+**1 [[Rain D.]] spawns.
+**8 [[Kaijin Doge]]s spawn, delay 3.33~6.67 seconds<sup>100f~200f</sup>.
+**3 [[Angelic Gory|Angelic Gories]] spawn, delay 60~63.33 seconds<sup>1,800f~1,900f</sup>.
+**3 [[Madam Peng]]s spawn, delay 66.67~70 seconds<sup>2,000f~2,100f</sup>.
+**6 [[Gabriel]]s spawn after 6.67 seconds<sup>200f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+**1 [[Boraphim]] spawns after 53.33 seconds<sup>1,600f</sup>.
+**1 [[Puffzerker]] spawns after 120 seconds<sup>3,600f</sup>.
+**5 [[Kaijin Doge]]s spawn after 133.33 seconds<sup>4,000f</sup>, delay 13.33~16.67 seconds<sup>400f~500f</sup>.
+
+==Strategy==
+After thwarting all of her malicious plans, the mastermind finally shows herself. This stage primarily consists of Angel threats with some occasional Madam Pengs as supports, so [[Barista Cat (Special Cat)|Silver Nyanko Ranger]] is a given. However, that won't be nearly enough anti-Angel firepower to hold off the onslaught.
+
+Stall the initial enemies with slow attackers to give some time for [[Talents|Talented]] [[Bahamut Cat (Special Cat)|Awakened Bahamut Cat]] to go off cooldown, then spawn your fast attackers once you're about to reach the enemy base. Once Mimon spawns, obliterate the opening wave of peons with Silver Nyanko Ranger (preferably with [[Squad Leader Cat (Special Cat)|Gold Nyanko Ranger]] for Surge Immunity), [[Hip Hop Cat (Super Rare Cat)|Can Can Cat]], [[Ancient Egg: N106 (Rare Cat)|Mushroom Cat]], and [[Weightlifter Cat (Super Rare Cat)|Pizza Cat]]. Once you've got clear sights on Rain D., send out Awakened Bahamut Cat to barge into Mimon's blind spot and nuke both of them with his Explosions. He'll die when Mimon staggers, unfortunately, but he'll take Rain D. with him, allowing your [[Rocker Cat (Rare Cat)|Ramen Cats]] to tank insane amounts of damage and hold the frontlines with the help of [[Crazed Tank Cat (Super Rare Cat)|Manic Eraser Cat]] (and optionally [[Tank Cat (Normal Cat)|Eraser Cat]] too).
+
+Boraphim should die right around the point that Puffzerker appears. This combination of enemies is no joke; Puffzerker and Mimon are more than capable of pushing you all the way back to your base. Thankfully, your Awakened Bahamut Cat will go off cooldown shortly thereafter, so just clear the field of peons and carefully time him into Mimon's blind spot. This will cause enough collateral on Puffzerker that a few good [[Ancient Egg: N101 (Rare Cat)|Courier Cat]] or [[Express Cat (Super Rare Cat)|Maglev Cat]] hits can finish the job. The holy light of Mimon's forces shines nevermore, leaving all but a commander without her legion. A single Silver Nyanko Ranger can take care of the rest.
+
+==Reference==
+*https://battlecats-db.com/stage/s07011-30.html
+
+{{Anniversary}}

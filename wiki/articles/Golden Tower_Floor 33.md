@@ -1,0 +1,46 @@
+---
+title: "Golden Tower/Floor 33"
+source: https://battlecats.miraheze.org/wiki/Golden_Tower/Floor_33
+last_edited: 2026-06-12T22:57:07Z
+categories: ["Download Event Stages", "Golden Tower Floors", "No Continue Stages"]
+---
+
+# Golden Tower/Floor 33
+
+{{EnemiesAppearing|Crazed Bird Cat|Crazed Axe Cat|Crazed Gross Cat}}
+'''Floor 33''' is the 33rd floor of [[Golden Tower]]. This is a [[No Continues]] stage.
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 200
+|enemy castle hp = 250,000 HP
+|enemies = {{Magnification|Crazed Axe Cat|100%
+|Crazed Gross Cat|200%}}
+|boss = {{Magnification|Crazed Bird Cat|100%}}
+|treasure = - Coal +20 (100%, 1 time)
+|restriction = [[No Continues]]
+|XP = 3,800 XP
+|width = 5,000
+|max enemies = 20
+|star = 1
+|event-chapter = [[Golden Tower]]
+|difficulty = ★10
+|prev stage = [[Golden Tower/Floor 32|Floor 32]]
+|next stage = [[Golden Tower/Floor 34|Floor 34]]
+}}
+
+==Battleground==
+*1 [[Crazed Bird Cat (Enemy)|Crazed Bird Cat]] spawns as the boss.
+*1 [[Crazed Axe Cat (Enemy)|Crazed Axe Cat]] spawns after 6.67 seconds<sup>200f</sup>.
+*3 [[Crazed Gross Cat (Enemy)|Crazed Gross Cats]] spawn after 33.33 seconds<sup>1,000f</sup>, delay 36.67~40 seconds<sup>1,100f~1,200f</sup>.
+*4 [[Crazed Gross Cat (Enemy)|Crazed Gross Cats]] spawn after 153.33 seconds<sup>4,600f</sup>, delay 30~33.33 seconds<sup>900f~1,000f</sup>.
+
+==Strategy==
+:''This floor is identical to the corresponding Heavenly Tower floor. As such, see [[Heavenly Tower/Floor 33#Strategy|Floor 33]] for strategies.''
+
+==Reference==
+*https://battlecats-db.com/stage/s07010-33.html
+
+{{Downloads}}

@@ -1,0 +1,64 @@
+---
+title: "Sunset Blues"
+source: https://battlecats.miraheze.org/wiki/Sunset_Blues
+last_edited: 2026-05-03T19:01:13Z
+categories: ["Stories of Legend Stages", "Sub-chapter 1 Stages"]
+---
+
+# Sunset Blues
+
+{{EnemiesAppearing|Doge|Snache|Those Guys|Croco}}
+'''Sunset Blues''' is the third stage in [[The Legend Begins]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 55
+|enemy castle hp = 70,000 HP
+|enemies = {{Magnification|Doge|400%
+|Snache|400%
+|Those Guys|400%
+|Croco|400%}}
+|enemies2 = {{Magnification|Doge|600%
+|Snache|600%
+|Those Guys|600%
+|Croco|600%}}
+|enemies3 = {{Magnification|Doge|800%
+|Snache|800%
+|Those Guys|800%
+|Croco|800%}}
+|enemies4 = {{Magnification|Doge|1,200%
+|Snache|1,200%
+|Those Guys|1,200%
+|Croco|1,200%}}
+|treasure = - [[Battle Items#Cat Jobs|Cat Jobs]] +1 (1%, unlimited)
+|XP = 1,045 XP
+|width = 4,000
+|max enemies = 40
+|star = 4
+|sub-chapter = [[The Legend Begins]]
+|difficulty = ★2
+|prev stage = [[Return of Terror]]
+|next stage = [[Melancholy Damp]]
+}}
+
+==Battleground==
+*Infinite [[Doge]]s spawn, delay 3~20 seconds<sup>90f~600f</sup>.
+*Infinite [[Snache]]s spawn, delay 3~20 seconds<sup>90f~600f</sup>.
+*Infinite [[Those Guys]] spawn after 40 seconds<sup>1,200f</sup>, delay 3~20 seconds<sup>90f~600f</sup>.
+*When the base reaches 99% HP:
+**30 [[Croco]]s spawn, delay 0.13~0.8 seconds<sup>4f~24f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Walkthrough==
+{{Walkthrough
+|zWGZDQuj37c|Game Movie.net|
+}}
+
+==Reference==
+*https://battlecats-db.com/stage/s00000-03.html
+
+{{LegendStages}}

@@ -1,0 +1,435 @@
+---
+title: "Merc Storia Collaboration Event/2022 Collab"
+source: https://battlecats.miraheze.org/wiki/Merc_Storia_Collaboration_Event/2022_Collab
+last_edited: 2026-10-08T16:59:14Z
+categories: ["Collaboration Events", "Event", "Merc Storia"]
+---
+
+# Merc Storia Collaboration Event/2022 Collab
+
+{{PageBanner|Mercsplash.png|event}}
+
+==Event Information==
+The Battle Cats cross paths with the heroes of {{Color|#FF0000|'''Merc Storia'''}} for a special crossover event!<br>
+{{Color|#FF00FF|'''February 28th (11am) through March 14th, 2022 (10:59am)!'''}}
+
+{{Color|#FF0000|'''● Merc Storia Limited Collab Capsules!'''}}<br>
+For a limited time, you can collect special collab units from Merc Storia in the Rare Capsule Machine!
+
+20 characters available only in this capsule set, only during this limited edition collab event, including:
+
+[[Eyewaltz (Uber Rare Cat)|{{Color|#0000FF|'''Eyewaltz (Uber Rare)'''}}]]<br>
+100% Survives one Lethal Attack! Area attacks have a chance of Savage Blow.<br>
+[[Todomeki (Uber Rare Cat)|{{Color|#FF0000|'''Todomeki (Uber Rare)'''}}]]<br>
+Area attacks might Slow Aliens & Zombies!<br>
+[[Michelia (Uber Rare Cat)|{{Color|#FF6D01|'''Michelia (Uber Rare)'''}}]]<br>
+Strong vs Floating with a chance for Area Attacks to Freeze!<br>
+[[Hearscht (Uber Rare Cat)|{{Color|#800080|'''Hearscht (Uber Rare)'''}}]]<br>
+Might Critical Attack, Tough vs Metal!<br>
+[[Cornelia (Uber Rare Cat)|{{Color|#1ECCFF|'''Cornelia (Uber Rare)'''}}]]<br>
+Area attacks might Freeze Red & Black!<br>
+[[Juvens (Uber Rare Cat)|{{Color|#008000|'''Juvens (Uber Rare)'''}}]]<br>
+Tough vs Angel enemies!<br>
+[[Mystica (Uber Rare Cat)|{{Color|#FF00FF|'''Mystica (Uber Rare)'''}}]]<br>
+Long-range Area attacks, plus Strong vs Black.<br>
+[[Wyvern (Uber Rare Cat)|{{Color|#FF0000|'''Wyvern (Uber Rare)'''}}]]<br>
+Massive Area damage vs Black enemies!
+
+'''PLUS'''
+
+{{Color|#FF0000|'''Super Rare Units:'''}} [[Orthos (Super Rare Cat)|{{Color|#FF0000|'''Orthos,'''}}]] [[Citrouille (Super Rare Cat)|{{Color|#FF0000|'''Citrouille,'''}}]] [[Alois (Super Rare Cat)|{{Color|#FF0000|'''Alois,'''}}]] [[rei (Super Rare Cat)|{{Color|#FF0000|'''Rei,'''}}]] [[Aura (Super Rare Cat)|{{Color|#FF0000|'''Aura'''}}]]
+
+{{Color|#FF0000|'''Rare Units:'''}} [[Celesse (Rare Cat)|{{Color|#FF0000|'''Celesse,'''}}]] [[Nono (Rare Cat)|{{Color|#FF0000|'''Nono,'''}}]] [[Olga (Rare Cat)|{{Color|#FF0000|'''Olga,'''}}]] [[Norn (Rare Cat)|{{Color|#FF0000|'''Norn,'''}}]] [[Yoichi (Rare Cat)|{{Color|#FF0000|'''Yoichi,'''}}]] [[Serum (Rare Cat)|{{Color|#FF0000|'''Serum,'''}}]] [[Fuu (Rare Cat)|{{Color|#FF0000|'''Fuu'''}}]]
+
+※Please note that draws from the Merc Storia rare capsule set may provide regularly appearing rare Cat units. Merc Storia collab units will not be available from other scheduled Rare Capsule sets appearing during the collaboration.
+
+※If Merc Storia content does not appear in your version of The Battle Cats, please update to the most recent version of the app.
+
+{{Color|#FF0000|'''● Collab Stages in Legend Stories!'''}}<br>
+The Healer and his allies are waiting for you to challenge them! Face down Merc Storia characters as tough foes in these special maps!
+Plus, {{Color|#FF00FF|'''a handful of the stages have had their rewards reset!'''}}<br>
+{{Color|#1ECCFF|'''・ Collab Map: "Merc Storia: Showdown!"'''}}<br>
+{{Color|#1ECCFF|'''・Collab Map: "Merc Storia: Inferno"'''}}
+
+Visit the Legend Stages and select these maps from the Collab Stages section. Clearing any stage will give you a small change to unlock the limited collab character [[Healer (Special Cat)|{{Color|#FF6D01|'''Healer'''}}]], but more difficult stages have a higher drop rate! (Or, use a Treasure Radar for a 100% chance to unlock the character upon stage clear.)
+
+Plus, this edition of the Merc Storia collab adds {{Color|#008000|'''tougher 4★ stages with Cat deployment restrictions'''}} to these maps!
+
+※ After unlocking Healer, activate the character by visiting the Special Cats section of the Upgrade menu!
+
+{{Color|#1ECCFF|'''・Collab Map: "Merc Storia: Attack"'''}}
+
+{{Color|#FF00FF|'''Get tons of XP when you clear this stage!'''}}
+
+{{Color|#FF6D01|'''・Collab Map: "Merc Storia: Mystery"'''}}
+
+{{Color|#FF00FF|'''Get a chance to unlock a limited edition collab unit when you clear this stage!'''}}
+
+Earn bigger and better rewards based on your Timed Score after clearing the stage.
+
+Plus, this edition of the Merc Storia collab adds {{Color|#008000|'''tougher 4★ stages with Cat deployment restrictions'''}} to this event!
+
+※ Tap the Timed Score button on the map menu to see a list of available prizes.
+
+{{Color|#1ECCFF|'''・Collab Map: "Merc Storia: Healer Awakens"'''}}<br>
+{{Color|#1ECCFF|'''・Collab Map: "Merc Storia: Merc Awakens"'''}}<br>
+{{Color|#1ECCFF|'''・ Collab Map: "Merc Storia: Titi Awakens"'''}}<br>
+Clear the stages for a chance to {{Color|#1ECCFF|'''unlock the True Form evolution'''}} of {{Color|#FF00FF|'''Healer'''}}, [[Merc (Special Cat)|{{Color|#FF00FF|'''Merc'''}}]] and [[Titi (Special Cat)|{{Color|#FF00FF|'''Titi'''}}]]!
+
+※ Characters may be upgraded to their True Form after reaching Level 20.<br>
+※ If "Merc Storia: Mystery" is cleared before the character is collected, it is possible that you may unlock the True Form before the actual Cat Unit.<br>
+※ If Merc Storia content does not appear in your version of The Battle Cats, please update to the most recent version of the app.
+
+{{Color|#FF0000|'''● NEW Event: Trials of Merc Storia!'''}}<br>
+Only during this Merc Storia collab event, a new gauntlet series map appears!<br>
+Visit the Event/Legend Stages in Battle Cats to take on this expert-level challenge! Each stage is tougher than the last, with even more rewards for each you clear!<br>
+Can you make it all the way to the 20th level and emerge victorious from Healer & company's final challenge?
+
+{{Color|#FF0000|'''● Ranking Stage "Weak of Spirit" at the Catclaw Dojo!'''}}<br>
+Visit the Catclaw Dojo's special collab event {{Color|#FF00FF|'''Weak of Spirit'''}} and {{Color|#FF6D01|pit your score against a world of the Battle Cats fans}} as you race to the top of the leaderboards!<br>
+Clear the stage, get a high score and earn rewards based on your score tier at the end of this collab-only Dojo challenge!<br>
+Check the possible roads by tapping the Rewards List button at top right of the Dojo menu.<br>
+{{Color|#1ECCFF|Fight off Healer and his Merc Storia allies as fast as you can to earn a place in the top 1% of the Dojo Rankings!}}
+
+※ Rewards may take a short time to be delivered after your final ranking tier is determined. Please be patient!<br>
+※ Your Ranking Result will be shown in the Catclaw Dojo, but rewards will be claimed by visiting the Mailbox menu from the Battle Cats title screen. <br>
+※ Rewards will expire and become unclaimable 30 days after delivery.<br>
+※ Exiting the Battle screen during an Arena challenge will not restore spent Cat Food.<br>
+※ Network connection is required to play the Arena of Honor. Scores achieved during this ranking event will be reset once the next ranking event begins.<br>
+※ Accounts flagged for hacking or modding will have their Arena scores invalidated and may receive a play ban.<br>
+※ Empire of Cats Ch. 1 must be cleared before the Catclaw Dojo will be available to access.<br>
+※ If the Arena of Honor does not become available during this event, please ensure that your Battle Cats app is updated to the most recent version available.
+
+{{Color|#FF6D01|'''●Limited GAMATOTO Expedition Events'''}}<br>
+Call on the friendly monster ally Toto to help Gamatoto on his adventures and unearth even more prizes! Plus, only during this Merc Storia collab event, you can send your Gamatoto adventurer to the limited area {{Color|#99CC00|'''Mystery Spring'''}} for a ton of extra XP!
+
+Don't miss this special chance!
+
+{{Color|#FF0000|'''● Login Stamp Rewards each day!'''}}<br>
+Every day you visit the Cat Base menu during this campaign, you will pick up another login stamp! More login stamps will get you bigger and better prizes, including {{Color|#FF00FF|'''Special collab Unit "Titi" on Day 1'''}} and {{Color|#FF00FF|'''Special collab Unit "Merc" on Day 7'''}}.
+
+Play the Battle Cats every day and don't miss a single prize!
+
+※ After unlocking Titi or Merc, activate the character by visiting the Special Cats section of the Upgrade menu!
+
+※"Titi" and "Merc" units received from previous collab events cannot be collected again.
+
+{{Color|#FF0000|'''● Collab Missions at the Catclaw Challenges!'''}}<br>
+Collect limited-time mission rewards by completing Merc Storia stages!
+
+Once you've met the requirements, head to the Catnip Challenges and accept your prizes!
+
+※These Special missions can only be completed until April 26th, 2021 at 10:59am, so don't forget to claim your rewards before then!
+
+==Stamp Rewards==
+===Reward Set 1===
+{{Stamps|Titi|[[:Category:Special Cats|Special Cat]] "[[Titi (Special Cat)|Titi]]" }}
+
+===Reward Set 2===
+{{Stamps|Cat Food|"[[Cat Food]]" +20
+|Speed Up|"[[Battle Items#Speed Up|Speed Up]]" power up +1
+|Sniper the Cat|"[[Battle Items#Sniper the Cat|Sniper the Cat]]" power up +1
+|Cat Food|"[[Cat Food]]" +20
+|Cat Ticket|"[[Normal Cat Capsule|Cat Ticket]]" +1
+|Cat Jobs|"[[Battle Items#Cat Jobs|Cat Jobs]]" power up +1
+|Merc|[[:Category:Special Cats|Special Cat]] "[[Merc (Special Cat)|Merc]]"
+|XP|30,000 XP
+|Cat Ticket|"[[Normal Cat Capsule|Cat Tickets]]" +2
+|Cat Food|"[[Cat Food]]" +30
+|Rare Ticket|"[[Cat Capsule#Rare Capsule|Rare Ticket]]" +1
+|Cat Food|"[[Cat Food]]" +30
+|Rich Cat|"[[Battle Items#Rich Cat|Rich Cat]]" power up +1
+|Treasure Radar|"[[Battle Items#Treasure Radar|Treasure Radar]]" power up +1
+}}
+
+==Missions==
+{{MissionTable
+|{{Mission|Clear "Merc Storia: Attack" stages 5 times!<br>Clear any Merc Storia: Attack stage: 0 of 5|1 [[Cat Ticket]](s)|catticket|type = special}}
+|{{Mission|Clear "Merc Storia: Attack" stages 10 times!<br>Clear any Merc Storia: Attack stage: 0 of 10|1 [[Cat Ticket]](s)|catticket|type = special}}
+|{{Mission|Clear "Merc Storia: Attack" stages 20 times!<br>Clear any Merc Storia: Attack stage: 0 of 20|1 [[Cat Ticket]](s)|catticket|type = special}}
+|{{Mission|Challenge the Ranking Stage "Weak of Spirit"!<br> Select this stage at the Catclaw Dojo!|1 [[Cat Ticket]](s)|catticket|type = special}}
+|{{Mission|Evolve [[Healer (Special Cat)|Healer]] at Level 10!<br>This mission can only be completed during the Merc Storia Collab Event!|10 [[Cat Food]](s)|food|type = special}}
+}}
+
+==[[Merc Storia Collaboration Event/Gacha Drop|Gacha]]==
+{{GachaBanner|Merc Storia|bnr = 414 en|color = linear-gradient(#B9FFFA, #CA6DFF)|units =
+Celesse
+Nono
+Olga
+Norn
+Yoichi
+Serum
+Fuu
+Aura
+Rei
+Alois
+Citrouille
+Orthos
+Wyvern
+Mystica
+Juvens
+Cornelia
+Hearscht
+Michelia
+Todomeki
+Eyewaltz
+}}
+
+==List of Stages==
+===Merc Storia: Inferno===
+'''Merc Storia: Inferno''' (地獄のメルクストーリア, ''Jigoku no Meruku Sutōria'', '''Merc Storia Hell''')
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|-
+! rowspan="2" scope="row" |
+! rowspan="2" scope="col" | 
+! rowspan="2" scope="col" | 
+! colspan="2" scope="col" style="text-align: center; min-width: 210px; line-height: 20px;" |'''Difficulty'''<br>{{Stars|64}}
+|-
+! scope="col" | Translation
+! scope="col" | Energy
+|-
+! scope="row" |Stage 1
+|
+|
+|Capital Ablaze Super Intense
+|150 {{EnergyIcon}}
+|}
+
+===Merc Storia: Showdown===
+'''Merc Storia: Showdown''' (対決！メルクストーリア, ''Taiketsu! Meruku Sutōria'', '''Showdown! Merc Storia''')
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|-
+! rowspan="2" scope="row" |
+! rowspan="2" scope="col" | 
+! rowspan="2" scope="col" | 
+! colspan="2" scope="col" style="text-align: center; min-width: 210px; line-height: 20px;" |'''Difficulty'''<br>{{Stars|31}}
+|-
+! scope="col" | Translation
+! scope="col" | Energy
+|-
+! scope="row" |Stage 1
+|
+|
+|It's A Cat
+|30 {{EnergyIcon}}
+|-
+! scope="row" |Stage 2
+|
+|
+|Healer's Journey
+|60 {{EnergyIcon}}
+|-
+! scope="row" |Stage 3
+|
+|
+|Monster Phobia
+|75 {{EnergyIcon}}
+|-
+! scope="row" |Stage 4
+|
+|
+|Mysterious Beautiful Bottled Girl
+|85 {{EnergyIcon}}
+|-
+! scope="row" |Stage 5
+|
+|
+|Suppression of Cats
+|90 {{EnergyIcon}}
+|-
+! scope="row" |Stage 6
+|
+|
+|Lost Memory
+|105 {{EnergyIcon}}
+|-
+! scope="row" |Stage 7
+|
+|
+|Kizuna Spun In Love
+|115 {{EnergyIcon}}
+|-
+! scope="row" |Stage 8
+|
+|
+|300 Yards of Hitofuri
+|125 {{EnergyIcon}}
+|}
+
+===[[Healer Awakens!]]===
+'''Healer Awakens!''' (開眼の癒術士襲来！, ''Kaigan no Shi Shūrai!'', '''Healer Awakens!''')
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|-
+! rowspan="2" scope="row" |
+! rowspan="2" scope="col" | 
+! rowspan="2" scope="col" | 
+! colspan="2" scope="col" style="text-align: center; min-width: 210px; line-height: 20px;" |'''Difficulty'''<br>{{Stars|160}}
+|-
+! scope="col" | Translation
+! scope="col" | Energy
+|-
+! scope="row" |Stage 1
+|
+|
+|Road To Healer Evolution Intense
+|150 {{EnergyIcon}}
+|-
+! scope="row" |Stage 2
+|
+|
+|Road To Healer Evolution Super Intense
+|150 {{EnergyIcon}}
+|}
+
+===[[Merc Awakens!]]===
+'''Merc Awakens!''' (開眼のメルク襲来！, ''Kaigan no Meruku Shūrai!'', '''Merc Awakens!''')
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|-
+! rowspan="2" scope="row" |
+! rowspan="2" scope="col" | 
+! rowspan="2" scope="col" | 
+! colspan="2" scope="col" style="text-align: center; min-width: 210px; line-height: 20px;" |'''Difficulty'''<br>{{Stars|144}}
+|-
+! scope="col" | Translation
+! scope="col" | Energy
+|-
+! scope="row" |Stage 1
+|
+|
+|Road to Merc Evolution Super Advanced
+|150 {{EnergyIcon}}
+|-
+! scope="row" |Stage 2
+|
+|
+|Road to Merc Evolution Super Intense
+|150 {{EnergyIcon}}
+|}
+
+===[[Titi Awakens!]]===
+'''Titi Awakens!''' (開眼のティティ襲来！, ''Kaigan no Titi Shūrai!'', '''Titi Awakens!''')
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|-
+! rowspan="2" scope="row" |
+! rowspan="2" scope="col" | 
+! rowspan="2" scope="col" | 
+! colspan="2" scope="col" style="text-align: center; min-width: 210px; line-height: 20px;" |'''Difficulty'''<br>{{Stars|144}}
+|-
+! scope="col" | Translation
+! scope="col" | Energy
+|-
+! scope="row" |Stage 1
+|
+|
+|Road to Titi Evolution Super Advanced
+|150 {{EnergyIcon}}
+|-
+! scope="row" |Stage 2
+|
+|
+|Road to Titi Evolution Super Intense
+|150 {{EnergyIcon}}
+|}
+
+===Merc Storia: Attack===
+'''Merc Storia: Attack''' (逆襲のメルクストーリア, ''Gyakushū no Meruku Sutōria '''Counterattack Merc Storia''')
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|-
+! rowspan="2" scope="row" |
+! rowspan="2" scope="col" | 
+! rowspan="2" scope="col" | 
+! colspan="2" scope="col" style="text-align: center; min-width: 210px; line-height: 20px;" |'''Difficulty'''<br>{{Stars|38}}
+|-
+! scope="col" | Translation
+! scope="col" | Energy
+|-
+! scope="row" |Stage 1
+|
+|
+|Cowardly Flight! Alois
+|100 {{EnergyIcon}}
+|-
+! scope="row" |Stage 2
+|
+|
+|Heavenly Visitor! Cornelia
+|120 {{EnergyIcon}}
+|-
+! scope="row" |Stage 3
+|
+|
+|A Silver Beast at Dawn! Harshto
+|200 {{EnergyIcon}}
+|}
+
+===Merc Storia: Mystery===
+'''Merc Storia: Mystery''' (神秘のメルクストーリア, ''Shinpi no Meruku Sutōria'' '''Mysterious Merc Storia''')
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|-
+! rowspan="2" scope="row" |
+! rowspan="2" scope="col" | 
+! rowspan="2" scope="col" | 
+! colspan="2" scope="col" style="text-align: center; min-width: 210px; line-height: 20px;" |'''Difficulty'''<br>{{Stars|37}}
+|-
+! scope="col" | Translation
+! scope="col" | Energy
+|-
+! scope="row" |Stage 1
+|
+|
+|Those Who Were Given Wings
+|30 {{EnergyIcon}}
+|-
+! scope="row" |Stage 2
+|
+|
+|A Girl Called The Holy Wings
+|60 {{EnergyIcon}}
+|-
+! scope="row" |Stage 3
+|
+|
+|Devil's Ritual
+|90 {{EnergyIcon}}
+|}
+
+===[[Trials of Merc Storia!]]===
+'''Trials of Merc Storia!''' (強襲のメルクストーリア, ''Kyōshū no Meruku Sutōria'', '''Merc Storia Assault''')
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|-
+! rowspan="2" scope="row" |
+! rowspan="2" scope="col" | 
+! rowspan="2" scope="col" | 
+! colspan="2" scope="col" style="text-align: center; min-width: 210px; line-height: 20px;" |'''Difficulty'''<br>{{Stars|2032}}
+|-
+! scope="col" | Translation
+! scope="col" | Energy
+|-
+! scope="row" |Stages 1~20
+|
+|
+|Healer and Friends Lv.1~20
+|70~150 {{EnergyIcon}}
+|}
+
+==Appears==
+===Japanese Version===
+*September 5th, 2022 (11:00) to September 15th, 2022 (10:59)
+
+===English Version===
+*February 28th, 2022 (11:00) to March 14th, 2022 (10:59)
+
+===Taiwanese Version===
+*February 28th, 2022 (11:00) to March 14th, 2022 (10:59)
+
+===Korean Version===
+*February 28th, 2022 (11:00) to March 14th, 2022 (10:59)
+
+{{Gallery|MS icon|page=Merc Storia Collaboration Event}}
+
+==External Links==
+*[http://mercstoria.happyelements.co.jp/ Official Merc Storia Page]
+*[[mh:mercstoria|Merc Storia English Wiki]]
+
+{{Merc Storia}}
+{{CollaborationStages List}}

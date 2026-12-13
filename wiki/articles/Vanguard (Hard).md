@@ -1,0 +1,57 @@
+---
+title: "Vanguard (Hard)"
+source: https://battlecats.miraheze.org/wiki/Vanguard_%28Hard%29
+last_edited: 2025-05-16T17:59:48Z
+categories: ["Duel Stages", "Event Stages", "Removed Content", "Restriction Stages", "Timed Score Stages"]
+---
+
+# Vanguard (Hard)
+
+{{RemovedContent}}
+{{EnemiesAppearing|Master A.|Otta-smack-u|Celeboodle|Assassin Bear}}
+:''For the new stage, see [[Duel Under the Stars (Vanguard)]].''
+'''Vanguard (Hard)''' is the first stage in [[Duel Stages#Duel Under the Stars|Duel Under the Stars]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 60
+|enemy castle hp = 50,000 HP
+|enemies = {{Magnification|Assassin Bear|1,000%}}
+|boss = {{Magnification|Master A.|100%
+|Otta-smack-u|100%
+|Celeboodle|100%}}
+|restriction = Max # of Deployable Cats: 1
+|score reward = '''7,000''': 100,000 XP<br>
+'''6,000''': [[Battle Items#Rich Cat|Rich Cat]] +1<br>
+'''500''': 25,000 XP
+|XP = 1,800 XP
+|width = 6,000
+|max enemies = 1
+|star = 1
+|event = [[Duel Stages]]
+|event-chapter = [[Duel Stages#Duel Under the Stars|Duel Under the Stars]]
+|difficulty = ★5
+|prev stage = N/A
+|next stage = [[Elite (Hard)]]
+}}
+
+==Restrictions==
+Max # of Deployable Cats: 1
+
+==Battleground==
+*1 [[Master A.]] spawns as the boss after 6.67 seconds<sup>200f</sup>.
+*1 [[Otta-smack-u]] spawns as the boss after 4.67 seconds<sup>140f</sup>.
+*1 [[Celeboodle]] spawns as the boss after 3.33 seconds<sup>100f</sup>.
+*Infinite [[Assassin Bear]]s spawn after 900 seconds<sup>27,000f</sup>, delay 900 seconds<sup>27,000f</sup>.
+
+==Strategy==
+Using the [[Crazy Hearts (Combo)|Crazy Hearts]] [[Cat Combo|Combo]] and [[Bahamut Cat (Special Cat)|Awakened Bahamut Cat]] can easily complete this level.
+
+Using [[Surfer Cat (Super Rare Cat)|Castaway Cat]] at level 19 or above can also clear the first two enemies easily, giving you enough money for your Bahamut/other units you might have.
+
+==Reference==
+*https://battlecats-db.com/stage/s01212-01.html
+
+{{SpecialStages List}}

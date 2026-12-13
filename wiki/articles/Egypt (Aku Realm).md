@@ -1,0 +1,60 @@
+---
+title: "Egypt (Aku Realm)"
+source: https://battlecats.miraheze.org/wiki/Egypt_%28Aku_Realm%29
+last_edited: 2024-10-11T16:46:07Z
+categories: ["Main Chapters Levels", "The Aku Realms Stages"]
+---
+
+# Egypt (Aku Realm)
+
+{{EnemiesAppearing|Aku Altar|Cerberus Kids|Helmut Krabbe|Scissoroo|Shibalien|Condemned Peng|Calamary|Fallen Bear}}
+'''Egypt''' is the twentieth stage of [[The Aku Realms]].
+
+{{Story Info
+|stage name = 
+
+|stage location = '''The Aku Realms'''
+|energy = 113
+|enemy castle hp = 500,000 HP
+|base = {{Magnification|Aku Altar|500%}}
+|enemies = {{Magnification|Cerberus Kids|200%
+|Helmut Krabbe|300%
+|Scissoroo|300%
+|Shibalien|300%
+|Condemned Peng|100%
+|Calamary|100%}}
+|boss = {{Magnification|Fallen Bear|100%}}
+|XP = 6,700 XP
+|width = 4,800
+|max enemies = 7
+|chapter = [[The Aku Realms]]
+|prev stage = [[Sahara (Aku Realm)|Sahara]]
+|next stage = [[Turkey (Aku Realm)|Turkey]]
+|chapters = 1
+}}
+
+==Battleground==
+*The enemy base here is an [[Aku Altar (Enemy Base)|Aku Altar]].
+*Infinite [[Cerberus Kids]] spawn after 3.33 seconds<sup>100f</sup>, delay 10~16.67 seconds<sup>300f~500f</sup>.
+*3 [[Helmut Krabbe]]s spawn after 3.33 seconds<sup>100f</sup>, delay 13.33~16.67 seconds<sup>400f~500f</sup>.
+*1 [[Scissoroo]] spawns after 13.33 seconds<sup>400f</sup>.
+*10 [[Shibalien]]s spawn after 23.33 seconds<sup>700f</sup>, delay 23.33~30 seconds<sup>700f~900f</sup>.
+*1 [[Condemned Peng]] spawns after 26.67 seconds<sup>800f</sup>.
+*When the base reaches 99% HP:
+**1 [[Fallen Bear]] spawns as the boss.
+**4 [[Helmut Krabbe]]s spawn, delay 20~23.33 seconds<sup>600f~700f</sup>.
+**5 [[Condemned Peng]]s spawn, delay 20~23.33 seconds<sup>600f~700f</sup>.
+**2 [[Scissoroo]]s spawn, delay 36.67~43.33 seconds<sup>1,100f~1,300f</sup>.
+**1 [[Calamary]] spawns.
+
+==Strategy==
+This stage is optimized for level 20 units. If you struggle, it may be worth waiting for easier stages to become available and clearing those first.
+
+Similarly, you are expected to have all [[Anti-unstarred Alien Treasures]] by now, or close to all.
+
+Much like [[Sahara (Aku Realm)|Sahara]], this stage features Fallen Bear, but also not much more that can be a threat. None of the Aliens are pushers, while Calamary is guaranteed to fall from occasional wave attacks, courtesy of [[Crazed Gross Cat (Super Rare Cat)|Crazed Sexy Legs Cat]]. It is therefore recommended to not focus your army on the Aliens, especially do not bring [[Gross Cat (Normal Cat)|Macho Leg Cat]], for his stats, without + levels, are not worth half his cost.
+
+==Reference==
+*https://battlecats-db.com/stage/s30000-20.html
+
+{{StoryMode Stages}}

@@ -1,0 +1,92 @@
+---
+title: "Loving Labor (Monthly Event)"
+source: https://battlecats.miraheze.org/wiki/Loving_Labor_%28Monthly_Event%29
+last_edited: 2026-12-12T01:24:22Z
+categories: ["Event", "Monthly Events", "Monthly Stages"]
+---
+
+# Loving Labor (Monthly Event)
+
+{{PageBanner|Eve l 011 en.png|event}}
+'''Loving Labor''' (勤労感謝スペシャル！, ''Kinrō Kansha Supesharu!'', '''Labor Day Special!''') is the November event in [[The Battle Cats]]. It was added in [[Version 2.0 Update#Version 2.0.7 Update|Version 2.0.7]].
+
+==Event Information==
+{{Color|#FF0000|'''Loving Labor'''}} returns to The Battle Cats! Visit the {{Color|#FF0000|'''Legend Stages'''}} and see if you're tough enough to survive the worst workplace in the Cat Empire! But be careful, {{Color|#FF0000|'''Chief Peng'''}} just saw the quarterly projections and is looking to downsize anyone who can't pull their weight!
+{{Color|#FF00CC|'''Available November 1st (11:00am) thru December 1st (10:59am)!'''}}
+
+You can collect {{Color|#00BAFF|'''Salaryman Cat'''}} upon clearing the event stages. Your chances will increase greatly if you play the difficult stages! (You have a {{Color|#FF0000|'''100%'''}} chance to collect the reward when using the {{Color|#FF0000|'''Treasure Radar item'''}}!)
+
+※ After you have picked up Salaryman Cat, you can find it under Rare Cats in the Upgrade screen. 
+
+==Missions==
+{{MissionTable
+|{{Mission|Evolve [[Salaryman Cat (Rare Cat)|Salaryman Cat]] Level 10!<br>This mission can only be completed while "Loving Labor" stages are available!|10 [[Cat Food]](s)|food|type = special}}
+}}
+
+==List of Stages==
+===Loving Labor===
+'''Loving Labor''' (勤労感謝スペシャル！, ''Kinrō Kansha Supesharu!'', '''Labor Day Special!''')
+{| border="0" cellpadding="1" cellspacing="1" class="article-table" style="max-width: 100%; box-sizing: border-box;"
+|-
+! rowspan="2" scope="row" |Stage
+! rowspan="2" scope="col" |
+! rowspan="2" scope="col" |
+! colspan="2" scope="col" style="text-align: center; min-width: 210px; line-height: 20px;" |'''Difficulty'''<br>{{Stars|31}}
+|-
+! scope="col" |Translation
+! scope="col" |Energy
+|-
+! scope="row"|1
+|
+|
+|Thank You For Everything
+|30 {{EnergyIcon}}
+|-
+! scope="row"|2
+|
+|
+|Good Morning
+|50 {{EnergyIcon}}
+|-
+! scope="row"|3
+|
+|
+|Please Excuse Me
+|75 {{EnergyIcon}}
+|-
+! scope="row"|4
+|
+|
+|Good Tiring Work
+|80 {{EnergyIcon}}
+|-
+! scope="row"|5
+|
+|
+|I Am Sorry
+|90 {{EnergyIcon}}
+|-
+! scope="row"|6
+|
+|
+|I, Will Quit.
+|100 {{EnergyIcon}}
+|}
+
+==First Appearance==
+===English Version===
+*November 1st, 2014 to December 1st, 2014
+
+===Japanese Version===
+*November 13th, 2013 to November 30th, 2013
+
+{{Gallery|LL(ME) icon}}
+
+==Trivia==
+*Loving Labor is the only monthly event to have 6 stages instead of 8.
+*Prior to [[Version 16.0 Update|Version 16.0]], this event was known spelt as Loving Labour.
+
+==Reference==
+*https://battlecats-db.com/stage/s01009.html
+
+{{Monthly}}

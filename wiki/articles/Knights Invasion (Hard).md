@@ -1,0 +1,62 @@
+---
+title: "Knights Invasion (Hard)"
+source: https://battlecats.miraheze.org/wiki/Knights_Invasion_%28Hard%29
+last_edited: 2025-08-05T22:51:11Z
+categories: ["Castle & Dragon", "Collaboration Stages", "Japanese Exclusive Content", "Restriction Stages"]
+---
+
+# Knights Invasion (Hard)
+
+{{JPExclusive}}
+{{EnemiesAppearing|Castle Guard|Castle Horseman|Battle Balloon|Dragon Rider}}
+'''Knights Invasion (Hard)''' is the second stage in [[Castle & Dragon Collaboration Event#Castle Dragon VS Castle Dragon|Castle Dragon VS Castle Dragon]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 120
+|enemy castle hp = 20,000 HP
+|enemies = {{Magnification|Castle Guard|100%
+|Castle Horseman|100%
+|Battle Balloon|100%}}
+|boss = {{Magnification|Dragon Rider|100%}}
+|enemies2 = {{Magnification|Castle Guard|115%
+|Castle Horseman|115%
+|Battle Balloon|115%}}
+|boss2 = {{Magnification|Dragon Rider|115%}}
+|enemies3 = {{Magnification|Castle Guard|130%
+|Castle Horseman|130%
+|Battle Balloon|130%}}
+|boss3 = {{Magnification|Dragon Rider|130%}}
+|treasure = - [[Battle Items#Cat Jobs|Cat Jobs]] +1 (100%, 1 time)<br>
+- 50,000 XP (10%, unlimited)
+|restriction = Unit Restriction: Only [[Castle Guard (Rare Cat)|Castle Guard]], [[Castle Horseman (Rare Cat)|Castle Horseman]], [[Ashura (Rare Cat)|Ashura]], [[Battle Balloon (Rare Cat)|Battle Balloon]], [[Dragon Rider (Rare Cat)|Dragon Rider]], [[Pretty Cat (Rare Cat)|Pretty Cat]], [[Cyclops (Rare Cat)|Cyclops]], [[Golem (Special Cat)|Golem]], [[White Swordsman Cat (Special Cat)|White Swordsman Cat]] and [[Li'l Clops Cat Egg (Special Cat)|Li'l Clops Cat Egg]]
+|XP = 13,200 XP
+|width = 5,600
+|max enemies = 15
+|star = 3
+|event = [[Castle & Dragon Collaboration Event]]
+|event-chapter = [[Castle & Dragon Collaboration Event#Castle Dragon VS Castle Dragon|Castle Dragon VS Castle Dragon]]
+|difficulty = ★4
+|prev stage = [[Knights Invasion (Easy)]]
+|next stage = [[Knights Invasion (Demon)]]
+}}
+
+==Restrictions==
+Unit Restriction: Only [[Castle Guard (Rare Cat)|Castle Guard]], [[Castle Horseman (Rare Cat)|Castle Horseman]], [[Ashura (Rare Cat)|Ashura]], [[Battle Balloon (Rare Cat)|Battle Balloon]], [[Dragon Rider (Rare Cat)|Dragon Rider]], [[Pretty Cat (Rare Cat)|Pretty Cat]], [[Cyclops (Rare Cat)|Cyclops]], [[Golem (Special Cat)|Golem]], [[White Swordsman Cat (Special Cat)|White Swordsman Cat]] and [[Li'l Clops Cat Egg (Special Cat)|Li'l Clops Cat Egg]]
+
+==Battleground==
+*Infinite [[Castle Guard (Enemy)|Castle Guards]] spawn, delay 10~16.67 seconds<sup>300f~500f</sup>.
+*Infinite [[Castle Horseman (Enemy)|Castle Horsemen]] spawn after 6.67 seconds<sup>200f</sup>, delay 13.33~23.33 seconds<sup>400f~700f</sup>.
+*1 [[Battle Balloon (Enemy)|Battle Balloon]] spawns after 16.67 seconds<sup>500f</sup>.
+*1 [[Dragon Rider (Enemy)|Dragon Rider]] spawns as the boss after 60 seconds<sup>1,800f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Castle & Dragon|Castle & Dragon Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s02078-02.html
+
+{{Castle & Dragon}}
+{{CollaborationStages List}}

@@ -1,0 +1,70 @@
+---
+title: "Wedding Toils"
+source: https://battlecats.miraheze.org/wiki/Wedding_Toils
+last_edited: 2026-06-09T19:18:10Z
+categories: ["Event Stages", "Monthly Stages", "The Forbidden Bride Stages"]
+---
+
+# Wedding Toils
+
+{{EnemiesAppearing|Doge|Snache|Those Guys|Pigge|Hippoe|Gory}}
+'''Wedding Toils''' is the first stage in [[The Forbidden Bride (Monthly Event)|The Forbidden Bride]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 30
+|enemy castle hp = 10,000 HP
+|enemies = {{Magnification|Doge|100%
+|Snache|100%
+|Those Guys|100%
+|Pigge|100%
+|Hippoe|100%}}
+|boss = {{Magnification|Gory|100%}}
+|enemies2 = {{Magnification|Doge|150%
+|Snache|150%
+|Those Guys|150%
+|Pigge|150%
+|Hippoe|150%}}
+|boss2 = {{Magnification|Gory|150%}}
+|enemies3 = {{Magnification|Doge|200%
+|Snache|200%
+|Those Guys|200%
+|Pigge|200%
+|Hippoe|200%}}
+|boss3 = {{Magnification|Gory|200%}}
+|enemies4 = {{Magnification|Doge|300%
+|Snache|300%
+|Those Guys|300%
+|Pigge|300%
+|Hippoe|300%}}
+|boss4 = {{Magnification|Gory|300%}}
+|treasure = - [[Madam Bride (Rare Cat)|Madam Bride]] (1%, 1 time)
+|XP = 900 XP
+|width = 4,000
+|max enemies = 5
+|star = 4
+|event-chapter = [[The Forbidden Bride (Monthly Event)|The Forbidden Bride]]
+|difficulty = ★1
+|prev stage = N/A
+|next stage = [[Sending a Friend]]
+}}
+
+==Battleground==
+*100 [[Doge]]s spawn, delay 4~8 seconds<sup>120f~240f</sup>.
+*Infinite [[Snache]]s spawn after 3.33 seconds<sup>100f</sup>, delay 4~6.67 seconds<sup>120f~200f</sup>.
+*100 [[Those Guys]] spawn after 13.33 seconds<sup>400f</sup>, delay 20~40 seconds<sup>600f~1,200f</sup>.
+*1 [[Pigge]] spawns after 20 seconds<sup>600f</sup>.
+*When the base reaches 90% HP:
+**1 [[Gory]] spawns as the boss.
+**10 [[Those Guys]] spawn, delay 0.07~4 seconds<sup>2f~120f</sup>.
+**2 [[Hippoe]]s spawn, delay 3.33 seconds<sup>100f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s01030-01.html
+
+{{Monthly}}

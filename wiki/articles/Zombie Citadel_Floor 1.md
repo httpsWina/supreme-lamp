@@ -1,0 +1,51 @@
+---
+title: "Zombie Citadel/Floor 1"
+source: https://battlecats.miraheze.org/wiki/Zombie_Citadel/Floor_1
+last_edited: 2025-09-17T12:47:03Z
+categories: ["Citadel Stages"]
+---
+
+# Zombie Citadel/Floor 1
+
+{{EnemiesAppearing|Croco|Those Guys|Zoge}}
+:''Not to be confused with the [[Heavenly Tower/Floor 1|Heavenly Tower]] or [[Infernal Tower/Floor 1|Infernal Tower]] versions of Floor 1.''
+'''Floor 1''' is the first floor of [[Zombie Citadel]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 80
+|enemy castle hp = 20,000 HP
+|enemies = {{Magnification|Croco|100%
+|Those Guys|100%
+|Zoge|20%}}
+|boss = {{Magnification|Croco|100%}}
+|treasure = - [[Battle Items#Rich Cat|Rich Cat]] +1 (100%, 1 time)
+|XP = 1,520 XP
+|width = 3,600
+|max enemies = 15
+|star = 1
+|event-chapter = [[Zombie Citadel]]
+|difficulty = ★2
+|prev stage = N/A
+|next stage = [[Zombie Citadel/Floor 2|Floor 2]]
+}}
+
+==Battleground==
+*Infinite [[Croco]]s spawn after 10 seconds<sup>300f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+*15 [[Those Guys]] spawn after 10 seconds<sup>300f</sup>, delay 6.67~10 seconds<sup>200f~300f</sup>.
+*1 [[Zoge]] spawns after 30 seconds<sup>900f</sup>.
+*When the base reaches 99% HP:
+**1 [[Croco]] spawns as the boss.
+**10 [[Those Guys]] spawn, delay 3.33~5 seconds<sup>100f~150f</sup>.
+**2 [[Zoge]]s spawn, delay 20~23.33 seconds<sup>600f~700f</sup>.
+**3 [[Zoge]]s spawn, delay 13.33~16.67 seconds<sup>400f~500f</sup>.
+
+==Strategy==
+An easy stage that any unit can beat. Use any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s07005-01.html
+
+{{SpecialStages List}}

@@ -1,0 +1,52 @@
+---
+title: "Tornado Carnival III (Deadly)"
+source: https://battlecats.miraheze.org/wiki/Tornado_Carnival_III_%28Deadly%29
+last_edited: 2025-07-06T17:33:40Z
+categories: ["Articles needing strategies", "Cyclone Stages", "Event Stages"]
+---
+
+# Tornado Carnival III (Deadly)
+
+{{StrategyNeeded}}
+{{EnemiesAppearing|Zyclone|Super Cosmic Cyclone|Zoge|Shibalien Elite}}
+'''Tornado Carnival III (Deadly)''' is the first stage in [[Deadly Carnival III]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 100
+|enemy castle hp = 900,000 HP
+|enemies = {{Magnification|Zoge|200%
+|Shibalien Elite|200%}}
+|boss = {{Magnification|Zyclone|100%
+|Super Cosmic Cyclone|100%}}
+|treasure = - [[Cat Capsule|Cat Ticket]] +2 (100%, 1 time)
+|XP = 1,900 XP
+|width = 5,800
+|max enemies = 7
+|star = 1
+|event-chapter = [[Deadly Carnival III]]
+|difficulty = ★9
+|prev stage = N/A
+|next stage = [[Awakened Carnival III (Deadly)]]
+}}
+
+==Battleground==
+*1 [[Zyclone]] spawns as the boss after 63.33 seconds<sup>1,900f</sup>.
+*1 [[Super Cosmic Cyclone]] spawns as the boss after 30 seconds<sup>900f</sup>.
+*Infinite [[Zoge]]s spawn after 40 seconds<sup>1,200f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+*Infinite [[Shibalien Elite]]s spawn after 6.67 seconds<sup>200f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+
+==Strategy==
+With all Anti-Starred Alien Treasures (up to [[Cats of the Cosmos|CotC]] 3), the [[Super Cosmic Cyclone]] is a non-threat, being easily taken care of by [[Rover Cat (Rare Cat)|Catellite]] and supporting damage dealers e.g. [[Hip Hop Cat (Super Rare Cat)|Can Can Cat]], potentially before the [[Zyclone]] even gets a chance to spawn. If you are unable to destroy the base before the Zyclone spawns just bring standard Zyclone counters (primarily [[Vaulter Cat (Super Rare Cat)|Housewife Cat]] as it can cc Zyclone while the Super Cosmic Cyclone is held off by catellite).
+
+Otherwise, assuming attempting with only CotC 2 Treasures, the stage should be doable stacking Alien cc units who either outrange the [[Super Cosmic Cyclone]] (e.g. [[Psychocat (Rare Cat)|Corrupted Psycho Cat]]), and/or are immune to warp (e.g. a [[Talents|Talented]] [[Surfer Cat (Super Rare Cat)|Seafarer Cat]]) along with [[Vaulter Cat (Super Rare Cat)|Housewife Cats]] to deal with the [[Zyclone]] once it spawns.
+
+==Trivia==
+*Prior to [[Version 13.0 Update|Version 13.0]], Tornado Carnival III dropped 3 [[Cat Capsule|Cat Tickets]] instead of 2.
+
+==Reference==
+*https://battlecats-db.com/stage/s01190-01.html
+
+{{SpecialStages List}}

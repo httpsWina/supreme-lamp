@@ -1,0 +1,56 @@
+---
+title: "Ocha Domain/Doge's Rebellion"
+source: https://battlecats.miraheze.org/wiki/Ocha_Domain/Doge%27s_Rebellion
+last_edited: 2026-06-14T23:01:14Z
+categories: ["Event Stages", "Invasion Stages"]
+---
+
+# Ocha Domain/Doge's Rebellion
+
+{{DISPLAYTITLE:Doge's Rebellion}}
+{{EnemiesAppearing|Bannerman Doge|Doge Dark|Celeboodle|Gory Dark}}
+'''Doge's Rebellion''' is a stage that can be challenged after completing [[Ocha Domain]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = N/A
+|enemy castle hp = 64,000 HP
+|enemies = {{Magnification|Bannerman Doge|400%
+|Doge Dark|100%
+|Celeboodle|100%
+|Gory Dark|100%}}
+|boss = {{Magnification|Bannerman Doge|400%}}
+|treasure = - [[Road to Unification#Mechanics|War Funds]] +540 (100%, unlimited)
+|stage type = [[Invasion Stage]]
+|XP = 2,280 XP
+|width = 4,400
+|max enemies = 15
+|star = 1
+|event-chapter = [[Road to Unification#Road to Unification Pt. 2|Road to Unification Pt. 2]]
+|difficulty = ★5
+|prev stage = [[Ocha Domain]]
+|next stage = N/A
+}}
+
+==Rules==
+{{StageRule|12thAnni}}
+
+==Battleground==
+*5 [[Bannerman Doge]]s spawn after 3.33 seconds<sup>100f</sup>, delay 10~13.33 seconds<sup>300f~400f</sup>.
+*3 [[Doge Dark]]s spawn after 8 seconds<sup>240f</sup>, delay 16.67~23.33 seconds<sup>500f~700f</sup>.
+*When the base reaches 99% HP:
+**1 [[Bannerman Doge]] spawns as the boss.
+**10 [[Doge Dark]]s spawn, delay 6~8 seconds<sup>180f~240f</sup>.
+**1 [[Celeboodle]] spawns.
+**2 [[Gory Dark]]s spawn, delay 20 seconds<sup>600f</sup>.
+**Infinite [[Bannerman Doge]]s spawn after 1.33 seconds<sup>40f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+
+==Strategy==
+Kill the opening Dark Doges with an [[Fish Cat (Normal Cat)|Island Cat]]. Once it triggers the boss wave, lure the Dark enemies over to your base and try to stunlock them with [[Flower Cat (Special Cat)|Bombercat]] while trying to kill them with [[Lizard Cat (Normal Cat)|King Dragon Cat]] or [[Weightlifter Cat (Super Rare Cat)|Ring Girl Cat]]/[[Figure Skating Cats (Super Rare Cat)|Drama Cats]].
+
+==Reference==
+*https://battlecats-db.com/stage/s04071-02.html
+
+{{Anniversary}}

@@ -1,0 +1,55 @@
+---
+title: "Economic Sea"
+source: https://battlecats.miraheze.org/wiki/Economic_Sea
+last_edited: 2024-10-11T03:33:53Z
+categories: ["Stories of Legend Stages", "Sub-chapter 7 Stages"]
+---
+
+# Economic Sea
+
+{{EnemiesAppearing|Metal Hippoe|Dagshund}}
+'''Economic Sea''' is the fifth stage in [[Sea of Tuna]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 85
+|enemy castle hp = 350,000 HP
+|enemies = {{Magnification|Metal Hippoe|100%
+|Dagshund|100%}}
+|enemies2 = {{Magnification|Metal Hippoe|150%
+|Dagshund|150%}}
+|enemies3 = {{Magnification|Metal Hippoe|200%
+|Dagshund|200%}}
+|enemies4 = {{Magnification|Metal Hippoe|300%
+|Dagshund|300%}}
+|treasure = - [[Battle Items#Cat CPU|Cat CPU]] +1 (1%, unlimited)
+|XP = 1,615 XP
+|width = 3,900
+|max enemies = 4
+|star = 4
+|sub-chapter = [[Sea of Tuna]]
+|difficulty = ★5
+|prev stage = [[Carapaccio Waters]]
+|next stage = [[Tactical War Tuna]]
+}}
+
+==Battleground==
+*1 [[Metal Hippoe]] spawns.
+*1 [[Metal Hippoe]] spawns after 10 seconds<sup>300f</sup>.
+*Infinite [[Metal Hippoe]]s spawn after 60 seconds<sup>1,800f</sup>, delay 80~120 seconds<sup>2,400f~3,600f</sup>.
+*Infinite [[Dagshund]]s spawn after 40 seconds<sup>1,200f</sup>, delay 80~120 seconds<sup>2,400f~3,600f</sup>.
+
+==Strategy==
+Use long ranged cats and meatshields such as [[Tank Cat (Normal Cat)|Tank Cat]] to block the Dagshund. Bring along [[Cow Cat (Normal Cat)|Cow Cat]] and critical hitters for Metal Hippoe.
+
+==Walkthrough==
+{{Walkthrough
+|I5w5XnpChkY|Game Movie.net|
+}}
+
+==Reference==
+*https://battlecats-db.com/stage/s00006-05.html
+
+{{LegendStages}}

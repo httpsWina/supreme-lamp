@@ -1,0 +1,48 @@
+---
+title: "The Lethal Weapon of Karate"
+source: https://battlecats.miraheze.org/wiki/The_Lethal_Weapon_of_Karate
+last_edited: 2025-09-17T12:43:36Z
+categories: ["Baki Hanma", "Collaboration Stages"]
+---
+
+# The Lethal Weapon of Karate
+
+{{EnemiesAppearing|Zoge|Zomboe|Katsumi Orochi}}
+'''The Lethal Weapon of Karate''' is the seventh stage in [[Baki Hanma Collaboration Event#Strongest Things Alive|Strongest Things Alive]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 100
+|enemy castle hp = 50,000 HP
+|enemies = {{Magnification|Zoge|30%
+|Zomboe|30%}}
+|boss = {{Magnification|Katsumi Orochi|800%}}
+|treasure = - [[Baki Hanma Collaboration Event/Event Gacha|Legendary Dumbbell]] +2 (100%, 1 time)<br>
+- [[Baki Hanma Collaboration Event/Event Gacha|Legendary Dumbbell]] +2 (12%, unlimited)<br>
+- [[Baki Hanma Collaboration Event/Event Gacha|Legendary Dumbbell]] +1 (88%, unlimited)
+|XP = 3,000 XP
+|width = 4,800
+|max enemies = 20
+|star = 1
+|event = [[Baki Hanma Collaboration Event]]
+|event-chapter = [[Baki Hanma Collaboration Event#Strongest Things Alive|Strongest Things Alive]]
+|difficulty = ★4
+|prev stage = [[Japan's Greatest Brawler]]
+|next stage = [[The Master of Chinese Kenpo]]
+}}
+
+==Battleground==
+*Infinite [[Zoge]]s spawn after 3.33 seconds<sup>100f</sup>, delay 40~46.67 seconds<sup>1,200f~1,400f</sup>.
+*3 [[Zomboe]]s spawn, delay 66.67~73.33 seconds<sup>2,000f~2,200f</sup>.
+*1 [[Katsumi Orochi (Enemy)|Katsumi Orochi]] spawns as the boss after 20 seconds<sup>600f</sup>.
+
+==Strategy==
+This stage is similar in difficulty to an early EoC Chapter 1 [[Zombie Outbreaks|outbreak]] stage. None of the enemies here are actually deadly, so bring any generic [[:Category:Anti-Zombie Cats|anti-Zombie counters]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s02223-07.html
+
+{{Baki Hanma}}
+{{CollaborationStages List}}

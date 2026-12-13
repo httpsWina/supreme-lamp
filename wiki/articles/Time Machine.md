@@ -1,0 +1,52 @@
+---
+title: "Time Machine"
+source: https://battlecats.miraheze.org/wiki/Time_Machine
+last_edited: 2025-05-07T04:24:38Z
+categories: ["Into the Future Treasures", "Treasures"]
+---
+
+# Time Machine
+
+:''Energy recovery speed is increased!''
+The '''Time Machine''' is one of the [[Into the Future]] [[Treasure]]s. It allows the player to regain [[Cat Energy|energy]] faster.
+
+==Effect==
+Each Time Machine reduces [[Cat Energy|energy]] recovery time by 10 seconds per energy.
+
+When a player's Time Machines are 100% in all three chapters, Energy recovery time is reduced by 30 seconds per energy.
+
+<sub>i.e. 1 Energy / min becomes 1 Energy / 30 sec or 2 Energy / min</sub>
+
+==Requirements==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1" style="width: 65%;"
+|-
+! scope="col" |Stage
+! scope="col" |Location
+! scope="col" |Treasure
+|-
+|2-X-13
+|[[Italy (Into the Future)|Italy]]
+|Cannoli
+|-
+|2-X-15
+|[[Turkey (Into the Future)|Turkey]]
+|Belly Dancer
+|-
+|2-X-16
+|[[Dubai (Into the Future)|Dubai]]
+|Skyscraper
+|-
+|2-X-18
+|[[Nepal (Into the Future)|Nepal]]
+|Prayer Flags
+|-
+|2-X-19
+|[[Thailand (Into the Future)|Thailand]]
+|Massage Handbook
+|}
+
+==Trivia==
+*The Time Machine's overall design references the DeLorean DMC-12 Time Machine featured in ''[[wikipedia:Back to the Future Part II|Back to the Future Part II]]'', evident from its gull-wing doors, its rear thrusters, its rotated wheels and implication of flight capability.
+*In spite of being listed 10th in the Treasure menu, the Time Machine is actually the third Into the Future Treasure the player can activate.
+
+{{Treasures}}

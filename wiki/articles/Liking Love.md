@@ -1,0 +1,65 @@
+---
+title: "Liking Love"
+source: https://battlecats.miraheze.org/wiki/Liking_Love
+last_edited: 2026-06-09T19:17:04Z
+categories: ["Event Stages", "Love is Sickness Stages", "Monthly Stages"]
+---
+
+# Liking Love
+
+{{EnemiesAppearing|Doge|Snache|Those Guys|Baa Baa|Sir Seal}}
+'''Liking Love''' is the first stage in [[Love is Sickness (Monthly Event)|Love is Sickness]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 30
+|enemy castle hp = 10,000 HP
+|enemies = {{Magnification|Doge|100%
+|Snache|100%
+|Those Guys|100%
+|Baa Baa|100%}}
+|boss = {{Magnification|Sir Seal|100%}}
+|enemies2 = {{Magnification|Doge|150%
+|Snache|150%
+|Those Guys|150%
+|Baa Baa|150%}}
+|boss2 = {{Magnification|Sir Seal|150%}}
+|enemies3 = {{Magnification|Doge|200%
+|Snache|200%
+|Those Guys|200%
+|Baa Baa|200%}}
+|boss3 = {{Magnification|Sir Seal|200%}}
+|enemies4 = {{Magnification|Doge|300%
+|Snache|300%
+|Those Guys|300%
+|Baa Baa|300%}}
+|boss4 = {{Magnification|Sir Seal|300%}}
+|treasure = - [[Koi Cat (Rare Cat)|Koi Cat]] (1%, 1 time)
+|XP = 900 XP
+|width = 5,200
+|max enemies = 7
+|star = 4
+|event-chapter = [[Love is Sickness (Monthly Event)|Love is Sickness]]
+|difficulty = ★1
+|prev stage = N/A
+|next stage = [[No More Duckface!]]
+}}
+
+==Battleground==
+*Infinite [[Doge]]s spawn, delay 2~8 seconds<sup>60f~240f</sup>.
+*100 [[Snache]]s spawn after 10.67 seconds<sup>320f</sup>, delay 13.33~40 seconds<sup>400f~1,200f</sup>.
+*200 [[Those Guys]] spawn after 6.67 seconds<sup>200f</sup>, delay 13.33~40 seconds<sup>400f~1,200f</sup>.
+*3 [[Baa Baa]]s spawn after 26.67 seconds<sup>800f</sup>, delay 0.07~4 seconds<sup>2f~120f</sup>.
+*When the base reaches 60% HP:
+**1 [[Sir Seal]] spawns as the boss.
+**15 [[Those Guys]] spawn, delay 0.07~4 seconds<sup>2f~120f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s01029-01.html
+
+{{Monthly}}

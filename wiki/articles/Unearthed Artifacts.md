@@ -1,0 +1,82 @@
+---
+title: "Unearthed Artifacts"
+source: https://battlecats.miraheze.org/wiki/Unearthed_Artifacts
+last_edited: 2026-11-12T19:37:52Z
+categories: ["Uncanny Legends Chapters"]
+---
+
+# Unearthed Artifacts
+
+'''Unearthed Artifacts''' (暴かれし神殿の秘宝, ''Abakareshi Shinden no Hihō'', '''Discovered Temple Treasures''') is the 23rd sub-chapter of [[Uncanny Legends]] and the 72nd sub-chapter overall. It was added in [[Version 9.4 Update|Version 9.4]] and is available up to {{4c}} difficulty.
+
+==Difficulty==
+This chapter is about as difficult as [[Drunken Foundry]], or even a lot more difficult than [[Drunken Foundry]], especially [[Brave Dog's Bone]] and [[Patience Prevails]]. It features a lot of [[Omni Strike]], [[Wave Attack|Wave]] and [[Long Distance]] enemies, making it particularly tricky for many players. Most stages here are remakes of ones seen in [[Silk Road]].
+{{LegendDiff|130|170|100}}
+
+==List of Stages==
+{| class="article-table"
+! rowspan="2" scope="row" |
+! rowspan="2" scope="col" | 
+! rowspan="2" scope="col" | 
+! colspan="2" scope="col" style="text-align: center; min-width: 210px; line-height: 20px;" |'''Difficulty'''<br>{{Stars|512}}
+|-
+! scope="col" | Translation
+! scope="col" | Energy
+|-
+! scope="row" | Stage 1
+| 
+| 
+| Demon Dog's Howl
+| 190 {{EnergyIcon}}
+|-
+! scope="row" | Stage 2
+| 
+| 
+| Even a Walking Dog Could be a Bone
+| 185 {{EnergyIcon}}
+|-
+! scope="row" | Stage 3
+| 
+| 
+| Falling into a Poison Bog
+| 175 {{EnergyIcon}}
+|-
+! scope="row" | Stage 4
+| 
+| 
+| Three Minutes on a Stone
+| 180 {{EnergyIcon}}
+|-
+! scope="row" | Stage 5
+| 
+| 
+| Getting on a Mud Boat
+| 200 {{EnergyIcon}}
+|-
+! scope="row" | Stage 6
+| 
+| 
+| Mummy Trigger Mummy
+| 240 {{EnergyIcon}}
+|}
+
+{{MaterialRates|33|4|13|4|4|4|17|0|21}}
+
+{{MaterialDrops|0.75|1|1.25|1.25|4|4|4|4|4|4|4|4|crowns=4|stages=6}}
+
+==Trivia==
+*The stage names in this sub-chapter make little sense in English, but in Japanese, they are all plays on different Japanese proverbs and idioms:
+**[[Loser's Complaint|Maken no Tōboe]] (魔犬の遠吠え, "Demon Dog's Howl"): From ''makeinu no tōboe'' (負け犬の遠吠え, "Loser Dog's Howl"), which refers to when the loser of a fight refuses to admit defeat behind their opponent's back.
+**[[Brave Dog's Bone|Inu mo Arukeba Bōn]] (犬も歩けばボーン, "Even a Walking Dog Could be a Bone"): From ''Inu mo arukeba bō ni ataru'' (犬も歩けば棒に当たる, "Even a dog could hit a stick when walking"), used to say that if one takes action rather than sitting still, they may have good luck. However, it can also be interpreted as "Even a dog could be hit with a stick [by a person] when walking", meaning that misfortune can always strike no matter what one does.
+**[[Poison Bog Cure|Koronda Saki no Dokunuma]] (転んだ先の毒沼, "Falling into a Poison Bog"): From ''korobanu saki no tsue'' (転ばぬ先の杖, "A cane to avoid falling"), which means to always prepare oneself with a figurative "cane", lest they trip and fall; in other words, it's better to prepare for disasters before they happen, rather than waiting until after. The English equivalent of this phrase is "better safe than sorry."
+**[[Patience Prevails|Ishi no Ue ni Sanpun]] (石の上に三分, "Three Minutes on a Stone"): From ''ishi no ue ni mo sannen'' (石の上にも三年, "Three years on a stone"), which means that no matter how difficult something is, it can eventually be achieved with enough patience.
+**[[A Boat Too Far|Norikakatta Dorobune]] (乗りかかった泥船, "Getting on a Mud Boat"): From ''norikakatta fune'' (乗り掛かった船, "Getting on a boat"), which means getting into a situation that is impossible to back out from. The term ''dorobune'' (泥船) in the stage's name is occasionally used to mean a "ship made of mud" that is bound to sink; a metaphor for a project or organization that is likely to fall apart soon.
+**[[Cursing the Curser|Mīra Torigā Mīra]] (ミイラトリガーミイラ, "Mummy Trigger Mummy"): From ''mīra-tori ga mīra ni naru'' (ミイラ取りがミイラになる, "The mummy-taker becomes the mummy"), an idiom used when someone experiences the very thing they were trying to do to others, or becomes what they were trying to take; a classic example is a hunter becoming the hunted.
+
+==Reference==
+*https://battlecats-db.com/stage/s13022.html
+----
+<p style="text-align:center;">[[:Category:Uncanny Legends Chapters|Uncanny Legends Chapters]]</p><p style="text-align:center;">'''[[Drunken Foundry|&lt;&lt; Drunken Foundry]] | [[Realm of Whyworry|Realm of Whyworry &gt;&gt;]]'''</p>
+----
+
+{{LegendStages}}

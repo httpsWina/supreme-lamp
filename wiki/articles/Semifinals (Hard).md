@@ -1,0 +1,51 @@
+---
+title: "Semifinals (Hard)"
+source: https://battlecats.miraheze.org/wiki/Semifinals_%28Hard%29
+last_edited: 2026-04-21T21:57:44Z
+categories: ["Restriction Stages", "Tag Arena Stages", "Timed Score Stages"]
+---
+
+# Semifinals (Hard)
+
+{{EnemiesAppearing|St. Pigge the 2nd|Doge Dark|Assassin Bear}}
+'''Semifinals (Hard)''' is the second stage in [[Tag Arena Stages#Tag Arena: Beginner|Tag Arena: Beginner]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 60
+|enemy castle hp = 40,000 HP
+|enemies = {{Magnification|St. Pigge the 2nd|100%
+|Doge Dark|100%
+|Assassin Bear|1,000%}}
+|restriction = Max # of Deployable Cats: 2
+|score reward = '''7,500''': 70,000 XP<br>
+'''5,000''': [[Battle Items#Speed Up|Speed Up]] +1<br>
+'''500''': 17,500 XP
+|XP = 1,800 XP
+|width = 6,000
+|max enemies = 2
+|star = 1
+|event = [[Tag Arena Stages]]
+|event-chapter = [[Tag Arena Stages#Tag Arena: Beginner|Tag Arena: Beginner]]
+|difficulty = ★4
+|prev stage = [[Quarterfinals (Normal)]]
+|next stage = [[Finals (Veteran)]]
+}}
+
+==Restrictions==
+Max # of Deployable Cats: 2
+
+==Battleground==
+*2 [[St. Pigge the 2nd]]s spawn after 33.33 seconds<sup>1,000f</sup>, delay 33.33 seconds<sup>1,000f</sup>.
+*3 [[Doge Dark]]s spawn after 16.67 seconds<sup>500f</sup>, delay 33.33 seconds<sup>1,000f</sup>.
+*1 [[Assassin Bear]] spawns after 900 seconds<sup>27,000f</sup>.
+
+==Strategy==
+Most average damage dealing [[:Category:Anti-Dark Cats|anti-Darks]] can handle the Doge Darks. For St. Pigge the 2nd, use high damage dealers like [[Valkyrie Cat (Special Cat)|Holy Valkyrie Cat]] or [[Bahamut Cat (Special Cat)|Crazed Bahamut Cat]]. Use any strong anti-reds (i.e. [[Sushi Cat (Super Rare Cat)|Sushi Cat]]) if you have them. High damage dealers can sweep this stage with ease while using your meatshields to stall the Doge Darks.
+
+==Reference==
+*https://battlecats-db.com/stage/s01239-02.html
+
+{{SpecialStages List}}

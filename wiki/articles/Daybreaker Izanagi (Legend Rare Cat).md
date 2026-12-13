@@ -1,0 +1,148 @@
+---
+title: "Daybreaker Izanagi (Legend Rare Cat)"
+source: https://battlecats.miraheze.org/wiki/Daybreaker_Izanagi_%28Legend_Rare_Cat%29
+last_edited: 2026-12-05T14:15:00Z
+categories: ["Anti-Aku Cats", "Anti-Alien Cats", "Anti-Angel Cats", "Anti-Dark Cats", "Anti-Floating Cats", "Anti-Metal Cats", "Anti-Red Cats", "Anti-Relic Cats", "Anti-Zombie Cats", "Cat Units", "Cats with Conjure ability", "Cats with Curse Immunity", "Cats with Freeze Immunity", "Cats with Insane Damage ability", "Cats with Wave Immunity", "Cats with different effective ranges", "Cats with unique death animations", "Gacha Cats", "Legend Rare Cats", "Long Distance Cats", "Multi-Hit Cats", "Nuker-class Cats", "Single Attack Cats", "Sniper-class Cats"]
+---
+
+# Daybreaker Izanagi (Legend Rare Cat)
+
+:''For their [[EPICFEST (Gacha Event)|EPICFEST]] counterpart. See [[Izanami of Dusk (Legend Rare Cat)]]''
+'''Daybreaker Izanagi''' is a [[:Category:Legend Rare Cats|Legend Rare Cat]] that can be obtained by playing the [[Cat Capsule#Rare Capsule|Rare Capsule]] during the [[UBERFEST (Gacha Event)|UBERFEST]] gacha event. It was added in [[Version 13.1 Update|Version 13.1]].
+
+{{Cat Info
+|ID = 731
+|rarity = LR
+|name1 = Daybreaker Izanagi
+|name2 = Dawnbringer Izanagi
+}}
+
+==Evolution==
+Evolves into '''Dawnbringer Izanagi''' at level 10.
+
+==Strategy/Usage==
+The Legend Rare of the Uberfest Banner, Dawnbringer Izanagi offers a kit that is not only very powerful, but also unique and has a high skill ceiling.
+
+Izanagi is a bulky [[Single Attack]] nuker/sniper with [[Insane Damage]] against traited, capable of hitting up to 3 targets at different distances due to their combination of Single Attack, Multi-Hit, and [[Long Distance]] up to 800 range. Each hit is connected with minimal overlapping, much like [[Elder Beast Naala (Special Cat)|Elder Beast Naala]], effectively giving them no blindspot. As a result, Dawnbreaker Izanagi is very cost-effective and is able to be used on almost any stage to good effect.
+
+Dawnbringer Izanagi's main ability is [[Insane Damage]] vs. traited enemies, which increases each of their hits' damage to 183.6k damage at Level 30 to fruited traits, higher than a Level 30 [[Tecoluga (Uber Rare Cat)|Lufalan Pasalan]]. This equates to over 75k DPS in total, on par with a Strengthened [[Lesser Demon Cat (Uber Rare Cat)|Greater Balrog Cat]], except Dawnbringer Izanagi is far more sustainable due to having a higher standing range, Wave Immunity and nearly double the health. Unlike [[Child of Destiny Phono (Uber Rare Cat)|Phono]], Izanagi's Curse Immunity even keeps its ability functional at all times. As mentioned before, each of the hits have varying coverage, so in practice individual enemies will only experience around 25k DPS (40k DPS at Level 50), which is still absurdly high, and they can still bring forth destruction to even nasty backliners much further away. The height of Izanagi's damage output for each one of their 3 hits is '''291.6k damage''' at Level 50 with fruited traits (which is notably enough to break [[UltraBaaBaa]] and [[Youcan]]'s 266000 HP barriers naturally), boasting one of the strongest Single Attacks in the game against traited.
+
+The Multi-Hit has a very narrow overlap at the edges of the first and second hit, notably at exactly 350 range, which is also their standing range. This means Izanagi can theoretically hit an enemy twice if they are kept in place, but this shouldn't be actively relied upon as even a minor displacement will move them out of that area.
+
+Dawnbringer Izanagi isn't without limitations, as Single Attack inevitably leads them to struggle in any stage with a lot of peons. This generally isn't much of a concern, however, as Izanagi isn't meant to be used there in the first place. Even so, it usually only plagues the first hit and the remaining two have a decently high chance to hit their mark, not to mention units with piercing area attacks, [[Wave Attack]]s, [[Surge Attack]]s or [[Explosion]]s, or Izanagi's own Conjure ability can also assist in that matter. Still, Izanagi has another drawback of mediocre survivability, having only two chances to reposition along with standing at medium range, and it should be noted that since Long Distance units stand at minimum range to bases, Izanagi will be too close for comfort if no enemies stop it from advancing further, and can be easily destroyed by whatever that comes out. They are additionally at a risk of being sniped by Explosions and Surges. As with all Conjure units, Izanagi also suffers their limitations, as the attached unit is only available once per cycle, requires a free slot in the cat limit, and the parent unit cannot be stacked.
+
+Izanagi's Conjure behaves similarly to most others, sharing their range (800) and damage (45.9k at level 30) while their 100% dodge can prove useful in specific cheesing strategies, though in this case it provides support with its Knockback and 4.33-second Slow effects to extend the parent unit's longevity by temporarily impeding advancing threats, eradicating any obstructive peons while the rest of the player's units catch up.{{Job|Classification = Nuker & Sniper}}
+
+==Description==
+{{Description
+|Mode = Cat
+|Number = 731
+|Type = [[:Category:Legend Rare Cats|Legend Rare Cat]]
+|Image1 = Uni731 f00.png
+|Image2 = Uni731 c00.png
+|Name1 = Daybreaker Izanagi
+|Desc1 = The prelude to all that ever was, descended from a<br>higher plane. Manifests desires and Conjures to the<br>battlefield, Insane damage to Traited (Long-Range)
+|Name2 = Dawnbringer Izanagi
+|Desc2 = Silent observer of the ephemeral realms for eons.<br>Manifests desires and Conjures to the battlefield,<br>deals Insane damage to Traited (Long-Range)
+}}
+
+==Cost==
+*Chapter 1: 3,000¢
+*Chapter 2: 4,500¢
+*Chapter 3: 6,000¢
+{{Upgrade Cost|LR}}
+
+==Stats==
+{{Cat Stats 1.2
+|Normal Name = Daybreaker Izanagi
+|Normal Base HP = 5000
+|Normal Base AP = 1200,1200,1200
+|Normal Range = 350
+|Normal Foreswing = 35,45,55
+|Normal Attack Cooldown = 163
+|Normal Attack Length = 111
+|Normal Speed = 12
+|Normal KB = 3
+|Normal Cost = 3000
+|Normal Recharge = 4000
+|Normal Attack Type = Single
+|Normal Targets = Red,Floating,Dark,Metal,Angel,Alien,Zombie,Relic,Aku
+|Normal Abilities = {{AbilityIcon|Multi-Hit}} [[Multi-Hit]] (20,400 at 35f <sup>1.17s</sup>, 20,400 at 45f <sup>1.5s</sup>, 20,400 at 55f <sup>1.83s</sup>)<br>
+{{AbilityIcon|Long Distance}} [[Long Distance]] (Effective range: 1~351 on 1st hit, 350~575 on 2nd hit, 575~800 on 3rd hit)<br>
+{{AbilityIcon|Insane Damage}} Deals [[Insane Damage|insane damage]] to target traits<br>
+{{AbilityIcon|Conjure}} When on the battlefield, tap icon again to [[Conjure]] unit 732 as its [[#Spirit|spirit]]<br>
+{{AbilityIcon|Immune to Waves|Immune to Freeze|Immune to Curse}} [[Immune to Waves]], [[Immune to Freeze|Freeze]] and [[Immune to Curse|Curse]]
+|Evolved Name = Dawnbringer Izanagi
+|Evolved Base HP = 7400
+|Evolved Base AP = 1800,1800,1800
+|Evolved Range = 350
+|Evolved Foreswing = 35,45,55
+|Evolved Attack Cooldown = 163
+|Evolved Attack Length = 111
+|Evolved Speed = 12
+|Evolved KB = 3
+|Evolved Cost = 3000
+|Evolved Recharge = 4000
+|Evolved Attack Type = Single
+|Evolved Targets = Red,Floating,Dark,Metal,Angel,Alien,Zombie,Relic,Aku
+|Evolved Abilities = {{AbilityIcon|Multi-Hit}} [[Multi-Hit]] (30,600 at 35f <sup>1.17s</sup>, 30,600 at 45f <sup>1.5s</sup>, 30,600 at 55f <sup>1.83s</sup>)<br>
+{{AbilityIcon|Long Distance}} [[Long Distance]] (Effective range: 1~351 on 1st hit, 350~575 on 2nd hit, 575~800 on 3rd hit)<br>
+{{AbilityIcon|Insane Damage}} Deals [[Insane Damage|insane damage]] to target traits<br>
+{{AbilityIcon|Conjure}} When on the battlefield, tap icon again to [[Conjure]] unit 732 as its [[#Spirit|spirit]]<br>
+{{AbilityIcon|Immune to Waves|Immune to Freeze|Immune to Curse}} [[Immune to Waves]], [[Immune to Freeze|Freeze]] and [[Immune to Curse|Curse]]
+|Lv.MAX = Lv.50+9
+|Scaling = 20x6,10x2,5x12
+|Orb = false
+|validation = on
+|val-Normal-Health = 5,000 HP
+|val-Normal-Attack Power = 3,600 damage<br>(495.41 DPS)
+|val-Normal-Attack Range = 350
+|val-Normal-Attack Frequency = 218f <sub>7.27 seconds</sub>
+|val-Normal-Movement Speed = 12
+|val-Normal-Knockback = 3 times
+|val-Normal-Attack Animation = 35f <sup>1.17s</sup><br>(56f <sup>1.87s</sup> backswing)
+|val-Normal-Recharge Time = 133.33 ~ 124.53 seconds
+|val-Normal-MaxHP = 85,000 HP
+|val-Normal-MaxAttack = 61,200 damage<br>(8,422.02 DPS)
+|val-Evolved-Health = 125,800 HP
+|val-Evolved-Attack Power = 91,800 damage<br>(12,633.03 DPS)
+|val-Evolved-Attack Range = 350
+|val-Evolved-Attack Frequency = 218f <sub>7.27 seconds</sub>
+|val-Evolved-Movement Speed = 12
+|val-Evolved-Knockback = 3 times
+|val-Evolved-Attack Animation = 35f <sup>1.17s</sup><br>(56f <sup>1.87s</sup> backswing)
+|val-Evolved-Recharge Time = 133.33 ~ 124.53 seconds
+}}
+
+==Spirit==
+{{SpiritStats
+|Spirit CRO = 732
+|Spirit Image = 732 1.png
+|Spirit Base = 2700
+|Spirit Atk = 45,900
+|Spirit Range = 800
+|Spirit Foreswing = 41f <sup>1.37s</sup>
+|Spirit Backswing = 45f <sup>1.5s</sup>
+|Spirit Target = Area
+|Spirit Ability = {{AbilityIcon|Knockback}} 100% chance to [[Knockback]] all enemies<br>
+{{AbilityIcon|Slow}} 100% chance to [[Slow]] all enemies for 130f <sub>4.33 seconds</sub>
+}}
+
+{{UnitViewer|conjurer}}
+
+{{Gallery|Uni731 f00}}
+
+==Trivia==
+*While Daybreaker Izanagi may look feminine, they are directly based on [[wikipedia:Izanagi|Izanagi]] ("He-who-invites" or "Male-who-invites"), one of the primordial central deities of the Japanese creation myth. Together, Izanagi and his sister-wife [[Izanami of Dusk (Legend Rare Cat)|Izanami]] are said to have created the islands of Japan and many of the Shinto gods who came to inhabit them, such as [[Shining Amaterasu (Uber Rare Cat)|Amaterasu]], who is considered one of Izanagi's "Three Precious Children", and [[Good-Luck Ebisu (Super Rare Cat)|Ebisu]], who is sometimes identified with the twins' misconceived firstborn son Hiruko. The floating spear next to the Cat Unit is [[wikipedia:Ame-no-Nuboko|Ame-no-Nuboko]], a jeweled spear that the twin gods used to stir the ocean, creating the first Japanese island in mythology, [[wikipedia:Onogoro Island|Onogoroshima]], from the brine that fell from the spear's tip and back into the sea.
+**Izanagi, Amaterasu and Ebisu all have abilities targeting every trait, and Izanagi's Insane Damage ability is a stronger version of Amaterasu's Massive Damage.
+*They and [[Master of Mind Soractes (Special Cat)|Master of Mind Soractes]] were the first units to receive the Conjure ability.
+
+==Reference==
+*https://battlecats-db.com/unit/732.html
+
+----
+{{CatNav|Ancient Egg: N204|Pegasa}}
+----
+
+{{Cats}}
+{{Nocomment-perf}}

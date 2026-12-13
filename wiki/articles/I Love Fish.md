@@ -1,0 +1,50 @@
+---
+title: "I Love Fish"
+source: https://battlecats.miraheze.org/wiki/I_Love_Fish
+last_edited: 2024-10-06T22:55:19Z
+categories: ["Collaboration Stages", "Japanese Exclusive Content", "Yuru-i GeGeGe no Kitarou: Youkai Dotabata Daisensou"]
+---
+
+# I Love Fish
+
+{{JPExclusive}}
+{{EnemiesAppearing|Snache|Neko-Musume}}
+'''I Love Fish''' is the first stage in [[Yuru-i GeGeGe no Kitarou: Youkai Dotabata Daisensou Collaboration Event#List of Stages|Yuru-i! Neko-Musume Attacks!]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 50
+|enemy castle hp = 4,000 HP
+|enemies = {{Magnification|Snache|100%}}
+|boss = {{Magnification|Neko-Musume|4%}}
+|enemies2 = {{Magnification|Snache|200%}}
+|boss2 = {{Magnification|Neko-Musume|8%}}
+|enemies3 = {{Magnification|Snache|300%}}
+|boss3 = {{Magnification|Neko-Musume|12%}}
+|treasure = - [[Neko-Musume (Rare Cat)|Neko-Musume]] (5%, 1 time)
+|XP = 1,500 XP
+|width = 4,500
+|max enemies = 10
+|star = 3
+|event = [[Yuru-i GeGeGe no Kitarou: Youkai Dotabata Daisensou Collaboration Event]]
+|event-chapter = [[Yuru-i GeGeGe no Kitarou: Youkai Dotabata Daisensou Collaboration Event#Yuru-i! Neko-Musume Attacks!|Yuru-i! Neko-Musume Attacks!]]
+|difficulty = ★1
+|prev stage = N/A
+|next stage = [[Bake-Neko Changes When Angry]]
+}}
+
+==Battleground==
+*4 [[Snache]]s spawn after 1.67 seconds<sup>50f</sup>, delay 13.33~23.33 seconds<sup>400f~700f</sup>.
+*When the base reaches 99% HP:
+**1 [[Neko-Musume (Enemy)|Neko-Musume]] spawns as the boss.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s02096-01.html
+
+{{Yuru-i GeGeGe no Kitarou: Youkai Dotabata Daisensou}}
+{{CollaborationStages List}}

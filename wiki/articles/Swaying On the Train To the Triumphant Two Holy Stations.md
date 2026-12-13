@@ -1,0 +1,64 @@
+---
+title: "Swaying On the Train To the Triumphant Two Holy Stations"
+source: https://battlecats.miraheze.org/wiki/Swaying_On_the_Train_To_the_Triumphant_Two_Holy_Stations
+last_edited: 2025-05-29T09:47:13Z
+categories: ["Collaboration Stages", "Japanese Exclusive Content", "Kaohsiung Rapid Transit", "Timed Score Stages"]
+---
+
+# Swaying On the Train To the Triumphant Two Holy Stations
+
+{{JPExclusive}}
+{{EnemiesAppearing|Sir Seal|B.B.Bunny|Shy Boy|Emilia & Doge}}
+'''Swaying On the Train To the Triumphant Two Holy Stations''' is the fourth stage in [[Kaohsiung Rapid Transit Collaboration Event#Kaohsiung Metro Light Rail|Kaohsiung Metro Light Rail]].
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 120
+|enemy castle hp = 160,000 HP
+|enemies = {{Magnification|Sir Seal|400%
+|B.B.Bunny|400%
+|Shy Boy|400%}}
+|boss = {{Magnification|Emilia & Doge|100%}}
+|enemies2 = {{Magnification|Sir Seal|600%
+|B.B.Bunny|600%
+|Shy Boy|600%}}
+|boss2 = {{Magnification|Emilia & Doge|150%}}
+|enemies3 = {{Magnification|Sir Seal|800%
+|B.B.Bunny|800%
+|Shy Boy|800%}}
+|boss3 = {{Magnification|Emilia & Doge|200%}}
+|treasure = - [[Emilia & Cat (Rare Cat)|Emilia & Cat]] (25%, 1 time)
+|score reward = '''7,000''': [[Battle Items#Treasure Radar|Treasure Radar]] +1<br>
+'''5,500''': [[Battle Items#Cat Jobs|Cat Jobs]] +1<br>
+'''500''': [[Battle Items#Cat CPU|Cat CPU]] +1
+|XP = 3,600 XP
+|width = 4,000
+|max enemies = 9
+|star = 3
+|event = [[Kaohsiung Rapid Transit Collaboration Event]]
+|event-chapter = [[Kaohsiung Rapid Transit Collaboration Event#Kaohsiung Metro Light Rail|Kaohsiung Metro Light Rail]]
+|difficulty = ★5
+|prev stage = [[Sidewalk Origin Cianjhen Star Station]]
+|next stage = [[Last Stop Kaisyuan Rueitian Station]]
+}}
+
+==Battleground==
+*1 [[Sir Seal]] spawns after 5 seconds<sup>150f</sup>.
+*1 [[B.B.Bunny]] spawns after 10 seconds<sup>300f</sup>.
+*3 [[B.B.Bunny|B.B.Bunnies]] spawn after 23.33 seconds<sup>700f</sup>, delay 2~4 seconds<sup>60f~120f</sup>.
+*5 [[B.B.Bunny|B.B.Bunnies]] spawn after 43.33 seconds<sup>1,300f</sup>, delay 1~2 seconds<sup>30f~60f</sup>.
+*When the base reaches 99% HP:
+**1 [[Emilia & Doge]] spawns as the boss.
+**Infinite [[B.B.Bunny|B.B.Bunnies]] spawn, delay 20~30 seconds<sup>600f~900f</sup>.
+**5 [[Sir Seal]]s spawn, delay 13.33~16.67 seconds<sup>400f~500f</sup>.
+**3 [[Shy Boy]]s spawn, delay 24 seconds<sup>720f</sup>.
+
+==Strategy==
+Use Anti-Red Units, such as [[Fish Cat (Normal Cat)|Whale Cat]], [[Swordsman Cat (Rare Cat)|Dual Swordsman Cat]], and [[Apple Cat (Super Rare Cat)|Face Cat]] for an easy victory. Emilia & Doge has low stats, so she is not really a threat in this stage.
+
+==Reference==
+*https://battlecats-db.com/stage/s02184-04.html
+
+{{Kaohsiung Rapid Transit}}
+{{CollaborationStages List}}

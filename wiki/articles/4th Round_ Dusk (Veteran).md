@@ -1,0 +1,52 @@
+---
+title: "4th Round: Dusk (Veteran)"
+source: https://battlecats.miraheze.org/wiki/4th_Round%3A_Dusk_%28Veteran%29
+last_edited: 2026-12-12T00:43:43Z
+categories: ["Event Stages", "No Continue Stages"]
+---
+
+# 4th Round: Dusk (Veteran)
+
+{{EnemiesAppearing|Doge Dark|Gory Dark|Shy Boy|Evil Emperor Nyandam}}
+'''4th Round: Dusk (Veteran)''' is one of the possible [[Continuation Stage]]s that derives from [[First Round (Easy)]] that is a part of [[The Proving Grounds]]. Beating this stage allows the access of two, random [[Continuation Stage]]s. The possible Continuation Stages include:
+*[[Last Round: Dawn (Veteran)]]
+*[[Last Round: Dusk (Veteran)]]
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 100
+|enemy castle hp = 150,000 HP
+|enemies = {{Magnification|Doge Dark|100%
+|Gory Dark|100%
+|Shy Boy|300%}}
+|boss = {{Magnification|Evil Emperor Nyandam|200%}}
+|treasure = - 200,000 XP (100%, unlimited)
+|XP = 2,000 XP
+|width = 3,800
+|max enemies = 30
+|event-chapter = [[The Proving Grounds]]
+|difficulty = Veteran
+|prev stage = [[3rd Round: Dawn (Hard)]]<br>
+[[3rd Round: Dusk (Hard)]]
+|next stage = [[Last Round: Dawn (Veteran)]]<br>
+[[Last Round: Dusk (Veteran)]]
+}}
+
+==Battleground==
+*3 [[Doge Dark]]s spawn after 3.33 seconds<sup>100f</sup>, delay 6.67~10 seconds<sup>200f~300f</sup>.
+*1 [[Gory Dark]] spawns after 33.33 seconds<sup>1,000f</sup>.
+*When the base reaches 99% HP:
+**1 [[Evil Emperor Nyandam]] spawns as the boss.
+**Infinite [[Doge Dark]]s spawn, delay 16.67~20 seconds<sup>500f~600f</sup>.
+**6 [[Gory Dark]]s spawn, delay 23.33~26.67 seconds<sup>700f~800f</sup>.
+**2 [[Shy Boy]]s spawn, delay 40~43.33 seconds<sup>1,200f~1,300f</sup>.
+
+==Strategy==
+Doge Darks, Gory Darks, Shy Boys and even Evil Emperor Nyandam appear in this stage, which is a lot harder than [[4th Round: Dawn (Veteran)]]. To deal with the Gory Darks, [[Salon Cat (Rare Cat)|Paris Cat]] or [[Weightlifter Cat (Super Rare Cat)|Ring Girl Cat]] are highly recommended to stop their pushing. The Doge Darks are weaker, so Paris Cat and Ring Girl Cat work against them just fine. For the Shy Boys, [[Bahamut Cat (Special Cat)|Bahamut Cat]] or [[Valkyrie Cat (Special Cat)|Valkyrie Cat]] are recommended. Bahamut Cat can one shot the Shy Boys at a high enough level, and Valkyrie Cat's damage adds up overtime when she is protected well enough. For Evil Emperor Nyandam, use a similar strategy to EoC Chapter 2 Moon, using the [[Cat Cannon]] to interrupt his attacks whenever possible.
+
+==Reference==
+*https://battlecats-db.com/stage/s01250-01ex06.html
+
+{{SpecialStages List}}

@@ -1,0 +1,51 @@
+---
+title: "Training Level 1"
+source: https://battlecats.miraheze.org/wiki/Training_Level_1
+last_edited: 2025-09-17T12:41:36Z
+categories: ["Collaboration Stages", "Restriction Stages", "World Trigger"]
+---
+
+# Training Level 1
+
+{{EnemiesAppearing|Marmod}}
+'''Training Level 1''' is the first stage in [[World Trigger Collaboration Event#Vs Training Marmod|Vs Training Marmod]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 100
+|enemy castle hp = 50,000 HP
+|enemies = {{Magnification|Marmod|100%}}
+|boss = {{Magnification|Marmod|1%}}
+|treasure = - [[Cat Capsule|Cat Ticket]] +1 (100%, 1 time)
+|restriction = Unit Restriction: Only [[World Trigger Collaboration Event|World Trigger]] Units
+|XP = 3,000 XP
+|width = 4,000
+|max enemies = 8
+|star = 1
+|event = [[World Trigger Collaboration Event]]
+|event-chapter = [[World Trigger Collaboration Event#Vs Training Marmod|Vs Training Marmod]]
+|difficulty = ★5
+|prev stage = N/A
+|next stage = [[Training Level 2]]
+}}
+
+==Restrictions==
+Unit Restriction: Only [[Osamu Mikumo & Cat (Rare Cat)|Osamu Mikumo & Cat]], [[Yuma Kuga & Cat (Rare Cat)|Yuma Kuga & Cat]] and [[Chika Amatori & Cat (Special Cat)|Chika Amatori & Cat]]
+
+==Battleground==
+*1 [[Marmod]] (100%) spawns after 10 seconds<sup>300f</sup>.
+*When the base reaches 99% HP:
+**1 [[Marmod]] (1%) spawns as the boss.
+**2 [[Marmod]]s (100%) spawn after 2 seconds<sup>60f</sup>, delay 23.33~26.67 seconds<sup>700f~800f</sup>.
+**3 [[Marmod]]s (100%) spawn after 1 second<sup>30f</sup>, delay 10~13.33 seconds<sup>300f~400f</sup>.
+
+==Strategy==
+Due to the lack of available units at your disposal, your only option is to bring your World Trigger units. An attack UP [[Cat Combo]] or two will mean you breeze through this stage.
+
+==Reference==
+*https://battlecats-db.com/stage/s02188-01.html
+
+{{World Trigger}}
+{{CollaborationStages List}}

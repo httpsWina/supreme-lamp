@@ -1,0 +1,57 @@
+---
+title: "Always on my Mind"
+source: https://battlecats.miraheze.org/wiki/Always_on_my_Mind
+last_edited: 2026-12-12T00:43:49Z
+categories: ["Event Stages", "Gauntlets"]
+---
+
+# Always on my Mind
+
+{{EnemiesAppearing|Ginger Snache|Sir Seal|Bore|One Horn|Evil Emperor Nyandam}}
+'''Always on my Mind''' is the eighteenth stage in [[Season 1: School Days]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 180
+|enemy castle hp = 300,000 HP
+|enemies = {{Magnification|Ginger Snache|100%
+|Sir Seal|1,200%
+|Bore|150%
+|One Horn|1,200%}}
+|boss = {{Magnification|Evil Emperor Nyandam|1,000%}}
+|treasure = One of the following (unlimited):<br>
+- [[Heartbeat Catcademy (Event Gacha)|Love Letter]] +2 (70%)<br>
+- [[Heartbeat Catcademy (Event Gacha)|Love Letter]] +3 (30%)
+|XP = 3,420 XP
+|width = 4,000
+|max enemies = 15
+|star = 1
+|event = [[Heartbeat Catcademy]]
+|event-chapter = [[Season 1: School Days]]
+|max clears = 3
+|difficulty = ★7
+|prev stage = [[Cleaning with Her]]
+|next stage = [[Cram Session Failure]]
+}}
+
+==Battleground==
+*10 [[Ginger Snache]]s spawn after 6.67 seconds<sup>200f</sup>, delay 5~10 seconds<sup>150f~300f</sup>.
+*Infinite [[Ginger Snache]]s spawn after 100 seconds<sup>3,000f</sup>, delay 10~20 seconds<sup>300f~600f</sup>.
+*1 [[Sir Seal]] spawns after 20 seconds<sup>600f</sup>.
+*1 [[Sir Seal]] spawns after 36.67 seconds<sup>1,100f</sup>.
+*1 [[Sir Seal]] spawns after 50 seconds<sup>1,500f</sup>.
+*1 [[Sir Seal]] spawns after 60 seconds<sup>1,800f</sup>.
+*When the base reaches 99% HP:
+**1 [[Evil Emperor Nyandam]] spawns as the boss.
+**3 [[Bore]]s spawn, delay 30 seconds<sup>900f</sup>.
+**3 [[One Horn]]s spawn, delay 26.67~30 seconds<sup>800f~900f</sup>.
+
+==Strategy==
+If you have [[Ancient Egg: N101 (Rare Cat)|Courier Cat]], this stage is effortless. Otherwise, stall the Sir Seals for money, and once you have enough, kill them and hit the base. Then, swarm the red enemies with [[Fish Cat (Normal Cat)|Island Cat]] and [[Crazed Fish Cat (Super Rare Cat)|Crazed Whale Cat]] for the win. Remember to stall bore with crowd-controllers like [[Apple Cat (Super Rare Cat)|iCat]].
+
+==Reference==
+*https://battlecats-db.com/stage/s24048-18.html
+
+{{SpecialStages List}}

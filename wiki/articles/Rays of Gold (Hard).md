@@ -1,0 +1,62 @@
+---
+title: "Rays of Gold (Hard)"
+source: https://battlecats.miraheze.org/wiki/Rays_of_Gold_%28Hard%29
+last_edited: 2026-06-21T00:57:53Z
+categories: ["Catfruit Stages", "Event Stages", "Guerrilla Stages"]
+---
+
+# Rays of Gold (Hard)
+
+{{EnemiesAppearing|Gabriel|Heavenly Hippoe}}
+:''Following [[Version 15.2 Update|Version 15.2]], the only way to access this stage is by playing the relevant difficulty line in [[Catfruit Buffet]].''
+'''Rays of Gold (Hard)''' is the first stage in [[Growing Yellow]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 200
+|catamins = [[Catamin]] [A] x3
+|enemy castle hp = 160,000 HP
+|enemies = {{Magnification|Gabriel|100%
+|Heavenly Hippoe|100%}}
+|boss = {{Magnification|Gabriel|100%}}
+|treasure = - [[Catfruit|Yellow Catfruit]] +1 (30%, unlimited)<br>
+- [[Catfruit|Yellow Catfruit Seed]] +1 (59.5%, unlimited)<br>
+- [[Catfruit|Epic Catfruit]] +1 (0.9%, unlimited)
+|XP = 4,000 XP
+|width = 4,800
+|max enemies = 9
+|star = 1
+|event = [[:Category:Catfruit Stages|Catfruit Stages]]
+|event-chapter = [[Growing Yellow]]
+|difficulty = ★5
+|prev stage = N/A
+|next stage = [[Rays of Gold (Expert)]]<br>
+[[Catfruit Jubilee]] (''Continuation Stage'', 1.7%)<br>
+[[Catfruit Jubilee]] (''Continuation Stage'', 1.7%)<br>
+[[Catfruit Jubilee]] (''Continuation Stage'', 1.7%)
+|occurrence = Every Friday
+}}
+
+==Battleground==
+*3 [[Gabriel]]s spawn after 15 seconds<sup>450f</sup>, delay 40~60 seconds<sup>1,200f~1,800f</sup>.
+*2 [[Gabriel]]s spawn after 31.67 seconds<sup>950f</sup>, delay 19.33~20 seconds<sup>580f~600f</sup>.
+*2 [[Gabriel]]s spawn after 33.33 seconds<sup>1,000f</sup>, delay 19.33~20 seconds<sup>580f~600f</sup>.
+*When the base reaches 99% HP:
+**1 [[Gabriel]] spawns as the boss.
+**5 [[Heavenly Hippoe]]s spawn, delay 6.67~10 seconds<sup>200f~300f</sup>.
+**Infinite [[Gabriel]]s spawn, delay 10~30 seconds<sup>300f~900f</sup>.
+
+==Strategy==
+A simple way to beat this stage is to stack up long range attackers like [[Salon Cat (Rare Cat)|Paris Cat]], [[Figure Skating Cats (Super Rare Cat)|Drama Cat]], ([[Crazed Lizard Cat (Super Rare Cat)|Crazed]]) [[Lizard Cat (Normal Cat)|King Dragon Cat]], etc. Don't forget to protect them properly with meatshields or with [[Rocker Cat (Rare Cat)|Artist Cat]]. Artist Cat is especially important here, as he can make almost any army work as long as he has a decent level.
+
+==Walkthrough==
+{{Walkthrough
+|s1OC-7YHj88|Chuck|Uberless
+}}
+
+==Reference==
+*https://battlecats-db.com/stage/s01101-01.html
+
+{{Guerrilla}}

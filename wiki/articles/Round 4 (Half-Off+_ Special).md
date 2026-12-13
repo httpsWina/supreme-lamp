@@ -1,0 +1,70 @@
+---
+title: "Round 4 (Half-Off+: Special)"
+source: https://battlecats.miraheze.org/wiki/Round_4_%28Half-Off%2B%3A_Special%29
+last_edited: 2026-12-10T03:26:23Z
+categories: ["Event Stages", "No Continue Stages", "Otherworld Colosseum", "Restriction Stages"]
+---
+
+# Round 4 (Half-Off+: Special)
+
+{{DISPLAYTITLE:Round 4}}
+{{EnemiesAppearing|Znache|Sir Rel|Zuche|Zigge|Zang Roo|Othom|Kang Roo|Relic Bun-Bun}}
+'''Round 4''' is the fourth stage in [[Otherworld Colosseum#Half-Off+: Special|Otherworld Colosseum]]. This is a [[No Continues]] stage.
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 200
+|enemy castle hp = 1,700,000 HP
+|enemies = {{Magnification|Znache|300%
+|Sir Rel|150%
+|Zuche|200%
+|Zigge|300%
+|Zang Roo|300%
+|Othom|100%
+|Kang Roo|4,000%}}
+|boss = {{Magnification|Relic Bun-Bun|100%}}
+|enemies2 = {{Magnification|Znache|360%
+|Sir Rel|180%
+|Zuche|240%
+|Zigge|360%
+|Zang Roo|360%
+|Othom|120%
+|Kang Roo|4,800%}}
+|boss2 = {{Magnification|Relic Bun-Bun|120%}}
+|restriction = [[No Continues]]
+|XP = 3,800 XP
+|width = 5,500
+|max enemies = 20
+|star = 2
+|event-chapter = [[Otherworld Colosseum#Half-Off+: Special|Otherworld Colosseum]]
+|prev stage = [[Round 3 (Half-Off+: Special)|Round 3]]
+|next stage = [[Round 5 (Half-Off+: Special)|Round 5]]
+}}
+
+==Rules==
+{{ColosseumRule|Half-Off+: Special}}
+
+==Battleground==
+*5 [[Znache]]s spawn after 8 seconds<sup>240f</sup>, delay 10~13.33 seconds<sup>300f~400f</sup>.
+*3 [[Sir Rel]]s spawn after 13.33 seconds<sup>400f</sup>, delay 16.67~20 seconds<sup>500f~600f</sup>.
+*2 [[Zuche]]s spawn after 20 seconds<sup>600f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.
+*1 [[Zigge]] spawns after 23.33 seconds<sup>700f</sup>.
+*When the base reaches 99% HP:
+**1 [[Relic Bun-Bun]] spawns as the boss.
+**25 [[Sir Rel]]s spawn, delay 13.33~20 seconds<sup>400f~600f</sup>.
+**Infinite [[Znache]]s spawn, delay 20~23.33 seconds<sup>600f~700f</sup>.
+**4 [[Zang Roo]]s spawn after 6.67 seconds<sup>200f</sup>, delay 43.33~46.67 seconds<sup>1,300f~1,400f</sup>.
+**2 [[Othom]]s spawn after 20 seconds<sup>600f</sup>, delay 60~66.67 seconds<sup>1,800f~2,000f</sup>.
+**5 [[Zuche]]s spawn after 30 seconds<sup>900f</sup>, delay 33.33~36.67 seconds<sup>1,000f~1,100f</sup>.
+**Infinite [[Kang Roo]]s spawn after 33.33 seconds<sup>1,000f</sup>, delay 40~46.67 seconds<sup>1,200f~1,400f</sup>.
+**2 [[Zigge]]s spawn after 50 seconds<sup>1,500f</sup>, delay 60~66.67 seconds<sup>1,800f~2,000f</sup>.
+
+==Strategy==
+[[Li'l Tank Cat (Special Cat)|Li'l Eraser Cat]] and [[Wushu Cat (Rare Cat)|Shigong Cat]] will be doing most of the heavy lifting in terms of meatshielding. Farm up a high-level wallet; once you're at a good enough standing, get [[Talents|Talented]] [[Bahamut Cat (Special Cat)|Awakened Bahamut Cat]] to trigger the boss wave, that way he rips out a decent chunk from Relic Bun-Bun. It's nothing fancy beyond that point, just spam your [[Stories of Legend]] [[:Category:Mythic Cats|Mythic Cats]] (i.e. [[Red Riding Mina (Special Cat)|Awakened Mina]], [[Miyamoku Musashi (Special Cat)|Awakened Musashi]], [[Ururun Wolf (Special Cat)|Awakened Ururun]], [[Urs & Fenrir (Special Cat)|Urs & Minka]], [[Elder Mask Doron (Special Cat)|Cat Mask Doron]]). Whichever combination of Mythics you see fit to complete the stage usually works, since it's only one Relic Bun-Bun. A few other good options for supplemental DPS/CC are Talented [[Li'l Lizard Cat (Special Cat)|Li'l King Dragon Cat]], [[Figure Skating Cats (Super Rare Cat)|Slapstick Cats]], and [[Master Uril (Special Cat)|Mystic/Esoteric Uril]], with the latter of the three basically rendering this stage free.
+
+==Reference==
+*https://battlecats-db.com/stage/s36026-04.html
+
+{{Otherworld Colosseum}}

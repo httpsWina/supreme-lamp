@@ -1,0 +1,57 @@
+---
+title: "Village of Sacrifice (Honeymoon 2)"
+source: https://battlecats.miraheze.org/wiki/Village_of_Sacrifice_%28Honeymoon_2%29
+last_edited: 2026-06-13T00:26:32Z
+categories: ["Event Stages"]
+---
+
+# Village of Sacrifice (Honeymoon 2)
+
+{{DISPLAYTITLE:Village of Sacrifice}}
+{{EnemiesAppearing|Gory|Znache|Zomboe|Zackie Peng|Dagshund}}
+'''Village of Sacrifice''' is the first stage in [[June Bride of the Devil#Weekend Honeymoon #2|Weekend Honeymoon #2]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 100
+|enemy castle hp = 160,000 HP
+|enemies = {{Magnification|Gory|400%
+|Znache|30%
+|Zomboe|30%
+|Zackie Peng|30%
+|Dagshund|200%}}
+|boss = {{Magnification|Gory|400%}}
+|treasure = - [[June Bride of the Devil (Event Gacha)|Holy Water]] +5 (100%, 1 time)
+|XP = 3,000 XP
+|width = 4,500
+|max enemies = 15
+|star = 1
+|event-chapter = [[June Bride of the Devil#Weekend Honeymoon #2|Weekend Honeymoon #2]]
+|difficulty = ★5
+|prev stage = N/A
+|next stage = [[Offer Sacrifice to Leave (Honeymoon 2)|Offer Sacrifice to Leave]]
+}}
+
+==Battleground==
+*3 [[Gory|Gories]] spawn after 6.67 seconds<sup>200f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+*Infinite [[Znache]]s spawn after 13.33 seconds<sup>400f</sup>, delay 33.33~40 seconds<sup>1,000f~1,200f</sup>.
+*2 [[Znache]]s spawn after 16.67 seconds<sup>500f</sup>, delay 6.67~13.33 seconds<sup>200f~400f</sup>.
+*1 [[Zomboe]] spawns.
+*When the base reaches 99% HP:
+**1 [[Gory]] spawns as the boss.
+**3 [[Zomboe]]s spawn after 3.33 seconds<sup>100f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.
+**3 [[Zackie Peng]]s spawn, delay 13.33~20 seconds<sup>400f~600f</sup>.
+**3 [[Znache]]s spawn, delay 20~26.67 seconds<sup>600f~800f</sup>.
+**1 [[Dagshund]] spawns after 30 seconds<sup>900f</sup>.
+**1 [[Dagshund]] spawns.
+**3 [[Gory|Gories]] spawn after 13.33 seconds<sup>400f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+
+==Strategy==
+Due to the very low magnifications of the enemies here, spamming tanky Cats like [[Fish Cat (Normal Cat)|Whale Cat]] and [[Titan Cat (Normal Cat)|Mythical Titan Cat]] will be enough to beat the stage.
+
+==Reference==
+*https://battlecats-db.com/stage/s01373-01.html
+
+{{Seasonal}}

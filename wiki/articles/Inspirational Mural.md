@@ -1,0 +1,69 @@
+---
+title: "Inspirational Mural"
+source: https://battlecats.miraheze.org/wiki/Inspirational_Mural
+last_edited: 2026-11-22T10:25:59Z
+categories: ["Sub-chapter 55 Stages", "Uncanny Legends Stages"]
+---
+
+# Inspirational Mural
+
+{{EnemiesAppearing|Squire Rel|Mooth|Sir Rel|Othom|J.K. Bun Bun}}
+'''Inspirational Mural''' is the second stage in [[Abyss Gazers]]. This stage is a remake of [[Mural of the Devil]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 170
+|enemy castle hp = 950,000 HP
+|enemies = {{Magnification|Squire Rel|4,000%
+|Mooth|4,000%
+|Sir Rel|100%
+|Othom|100%}}
+|boss = {{Magnification|J.K. Bun Bun|500%}}
+|enemies2 = {{Magnification|Squire Rel|6,000%
+|Mooth|6,000%
+|Sir Rel|150%
+|Othom|150%}}
+|boss2 = {{Magnification|J.K. Bun Bun|750%}}
+|enemies3 = {{Magnification|Squire Rel|8,000%
+|Mooth|8,000%
+|Sir Rel|200%
+|Othom|200%}}
+|boss3 = {{Magnification|J.K. Bun Bun|1,000%}}
+|treasure = - [[Battle Items#Cat CPU|Cat CPU]] +1 (1%, unlimited)
+|XP = 6,460 XP
+|width = 4,000
+|max enemies = 4
+|star = 4
+|sub-chapter = [[Abyss Gazers]]
+|difficulty = ★10
+|prev stage = [[Deadly Weapons]]
+|next stage = [[Sunlit Caves]]
+}}
+
+==Battleground==
+*10 [[Squire Rel]]s spawn, delay 1~6 seconds<sup>30f~180f</sup>.
+*1 [[Mooth]] spawns.
+*Infinite [[Sir Rel]]s spawn after 40 seconds<sup>1,200f</sup>, delay 6~18 seconds<sup>180f~540f</sup>.
+*1 [[Othom]] spawns after 60 seconds<sup>1,800f</sup>.
+*1 [[J.K. Bun Bun]] spawns as the boss after 40 seconds<sup>1,200f</sup>.
+
+==Strategy==
+J.K. Bun Bun and Othom both spawn on a timer, so it is possible to rush the stage by killing Mooth quickly. [[Swimmer Cat (Super Rare Cat)|Fishman Cat]] will help you rush down Mooth, and [[Slime Cat (Rare Cat)|Jellycat]] can be used to get rid of the Squire Rels. [[Hip Hop Cat (Super Rare Cat)|Can Can Cat]] and [[Ancient Egg: N101 (Rare Cat)|Courier Cat]] can prove to be useful as well. Once Mooth is dead, spawn [[Bahamut Cat (Special Cat)|Awakened Bahamut Cat]] to finish off the base. If you choose to play the stage normally, note that it's rather cash-tight. [[Kotatsu Cat (Super Rare Cat)|Octopus Cat]] with its Curse Immunity [[Talents|Talent]] can be of great use, and 3 meatshields will be enough to stall J.K. Bun Bun.
+
+On higher crowned difficulties. You can use [[Offshore Accounts (Combo)|Offshore Accounts]], [[Bento Special (Combo)|Bento Special]] and [[Bouncing Four (Combo)|Bouncing Four]] to afford [[Talents|Talented]] Awakened Bahamut Cat quickly, then rush the stage before anything dangerous spawns. On {{4c}} specifically, you will have to use [[Idi:N (Special Cat)|Idi:N2]] alongside Bahamut to ensure to wrap things up before J.K. Bun Bun spawns.
+
+==Walkthrough==
+{{Walkthrough
+|GlzMBI0p0ho|Lucas IV|
+}}
+
+==Trivia==
+*Inspirational Mural's Japanese name, Kawaii Hekiga (かわいい壁画, "Cute Mural"), implies the opposite of the scarier [[Mural of the Devil]].
+*Prior to the [[Version 11.0 Update]], [[J.K. Bun Bun]] was buffed to 600% instead of 500% on 1-crown difficulty.
+
+==Reference==
+*https://battlecats-db.com/stage/s13005-02.html
+
+{{LegendStages}}

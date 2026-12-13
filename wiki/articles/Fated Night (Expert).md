@@ -1,0 +1,68 @@
+---
+title: "Fated Night (Expert)"
+source: https://battlecats.miraheze.org/wiki/Fated_Night_%28Expert%29
+last_edited: 2026-09-24T21:02:54Z
+categories: ["Collaboration Stages", "Fate/Stay Night: Heaven's Feel"]
+---
+
+# Fated Night (Expert)
+
+{{EnemiesAppearing|Saber|Those Guys|Duche|Owlbrow|Gory}}
+'''Fated Night (Expert)''' is the second and final stage in [[Fate/Stay Night: Heaven's Feel Collaboration Event#Holy War: Saber|Holy War: Saber]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 100
+|enemy castle hp = 300,000 HP
+|enemies = {{Magnification|Saber|100%
+|Those Guys|600%
+|Duche|200%
+|Owlbrow|200%
+|Gory|600%}}
+|enemies2 = {{Magnification|Saber|200%
+|Those Guys|1,200%
+|Duche|400%
+|Owlbrow|400%
+|Gory|1,200%}}
+|enemies3 = {{Magnification|Saber|300%
+|Those Guys|1,800%
+|Duche|600%
+|Owlbrow|600%
+|Gory|1,800%}}
+|enemies4 = {{Magnification|Saber|300%
+|Those Guys|1,800%
+|Duche|600%
+|Owlbrow|600%
+|Gory|1,800%}}
+|score reward = '''6,200''': 100,000 XP<br>
+'''5,200''': [[Battle Items#Rich Cat|Rich Cat]] +1<br>
+'''500''': 50,000 XP
+|XP = 3,000 XP
+|width = 5,200
+|max enemies = 10
+|star = 4
+|event = [[Fate/Stay Night: Heaven's Feel Collaboration Event]]
+|event-chapter = [[Fate/Stay Night: Heaven's Feel Collaboration Event#Holy War: Saber|Holy War: Saber]]
+|difficulty = ★6
+|prev stage = [[Fated Night (Easy)]]
+|next stage = N/A
+}}
+
+==Battleground==
+*1 [[Saber (Enemy)|Saber]] spawns after 2 seconds<sup>60f</sup>.
+*Infinite [[Those Guys]] spawn after 0.07 seconds<sup>2f</sup>, delay 6.67~10 seconds<sup>200f~300f</sup>.
+*2 [[Duche]]s spawn after 6.67 seconds<sup>200f</sup>, delay 33.33 seconds<sup>1,000f</sup>.
+*4 [[Owlbrow]]s spawn after 30 seconds<sup>900f</sup>, delay 16.67 seconds<sup>500f</sup>.
+*Infinite [[Gory|Gories]] spawn after 76.67 seconds<sup>2,300f</sup>, delay 16.67 seconds<sup>500f</sup>.
+*5 [[Duche]]s spawn after 66.67 seconds<sup>2,000f</sup>, delay 1.33~1.67 seconds<sup>40f~50f</sup>.
+
+==Strategy==
+Saber is outranged by [[Bahamut Cat (Special Cat)|Crazed Bahamut Cat]] and [[Lizard Cat (Normal Cat)|King Dragon Cat]]. Simply clear out the Duches and Owlbrows by stacking [[Gross Cat (Normal Cat)|Macho Leg Cats]] to get clear sights on her, then go in for the kill.
+
+==Reference==
+*https://battlecats-db.com/stage/s02194-02.html
+
+{{Fate/Stay Night: Heaven's Feel}}
+{{CollaborationStages List}}

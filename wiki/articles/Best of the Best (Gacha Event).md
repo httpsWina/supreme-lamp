@@ -1,0 +1,62 @@
+---
+title: "Best of the Best (Gacha Event)"
+source: https://battlecats.miraheze.org/wiki/Best_of_the_Best_%28Gacha_Event%29
+last_edited: 2026-12-09T09:35:19Z
+categories: ["Event", "Gacha Event"]
+---
+
+# Best of the Best (Gacha Event)
+
+{{PageBanner|Gatya bnr1089 en.png|gacha}}
+:''See [[Best of the Best Milestone Edition (Gacha Event)|Best of the Best Milestone Edition]] for the banners celebrating download milestones.''
+'''Best of the Best''' (超選抜祭ガチャ, ''Chō Senbatsusai Gacha'', '''Super Selection Festival Gacha''') is a [[Cat Capsule#Rare Capsule|Rare Capsule]] event added in [[Version 14.6 Update|Version 14.6]]. It features [[Eternis the Voyager (Uber Rare Cat)|Eternis the Voyager]] along with selected Uber Rare units from the regular Rare Cat Capsule events.
+
+==Chances==
+{{GachaChances
+|UberChance = 5%
+|SuperChance = 25%
+|RareChance = 70%
+}}
+
+==Event==
+{| class="gacha-table" cellpadding="0" cellspacing="4"
+|-
+| class="gacha-table-heading" style="background-color: var(--gacha-rarity-ur);" | ▼Uber Rare Units (Limited)
+|-
+{{GachaDescription|Li'l Valkyrie|Eternis the Voyager}}
+|-
+| class="gacha-table-heading" style="background-color: var(--gacha-rarity-ur);" | ▼Uber Super Rare
+|-
+{{GachaDescription|Thundia|Megidora|Tecoluga|Lasvoss|Gravi|Lucifer the Fallen|Mighty Carrowsell|Thunder Jack|Akechi Mitsuhide|Hanasaka Cat|Sorceress Sidmi}}
+|-
+| class="gacha-table-heading" style="background-color: var(--gacha-rarity-sr);" | ▼Super Rare
+|-
+{{GachaDescription|Good-Luck Ebisu}}
+|-
+{{GachaList|Bodhisattva Cat|Delinquent Cat|Hip Hop Cat|Kotatsu Cat|Nerd Cat|Swimmer Cat|Apple Cat|Bath Cat|Sushi Cat|Juliet Cat|Weightlifter Cat|Figure Skating Cats|Cat Toaster|Surfer Cat|Vaulter Cat|Fencer Cat|Nymph Cat}}
+|-
+| class="gacha-table-heading" style="background-color: var(--gacha-rarity-rr);" | ▼Rare
+|-
+{{GachaList|Pogo Cat|Wheel Cat|Salon Cat|Jurassic Cat|Viking Cat|Pirate Cat|Thief Cat|Bishop Cat|Fortune Teller Cat|Shaman Cat|Witch Cat|Archer Cat|Swordsman Cat|Cat Gunslinger|Stilts Cat|Tin Cat|Rocker Cat|Mer-Cat|Psychocat|Onmyoji Cat|Gardener Cat|Welterweight Cat|Rover Cat|Matador Cat|Wushu Cat}}
+|}
+
+{{Gallery|Gatya btn35}}
+
+==See Also==
+*[[Best of the Best (Gacha Event)/Initial Release|Initial Release]]
+*[[Best of the Best (Gacha Event)/3 Year Special|3 Year Special]]
+*[[Best of the Best (Gacha Event)/5 Year Special|5 Year Special]]
+*[[Best of the Best (Gacha Event)/6 Year Special|6 Year Special]]
+*[[Best of the Best (Gacha Event)/7 Year Special|7 Year Special]]
+*[[Best of the Best (Gacha Event)/8 Year Special|8 Year Special]]
+*[[Best of the Best (Gacha Event)/9 Year Special|9 Year Special]]
+*[[Best of the Best (Gacha Event)/10 Year Special|10 Year Special]]
+*[[Best of the Best (Gacha Event)/Lunar New Year 2025|Lunar New Year 2025]]
+*[[Best of the Best (Gacha Event)/11 Year Special|11 Year Special]]
+*[[Best of the Best (Gacha Event)/12 Year Special|12 Year Special]]
+*[[Best of the Best (Gacha Event)/Lunar New Year 2026|Lunar New Year 2026]]
+
+==Reference==
+*https://battlecats-db.com/unit/lot125.html
+
+{{Gacha Events}}

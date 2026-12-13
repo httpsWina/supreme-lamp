@@ -1,0 +1,52 @@
+---
+title: "Commander (Easy)"
+source: https://battlecats.miraheze.org/wiki/Commander_%28Easy%29
+last_edited: 2025-05-16T17:39:49Z
+categories: ["Duel Stages", "Event Stages", "Removed Content", "Restriction Stages", "Timed Score Stages"]
+---
+
+# Commander (Easy)
+
+{{RemovedContent}}
+{{EnemiesAppearing|One Horn|Kang Roo|Le'boin|Assassin Bear}}
+:''For the new stage, see [[Duel on the Prarie (Commander)]].''
+'''Commander (Easy)''' is the third and final stage in [[Duel Stages#Duel on the Prairie|Duel on the Prairie]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 60
+|enemy castle hp = 9,000 HP
+|enemies = {{Magnification|Assassin Bear|1,000%}}
+|boss = {{Magnification|One Horn|100%
+|Kang Roo|100%
+|Le'boin|100%}}
+|restriction = Max # of Deployable Cats: 1
+|score reward = '''4,500''': 45,000 XP<br>
+'''2,000''': 18,000 XP<br>
+'''500''': [[Cat Capsule|Cat Ticket]] +1
+|XP = 1,800 XP
+|width = 5,500
+|max enemies = 1
+|star = 1
+|event = [[Duel Stages]]
+|event-chapter = [[Duel Stages#Duel on the Prairie|Duel on the Prairie]]
+|difficulty = ★2
+|prev stage = [[Elite (Easy)]]
+|next stage = N/A
+}}
+
+==Restrictions==
+Max # of Deployable Cats: 1
+
+==Battleground==
+*1 [[One Horn]] spawns as the boss after 6.67 seconds<sup>200f</sup>.
+*1 [[Kang Roo]] spawns as the boss after 3.33 seconds<sup>100f</sup>.
+*1 [[Le'boin]] spawns as the boss.
+*1 [[Assassin Bear]] spawns after 900 seconds<sup>27,000f</sup>.
+
+==Reference==
+*https://battlecats-db.com/stage/s01210-03.html
+
+{{SpecialStages List}}

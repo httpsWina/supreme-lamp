@@ -1,0 +1,68 @@
+---
+title: "Gates of Aphrodite"
+source: https://battlecats.miraheze.org/wiki/Gates_of_Aphrodite
+last_edited: 2025-03-21T01:09:23Z
+categories: ["Stories of Legend Stages", "Sub-chapter 15 Stages"]
+---
+
+# Gates of Aphrodite
+
+{{EnemiesAppearing|Doge|Snache|Le'boin|Hippoe|Jackie Peng}}
+'''Gates of Aphrodite''' is the fifth stage in [[Parthenon]]. This stage is a remake of [[Wandering Traveler]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 125
+|enemy castle hp = 230,000 HP
+|enemies = {{Magnification|Doge|1,200%
+|Snache|1,200%
+|Le'boin|2,400%
+|Hippoe|1,200%
+|Jackie Peng|1,200%}}
+|enemies2 = {{Magnification|Doge|1,800%
+|Snache|1,800%
+|Le'boin|3,600%
+|Hippoe|1,800%
+|Jackie Peng|1,800%}}
+|enemies3 = {{Magnification|Doge|2,400%
+|Snache|2,400%
+|Le'boin|4,800%
+|Hippoe|2,400%
+|Jackie Peng|2,400%}}
+|enemies4 = {{Magnification|Doge|2,400%
+|Snache|2,400%
+|Le'boin|4,800%
+|Hippoe|2,400%
+|Jackie Peng|2,400%}}
+|treasure = - [[Battle Items#Cat CPU|Cat CPU]] +1 (1%, unlimited)
+|XP = 2,375 XP
+|width = 5,800
+|max enemies = 6
+|star = 4
+|sub-chapter = [[Parthenon]]
+|difficulty = ★6
+|prev stage = [[Dawn of Gaia]]
+|next stage = [[Labyrinth of Hades]]
+}}
+
+==Battleground==
+*Infinite [[Doge]]s spawn, delay 3~20 seconds<sup>90f~600f</sup>.
+*Infinite [[Snache]]s spawn, delay 3~20 seconds<sup>90f~600f</sup>.
+*Infinite [[Le'boin]]s spawn after 20 seconds<sup>600f</sup>, delay 40~66.67 seconds<sup>1,200f~2,000f</sup>.
+*Infinite [[Hippoe]]s spawn after 40 seconds<sup>1,200f</sup>, delay 3~20 seconds<sup>90f~600f</sup>.
+*Infinite [[Jackie Peng]]s spawn after 40 seconds<sup>1,200f</sup>, delay 0.67~4 seconds<sup>20f~120f</sup>.
+
+==Strategy==
+This stage should be easy provided you have actually reached the point of playing it, but if you do have problems, use [[Bahamut Cat (Special Cat)|Bahamut Cat]]. Bahamut cat is good since he outranges the [[Le'boin]], just meatshield properly and you'll be fine. [[Salon Cat (Rare Cat)|Paris Cat]] also works for dealing with the peons.
+
+==Walkthrough==
+{{Walkthrough
+|lP2w-RVz7X8|Game Movie.net|No gacha
+}}
+
+==Reference==
+*https://battlecats-db.com/stage/s00014-05.html
+
+{{LegendStages}}

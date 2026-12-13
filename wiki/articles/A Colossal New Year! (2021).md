@@ -1,0 +1,50 @@
+---
+title: "A Colossal New Year! (2021)"
+source: https://battlecats.miraheze.org/wiki/A_Colossal_New_Year%21_%282021%29
+last_edited: 2026-10-08T17:33:46Z
+categories: ["Gauntlets"]
+---
+
+# A Colossal New Year! (2021)
+
+{{DISPLAYTITLE:A Colossal New Year!}}
+'''A Colossal New Year!''' (ことよろにゃ強襲！(ΦωΦ), ''Koto Yoro nya Kyōshū! (ΦωΦ)'', '''Kotoyoronya Assault! (ΦωΦ)''') is a New Year's stage added in the [[Version 11.1 Update]]. This [[Gauntlet]] features [[Tiger Doge]] and [[Sunrise Doge]].
+
+==Overview==
+===About===
+A Colossal New Year! contains a total of 10 [[No Continues]] levels. After beating three stages, the player must wait for 90 minutes before they may proceed to the next one (30 minutes for one available). Rewards for the first completion of a stage includes [[Cat Capsule|Tickets]]. The rewards reset with every appearance of the event.
+
+===Stage Battlegrounds===
+:''See [[A Colossal New Year! (2021)/Year of the Tiger Lv.1~10|A Colossal New Year!/Year of the Tiger Lv.1~10]].''
+
+==Play Requirements==
+*A Colossal New Year! is unlocked after clearing [[Empire of Cats]] Chapter 1.
+
+==List of Stages==
+{| border="0" cellpadding="1" cellspacing="1" class="article-table"
+|-
+! rowspan="2" scope="row" |
+! rowspan="2" scope="col" | 
+! rowspan="2" scope="col" | 
+! colspan="2" scope="col" style="text-align: center; min-width: 210px; line-height: 20px;" |'''Difficulty'''<br>{{Stars|511}}
+|-
+! scope="col" | Translation
+! scope="col" | Energy
+|-
+! scope="row"|[[A Colossal New Year! (2021)/Year of the Tiger Lv.1~10|Stages 1~10]]
+|
+|
+|Year of the Tiger Lv.1~10
+|30~120 {{EnergyIcon}}
+|}
+
+==First Schedule==
+===English Version===
+*February 1st, 2022 to February 14th, 2022
+
+===Japanese Version===
+*January 1st, 2022 to January 17th, 2022
+
+==Reference==
+*https://battlecats-db.com/stage/s24036.html
+{{SpecialStages List}}

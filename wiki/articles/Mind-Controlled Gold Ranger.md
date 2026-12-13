@@ -1,0 +1,61 @@
+---
+title: "Mind-Controlled Gold Ranger"
+source: https://battlecats.miraheze.org/wiki/Mind-Controlled_Gold_Ranger
+last_edited: 2026-12-08T16:44:53Z
+categories: ["Area Attack Enemies", "Enemies with Knockback ability", "Enemy Cats", "Enemy Units", "Floating Enemies", "Wave Attack Enemies"]
+---
+
+# Mind-Controlled Gold Ranger
+
+:''This article is about the enemy. For the Cat Unit, see [[Squad Leader Cat (Special Cat)]].''
+'''Mind-Controlled Gold Ranger''' (操られしゴールドにゃんこ, ''Ayatsura Reshi Gōrudo Nyanko'', '''Possessed Gold Cat''') is a [[:Category:Floating Enemies|Floating]] enemy. She was added in [[Version 15.3 Update|Version 15.3]].
+
+{{Enemy Info
+|name = Mind-Controlled Gold Ranger
+|image = E 776.png
+|first appearance = [[Temptation's Tower/Floor 20|Temptation's Tower - Floor 20]]
+|money drop = 1,500¢ - 5,925¢
+}}
+
+==Enemy==
+This unwilling villain is quite the handful, possessing an oppressive kit that severely hinders your ability to stall her. Her [[Wave Attack]]s are guaranteed to kill most low-level meatshields, while [[Knockback|knocking back]] any non-immune survivors. With the aid of her supports, it is virtually impossible to single her out with any slow attackers. She is also quite fast.
+
+==Strategy==
+:''See [[Temptation's Tower/Floor 20|Temptation's Tower Floor 20]] for strategies.
+
+==Encounters==
+{{Collapsible}}
+This enemy has always appeared at 100% strength magnification.
+===[[Special Events|Event Stages]]===
+*[[Temptation's Tower]]: [[Temptation's Tower/Floor 20|Floor 20]]
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = Mind-Controlled Gold Ranger
+|Health = 800000
+|Attack Power = 15000
+|Attack Range = 310
+|Attack Type = Area
+|Time Between Attacks = 104
+|Movement Speed = 10
+|Knockback = 3
+|Foreswing = 45
+|Backswing = 41
+|Ability = {{AbilityIcon|Knockback}} 40% chance to [[Knockback|knockback]] Cat Units<br>
+{{AbilityIcon|Wave Attack}} 100% chance to create a level 3 [[Wave Attack]]
+|Element = Floating
+}}
+
+{{UnitViewer|enemy|bg=Bg009.png}}
+
+==Gallery==
+
+==Reference==
+*https://battlecats-db.com/enemy/778.html
+
+----
+{{EnemyNav|Mind-Controlled Silver Ranger|Mesmerizing Mage Mimon}}
+----
+
+{{Enemies}}

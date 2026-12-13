@@ -1,0 +1,89 @@
+---
+title: "Chief Peng"
+source: https://battlecats.miraheze.org/wiki/Chief_Peng
+last_edited: 2026-12-12T01:22:40Z
+categories: ["Area Attack Enemies", "Enemy Units", "Event Enemies", "Traitless Enemies"]
+---
+
+# Chief Peng
+
+'''Chief Peng''' (ペ課長, ''Pe Kachō'', '''Manager Peng''') is a [[:Category:Traitless Enemies|Traitless]] enemy that appears in [[Special Events|Event Stages]]. He was added in [[Version 2.0 Update#Version 2.0.7 Update|Version 2.0.7]]. In [[The Battle Cats POP!]], he appears as a normal enemy, debuting in Chapter 2 [[Dubai (Empire of Cats)|Hiroshima]].
+
+{{Enemy Info
+|name = Chief Peng
+|image = E 062.png
+|appearance = [[Loving Labor (Monthly Event)|Loving Labor]]<br>
+[[Worker's Revolution (Monthly Event)|Worker's Revolution]]<br>
+[[Total War: Fall Special]]<br>
+[[November Gauntlet]]<br>
+[[Ultra Stress! (Insane)|Monthly Event All-Stars Ultra Celebration]]<br>
+[[Citadel#Traitless|Traitless Citadel]]
+|money drop = 450¢ - 1,778¢
+}}
+
+==Enemy==
+A variant of [[Jackie Peng]] with faster movement speed, attack rate and Area Attacks. Quite tough in groups as they can plow through your defenses. A 3-Crown Chief Peng is bordering on [[R.Ost]] and [[Bore]] levels of danger with extreme DPS and Area Attack, but thankfully with much lower health than the two.
+
+==Strategy==
+At lower buffs, this enemy is not dangerous even with his Area Attack, as he can be easily disposed of. However, like mentioned earlier, at higher buffs Chief Peng can be a real threat to your frontliners as he can easily plow through them if you lack high-leveled meatshields or enough damage to kill them quickly.
+
+==Encounters==
+{{Collapsible}}
+===[[Special Events|Event Stages]]===
+*[[Loving Labor (Monthly Event)|Loving Labor]]:
+**[[Stress Relief Stress]] (100%)
+**[[Jobs in Jobs Security]] (100%)
+**[[Pay without Leave]] (100%)
+**[[Value of Last Minute]] (100%, 700%)
+*Monthly Event All-Stars Ultra Celebration!: [[Ultra Stress! (Insane)]] (100%)
+*[[Worker's Revolution (Monthly Event)|Worker's Revolution]]:
+**[[Total Professional]] (300%)
+**[[CORE TIME]] (500%)
+**[[Late Nite Shake-Up]] (600%)
+*[[Total War: Fall Special]]:
+**[[Feast of Fall: Basic (Insane)]] (500%)
+**[[Feast of Fall: Standard (Deadly)]] (500%)
+**[[Feast of Fall: Advanced (Deadly)]] (600%)
+**[[Feast of Fall: Supreme (Merciless)]] (700%)
+*[[Traitless Citadel]]: [[Traitless Citadel/Floor 2|Floor 2]] (100%)
+*[[November Gauntlet]]:
+**[[November Gauntlet/Labour Lv.1~10#Labour Lv.1~5|Labour Lv.1]] (200%)
+**[[November Gauntlet/Labour Lv.1~10#Labour Lv.1~5|Labour Lv.2]] (244%)
+**[[November Gauntlet/Labour Lv.1~10#Labour Lv.1~5|Labour Lv.3]] (288%)
+**[[November Gauntlet/Labour Lv.1~10#Labour Lv.1~5|Labour Lv.4]] (332%)
+**[[November Gauntlet/Labour Lv.1~10#Labour Lv.1~5|Labour Lv.5]] (376%)
+**[[November Gauntlet/Labour Lv.1~10#Labour Lv.6~10|Labour Lv.6]] (420%)
+**[[November Gauntlet/Labour Lv.1~10#Labour Lv.6~10|Labour Lv.7]] (464%)
+**[[November Gauntlet/Labour Lv.1~10#Labour Lv.6~10|Labour Lv.8]] (508%)
+**[[November Gauntlet/Labour Lv.1~10#Labour Lv.6~10|Labour Lv.9]] (552%)
+**[[November Gauntlet/Labour Lv.1~10#Labour Lv.6~10|Labour Lv.10]] (600%)
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = Chief Peng
+|Health = 10000
+|Attack Power = 1200
+|Attack Range = 200
+|Attack Type = Area
+|Time Between Attacks = 19
+|Movement Speed = 11
+|Knockback = 3
+|Foreswing = 6
+|Backswing = 13
+|Ability = -
+|Element = Traitless
+}}
+
+{{UnitViewer|enemy}}
+
+==Gallery==
+
+==Reference==
+*https://battlecats-db.com/enemy/064.html
+
+----
+{{EnemyNav|Princess Head|Dark Emperor Santa}}
+----
+
+{{Enemies}}

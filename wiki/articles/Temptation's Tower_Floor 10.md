@@ -1,0 +1,52 @@
+---
+title: "Temptation's Tower/Floor 10"
+source: https://battlecats.miraheze.org/wiki/Temptation%27s_Tower/Floor_10
+last_edited: 2026-12-12T22:06:11Z
+categories: ["Temptation's Tower Floors"]
+---
+
+# Temptation's Tower/Floor 10
+
+{{EnemiesAppearing|Kaijin Doge|Mind-Controlled Silver Ranger|Squire Rel|Madam Peng}}
+'''Floor 10''' is the 10th floor of [[Temptation's Tower]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 120
+|enemy castle hp = 150,000 HP
+|enemies = {{Magnification|Kaijin Doge|600%
+|Squire Rel|400%
+|Madam Peng|400%}}
+|boss = {{Magnification|Mind-Controlled Silver Ranger|100%}}
+|treasure = - [[Barista Cat (Special Cat)|Barista Cat]] (100%, 1 time)
+|XP = 3,600 XP
+|width = 5,500
+|max enemies = 20
+|star = 1
+|event-chapter = [[Temptation's Tower]]
+|difficulty = ★5
+|prev stage = [[Temptation's Tower/Floor 9|Floor 9]]
+|next stage = [[Temptation's Tower/Floor 11|Floor 11]]
+}}
+
+==Rules==
+{{StageRule|13thAnni}}
+
+==Battleground==
+*Infinite [[Kaijin Doge]]s spawn after 3.33 seconds<sup>100f</sup>, delay 13.33~16.67 seconds<sup>400f~500f</sup>.
+*1 [[Mind-Controlled Silver Ranger]] spawns as the boss after 3.33 seconds<sup>100f</sup>.
+*3 [[Squire Rel]]s spawn after 40 seconds<sup>1,200f</sup>, delay 1.33 seconds<sup>40f</sup>.
+*1 [[Madam Peng]] spawns after 50 seconds<sup>1,500f</sup>.
+*3 [[Squire Rel]]s spawn after 80 seconds<sup>2,400f</sup>, delay 1.33 seconds<sup>40f</sup>.
+*When the base reaches 99% HP:
+**3 [[Squire Rel]]s spawn, delay 1.33 seconds<sup>40f</sup>.
+
+==Strategy==
+Despite the scary looking boss, he actually deals negligeable DPS and can be stalled with mere [[Tank Cat (Normal Cat)|Wall Cats]] and [[Cat (Normal Cat)|Macho Cats]] to considerable success. He is, however, very tanky, and this needs to be taken care of with strong attackers like [[Lizard Cat (Normal Cat)|Dragon Cat]] and [[Bahamut Cat (Special Cat)|Crazed Bahamut Cat]]. Bring [[Ribbon Cat (Special Cat)|Pink Nyanko Ranger]] to snipe the Madam Peng when she appears; she's the only threatening support here aside from the boss. You don't want this battle dragging for too long, else you'll run out of cash, so take care of Mind-Controlled Silver Ranger as quickly as possible and claim your victory.
+
+==Reference==
+*https://battlecats-db.com/stage/s07011-10.html
+
+{{Anniversary}}

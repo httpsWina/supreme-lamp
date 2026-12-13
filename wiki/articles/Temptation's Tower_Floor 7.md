@@ -1,0 +1,51 @@
+---
+title: "Temptation's Tower/Floor 7"
+source: https://battlecats.miraheze.org/wiki/Temptation%27s_Tower/Floor_7
+last_edited: 2026-12-08T16:23:30Z
+categories: ["Temptation's Tower Floors"]
+---
+
+# Temptation's Tower/Floor 7
+
+{{EnemiesAppearing|Croco|Those Guys|Kaijin Doge|Teacher Bear|Madam Peng}}
+'''Floor 7''' is the seventh floor of [[Temptation's Tower]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 80
+|enemy castle hp = 50,000 HP
+|enemies = {{Magnification|Croco|150%
+|Those Guys|200%
+|Kaijin Doge|200%
+|Madam Peng|100%}}
+|boss = {{Magnification|Teacher Bear|200%}}
+|treasure = - [[Leadership]] +1 (100%, 1 time)
+|XP = 2,400 XP
+|width = 4,500
+|max enemies = 20
+|star = 1
+|event-chapter = [[Temptation's Tower]]
+|difficulty = ★3
+|prev stage = [[Temptation's Tower/Floor 6|Floor 6]]
+|next stage = [[Temptation's Tower/Floor 8|Floor 8]]
+}}
+
+==Rules==
+{{StageRule|13thAnni}}
+
+==Battleground==
+*3 [[Croco]]s spawn, delay 11.33~13.33 seconds<sup>340f~400f</sup>.
+*8 [[Those Guys]] spawn after 1.33 seconds<sup>40f</sup>, delay 20 seconds<sup>600f</sup>.
+*8 [[Kaijin Doge]]s spawn after 3.33 seconds<sup>100f</sup>, delay 20 seconds<sup>600f</sup>.
+*1 [[Teacher Bear]] spawns as the boss after 5.33 seconds<sup>160f</sup>.
+*2 [[Madam Peng]]s spawn after 16.67 seconds<sup>500f</sup>, delay 20 seconds<sup>600f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s07011-07.html
+
+{{Anniversary}}

@@ -1,0 +1,48 @@
+---
+title: "Cosmic Energy"
+source: https://battlecats.miraheze.org/wiki/Cosmic_Energy
+last_edited: 2025-02-18T19:47:07Z
+categories: ["Into the Future Treasures", "Treasures"]
+---
+
+# Cosmic Energy
+
+:''Cat Cannon attacks are now more powerful!''
+The '''Cosmic Energy''' is one of the [[Into the Future]] [[Treasure]]s. Like the [[Energy Core]], which it stacks with, it increases the damage dealt by the [[Cat Cannon]].
+
+==Effect==
+Each Cosmic Energy increases Cat Cannon ATK by a maximum +500.
+
+When a player has activated Cosmic Energy at 100% in all three chapters, Cat Cannon ATK is increased by +1,500.
+
+==Requirements==
+{| style="width: 500px;" class="article-table" border="0" cellpadding="1" cellspacing="1"
+|-
+! scope="col" |Stage
+! scope="col" |Location
+! scope="col" |Treasure
+|-
+|2-X-6
+|[[Norway (Into the Future)|Norway]]
+|Viking Boat
+|-
+|2-X-7
+|[[United Kingdom (Into the Future)|United Kingdom]]
+|Double Decker Bus
+|-
+|2-X-9
+|[[Germany (Into the Future)|Germany]]
+|Bratwurst
+|-
+|2-X-10
+|[[France (Into the Future)|France]]
+|Chardonnay
+|-
+|2-X-12
+|[[Monaco (Into the Future)|Monaco]]
+|Formula One Car
+|}
+
+==Trivia==
+*In spite of being listed fifth in the Treasure Menu, the Cosmic Energy is actually the second obtainable Into the Future Treasure.
+{{Treasures}}

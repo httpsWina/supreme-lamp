@@ -1,0 +1,63 @@
+---
+title: "Inherited Ambition (Veteran)"
+source: https://battlecats.miraheze.org/wiki/Inherited_Ambition_%28Veteran%29
+last_edited: 2024-09-19T01:05:43Z
+categories: ["Awakening Stages", "Bikkuriman", "Collaboration Stages"]
+---
+
+# Inherited Ambition (Veteran)
+
+{{EnemiesAppearing|Jackie Peng|Kang Roo|Head Rococo}}
+'''Inherited Ambition (Veteran)''' is the first stage in [[Yamato Awakens!]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 150
+|enemy castle hp = 150,000 HP
+|enemies = {{Magnification|Jackie Peng|600%
+|Kang Roo|600%}}
+|boss = {{Magnification|Head Rococo|17%}}
+|enemies2 = {{Magnification|Jackie Peng|900%
+|Kang Roo|900%}}
+|boss2 = {{Magnification|Head Rococo|25%}}
+|enemies3 = {{Magnification|Jackie Peng|1,200%
+|Kang Roo|1,200%}}
+|boss3 = {{Magnification|Head Rococo|34%}}
+|treasure = - [[Prince Yamato (Rare Cat)|Prince Yamato]]'s [[True Form]] (5%, 1 time)
+|score reward = '''5,500''': 120,000 XP<br>
+'''2,000''': 80,000 XP<br>
+'''500''': [[Bikkuriman Collaboration Event/Event Gacha|Bikkuriman Choco]] +1
+|XP = 4,000 XP
+|width = 3,800
+|max enemies = 7
+|star = 3
+|event = [[Bikkuriman Collaboration Event]]
+|event-chapter = [[Yamato Awakens!]]
+|difficulty = ★5
+|prev stage = N/A
+|next stage = [[Inherited Ambition (Deadly)]]
+}}
+
+==Battleground==
+*1 [[Jackie Peng]] spawns after 8.33 seconds<sup>250f</sup>.
+*1 [[Jackie Peng]] spawns after 13.33 seconds<sup>400f</sup>.
+*1 [[Jackie Peng]] spawns after 17.67 seconds<sup>530f</sup>.
+*1 [[Jackie Peng]] spawns after 21.33 seconds<sup>640f</sup>.
+*1 [[Jackie Peng]] spawns after 24.67 seconds<sup>740f</sup>.
+*1 [[Kang Roo]] spawns after 44.67 seconds<sup>1,340f</sup>.
+*1 [[Kang Roo]] spawns after 46.67 seconds<sup>1,400f</sup>.
+*When the base reaches 99% HP:
+**1 [[Head Rococo (Enemy)|Head Rococo]] spawns as the boss.
+**Infinite [[Kang Roo]]s spawn, delay 20~24 seconds<sup>600f~720f</sup>.
+
+==Strategy==
+A rather hard stage due to Head Rococo having 255,000 HP even at a low magnification. Their damage is 8,500, so they can deal a decent amount of damage to your units. Hard hitting units that outrange them like [[Bahamut Cat (Special Cat)|Crazed Bahamut Cat]] can help a lot.
+
+==Reference==
+*https://battlecats-db.com/stage/s02095-01.html
+
+{{Bikkuriman}}
+{{Awakening Stages}}
+{{CollaborationStages List}}

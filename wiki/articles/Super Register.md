@@ -1,0 +1,64 @@
+---
+title: "Super Register"
+source: https://battlecats.miraheze.org/wiki/Super_Register
+last_edited: 2026-09-25T14:30:23Z
+categories: ["Empire of Cats Treasures", "Treasures"]
+---
+
+# Super Register
+
+:''Money for defeating enemies increased!''
+The '''Super Register''' is the sixth [[Empire of Cats]] [[Treasure]]. It increases the amount of money dropped by enemies during [[Battle|battle]].
+
+==Effect==
+Each Super Register increases the money obtained from defeated enemies by a maximum +50%.
+
+When a player has activated Super Register at 100% in all three chapters, the money obtained from defeating enemies is increased by +150%.
+
+==Requirements==
+===English Version===
+{| style="width: 500px;" class="article-table" border="0" cellpadding="1" cellspacing="1"
+|-
+! scope="col" |Stage
+! scope="col" |Location
+! scope="col" |Treasure
+|-
+|1-X-27
+|[[France (Empire of Cats)|France]]
+|French Bread
+|-
+|1-X-26
+|[[Spain (Empire of Cats)|Spain]]
+|Passion
+|-
+|1-X-29
+|[[Denmark (Empire of Cats)|Denmark]]
+|Folktales
+|}
+
+===Japanese Version===
+{| style="width: 500px;" class="article-table" border="0" cellpadding="1" cellspacing="1"
+|-
+! scope="col" |Stage
+! scope="col" |Location
+! scope="col" |Treasure
+|-
+|1-X-27
+|[[France (Empire of Cats)|Gifu]]
+|Craft (工芸品)
+|-
+|1-X-26
+|[[Spain (Empire of Cats)|Aichi]]
+|Miso (みそ)
+|-
+|1-X-29
+|[[Denmark (Empire of Cats)|Shizuoka]]
+|Tea (お茶)
+|}
+
+==Gallery==
+
+==Trivia==
+*In the Japanese version, the Super Register's equivalent is the '''Greediness of Tōkai''' (東海のがめつさ), Tōkai being a partial region of Chūbu south of Japan.
+**In the [[Battle Cats (Removed Game)|original English version]], it was shortened to just '''Greediness'''.
+{{Treasures}}

@@ -1,0 +1,49 @@
+---
+title: "Last Round: Dawn (Veteran)"
+source: https://battlecats.miraheze.org/wiki/Last_Round%3A_Dawn_%28Veteran%29
+last_edited: 2026-12-12T12:52:30Z
+categories: ["Event Stages", "No Continue Stages"]
+---
+
+# Last Round: Dawn (Veteran)
+
+{{EnemiesAppearing|Those Guys|Doge Dark|Baa Baa|Gory Dark|The Face}}
+'''Last Round: Dawn (Veteran)''' is the one of the two last possible [[Continuation Stage]]s that derive from [[First Round (Easy)]] that is a part of [[The Proving Grounds]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 100
+|enemy castle hp = 180,000 HP
+|enemies = {{Magnification|Those Guys|400%
+|Doge Dark|100%
+|Baa Baa|400%
+|Gory Dark|100%}}
+|boss = {{Magnification|The Face|300%}}
+|treasure = - 250,000 XP (100%, unlimited)
+|stage type = [[Continuation Stage]]
+|XP = 2,000 XP
+|width = 3,900
+|max enemies = 30
+|event-chapter = [[The Proving Grounds]]
+|difficulty = Veteran
+|prev stage = [[4th Round: Dawn (Veteran)]]<br>
+[[4th Round: Dusk (Veteran)]]
+|next stage = N/A
+}}
+
+==Battleground==
+*1 [[The Face]] spawns as the boss after 3.33 seconds<sup>100f</sup>.
+*Infinite [[Those Guys]] spawn after 3.33 seconds<sup>100f</sup>, delay 6.67~10 seconds<sup>200f~300f</sup>.
+*12 [[Doge Dark]]s spawn after 10 seconds<sup>300f</sup>, delay 13.33~16.67 seconds<sup>400f~500f</sup>.
+*Infinite [[Baa Baa]] spawn after 20 seconds<sup>600f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+*8 [[Gory Dark]]s spawn after 26.67 seconds<sup>800f</sup>, delay 16.67~20 seconds<sup>500f~600f</sup>.
+
+==Strategy==
+This stage is quite similar to [[4th Round: Dusk (Veteran)]], except that there is a The Face instead of Evil Emperor Nyandam and there are no Shy Boys. This difference would make this stage easier than [[4th Round: Dusk (Veteran)]] if it weren't for the increased numbers and frequencies of Gory Darks and Doge Darks spawning. [[Salon Cat (Rare Cat)|Paris Cat]] and [[Weightlifter Cat (Super Rare Cat)|Ring Girl Cat]] are more needed here than in [[4th Round: Dusk (Veteran)]] in order to keep the horde of Doge Darks and Gory Darks from pushing to your base. [[Bahamut Cat (Special Cat)|Bahamut Cat]] helps greatly, as he outranges The Face, unlike in [[4th Round: Dusk (Veteran)]] with Evil Emperor Nyandam. [[Valkyrie Cat (Special Cat)|Valkyrie Cat]] is also helpful, but not as much as Bahamut Cat.
+
+==Reference==
+*https://battlecats-db.com/stage/s01250-01ex07.html
+
+{{SpecialStages List}}

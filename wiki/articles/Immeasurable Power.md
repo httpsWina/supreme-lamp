@@ -1,0 +1,96 @@
+---
+title: "Immeasurable Power"
+source: https://battlecats.miraheze.org/wiki/Immeasurable_Power
+last_edited: 2026-12-08T03:02:14Z
+categories: ["No Continue Stages", "Stages with Base Barriers", "Sub-chapter 118 Stages", "Zero Legends Stages"]
+---
+
+# Immeasurable Power
+
+{{EnemiesAppearing|Squire Rel|Sage of Logic Newtone|Mr. Angel|Li'l Bun Bun|Angelic Gory}}
+'''Immeasurable Power''' is the sixth and final stage in [[Truth's Devouring Maw]]. [[Sage of Logic Newtone]] is introduced here and can be unlocked as a [[Master of Logic Newtone (Special Cat)|Cat Unit]] at a 30% chance when beating the stage (guaranteed if a Treasure Radar is used). This is a [[No Continues]] stage.
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 300
+|enemy castle hp = 1,000,000 HP
+|enemies = {{Magnification|Squire Rel|4,000%
+|Mr. Angel|200%
+|Li'l Bun Bun|1,500%
+|Angelic Gory|300%}}
+|boss = {{Magnification|Sage of Logic Newtone|100%}}
+|treasure = - [[Master of Logic Newtone (Special Cat)|Master of Logic Newtone]] (30%, 1 time)
+|restriction = [[No Continues]]
+|XP = 17,100 XP
+|width = 6,200
+|max enemies = 10
+|star = 1
+|sub-chapter = [[Truth's Devouring Maw]]
+|difficulty = ★11
+|prev stage = [[No Hypothesis]]
+|next stage = N/A
+}}
+
+==Battleground==
+*The enemy base is protected by a [[Base Barrier]] until the boss is defeated.
+*Infinite [[Squire Rel]]s spawn after 6.67 seconds<sup>200f</sup>, delay 6.67~10 seconds<sup>200f~300f</sup>.
+*1 [[Sage of Logic Newtone]] spawns as the boss after 6.67 seconds<sup>200f</sup>.
+*2 [[Mr. Angel]]s spawn after 16.67 seconds<sup>500f</sup>, delay 3.33 seconds<sup>100f</sup>.
+*4 [[Li'l Bun Bun]]s spawn after 43.33 seconds<sup>1,300f</sup>, delay 80~86.67 seconds<sup>2,400f~2,600f</sup>.
+*2 [[Mr. Angel]]s spawn after 83.33 seconds<sup>2,500f</sup>, delay 3.33 seconds<sup>100f</sup>.
+*4 [[Angelic Gory|Angelic Gories]] spawn after 90 seconds<sup>2,700f</sup>, delay 80~86.67 seconds<sup>2,400f~2,600f</sup>.
+*2 [[Mr. Angel]]s spawn after 150 seconds<sup>4,500f</sup>, delay 3.33 seconds<sup>100f</sup>.
+*2 [[Mr. Angel]]s spawn after 216.67 seconds<sup>6,500f</sup>, delay 3.33 seconds<sup>100f</sup>.
+*2 [[Mr. Angel]]s spawn after 283.33 seconds<sup>8,500f</sup>, delay 3.33 seconds<sup>100f</sup>.
+*2 [[Mr. Angel]]s spawn after 350 seconds<sup>10,500f</sup>, delay 3.33 seconds<sup>100f</sup>.
+
+==Strategy==
+This stage might look extremely difficult at first, but is actually very simple, requiring only good timing skills. The nasty peons in this level are still relatively tame, and the boss himself, despite his extreme reach (stands at 700, Omni Strike hits up to 1500), cannot push much on his own due to his speed.
+
+The key to clearing Immeasurable Power is in being able to manage the peon waves and keeping Newtone at bay. This can be done using fast cats such as [[Bahamut Cat (Special Cat)|Awakened Bahamut Cat]] and [[Stone Cat (Rare Cat)|Boulder Cat]] to quickly activate his attack animation and allow Awakened Bahamut to clear the peons and attack Newtone. [[Sushi Cat (Super Rare Cat)|Roe Cat]], [[Crazed Cat (Super Rare Cat)|Manic Mohawk Cat]] and [[Metal Cat (Super Rare Cat)|Metal Macho]] can also be spawned in between attacks to stall him further.
+
+Squire Rel and Mr. Angel is just minor inconvenience, they die easily but they might bait your attackers (ex: [[Swimmer Cat (Super Rare Cat)|Fishman Cat]]) into wasting their attack. Li'l Bun Bun die pretty quickly to Fishman Cat. This make Angelic Gory the only threatening peons but your rusher (ex: [[Idi:N (Special Cat)|Idi:N2]]) should be enough to severely cribble him.
+
+Any fast [[:Category:Uber Rare Cats|Uber]] rusher, such as [[Sanada Yukimura (Uber Rare Cat)|Immortal Yukimura]] can be used similarly to Awakened Bahamut Cat since they can quickly clear peons before dying, or help chain the boss in tandem with Awakened Bahamut Cat. You can also use nukers such as [[Thundia (Uber Rare Cat)|Ultimate Thundia β]] or [[Lasvoss (Uber Rare Cat)|Lasvoss Reborn]] to deal insanely high amounts of damage to Newtone between his 10-second attack cycles.
+
+==='''Recommended Units'''===
+*Fast units such as [[Express Cat (Super Rare Cat)|Bullet Train Cat]], [[Cutter Cat (Super Rare Cat)|Neo Cutter Cat]], [[Swimmer Cat (Super Rare Cat)|Fishman Cat]] or [[Crazed Cow Cat (Super Rare Cat)|Manic Lion Cat]] can be effectively used to stall, damage or clear peons between Newtone's attacks.
+**A level 50 Fishman Cat can kill Li'l Bun Bun in 5 hits, you can also let Li'l  Bun Bun attack Fishman Cat to reset their attacks and kill Li'l Bun Bun quicker.
+**[[Stone Cat (Rare Cat)|Boulder Cat]] can be deployed when you have around 560 cents to bait Newtone and kill the first Squire Rel.
+*[[Carpenter Cat (Rare Cat)|Carpenter Cat]]: An excellent anti-Red/Floating meatshield capable of withstanding an unstrengthened hit from Newtone at Lv.41+ as well as being able to tank the Li'l Bun Bun's hits.
+*[[Sushi Cat (Super Rare Cat)|Roe Cat]]: Disposable anti-Red specialist tanker with their Resistance ability giving them extremely high effective health versus [[:Category:Red Enemies|Red enemies]], especially at higher levels, enough to tank at least one Newtone attack, and can more effectively stall with the Resist Slow [[Talents|Talent]], though that isn't particularly necessary.
+*[[Slime Cat (Rare Cat)|Jelly Dumpling Cat]]: Its Waves can clear paths for your rushers & nukers and chips Newtone.
+*[[Ancient Egg: N101 (Rare Cat)|Courier Cat]]: Disposable LD anti-Red specialist with [[Massive Damage]] against them. While Courier is unlikely to land more than one or two hits, whatever it dishes out can still chip away at Newtone in between his attacks thanks to its high speed.
+*Talented [[Bahamut Cat (Special Cat)|Awakened Bahamut Cat]]: Boasting very high damage with his Explosion talent maxed, Bahamut can be used like a generic rusher, however what really sets him apart is the fact that he has enough damage to chain the boss with support from other rushers such as Idi:NX and Bullet Train Cat.
+*[[Food Stall Cat (Rare Cat)|Cafeteria Cat]] and [[Ancient Egg: N106 (Rare Cat)|Mushroom Cat]]: Effective answers to the Angelic Gory waves, as both are fast and won't cause you to lose ground to Newtone.
+*[[Metal Cat (Super Rare Cat)|Metal Macho]]: Able to take 12 hits from everything (unfortunately including peons), and can serve as a final line to stall anything in case all other meatshields are one-shot.
+*[[Prisoner Cat (Special Cat)|Jailbreak Cat]]: Can interrupt Newtone's Attack Animation to rush down for a prolonged time.
+
+==='''Recommended Ubers'''===
+*[[Thundia (Uber Rare Cat)|Ultimate Thundia β]]: Her Ultra Form is a hard counter to this stage only requiring some timing/setup.
+**[[Lasvoss (Uber Rare Cat)|Lasvoss Reborn]] with Speed Up Talent can be use similarly, although he is more expensive and required Savage Blow to have comparable damage, he is faster.
+*[[Count Yukimura (Uber Rare Cat)|Vampiric Yukimura]]: Used to instantly take down the Li'l Bun Bun and initiate more complicated Bahamut chains.
+*[[Issun Boshi (Uber Rare Cat)|Oni Battlepod Kozuchimaru]]: Very similar to Vampiric Yukimura, they can easily kill Angelic Gory, the most problematic peon in 2 hits at level 41. Their Omni Strike also ensure that they won't miss their attacks.
+*[[Mighty Sphinx Korps (Uber Rare Cat)|Hyper Battalion Convoys]]: A tanky unit with high speed, he can survive a few good strikes from Newtone. While Newtone can resist Knockback and Weaken due to them lacking Sage Slayer, his attack can still be interrupted by Hyper Battalion Convoys. This can give more breathing room for Awakened Bahamut or other units to aid in chunking Newtone.
+*[[Kasa Jizo (Uber Rare Cat)|Ultra Kaza Jizo]]: Very useful against killing the Angelic Gory, and is very cheap and spammable and guranteed to Survive against a lethal hit, which means he can gurantee to get at least 2 hits on the Gory. Since it only takes Jizo around 5 hits at Lvl. 60 to end the 300% magnified Angelic Gory, even with terrible timing you will only need to spawn 2 that will guarantee you a kill.
+
+==Walkthrough==
+{{Walkthrough
+|PXn6OtZso-I|LordMarkiquad|Uses Talented Awakened Bahamut Cat
+|aicFdsnP3Po|GhostFire|Talented Bahamut chaining, uses rock cat.
+|BawD5tkvxPs|Novastrala|Uses Talented Awakened Bahamut Cat
+|_VLEyJ3WEY8|Windy Bee|No Talented Awakened Bahamut Cat
+}}
+
+==Trivia==
+*Based on its Japanese name, Immeasurable Power may have been intended as a reference to [[wikipedia:Newton's laws of motion|Newton's laws of motion]], which revolve around force, or Newton's eponymous SI unit for measuring force, the [[wikipedia:Newton (unit)|newton]]. 力 was officially translated as "Power", but can also mean "force".
+*The whirlpool that represents Immeasurable Power can be seen earlier when viewing [[Permission to Land]], the first [[Zero Legends]] stage to take place in a [[Media:Map042.png|rearranged North and South America]].
+*Immeasurable Power appears to have been designed specifically for [[Thundia (Uber Rare Cat)|Ultimate Thundia β]], the [[Ultra Form]] added in [[Version 14.4 Update|Version 14.4]] alongside [[Truth's Devouring Maw]]. Ultimate Thundia β deals massive damage to [[:Category:Red Enemies|Red]], is immune to both Newtone's slow and Mr. Angel's weaken, and has a [[Talents|Talent]] that reduces damage she takes from Newtone's [[Mini-Wave]]s.
+*Prior to [[Version 15.3 Update|Version 15.3]], [[Master of Logic Newtone (Special Cat)|Master of Logic Newtone]] had a 3% drop chance from this stage.
+
+==Reference==
+*https://battlecats-db.com/stage/s34019-06.html
+
+{{LegendStages}}

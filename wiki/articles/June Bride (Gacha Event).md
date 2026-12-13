@@ -1,0 +1,41 @@
+---
+title: "June Bride (Gacha Event)"
+source: https://battlecats.miraheze.org/wiki/June_Bride_%28Gacha_Event%29
+last_edited: 2026-11-26T22:07:53Z
+categories: ["Gacha Event", "Seasonal Gacha Events"]
+---
+
+# June Bride (Gacha Event)
+
+{{PageBanner|Gatya bnr1065 en.png|gacha}}
+'''June Bride''' (ジューンブライド, ''Jūn Buraido'', '''June Bride''') is a Seasonal Gacha Event that appears during the [[June Bride of the Devil]] event. It features 4 new Ubers: [[Chronos the Bride (Uber Rare Cat)|Chronos the Bride]], [[Betrothed Balaluga (Uber Rare Cat)|Betrothed Balaluga]], [[Cake Machine (Uber Rare Cat)|Cake Machine]], and [[Hanzo the Betrothed (Uber Rare Cat)|Hanzo the Betrothed]].
+
+==Chances==
+{{GachaChances
+|UberChance = 5%
+|SuperChance = 25%
+|RareChance = 70%
+}}
+
+==Event==
+{| class="gacha-table" cellpadding="0" cellspacing="4"
+|-
+| class="gacha-table-heading" style="background-color: var(--gacha-rarity-ur);" | ▼Uber Super Rare
+|-
+{{GachaDescription|Maeda Keiji|Graveflower Verbena|Sea Serpent Daliasan|Chronos the Bride|Betrothed Balaluga|Cake Machine|Hanzo the Betrothed}}
+|-
+| class="gacha-table-heading" style="background-color: var(--gacha-rarity-sr);" | ▼Super Rare
+|-
+{{GachaList|Bodhisattva Cat|Delinquent Cat|Hip Hop Cat|Kotatsu Cat|Nerd Cat|Swimmer Cat|Apple Cat|Bath Cat|Sushi Cat|Juliet Cat|Weightlifter Cat|Figure Skating Cats|Cat Toaster|Surfer Cat|Vaulter Cat|Fencer Cat|Nymph Cat|Brainwashed Cat|Brainwashed Tank Cat|Brainwashed Cow Cat}}
+|-
+| class="gacha-table-heading" style="background-color: var(--gacha-rarity-rr);" | ▼Rare
+|-
+{{GachaList|Pogo Cat|Wheel Cat|Salon Cat|Jurassic Cat|Viking Cat|Pirate Cat|Thief Cat|Bishop Cat|Fortune Teller Cat|Shaman Cat|Witch Cat|Archer Cat|Swordsman Cat|Cat Gunslinger|Stilts Cat|Tin Cat|Rocker Cat|Mer-Cat|Psychocat|Onmyoji Cat|Gardener Cat|Welterweight Cat|Rover Cat|Matador Cat|Wushu Cat}}
+|}
+
+==Trivia==
+*June Bride, [[Xmas Gals (Gacha Event)|Xmas Gals]] and [[White Day Capsules (Gacha Event)|White Day Capsules]] are the only seasonal Gacha Events without an exclusive [[Neneko (Super Rare Cat)|Neneko]].
+
+{{Gallery|Gatya btn53}}
+
+{{Gacha Events}}

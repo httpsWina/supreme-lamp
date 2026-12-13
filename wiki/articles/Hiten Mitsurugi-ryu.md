@@ -1,0 +1,66 @@
+---
+title: "Hiten Mitsurugi-ryu"
+source: https://battlecats.miraheze.org/wiki/Hiten_Mitsurugi-ryu
+last_edited: 2025-05-16T17:44:50Z
+categories: ["Articles needing strategies", "Collaboration Stages", "Rurouni Kenshin", "Timed Score Stages"]
+---
+
+# Hiten Mitsurugi-ryu
+
+{{StrategyNeeded}}
+{{EnemiesAppearing|B.B.Bunny|Shy Boy|Ginger Snache|Kenshin Himura}}
+'''Hiten Mitsurugi-ryu''' is the fourth stage in [[Rurouni Kenshin Collaboration Event#Kenshin Himura, Battosai|Kenshin Himura, Battosai]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 135
+|enemy castle hp = 150,000 HP
+|enemies = {{Magnification|B.B.Bunny|800%
+|Shy Boy|600%
+|Ginger Snache|100%
+|Shy Boy|400%}}
+|boss = {{Magnification|Kenshin Himura|200%}}
+|enemies2 = {{Magnification|B.B.Bunny|1,200%
+|Shy Boy|900%
+|Ginger Snache|150%
+|Shy Boy|600%}}
+|boss2 = {{Magnification|Kenshin Himura|300%}}
+|score reward = '''5,900''': 150,000 XP<br>
+'''4,800''': [[Battle Items#Cat Jobs|Cat Jobs]] +1<br>
+'''500''': 50,000 XP
+|XP = 2,565 XP
+|width = 5,000
+|max enemies = 20
+|star = 2
+|event = [[Rurouni Kenshin Collaboration Event]]
+|event-chapter = [[Rurouni Kenshin Collaboration Event#Kenshin Himura, Battosai|Kenshin Himura, Battosai]]
+|difficulty = ★6
+|prev stage = [[Swift Satsujinken]]
+|next stage = [[Master of Battojutsu]]
+}}
+
+==Battleground==
+*4 [[B.B.Bunny|B.B.Bunnies]] spawn after 3.33 seconds<sup>100f</sup>, delay 3.33~6.67 seconds<sup>100f~200f</sup>.
+*1 [[Shy Boy]] (600%) spawns after 20 seconds<sup>600f</sup>.
+*1 [[Shy Boy]] (600%) spawns after 53.33 seconds<sup>1,600f</sup>.
+*1 [[Shy Boy]] (600%) spawns after 80 seconds<sup>2,400f</sup>.
+*1 [[Shy Boy]] (600%) spawns after 100 seconds<sup>3,000f</sup>.
+*8 [[Ginger Snache]]s spawn after 40 seconds<sup>1,200f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.
+*8 [[Ginger Snache]]s spawn after 43.33 seconds<sup>1,300f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.
+*Infinite [[B.B.Bunny|B.B.Bunnies]] spawn after 43.33 seconds<sup>1,300f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.
+*Infinite [[B.B.Bunny|B.B.Bunnies]] spawn after 45 seconds<sup>1,350f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.
+*Infinite [[B.B.Bunny|B.B.Bunnies]] spawn after 46.67 seconds<sup>1,400f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.
+*1 [[Kenshin Himura (Enemy)|Kenshin Himura]] spawns as the boss after 40 seconds<sup>1,200f</sup>.
+*When the base reaches 99% HP:
+**1 [[Shy Boy]] (400%) spawns after 0.07 seconds<sup>2f</sup>.
+
+==Strategy==
+-
+
+==Reference==
+*https://battlecats-db.com/stage/s02217-04.html
+
+{{Rurouni Kenshin}}
+{{CollaborationStages List}}
