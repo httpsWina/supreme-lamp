@@ -1,0 +1,60 @@
+---
+title: "Groveling in 3/4"
+source: https://battlecats.miraheze.org/wiki/Groveling_in_3/4
+last_edited: 2026-12-08T17:10:03Z
+categories: ["Sub-chapter 136 Stages", "Zero Legends Stages"]
+---
+
+# Groveling in 3/4
+
+{{EnemiesAppearing|Croconator|Ribbo|Star Peng|Kroxo|Commander Ostromeda|Spacefish Jones|Metal One Horn|Techn-Old Hyena|Metal Hippoe}}
+'''Groveling in 3/4''' is the second stage in [[Boogie Boroughs]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 180
+|enemy castle hp = 2,300,000 HP
+|enemies = {{Magnification|Croconator|300%
+|Ribbo|1,440%
+|Star Peng|3,000%
+|Kroxo|2,880%
+|Spacefish Jones|3,000%
+|Metal One Horn|360%
+|Techn-Old Hyena|100%
+|Metal Hippoe|300%}}
+|boss = {{Magnification|Commander Ostromeda|200%}}
+|treasure = - [[Battle Items#Rich Cat|Rich Cat]] +1 (1%, unlimited)
+|XP = 10,260 XP
+|width = 4,500
+|max enemies = 50
+|star = 1
+|sub-chapter = [[Boogie Boroughs]]
+|prev stage = [[Rumba Saloon]]
+|next stage = [[Two-Step Choke]]
+}}
+
+==Battleground==
+*Infinite [[Croconator]]s spawn after 6.67 seconds<sup>200f</sup>, delay 33.33~40 seconds<sup>1,000f~1,200f</sup>.
+*1 [[Ribbo]] spawns after 10 seconds<sup>300f</sup>.
+*1 [[Star Peng]] spawns after 13.33 seconds<sup>400f</sup>.
+*Infinite [[Kroxo]]s spawn after 16.67 seconds<sup>500f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+*When the base reaches 99% HP:
+**1 [[Commander Ostromeda]] spawns as the boss.
+**1 [[Spacefish Jones]] spawns.
+**1 [[Metal One Horn]] spawns.
+**2 [[Techn-Old Hyena]]s spawn after 6.67 seconds<sup>200f</sup>, delay 46.67 seconds<sup>1,400f</sup>.
+**3 [[Metal Hippoe]]s spawn after 36.67 seconds<sup>1,100f</sup>, delay 66.67 seconds<sup>2,000f</sup>.
+**3 [[Star Peng]]s spawn after 40 seconds<sup>1,200f</sup>, delay 40~46.67 seconds<sup>1,200f~1,400f</sup>.
+**1 [[Ribbo]] spawns after 46.67 seconds<sup>1,400f</sup>.
+
+==Strategy==
+Kill Star Peng with low DPH units (<65k) like [[Slime Cat (Rare Cat)|Jelly Dumpling Cat]], [[Master of Selection Darvin (Special Cat)|Master of Selection Darvin]], and [[Master of Logic Newtone (Special Cat)|Master of Logic Newtone]]. By doing this, you can start stacking spammable units on Ribbo's Barrier; it's not possible to stack many of the heavy-hitting Uber Rare options like [[The Grateful Crane (Uber Rare Cat)|Supernova Cosmo]]. However, there's always the more humorous alternative of stacking unspeakable quantities of [[Express Cat (Super Rare Cat)|Bullet Train Cats]], [[Gross Cat (Normal Cat)|Macho Leg Cats]], and/or [[Vaulter Cat (Super Rare Cat)|Housewife Cats]]. There's only one Commander Ostromeda, so your win condition is simply to kill it, and you can go about this in a variety of ways assuming you deal with Metal One Horn―bring [[Cheerleader Cat (Super Rare Cat)|Soba Cat]] or [[Aku Researcher (Rare Cat)|Cat Researcher]] to that end, since all you need is one good Critical Hit.
+
+Avoid letting [[Talents|Talented]] [[Bahamut Cat (Special Cat)|Awakened Bahamut Cat]] hit the enemy base if you're using him, since Spacefish Jones is positioned in such a way that instantly eviscerates Bahamut and prevents him from getting frozen by the [[Ototo Corps#Thunderbolt|Thunderbolt Cannon]]. Beyond that point, it's just a matter of bursting down all of its HP with your anti-Aliens of choice, and then cleaning up the mess thereafter. The leftover enemies cannot push through [[Rover Cat (Rare Cat)|Catellite]], making them easy pickings for Newtone and Darvin, who will be off cooldown the entire time in the event that either of them die.
+
+==Reference==
+*https://battlecats-db.com/stage/s34037-02.html
+
+{{LegendStages}}

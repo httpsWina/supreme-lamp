@@ -1,0 +1,56 @@
+---
+title: "Khao Man Guys"
+source: https://battlecats.miraheze.org/wiki/Khao_Man_Guys
+last_edited: 2026-11-29T21:15:15Z
+categories: ["Sub-chapter 83 Stages", "Uncanny Legends Stages"]
+---
+
+# Khao Man Guys
+
+{{EnemiesAppearing|Mooth|Relic Bun-Bun}}
+'''Khao Man Guys''' is the fifth stage in [[Nasi-Go-Round]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 210
+|enemy castle hp = 960,000 HP
+|enemies = {{Magnification|Mooth|4,000%
+|Relic Bun-Bun|100%}}
+|enemies2 = {{Magnification|Mooth|5,200%
+|Relic Bun-Bun|130%}}
+|enemies3 = {{Magnification|Mooth|6,800%
+|Relic Bun-Bun|170%}}
+|treasure = - [[Battle Items#Sniper the Cat|Sniper the Cat]] +1 (1%, unlimited)
+|XP = 7,980 XP
+|width = 5,500
+|max enemies = 7
+|star = 4
+|sub-chapter = [[Nasi-Go-Round]]
+|difficulty = ★10
+|prev stage = [[Poison on Rice]]
+|next stage = [[Fish-Legged Beauty]]
+}}
+
+==Battleground==
+*Infinite [[Mooth]]s spawn after 3.33 seconds<sup>100f</sup>, delay 20~23.33 seconds<sup>600f~700f</sup>.
+*2 [[Mooth]]s spawn after 4.33 seconds<sup>130f</sup>, delay 1 second<sup>30f</sup>.
+*1 [[Relic Bun-Bun]] spawns after 16.67 seconds<sup>500f</sup>.
+*1 [[Mooth]] spawns after 100 seconds<sup>3,000f</sup>.
+*1 [[Relic Bun-Bun]] spawns after 100 seconds<sup>3,000f</sup>.
+*1 [[Mooth]] spawns after 146.67 seconds<sup>4,400f</sup>.
+*1 [[Relic Bun-Bun]] spawns after 146.67 seconds<sup>4,400f</sup>.
+
+==Strategy==
+[[Cat Gunslinger (Rare Cat)|Rodeo Cat]] with the Target [[:Category:Relic Enemies|Relic]] [[Talents|Talent]] and [[Swimmer Cat (Super Rare Cat)|Fishman Cat]] are needed to halt the advances of the Relic Bun-Buns or kill the Mooths quickly, respectively. [[Master Uril (Special Cat)|Mystic Uril]] or [[Medusa Cat (Rare Cat)|Twintail Medusa Cat]] function well as additional crowd-control for the Relic Bun-Buns, with the former being a great DPS as well.
+
+On {{4c}}, [[Phantom Cat (Rare Cat)|Bubble Cat]] and [[Slime Cat (Rare Cat)|Jelly Dumpling Cat]] are recommended for the start.
+
+==Trivia==
+*"Khao Man Guys" is a pun on ''[[wikipedia:Hainanese chicken rice#Thailand|Khao man gai]]'', a Thai street food chicken dish.
+
+==Reference==
+*https://battlecats-db.com/stage/s13033-05.html
+
+{{LegendStages}}

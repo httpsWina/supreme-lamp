@@ -1,0 +1,47 @@
+---
+title: "14 Years of Fun!"
+source: https://battlecats.miraheze.org/wiki/14_Years_of_Fun%21
+last_edited: 2026-11-10T21:52:33Z
+categories: ["Event Stages", "Limited Content"]
+---
+
+# 14 Years of Fun!
+
+{{LimitedContent}}
+{{EnemiesAppearing|Fireworks Guys (High-Yield)|Fireworks Guys (Low-Yield)|Doge|14th Anniv. Doge Cake}}
+'''14 Years of Fun!''' is a limited time event from the [[Anniversary|B-Day Gifts]] stage. It was added in [[Version 16.0 Update|Version 16.0]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 10
+|enemy castle hp = 1,000 HP
+|enemies = {{Magnification|Fireworks Guys (High-Yield)|100%
+|Fireworks Guys (Low-Yield)|100%
+|Doge|100%}}
+|boss = {{Magnification|14th Anniv. Doge Cake|100%}}
+|treasure = - [[Cat Food]] +20 (100%, 1 time)
+|XP = 1,000 XP
+|width = 4,500
+|max enemies = 5
+|star = 1
+|event-chapter = Birthday Present!
+|difficulty = ★1
+|prev stage = N/A
+|next stage = N/A
+}}
+
+==Battleground==
+*Infinite [[Fireworks Guys (High-Yield)]] spawn, delay 10~16.67 seconds<sup>300f~500f</sup>.
+*Infinite [[Fireworks Guys (Low-Yield)]] spawn after 5 seconds<sup>150f</sup>, delay 10~16.67 seconds<sup>300f~500f</sup>.
+*Infinite [[Doge]]s spawn after 6.67 seconds<sup>200f</sup>, delay 6.67~33.33 seconds<sup>200f~1,000f</sup>.
+*1 [[14th Anniv. Doge Cake]] spawns as the boss.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s01436-01.html
+
+{{Anniversary}}

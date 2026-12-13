@@ -1,0 +1,51 @@
+---
+title: "Sangokushi Rumble Collaboration Event"
+source: https://battlecats.miraheze.org/wiki/Sangokushi_Rumble_Collaboration_Event
+last_edited: 2026-03-16T07:25:52Z
+categories: ["Collaboration Events", "Event", "Japanese Exclusive Content"]
+---
+
+# Sangokushi Rumble Collaboration Event
+
+{{JPExclusive}}
+{{PageBanner|Sangokushirumblecollab.jpg}}
+A collaboration event between [[Nyanko Daisensou]] and the strategy game known as '''Sangokushi Rumble''' (三国志乱舞 Sangokushi Ranbu) was held from October 1st, 2013 to October 14th, 2013. The game is published by [https://www.jp.square-enix.com/ SQUARE ENIX].
+
+{{App Info
+|image = Sangokushi Rumble.JPG
+|imagewidth = 250px
+|publisher = SQUARE ENIX CO., LTD.
+|platform = iOS, Android
+|genre = RPG, Action
+|App Name = 三国志乱舞
+}}
+
+==Event==
+*'''Collaboration Gacha'''
+Characters from [[The Battle Cats]] are available to unlock in the Sangokushi Rumble app via the Rare Capsule/Gacha during the event period. This Gacha consists of:
+
+*[[Cat (Normal Cat)|Cat]]
+*[[Tank Cat (Normal Cat)|Tank Cat]]
+*[[Gross Cat (Normal Cat)|Gross Cat]]
+*[[Titan Cat (Normal Cat)|Titan Cat]]
+*[[Sumo Cat (Special Cat)|Sumo Cat]]
+*[[Samurai Cat (Special Cat)|Samurai Cat]]
+*[[Moneko (Special Cat)|Moneko]]
+*[[Valkyrie Cat (Special Cat)|Valkyrie Cat]]
+*Jia Xu (Female)
+
+*'''Collaboration Fixed Stage'''
+Collaboration Stages are available to play via the Sangokushi Rumble app. The only stage to become available is Kimokawa☆Nyanko.
+
+==Appears==
+===Japanese Version===
+*October 1st, 2013 to October 14th, 2013
+
+{{Gallery|Sanrumicon|.jpg}}
+
+==Trivia==
+*This is the first [[:Category:Collaboration Events|collaboration event]] to not introduce units to [[The Battle Cats]], the second being between The Battle Cats and [[Monster Takt Collaboration Event|Monster Takt]].
+
+==Reference==
+*https://twitter.com/PONOS_GAME/status/385213422083661824
+*https://app.famitsu.com/20131001_243536/

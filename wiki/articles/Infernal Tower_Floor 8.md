@@ -1,0 +1,60 @@
+---
+title: "Infernal Tower/Floor 8"
+source: https://battlecats.miraheze.org/wiki/Infernal_Tower/Floor_8
+last_edited: 2025-05-17T05:31:39Z
+categories: ["Event Stages", "Infernal Tower Floors"]
+---
+
+# Infernal Tower/Floor 8
+
+{{EnemiesAppearing|Those Guys|Snache|Hippoe|Gory|Shy Boy|Sir Rel}}
+:''Not to be confused with the [[Heavenly Tower]] or [[Citadel]] versions of Floor 8.''
+'''Floor 8''' is the 8th floor of [[Infernal Tower]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 120
+|enemy castle hp = 520,000 HP
+|enemies = {{Magnification|Those Guys|1,800%
+|Snache|1,800%
+|Hippoe|1,800%
+|Gory|1,800%
+|Shy Boy|1,200%
+|Sir Rel|100%}}
+|boss = {{Magnification|Those Guys|100%}}
+|treasure = One of the following (1 time):<br>
+- [[Catamin]] [A] +3 (34%)<br>
+- [[Catamin]] [B] +3 (33%)<br>
+- [[Catamin]] [C] +3 (33%)
+|XP = 2,280 XP
+|width = 3,600
+|max enemies = 18
+|star = 1
+|event-chapter = [[Infernal Tower]]
+|difficulty = ★8
+|prev stage = [[Infernal Tower/Floor 7|Floor 7]]
+|next stage = [[Infernal Tower/Floor 9|Floor 9]]
+}}
+
+==Battleground==
+*Infinite [[Those Guys]] (1,800%) spawn, delay 0.67~20 seconds<sup>20f~600f</sup>.
+*Infinite [[Snache]]s spawn, delay 0.67~20 seconds<sup>20f~600f</sup>.
+*Infinite [[Hippoe]]s spawn, delay 6.67~20 seconds<sup>200f~600f</sup>.
+*Infinite [[Gory|Gories]] spawn, delay 6.67~20 seconds<sup>200f~600f</sup>.
+*When the base reaches 99% HP:
+**1 [[Those Guys]] (100%) spawns as the boss.
+**1 [[Shy Boy]] spawns.
+**2 [[Shy Boy]]s spawn, delay 20 seconds<sup>600f</sup>.
+**3 [[Shy Boy]]s spawn, delay 10~13.33 seconds<sup>300f~400f</sup>.
+**12 [[Sir Rel]]s spawn, delay 2.67~5.33 seconds<sup>80f~160f</sup>.
+**24 [[Sir Rel]]s spawn, delay 1.33~2.67 seconds<sup>40f~80f</sup>.
+
+==Strategy==
+This stage will challenge you to burst down the Sir Rels without dying, along with quite a few Shy Boys, making everything push very hard. [[Figure Skating Cats (Super Rare Cat)|Slapstick Cats]] if you have them are a great option for dealing with the Sir Rels, especially when Talented. Stacking them at the beginning is highly recommended. If you don't have them, stack ranged attackers and Area attackers to deal with them instead.
+
+==Reference==
+*https://battlecats-db.com/stage/s07006-08.html
+
+{{SpecialStages List}}

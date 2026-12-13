@@ -1,0 +1,52 @@
+---
+title: "Mental Manipulations"
+source: https://battlecats.miraheze.org/wiki/Mental_Manipulations
+last_edited: 2025-08-05T22:51:18Z
+categories: ["Collaboration Stages", "Mentori"]
+---
+
+# Mental Manipulations
+
+{{EnemiesAppearing|Those Guys|Doge|Snache|Mentori}}
+'''Mental Manipulations''' is the first stage in [[Mentori Collaboration Event#Mentori's Masterplan|Mentori's Masterplan]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 50
+|enemy castle hp = 2,000 HP
+|enemies = {{Magnification|Those Guys|100%
+|Doge|100%
+|Snache|100%}}
+|boss = {{Magnification|Mentori|100%}}
+|treasure = - [[Mentori (Rare Cat)|Mentori]] (20%, 1 time)
+|XP = 1,500 XP
+|width = 4,000
+|max enemies = 8
+|star = 1
+|event = [[Mentori Collaboration Event]]
+|event-chapter = [[Mentori Collaboration Event#Mentori's Masterplan|Mentori's Masterplan]]
+|difficulty = ★1
+|prev stage = N/A
+|next stage = [[Not A Penguin]]
+}}
+
+==Battleground==
+*1 [[Those Guys]] spawns after 6.67 seconds<sup>200f</sup>.
+*1 [[Those Guys]] spawns after 40 seconds<sup>1,200f</sup>.
+*1 [[Those Guys]] spawns after 66.67 seconds<sup>2,000f</sup>.
+*5 [[Doge]]s spawn after 16.67 seconds<sup>500f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+*1 [[Doge]] spawns after 26.67 seconds<sup>800f</sup>.
+*When the base reaches 90% HP:
+**1 [[Mentori (Enemy)|Mentori]] spawns as the boss.
+**5 [[Snache]]s spawn, delay 13.33~20 seconds<sup>400f~600f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s02064-01.html
+
+{{Mentori}}
+{{CollaborationStages List}}

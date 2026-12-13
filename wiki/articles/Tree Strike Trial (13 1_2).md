@@ -1,0 +1,52 @@
+---
+title: "Tree Strike Trial (13 1/2)"
+source: https://battlecats.miraheze.org/wiki/Tree_Strike_Trial_%2813_1/2%29
+last_edited: 2026-12-08T03:51:37Z
+categories: ["Event Stages", "Timed Score Stages"]
+---
+
+# Tree Strike Trial (13 1/2)
+
+{{DISPLAYTITLE:Tree Strike Trial}}
+{{EnemiesAppearing|Red Wind|Log}}
+:''Not to be confused with [[Tree Strike Trial]].''
+'''Wood Training''' is the first stage in [[Anniversary/13 1/2 Year#Ep. 4: Secret Training|Ep. 4: Secret Training]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 30
+|enemy castle hp = 3,000 HP
+|enemies = {{Magnification|Red Wind|10%
+|Log|5%}}
+|boss = {{Magnification|Log|5%}}
+|score reward = '''7,500''': Funds +500<br>
+'''6,000''': Funds +1,000<br>
+'''500''': Funds +1,500
+|XP = 20,000 XP
+|width = 4,000
+|max enemies = 10
+|star = 1
+|event-chapter = [[Anniversary/13 1/2 Year#Ep. 4: Secret Training|Ep. 4: Secret Training]]
+|max clears = 1
+|difficulty = ★1
+|prev stage = N/A
+|next stage = [[Wind Slash Trial (13 1/2)|Wind Slash Trial]]
+}}
+
+==Battleground==
+*1 [[Red Wind]] spawns after 10 seconds<sup>300f</sup>.
+*When the base reaches 99% HP:
+**1 [[Log]] spawns as the boss.
+**2 [[Red Wind]]s spawn, delay 20~26.67 seconds<sup>600f~800f</sup>.
+**3 [[Log]]s spawn after 2 seconds<sup>60f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+**5 [[Log]]s spawn after 33.33 seconds<sup>1,000f</sup>, delay 46.67~53.33 seconds<sup>1,400f~1,600f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s01430-01.html
+
+{{Anniversary}}

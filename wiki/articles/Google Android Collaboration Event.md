@@ -1,0 +1,152 @@
+---
+title: "Google Android Collaboration Event"
+source: https://battlecats.miraheze.org/wiki/Google_Android_Collaboration_Event
+last_edited: 2026-03-17T04:28:16Z
+categories: ["Collaboration Events", "Event", "Google Android", "Japanese Exclusive Content", "Translation requests"]
+---
+
+# Google Android Collaboration Event
+
+{{JPExclusive}}
+{{TranslationNeeded}}
+{{PageBanner|eve l 189 nyanko images zYLnCuIwUHvI3H5Iiivf.png}}
+A collaboration event between [[Nyanko Daisensou]] and the popular company brand known as '''Google''' (グーグル, ''Gūguru'') was originally held from December 26th, 2013 to January 6th, 2014. The collaboration includes exclusive stages going on during the collab period.
+
+==Event Information==
+にゃんこ大戦争がGoogle Play ベスト オブ 2023 ゲーム オンゴーイング部門 部門賞受賞！<br>
+これを記念して期間限定イベント開催！<br>
+{{Color|#FF00FF|'''開催期間は2023年12月2日(11:00)から12月8日(10:59)予定！'''}}
+
+{{Color|#FF6600|'''●ユーザー全員にレアチケット1枚をプレゼント！'''}}<br>
+期間中にログインしたユーザーには{{Color|#FF00CC|'''レアチケット1枚'''}}をプレゼント！<br>
+この機会にぜひゲットしよう！
+
+{{Color|#FF6600|'''●限定ドロイドステージ登場！'''}}<br>
+イベント開催期間中にタイトル画面からレジェンドストーリー（イベントステージ）へ移動し、「戦闘開始!!」ボタンをタップすると以下のステージが出現しているぞ！
+
+<small>※ステージが表示されない場合は、アプリを最新版にアップデートする必要があります。</small>
+
+{{Color|#FF6600|'''・「黎明期からの使者」登場！'''}}<br>
+ステージをクリアすると、イベント期間中でしか手にはいらないキャラクター{{Color|#00CCFF|'''「ドロイド」'''}}が極めてまれな確率で手に入る！
+
+「ドロイド」は、より難易度の高いステージをクリアした方が獲得できる確率は上がるぞ！<br>
+（尚、トレジャーレーダーを使えば一発で入手可能）
+
+<small>※入手後、「ドロイド」はパワーアップ画面【レアキャラクター】から取得可能です。<br>
+※以前のイベントで「ドロイド」を獲得した場合は取得できません。</small>
+
+{{Color|#FF6600|'''・「開眼のドロイド」登場！'''}}<br>
+ステージをクリアで「ドロイド」を{{Color|#FF00CC|'''第3形態に進化させるチャンス！'''}}
+
+第3形態への進化権は、より後半のステージをクリアした方が獲得できる確率は上がるぞ！<br>
+（尚、トレジャーレーダーを使えば一発で入手可能）
+
+<small>※「ドロイド」は限定ステージ「黎明期からの使者」にて取得可能です。<br>
+※第3形態への進化には「ドロイド」がレベル20以上になっている必要があります。<br>
+※キャラクターを獲得していない場合でも、進化ステージをクリアすることで獲得後に第3形態への進化が可能になります。</small>
+
+==List of Stages==
+===To the Future===
+'''To the Future''' (黎明期からの使者, ''Reimeiki kara no sShisha'' '''Messenger from the Dawn''')
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|-
+! rowspan="2" scope="row" |
+! rowspan="2" scope="col" | 
+! rowspan="2" scope="col" | 
+! colspan="2" scope="col" style="text-align: center; min-width: 210px; line-height: 20px;" |'''Difficulty'''<br>{{Stars|31}}
+|-
+! scope="col" | Translation
+! scope="col" | Energy
+|-
+! scope="row" |Stage 1
+|
+|
+|Architecture
+|30 {{EnergyIcon}}
+|-
+! scope="row" |Stage 2
+|
+|
+|Cloud Service
+|50 {{EnergyIcon}}
+|-
+! scope="row" |Stage 3
+|
+|
+|Storage Server
+|75 {{EnergyIcon}}
+|-
+! scope="row" |Stage 4
+|
+|
+|On-Demand
+|80 {{EnergyIcon}}
+|-
+! scope="row" |Stage 5
+|
+|
+|Hypermedia Creator
+|90 {{EnergyIcon}}
+|-
+! scope="row" |Stage 6
+|
+|
+|Inti Raymi
+|95 {{EnergyIcon}}
+|-
+! scope="row" |Stage 7
+|
+|
+|Haute Couture
+|100 {{EnergyIcon}}
+|-
+! scope="row" |Stage 8
+|
+|
+|Sata Andagi
+|110 {{EnergyIcon}}
+|}
+
+===[[Droid Awakes!]]===
+'''Droid Awakens!''' (開眼のドロイド襲来！, ''Kaigan no Doroido Shūrai!'', '''Droid Awakens!''')
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|-
+! rowspan="2" scope="row" |
+! rowspan="2" scope="col" | 
+! rowspan="2" scope="col" | 
+! colspan="2" scope="col" style="text-align: center; min-width: 210px; line-height: 20px;" |'''Difficulty'''<br>{{Stars|136}}
+|-
+! scope="col" | Translation
+! scope="col" | Energy
+|-
+! scope="row" |Stage 1
+|
+|
+|Road to Droid Evolution Super Advanced
+|150 {{EnergyIcon}}
+|-
+! scope="row" |Stage 2
+|
+|
+|Road to Droid Evolution Super Intense
+|150 {{EnergyIcon}}
+|}
+
+==Gallery==
+
+==See Also==
+*[[Google Android Collaboration Event/2014 Collab|2014 Collab]]
+*[[Google Android Collaboration Event/2015 Collab|2015 Collab]]
+
+==Appears==
+*December 2nd, 2023 to December 8th, 2023
+*March 30th, 2015 to April 6th, 2015
+*August 5th, 2014 to August 15th, 2014
+*March 26th, 2014 to April 5th, 2014
+*December 26th, 2013 to January 6th, 2014
+
+==Trivia==
+*Despite only appearing in [[Nyanko Daisensou]], there are English stage names in the game files.
+
+{{Google Android}}
+{{CollaborationStages List}}

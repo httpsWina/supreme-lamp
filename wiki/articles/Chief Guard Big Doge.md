@@ -1,0 +1,64 @@
+---
+title: "Chief Guard Big Doge"
+source: https://battlecats.miraheze.org/wiki/Chief_Guard_Big_Doge
+last_edited: 2026-12-08T04:06:21Z
+categories: ["Area Attack Enemies", "Critical Hit Enemies", "Enemy Units", "Event Enemies", "Limited Content", "Omni Strike Enemies", "Traitless Enemies"]
+---
+
+# Chief Guard Big Doge
+
+{{LimitedContent}}
+{{Stub}}
+:''Not to be confused with [[Ancient Egg: N111 (Super Rare Cat)|Cop Cat]].''
+'''Chief Guard Big Doge''' (看守長ビッグワン, ''Kanshuchō Bigguwan'', '''Chief Guard Bigwan''') is a [[:Category:Traitless Enemies|Traitless]] enemy that appears in [[Anniversary/14th Year|14th Anniversary]] stages. It was added in [[Version 16.0 Update|Version 16.0]].
+
+{{Enemy Info
+|name = Chief Guard Big Doge
+|image = E 795.png
+|first appearance = ?
+|money drop = 750¢ - 2,962¢
+}}
+
+==Enemy==
+-
+
+==Strategy==
+-
+
+==Encounters==
+{{Collapsible}}
+?
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = Chief Guard Big Doge
+|Health = 200000
+|Attack Power = 12000
+|Attack Range = 250
+|Attack Type = Area
+|Time Between Attacks = 93
+|Movement Speed = 8
+|Knockback = 3
+|Foreswing = 14
+|Backswing = 39
+|Ability = {{AbilityIcon|Omni Strike}} [[Special Abilities#Omni Strike|Omni Strike]] (Effective range: -320~250)<br>
+{{AbilityIcon|Critical}} 50% chance to perform a [[Critical Hit]]
+|Element = Traitless
+}}
+
+{{UnitViewer|enemy}}
+
+==Gallery==
+
+==Trivia==
+*In spite of having [[Omni Strike]], the ability does nothing in practice. Lookout Guard Face does not pierce beyond its standing range, and its backwards range (-320) is the size of its [[Hitbox|hitbox]], which means it behaves identically to a non-Omni Strike unit.
+
+==Reference==
+*https://battlecats-db.com/enemy/797.html
+
+----
+{{EnemyNav|Lookout Guard Face|Guard Emperor Nyandam}}
+----
+
+{{Enemies}}

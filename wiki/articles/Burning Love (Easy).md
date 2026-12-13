@@ -1,0 +1,53 @@
+---
+title: "Burning Love (Easy)"
+source: https://battlecats.miraheze.org/wiki/Burning_Love_%28Easy%29
+last_edited: 2026-04-08T18:01:56Z
+categories: ["Collaboration Stages", "Power Pro Baseball"]
+---
+
+# Burning Love (Easy)
+
+{{EnemiesAppearing|Doge|Snache|Those Guys|Sir Seal|Ren Katagiri}}
+'''Burning Love (Easy)''' is the first stage in [[Power Pro Baseball Collaboration Event#Date Chance: Ren|Date Chance: Ren]].
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 75
+|enemy castle hp = 19,000 HP
+|enemies = {{Magnification|Doge|100%
+|Snache|100%
+|Those Guys|100%
+|Sir Seal|100%}}
+|boss = {{Magnification|Ren Katagiri|5%}}
+|treasure = - [[Ren Katagiri (Rare Cat)|Ren Katagiri]] (5%, 1 time)
+|XP = 2,250 XP
+|width = 3,800
+|max enemies = 6
+|star = 1
+|event = [[Power Pro Baseball Collaboration Event]]
+|event-chapter = [[Power Pro Baseball Collaboration Event#Date Chance: Ren|Date Chance: Ren]]
+|difficulty = ★2
+|prev stage = N/A
+|next stage = [[Burning Love (Expert)]]
+}}
+
+==Battleground==
+*Infinite [[Doge]]s spawn after 0.07 seconds<sup>2f</sup>, delay 10~16.67 seconds<sup>300f~500f</sup>.
+*15 [[Snache]]s spawn after 1.33 seconds<sup>40f</sup>, delay 3.33~5.33 seconds<sup>100f~160f</sup>.
+*18 [[Those Guys]] spawn after 5.33 seconds<sup>160f</sup>, delay 2~2.67 seconds<sup>60f~80f</sup>.
+*When the base reaches 99% HP:
+**1 [[Ren Katagiri (Enemy)|Ren Katagiri]] spawns as the boss.
+**2 [[Sir Seal]]s spawn, delay 40 seconds<sup>1,200f</sup>.
+**3 [[Doge]]s spawn, delay 0.67~1 seconds<sup>20f~30f</sup>.
+**3 [[Snache]]s spawn, delay 0.67~1 seconds<sup>20f~30f</sup>.
+**3 [[Those Guys]] spawn, delay 0.67~1 seconds<sup>20f~30f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s02063-01.html
+
+{{Power Pro Baseball}}
+{{CollaborationStages List}}

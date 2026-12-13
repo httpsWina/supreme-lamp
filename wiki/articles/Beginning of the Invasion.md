@@ -1,0 +1,43 @@
+---
+title: "Beginning of the Invasion"
+source: https://battlecats.miraheze.org/wiki/Beginning_of_the_Invasion
+last_edited: 2026-06-14T22:50:29Z
+categories: ["Event Stages"]
+---
+
+# Beginning of the Invasion
+
+{{EnemiesAppearing|Doge}}
+'''Beginning of the Invasion''' is the first stage in [[Anniversary/10th Year#Pt. 5: Musical Parade|Pt. 5: Musical Parade]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 80
+|enemy castle hp = 3,000 HP
+|enemies = {{Magnification|Doge|100%}}
+|enemies2 = {{Magnification|Doge|150%}}
+|enemies3 = {{Magnification|Doge|200%}}
+|treasure = - 10,000 XP (100%, 1 time)<br>
+- 5,000 XP (20%, unlimited)
+|XP = 7,200 XP
+|width = 3,000
+|max enemies = 10
+|star = 3
+|event-chapter = [[Anniversary/10th Year#Pt. 5: Musical Parade|Pt. 5: Musical Parade]]
+|difficulty = ★1
+|prev stage = N/A
+|next stage = [[Cat Army, Unite!]]
+}}
+
+==Battleground==
+*Infinite [[Doge]]s spawn, delay 3.33 seconds<sup>100f</sup>.
+
+==Strategy==
+A very easy stage any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s01323-01.html
+
+{{Anniversary}}

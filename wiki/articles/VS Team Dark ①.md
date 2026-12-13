@@ -1,0 +1,61 @@
+---
+title: "VS Team Dark \u2460"
+source: https://battlecats.miraheze.org/wiki/VS_Team_Dark_%E2%91%A0
+last_edited: 2026-06-13T00:25:44Z
+categories: ["Event Stages", "Restriction Stages"]
+---
+
+# VS Team Dark ①
+
+{{DISPLAYTITLE:VS Team Dark}}
+{{EnemiesAppearing|Doge Dark|Assassin Bear}}
+'''VS Team Dark''' is the third and final stage in [[River City Stages#River City Three-Leg Race ①|River City Three-Leg Race ①]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 60
+|enemy castle hp = 20,000 HP
+|enemies = {{Magnification|Doge Dark|100%
+|Assassin Bear|1,000%}}
+|boss = {{Magnification|Doge Dark|100%}}
+|treasure = - [[Cat Capsule|Cat Ticket]] +1 (100%, 1 time)
+|restriction = Max # of Deployable Cats: 2
+|XP = 1,800 XP
+|width = 4,500
+|max enemies = 10
+|star = 1
+|event = [[River City Stages]]
+|event-chapter = [[River City Stages#River City Three-Leg Race ①|River City Three-Leg Race ①]]
+|difficulty = ★5
+|prev stage = [[VS Team Red ①|VS Team Red]]
+|next stage = N/A
+}}
+
+==Restrictions==
+Max # of Deployable Cats: 2
+
+==Battleground==
+*1 [[Doge Dark]] spawns after 6.67 seconds<sup>200f</sup>.
+*1 [[Doge Dark]] spawns after 7 seconds<sup>210f</sup>.
+*1 [[Doge Dark]] spawns after 26.67 seconds<sup>800f</sup>.
+*1 [[Doge Dark]] spawns after 27 seconds<sup>810f</sup>.
+*1 [[Doge Dark]] spawns after 40 seconds<sup>1,200f</sup>.
+*1 [[Doge Dark]] spawns after 40.33 seconds<sup>1,210f</sup>.
+*1 [[Doge Dark]] spawns after 53.33 seconds<sup>1,600f</sup>.
+*1 [[Doge Dark]] spawns after 53.67 seconds<sup>1,610f</sup>.
+*1 [[Assassin Bear]] spawns after 900 seconds<sup>27,000f</sup>.
+*When the base reaches 99% HP:
+**1 [[Doge Dark]] spawns as the boss.
+**1 [[Doge Dark]] spawns.
+
+==Strategy==
+Quite a lot of Doge Darks spawn, so do not underestimate this stage if you challenge it very early on. [[Titan Cat (Normal Cat)|Mythical Titan Cat]] can be a good tank, while [[Lizard Cat (Normal Cat)|Dragon Cat]] can take care of much of the damage. Use combos to boost base health if nothing else works.
+
+==Gallery==
+
+==Reference==
+*https://battlecats-db.com/stage/s01262-03.html
+
+{{Seasonal}}

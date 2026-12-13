@@ -1,0 +1,43 @@
+---
+title: "Underground Labyrinth/Stage 68"
+source: https://battlecats.miraheze.org/wiki/Underground_Labyrinth/Stage_68
+last_edited: 2025-02-24T07:27:06Z
+categories: ["Underground Labyrinth stages"]
+---
+
+# Underground Labyrinth/Stage 68
+
+{{EnemiesAppearing|Mooth|B.B.Bunny|J.J. Jackrabbit|Capy}}
+'''Stage 68''' is the 68th stage in [[Underground Labyrinth]].
+
+{{Stage Info
+|stage name = 
+|stage location = 
+|enemy castle hp = 800,000 HP
+|enemies = {{Magnification|Mooth|2,400%
+|B.B.Bunny|2,600%
+|J.J. Jackrabbit|100%
+|Capy|100%}}
+|width = 5,000
+|max enemies = 30
+|star = 1
+|event-chapter = [[Underground Labyrinth]]
+|prev stage = [[Underground Labyrinth/Stage 67|Stage 67]]
+|next stage = [[Underground Labyrinth/Stage 69|Stage 69]]
+}}
+
+==Battleground==
+*3 [[Mooth]]s spawn after 10 seconds<sup>300f</sup>, delay 26.67 seconds<sup>800f</sup>.
+*Infinite [[B.B.Bunny|B.B.Bunnies]] spawn after 16.67 seconds<sup>500f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+*10 [[J.J. Jackrabbit]]s spawn after 33.33 seconds<sup>1,000f</sup>, delay 26.67~33.33 seconds<sup>800f~1,000f</sup>.
+*1 [[Capy]] spawns after 50 seconds<sup>1,500f</sup>.
+*1 [[Capy]] spawns after 63.33 seconds<sup>1,900f</sup>.
+*4 [[J.J. Jackrabbit]]s spawn after 96.67 seconds<sup>2,900f</sup>, delay 13.33~16.67 seconds<sup>400f~500f</sup>.
+
+==Strategy==
+A basic meatshield and decent anti-Red ranged option can deal with this stage quite easily.
+
+==Reference==
+*https://battlecats-db.com/stage/s33000-68.html
+
+{{SpecialStages List}}

@@ -1,0 +1,48 @@
+---
+title: "Pro Finals"
+source: https://battlecats.miraheze.org/wiki/Pro_Finals
+last_edited: 2026-11-11T15:48:57Z
+categories: ["Event Stages", "Gauntlets", "Restriction Stages", "Tag Arena Stages"]
+---
+
+# Pro Finals
+
+{{EnemiesAppearing|Bun Bun Symbiote|Dark Otter|Assassin Bear}}
+'''Pro Finals''' is the twelfth stage in [[Tag Arena Challenge]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 200
+|enemy castle hp = 400,000 HP
+|enemies = {{Magnification|Bun Bun Symbiote|100%
+|Dark Otter|100%
+|Assassin Bear|1,000%}}
+|treasure = - 300,000 XP (100%, 1 time)
+|restriction = Max # of Deployable Cats: 2
+|XP = 3,800 XP
+|width = 6,000
+|max enemies = 2
+|star = 1
+|event-chapter = [[Tag Arena Challenge]]
+|difficulty = ★8
+|prev stage = [[Pro Semifinals]]
+|next stage = [[Expert Quarterfinals]]
+}}
+
+==Restrictions==
+Max # of Deployable Cats: 2
+
+==Battleground==
+*1 [[Bun Bun Symbiote]] spawns after 36.67 seconds<sup>1,100f</sup>.
+*3 [[Dark Otter]]s spawn after 13.33 seconds<sup>400f</sup>, delay 24 seconds<sup>720f</sup>.
+*1 [[Assassin Bear]] spawns after 900 seconds<sup>27,000f</sup>.
+
+==Strategy==
+Kill the first Dark Otter fast with units like [[Swimmer Cat (Super Rare Cat)|Fishman Cat]] and [[Weightlifter Cat (Super Rare Cat)|Pizza Cat]] before Bun Bun Symbiote arrives. Lure him to the base and use units like [[Surfer Cat (Super Rare Cat)|Seafarer Cat]] to stop him while you use Fishman to chip him down, or use [[Talents|Talented]] [[Bahamut Cat (Special Cat)|Awakened Bahamut Cat]] to chain Bun Bun Symbiote.
+
+==Reference==
+*https://battlecats-db.com/stage/s24054-12.html
+
+{{SpecialStages List}}

@@ -1,0 +1,51 @@
+---
+title: "Semifinals (Easy)"
+source: https://battlecats.miraheze.org/wiki/Semifinals_%28Easy%29
+last_edited: 2025-09-17T12:25:52Z
+categories: ["Restriction Stages", "Tag Arena Stages", "Timed Score Stages"]
+---
+
+# Semifinals (Easy)
+
+{{EnemiesAppearing|Sir Seal|Jackie Peng|Assassin Bear}}
+'''Semifinals (Easy)''' is the second stage in [[Tag Arena Stages#Tag Arena: Rookie|Tag Arena: Rookie]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 60
+|enemy castle hp = 6,000 HP
+|enemies = {{Magnification|Sir Seal|100%
+|Jackie Peng|100%
+|Assassin Bear|1,000%}}
+|restriction = Max # of Deployable Cats: 2
+|score reward = '''7,500''': 36,000 XP<br>
+'''5,000''': [[Battle Items#Cat CPU|Cat CPU]] +1<br>
+'''500''': 9,000 XP
+|XP = 1,800 XP
+|width = 5,000
+|max enemies = 2
+|star = 1
+|event = [[Tag Arena Stages]]
+|event-chapter = [[Tag Arena Stages#Tag Arena: Rookie|Tag Arena: Rookie]]
+|difficulty = ★1
+|prev stage = [[Quarterfinals (Easy)]]
+|next stage = [[Finals (Easy)]]
+}}
+
+==Restrictions==
+Max # of Deployable Cats: 2
+
+==Battleground==
+*4 [[Sir Seal]]s spawn after 30 seconds<sup>900f</sup>, delay 26.67 seconds<sup>800f</sup>.
+*4 [[Jackie Peng]]s spawn after 16.67 seconds<sup>500f</sup>, delay 26.67 seconds<sup>800f</sup>.
+*1 [[Assassin Bear]] spawns after 900 seconds<sup>27,000f</sup>.
+
+==Strategy==
+Spam [[Cow Cat (Normal Cat)|Giraffe Cats]] and you should be fine.
+
+==Reference==
+*https://battlecats-db.com/stage/s01238-02.html
+
+{{SpecialStages List}}

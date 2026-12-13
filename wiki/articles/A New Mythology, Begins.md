@@ -1,0 +1,66 @@
+---
+title: "A New Mythology, Begins"
+source: https://battlecats.miraheze.org/wiki/A_New_Mythology%2C_Begins
+last_edited: 2025-05-16T17:34:34Z
+categories: ["Collaboration Stages", "Japanese Exclusive Content", "Timed Score Stages", "Yurudrasil"]
+---
+
+# A New Mythology, Begins
+
+{{JPExclusive}}
+{{EnemiesAppearing|Snache|Doge|Those Guys|Valkyrie}}
+'''A New Mythology, Begins''' is the first stage in [[Yurudrasil Collaboration Event#Divine! Yurudrasil|Divine! Yurudrasil]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 30
+|enemy castle hp = 4,000 HP
+|enemies = {{Magnification|Snache|100%
+|Doge|100%
+|Those Guys|100%}}
+|boss = {{Magnification|Valkyrie|100%}}
+|enemies2 = {{Magnification|Snache|150%
+|Doge|150%
+|Those Guys|150%}}
+|boss2 = {{Magnification|Valkyrie|150%}}
+|enemies3 = {{Magnification|Snache|200%
+|Doge|200%
+|Those Guys|200%}}
+|boss3 = {{Magnification|Valkyrie|200%}}
+|score reward = '''7,500''': 50,000 XP<br>
+'''5,500''': [[Battle Items#Speed Up|Speed Up]] +1<br>
+'''4,000''': 10,000 XP<br>
+'''500''': [[Battle Items#Cat CPU|Cat CPU]] +1
+|XP = 900 XP
+|width = 4,200
+|max enemies = 7
+|star = 3
+|event = [[Yurudrasil Collaboration Event]]
+|event-chapter = [[Yurudrasil Collaboration Event#Divine! Yurudrasil|Divine! Yurudrasil]]
+|difficulty = ★1
+|prev stage = N/A
+|next stage = [[Imperial City Bardia]]
+}}
+
+==Battleground==
+*Infinite [[Snache]]s spawn, delay 23.33~46.67 seconds<sup>700f~1,400f</sup>.
+*Infinite [[Doge]]s spawn, delay 20~40 seconds<sup>600f~1,200f</sup>.
+*5 [[Those Guys]] spawn after 26.67 seconds<sup>800f</sup>, delay 26.67 seconds<sup>800f</sup>.
+*Infinite [[Doge]]s spawn after 40 seconds<sup>1,200f</sup>, delay 50 seconds<sup>1,500f</sup>.
+*Infinite [[Doge]]s spawn after 46 seconds<sup>1,380f</sup>, delay 50 seconds<sup>1,500f</sup>.
+*Infinite [[Doge]]s spawn after 50 seconds<sup>1,500f</sup>, delay 50 seconds<sup>1,500f</sup>.
+*When the base reaches 90% HP:
+**1 [[Junior God of Light - Valkyrie (Enemy)|Valkyrie]] spawns as the boss.
+**5 [[Snache]]s spawn, delay 16.67~33.33 seconds<sup>500f~1,000f</sup>.
+**5 [[Those Guys]] spawn, delay 10~20 seconds<sup>300f~600f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s02023-01.html
+
+{{Yurudrasil}}
+{{CollaborationStages List}}

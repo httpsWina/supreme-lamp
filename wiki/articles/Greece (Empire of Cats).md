@@ -1,0 +1,75 @@
+---
+title: "Greece (Empire of Cats)"
+source: https://battlecats.miraheze.org/wiki/Greece_%28Empire_of_Cats%29
+last_edited: 2026-06-07T23:52:12Z
+categories: ["Empire of Cats Stages", "Main Chapters Levels"]
+---
+
+# Greece (Empire of Cats)
+
+:''For the [[Zombie Outbreaks|Zombie Outbreak]] version of this stage, see [[Greece (Empire of Cats)/Outbreak|here]].''
+'''Greece''' is the 23rd stage in [[Empire of Cats]]. [[Sir Seal]] is introduced here. Upon completion in Chapter 1, [[Bean Cats (Special Cat)|Bean Cats]] and the [[Gamatoto Expedition]] feature will be unlocked. Upon completion in Chapter 2, [[Skirt Cat (Special Cat)|Skirt Cat]] will be available to purchase for [[Cat Food]].
+
+{{Story Info
+|stage name = 
+|stage location = 
+'''Empire of Cats'''
+|energy = 32
+|energy2 = 42
+|energy3 = 52
+|enemy castle hp = 15,000 HP
+|enemy castle hp2 = 30,000 HP
+|enemy castle hp3 = 45,000 HP
+|enemies = {{Magnification|Those Guys|100%
+|Pigge|100%}}
+|boss = {{Magnification|Sir Seal|100%}}
+|enemies2 = {{Magnification|Those Guys|150%
+|Pigge|150%}}
+|boss2 = {{Magnification|Sir Seal|150%}}
+|enemies3 = {{Magnification|Those Guys|400%
+|Pigge|400%}}
+|boss3 = {{Magnification|Sir Seal|400%}}
+|treasure = - [[Treasure|Zeus Nail Clippings]]<br>
+- [[Bean Cats (Special Cat)|Bean Cats]] (100%, 1 time only)
+|treasure2 = - [[Treasure|Zeus Nail Clippings]]
+|treasure3 = - [[Treasure|Zeus Nail Clippings]]
+|max enemies = 5
+|max enemies2 = 5
+|max enemies3 = 5
+|XP = 7,600
+|width = 3,200
+|chapter = [[Empire of Cats]]
+|prev stage = [[Russia (Empire of Cats)|Russia]]
+|next stage = [[Italy (Empire of Cats)|Italy]]
+}}
+
+==Battleground==
+*Infinite [[Those Guys]] spawn, delay 1~4 seconds<sup>30f~120f</sup>.
+*1 [[Pigge]] spawns after 10 seconds<sup>300f</sup>.
+*When the base reaches 95% HP:
+**Infinite [[Those Guys]] spawn, delay 1~2 seconds<sup>30f~60f</sup>.
+*When the base reaches 93% HP:
+**1 [[Sir Seal]] spawns as the boss.
+
+==Strategy==
+Start by spamming [[Cat (Normal Cat)|Cats]], [[Tank Cat (Normal Cat)|Tank Cats]] and [[Axe Cat (Normal Cat)|Axe Cats]] to stall the enemies. Try to last long enough to get a full wallet and a level 8 [[Worker Cat]]. When Sir Seal comes, let him progress towards your base, then focus on spamming Fish Cats alongside meatshields and Axe Cats. Stack [[Gross Cat (Normal Cat)|Gross Cats]] for extra support.
+
+Do not use [[Bird Cat (Normal Cat)|Bird Cat]] - Sir Seal will continuously knock him back before he can attack even once.
+
+==Missions==
+{{MissionTable
+|{{Mission|Clear Greece in "Battle Cats Rising"!<br>(Complete the 23rd stage in Empire of Cats Ch. 1)|20 [[Cat Food]](s)|food|type = main}}
+}}
+
+==Gallery==
+
+==Trivia==
+*In the [[Nyanko Daisensou|Japanese version]], this stage takes place in '''Shiga Prefecture'''.
+*Shiga Prefecture's base is a [https://youtu.be/gRC6pp3Pa8w Shigaraki yaki tanuki] wearing the helmet of [https://hikone-hikonyan.jp/ Hikonyan], a mascot made to commemorate the 400th anniversary of the founding of [[wikipedia:Hikone Castle|Hikone Castle]] in Shiga.
+
+==Reference==
+*https://battlecats-db.com/stage/s03000-23.html
+*https://battlecats-db.com/stage/s03001-23.html
+*https://battlecats-db.com/stage/s03002-23.html
+
+{{StoryMode Stages}}

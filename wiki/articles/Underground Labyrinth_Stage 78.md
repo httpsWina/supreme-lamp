@@ -1,0 +1,41 @@
+---
+title: "Underground Labyrinth/Stage 78"
+source: https://battlecats.miraheze.org/wiki/Underground_Labyrinth/Stage_78
+last_edited: 2025-02-24T07:51:01Z
+categories: ["Underground Labyrinth stages"]
+---
+
+# Underground Labyrinth/Stage 78
+
+{{EnemiesAppearing|Gabriel|Great Angel Chibinel|Heavenly Hippoe}}
+'''Stage 78''' is the 78th stage in [[Underground Labyrinth]].
+
+{{Stage Info
+|stage name = 
+|stage location = 
+|enemy castle hp = 800,000 HP
+|enemies = {{Magnification|Gabriel|300%
+|Great Angel Chibinel|100%
+|Heavenly Hippoe|300%}}
+|width = 4,300
+|max enemies = 5
+|star = 1
+|event-chapter = [[Underground Labyrinth]]
+|prev stage = [[Underground Labyrinth/Stage 77|Stage 77]]
+|next stage = [[Underground Labyrinth/Stage 79|Stage 79]]
+}}
+
+==Battleground==
+*Infinite [[Gabriel]]s spawn after 13.33 seconds<sup>400f</sup>, delay 23.33~26.67 seconds<sup>700f~800f</sup>.
+*1 [[Great Angel Chibinel]] spawns after 23.33 seconds<sup>700f</sup>.
+*5 [[Heavenly Hippoe]]s spawn after 26.67 seconds<sup>800f</sup>, delay 43.33~50 seconds<sup>1,300f~1,500f</sup>.
+*1 [[Great Angel Chibinel]] spawns after 100 seconds<sup>3,000f</sup>.
+*3 [[Heavenly Hippoe]]s spawn after 120 seconds<sup>3,600f</sup>, delay 23.33~26.67 seconds<sup>700f~800f</sup>.
+
+==Strategy==
+This stages poses very low threat for this point in the run. Most anti-Angels work here.
+
+==Reference==
+*https://battlecats-db.com/stage/s33000-78.html
+
+{{SpecialStages List}}

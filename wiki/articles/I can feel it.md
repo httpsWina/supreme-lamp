@@ -1,0 +1,81 @@
+---
+title: "I can feel it"
+source: https://battlecats.miraheze.org/wiki/I_can_feel_it
+last_edited: 2026-06-09T19:16:58Z
+categories: ["Event Stages", "Monthly Stages", "Teacher! It's Spring Stages"]
+---
+
+# I can feel it
+
+{{EnemiesAppearing|Doge|Snache|Squire Rel|Jackie Peng|Those Guys|Sir Seal|Kang Roo}}
+'''I can feel it''' is the second stage in [[Teacher! It's Spring! (Monthly Event)|Teacher! It's Spring!]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 50
+|enemy castle hp = 20,000 HP
+|enemies = {{Magnification|Doge|100%
+|Snache|100%
+|Squire Rel|100%
+|Jackie Peng|100%
+|Those Guys|100%
+|Sir Seal|100%
+|Kang Roo|100%}}
+|boss = {{Magnification|Kang Roo|100%}}
+|enemies2 = {{Magnification|Doge|150%
+|Snache|150%
+|Squire Rel|150%
+|Jackie Peng|150%
+|Those Guys|150%
+|Sir Seal|150%
+|Kang Roo|150%}}
+|boss2 = {{Magnification|Kang Roo|150%}}
+|enemies3 = {{Magnification|Doge|200%
+|Snache|200%
+|Squire Rel|200%
+|Jackie Peng|200%
+|Those Guys|200%
+|Sir Seal|200%
+|Kang Roo|200%}}
+|boss3 = {{Magnification|Kang Roo|200%}}
+|enemies4 = {{Magnification|Doge|300%
+|Snache|300%
+|Squire Rel|300%
+|Jackie Peng|300%
+|Those Guys|300%
+|Sir Seal|300%
+|Kang Roo|300%}}
+|boss4 = {{Magnification|Kang Roo|300%}}
+|treasure = - [[Maiden Cat (Rare Cat)|Maiden Cat]] (2%, 1 time)
+|XP = 1,500 XP
+|width = 3,600
+|max enemies = 12
+|star = 4
+|event-chapter = [[Teacher! It's Spring! (Monthly Event)|Teacher! It's Spring!]]
+|difficulty = ★2
+|prev stage = [[Cat School Musical]]
+|next stage = [[The Catbook]]
+}}
+
+==Battleground==
+*Infinite [[Doge]]s spawn, delay 8.67~14.67 seconds<sup>260f~440f</sup>.
+*3 [[Doge]]s spawn, delay 0.07~3.33 seconds<sup>2f~100f</sup>.
+*200 [[Snache]]s spawn after 13.33 seconds<sup>400f</sup>, delay 13.33~40 seconds<sup>400f~1,200f</sup>.
+*3 [[Snache]]s spawn after 13.33 seconds<sup>400f</sup>, delay 0.07~3.33 seconds<sup>2f~100f</sup>.
+*5 [[Squire Rel]]s spawn after 26.67 seconds<sup>800f</sup>, delay 0.07~2 seconds<sup>2f~60f</sup>.
+*3 [[Jackie Peng]]s spawn after 26.67 seconds<sup>800f</sup>, delay 6.67 seconds<sup>200f</sup>.
+*When the base reaches 90% HP:
+**1 [[Kang Roo]] spawns as the boss.
+**200 [[Those Guys]] spawn, delay 1.33~3.33 seconds<sup>40f~100f</sup>.
+**3 [[Sir Seal]]s spawn, delay 6.67~10 seconds<sup>200f~300f</sup>.
+**1 [[Kang Roo]] spawns.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s01026-02.html
+
+{{Monthly}}

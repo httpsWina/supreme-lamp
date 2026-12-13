@@ -1,0 +1,68 @@
+---
+title: "Dark Country Roads"
+source: https://battlecats.miraheze.org/wiki/Dark_Country_Roads
+last_edited: 2026-06-29T21:16:44Z
+categories: ["Event Stages", "Timed Score Stages"]
+---
+
+# Dark Country Roads
+
+{{EnemiesAppearing|Those Guys|Hippoe|Jackie Peng|Gory|Sir Seal|Le'boin|Kang Roo|One Horn|Teacher Bear}}
+'''Dark Country Roads''' is the first stage in [[Summer Break Cats#Summer Night, Homeward Bound|Summer Night, Homeward Bound]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 50
+|enemy castle hp = 30,000 HP
+|enemies = {{Magnification|Those Guys|150%
+|Hippoe|150%
+|Jackie Peng|150%
+|Gory|150%
+|Sir Seal|150%
+|Kang Roo|150%
+|One Horn|150%
+|Teacher Bear|150%}}
+|boss = {{Magnification|Le'boin|150%}}
+|enemies2 = {{Magnification|Those Guys|225%
+|Hippoe|225%
+|Jackie Peng|225%
+|Gory|225%
+|Sir Seal|225%
+|Kang Roo|225%
+|One Horn|225%
+|Teacher Bear|225%}}
+|boss2 = {{Magnification|Le'boin|225%}}
+|score reward = '''7,500''': [[Battle Items#Speed Up|Speed Up]] +1<br>
+'''5,500''': [[Summer Break Cats Castaway (Event Gacha)|Legend Trap]] +1<br>
+'''500''': [[Summer Break Cats Castaway (Event Gacha)|Legend Trap]] +2
+|XP = 1,500 XP
+|width = 4,200
+|max enemies = 7
+|star = 2
+|event-chapter = [[Summer Break Cats#Summer Night, Homeward Bound|Summer Night, Homeward Bound]]
+|difficulty = ★3
+|prev stage = N/A
+|next stage = [[Dilapidated Streetlamps]]
+}}
+
+==Battleground==
+*Infinite [[Those Guys]] spawn, delay 3.33~6.67 seconds<sup>100f~200f</sup>.
+*Infinite [[Hippoe]]s spawn after 3.33 seconds<sup>100f</sup>, delay 6.67~10 seconds<sup>200f~300f</sup>.
+*Infinite [[Jackie Peng]]s spawn after 6.67 seconds<sup>200f</sup>, delay 10~13.33 seconds<sup>300f~400f</sup>.
+*Infinite [[Gory|Gories]] spawn after 60 seconds<sup>1,800f</sup>, delay 13.33~30 seconds<sup>400f~900f</sup>.
+*Infinite [[Sir Seal]]s spawn after 80 seconds<sup>2,400f</sup>, delay 26.67~53.33 seconds<sup>800f~1,600f</sup>.
+*When the base reaches 99% HP:
+**1 [[Le'boin]] spawns as the boss.
+**5 [[Kang Roo]]s spawn, delay 30~50 seconds<sup>900f~1,500f</sup>.
+**2 [[One Horn]]s spawn, delay 66.67~86.67 seconds<sup>2,000f~2,600f</sup>.
+**1 [[Teacher Bear]] spawns.
+
+==Strategy==
+A similar difficulty to an EoC 2 stage. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s01380-01.html
+
+{{Seasonal}}

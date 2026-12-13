@@ -1,0 +1,57 @@
+---
+title: "Temptation's Tower/Floor 14"
+source: https://battlecats.miraheze.org/wiki/Temptation%27s_Tower/Floor_14
+last_edited: 2026-12-08T17:12:06Z
+categories: ["Temptation's Tower Floors"]
+---
+
+# Temptation's Tower/Floor 14
+
+{{EnemiesAppearing|Kaijin Doge|Snache|Doge Dark|Those Guys|B.B.Bunny|Countess Koryessa|Gory Dark}}
+'''Floor 14''' is the 14th floor of [[Temptation's Tower]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 120
+|enemy castle hp = 215,000 HP
+|enemies = {{Magnification|Kaijin Doge|1,000%
+|Snache|1,200%
+|Doge Dark|400%
+|Those Guys|1,200%
+|B.B.Bunny|800%
+|Gory Dark|100%}}
+|boss = {{Magnification|Countess Koryessa|200%}}
+|treasure = - [[Catfruit|Purple Catfruit Seed]] +5 (100%, 1 time)
+|XP = 3,600 XP
+|width = 4,500
+|max enemies = 15
+|star = 1
+|event-chapter = [[Temptation's Tower]]
+|difficulty = ★6
+|prev stage = [[Temptation's Tower/Floor 13|Floor 13]]
+|next stage = [[Temptation's Tower/Floor 15|Floor 15]]
+}}
+
+==Rules==
+{{StageRule|13thAnni}}
+
+==Battleground==
+*20 [[Kaijin Doge]]s spawn, delay 3.33~13.33 seconds<sup>100f~400f</sup>.
+*20 [[Snache]]s spawn, delay 3.33~13.33 seconds<sup>100f~400f</sup>.
+*2 [[Doge Dark]]s spawn after 13.33 seconds<sup>400f</sup>, delay 26.67 seconds<sup>800f</sup>.
+*15 [[Those Guys]] spawn after 40 seconds<sup>1,200f</sup>, delay 3.33~13.33 seconds<sup>100f~400f</sup>.
+*When the base reaches 99% HP:
+**1 [[Countess Koryessa]] spawns as the boss.
+**12 [[Doge Dark]]s spawn, delay 5.33~8.67 seconds<sup>160f~260f</sup>.
+**8 [[B.B.Bunny|B.B.Bunnies]] spawn, delay 20~26.67 seconds<sup>600f~800f</sup>.
+**3 [[Gory Dark]]s spawn after 6.67 seconds<sup>200f</sup>, delay 33.33 seconds<sup>1,000f</sup>.
+
+==Strategy==
+An easy stage. [[Ribbon Cat (Special Cat)|Pink Nyanko Ranger]] and [[Goggles Cat (Special Cat)|Green Nyanko Ranger]] will have no trouble controlling all enemies here, additionally, [[Helmet Cat (Special Cat)|Yellow Nyanko Ranger]] can reliably tank them and provides Wave Immunity to your Nyanko Rangers via [[Yellow Strike (Combo)|his Cat Combo]]. Countess Koryessa stands no chance here as long as you bring [[Red Strike (Combo)|Red Strike]].
+
+==Reference==
+*https://battlecats-db.com/stage/s07011-14.html
+
+{{Anniversary}}

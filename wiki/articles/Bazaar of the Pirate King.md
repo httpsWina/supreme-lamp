@@ -1,0 +1,90 @@
+---
+title: "Bazaar of the Pirate King"
+source: https://battlecats.miraheze.org/wiki/Bazaar_of_the_Pirate_King
+last_edited: 2026-11-12T19:31:49Z
+categories: ["Uncanny Legends Chapters"]
+---
+
+# Bazaar of the Pirate King
+
+'''Bazaar of the Pirate King''' (海賊王商店街, ''Kaizokuō Shōtengai'', '''Pirate King Shopping Street''') is the 46th sub-chapter of [[Uncanny Legends]], and the 95th sub-chapter overall. It was added in [[Version 11.8 Update|Version 11.8]] and is available up to {{4c}} difficulty.
+
+==Difficulty==
+A fairly standard sub-chapter that combines [[:Category:Relic Enemies|Relic]] enemies with a variety of threats. Nothing too out of the ordinary, though.
+{{LegendDiff|120|140|100}}
+
+==New Features==
+This subchapter introduces 1 new enemy:
+*[[Great Angel Chibinel]]: A smaller, [[:Category:Colossus Enemies|Colossus]] variant of [[Cruel Angel Clionel]] with fairly high health and [[Long Distance]] attacks. He behaves similarly to [[Tackey]], but also has the ability to [[Slow|slow]] and [[Weaken|weaken]] Cats.
+
+==List of Stages==
+{| class="article-table"
+! rowspan="2" scope="row" |
+! rowspan="2" scope="col" | 
+! rowspan="2" scope="col" | 
+! colspan="2" scope="col" style="text-align: center; min-width: 210px; line-height: 20px;" |'''Difficulty'''<br>{{Stars|1024}}
+|-
+! scope="col" | Translation
+! scope="col" | Energy
+|-
+! scope="row" | Stage 1
+| 
+| 
+| Barber Hair Princess
+| 180 {{EnergyIcon}}
+|-
+! scope="row" | Stage 2
+| 
+| 
+| Standby Guesthouse
+| 180 {{EnergyIcon}}
+|-
+! scope="row" | Stage 3
+| 
+| 
+| Aven-Jazz Cafe
+| 200 {{EnergyIcon}}
+|-
+! scope="row" | Stage 4
+| 
+| 
+| Batari Hermitage
+| 210 {{EnergyIcon}}
+|-
+! scope="row" | Stage 5
+| 
+| 
+| Tita Butcher
+| 200 {{EnergyIcon}}
+|-
+! scope="row" | Stage 6
+| 
+| 
+| Independence Pavilion
+| 260 {{EnergyIcon}}
+|}
+
+{{MaterialRates|33|5|11|3|0|3|8|8|29}}
+
+{{MaterialDrops|0.75|1|1.25|1.25|4|4|4|4|4|4|4|4|crowns=4|stages=6}}
+
+==Trivia==
+*The "Pirate King" in this sub-chapter's name is someone who pirates movies, as each stage references a popular movie or movie series.
+**[[Stylist Mononoke]] references ''[[:wikipedia:Princess Mononoke|Princess Mononoke]]''.
+**[[Stand By Motel]] references ''[[:wikipedia:Stand by Me (film)|Stand by Me]].
+**[[Aven-Jazz Cafe]] references ''[[:wikipedia:The Avengers (2012 film)|The Avengers]]''.
+**Both the English and Japanese names of [[Retreat of the Living Dead]] reference the film ''[[:wikipedia:The Return of the Living Dead|The Return of the Living Dead]].'' The name of the stage in the Japanese Version is pronounced similarly to ''Battalion'', the Japanese name of ''The Return of the Living Dead''. Through this, it can also be assumed that its name in the English Version is meant to reference the film's original English title.
+**[[Titanic Steakhouse]] references ''[[:wikipedia:Titanic (1997 film)|Titanic]]''.
+**[[Inn-Dependence Day]] references ''[[:wikipedia:Independence Day (1996 film)|Independence Day]]''. The presence of [[Johnnyleon]], an [[:Category:Alien Enemies|Alien]], may reference the alien invasion in the movie.
+*Bazaar of the Pirate King is the only [[Uncanny Legends]] sub-chapter to have a new map image.
+
+==Reference==
+*https://battlecats-db.com/stage/s13045.html
+
+----
+<p style="text-align:center;">[[:Category:Uncanny Legends Chapters|Uncanny Legends Chapters]]:</p>
+
+<p style="text-align:center;">'''[[Cat-Chasing Village|&lt;&lt; Cat-Chasing Village]] | [[Between Truth and Lies|Between Truth and Lies &gt;&gt;]]'''
+----
+
+{{LegendStages}}

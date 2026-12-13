@@ -1,0 +1,59 @@
+---
+title: "Sleepless Samba"
+source: https://battlecats.miraheze.org/wiki/Sleepless_Samba
+last_edited: 2026-12-08T04:13:28Z
+categories: ["Sub-chapter 136 Stages", "Zero Legends Stages"]
+---
+
+# Sleepless Samba
+
+{{EnemiesAppearing|Gabriel|Kang Roo|Cerberus Kids|Sathankhamun VIII|St. Dober|Mini Angel Cyclone}}
+'''Sleepless Samba''' is the sixth and final stage in [[Boogie Boroughs]]. [[Sathankhamun VIII]] makes his first [[Legend Stages|Zero Legends]] appeareance here.
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 240
+|enemy castle hp = 2,400,000 HP
+|enemies = {{Magnification|Gabriel|600%
+|Kang Roo|4,800%
+|Cerberus Kids|720%
+|St. Dober|120%
+|Mini Angel Cyclone|240%}}
+|boss = {{Magnification|Sathankhamun VIII|120%}}
+|treasure = - [[Battle Items#Rich Cat|Rich Cat]] +1 (1%, unlimited)
+|XP = 13,680 XP
+|width = 5,500
+|max enemies = 20
+|star = 1
+|sub-chapter = [[Boogie Boroughs]]
+|prev stage = [[Shakedown Shuffle]]
+|next stage = N/A
+}}
+
+==Battleground==
+*Infinite [[Gabriel]]s spawn after 6.67 seconds<sup>200f</sup>, delay 33.33~40 seconds<sup>1,000f~1,200f</sup>.
+*1 [[Gabriel]] spawns after 10 seconds<sup>300f</sup>.
+*1 [[Kang Roo]] spawns after 10 seconds<sup>300f</sup>.
+*Infinite [[Cerberus Kids]] spawn after 16.67 seconds<sup>500f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.
+*1 [[Sathankhamun VIII]] spawns as the boss after 33.33 seconds<sup>1,000f</sup>.
+*10 [[Cerberus Kids]] spawn after 40 seconds<sup>1,200f</sup>, delay 3.33~6.67 seconds<sup>100f~200f</sup>.
+*10 [[Gabriel]]s spawn after 41.33 seconds<sup>1,240f</sup>, delay 10~13.33 seconds<sup>300f~400f</sup>.
+*1 [[Kang Roo]] spawns after 46.67 seconds<sup>1,400f</sup>.
+*1 [[St. Dober]] spawns after 50 seconds<sup>1,500f</sup>.
+*1 [[Mini Angel Cyclone]] spawns after 80 seconds<sup>2,400f</sup>.
+*50 [[Cerberus Kids]] spawn after 80 seconds<sup>2,400f</sup>, delay 6.67~10 seconds<sup>200f~300f</sup>.
+*1 [[Mini Angel Cyclone]] spawns after 160 seconds<sup>4,800f</sup>.
+*1 [[Kang Roo]] spawns after 113.33 seconds<sup>3,400f</sup>.
+*1 [[Kang Roo]] spawns after 186.67 seconds<sup>5,600f</sup>.
+
+==Strategy==
+[[Express Cat (Super Rare Cat)|Bullet Train]] the Gabriels at the start and immediately gun it towards the enemy base. You'll want to stall Sathankhamun VIII with [[Maize Cat (Rare Cat)|Cone Cats]] and [[Crazed Tank Cat (Super Rare Cat)|Manic Eraser Cats]] until St. Dober spawns; the more time it takes for Sathankhamun VIII to reach the Cat Base, the better. Lure everybody, let the Cat Base tank until St. Dober gets close enough, then summon [[Master of Logic Newtone (Special Cat)|Master of Logic Newtone]] and [[Master of Mind Soractes (Special Cat)|Master of Mind Soractes]]. Ideally, you want to do this without any meatshields, since they will trigger constant Surge Attacks that prevent you from getting anything else done. Soractes should hopefully keep St. Dober in a stunlock, but wait until Mini Angel Cyclone spawns to deploy [[Talents|Talented]] [[Bahamut Cat (Special Cat)|Awakened Bahamut Cat]]. If you don't trust Fraudactes to permafreeze St. Dober, feel free to include [[Bishop Cat (Rare Cat)|Sanzo Cat]] or [[Eggy Cat (Rare Cat)|Eggy Cat]] to help out, otherwise break out your Mythic Cats' Conjures and/or [[Ototo Corps#Thunderbolt|Thunderbolt Cannon]] if things start looking rather precarious. With the help of a few [[Hip Hop Cat (Super Rare Cat)|Can Can Cats]], [[Food Stall Cat (Rare Cat)|Cafeteria Cats]], and maybe [[Ancient Egg: N106 (Rare Cat)|Mushroom Cats]], you should eat through all of St. Dober's HP before Sathankhamun VIII can reach the frontlines, assuming you stalled well enough. Obviously, the nature of St. Dober's Surge Attacks can make any strategy feel inconsistent, so just adjust your playstyle accordingly.
+
+Job's not finished, though, and the second Mini Angel Cyclone will pose problems if you're unprepared. Try to knock back Sathankhamun VIII before she spawns, since you'll need a good amount of space to deny her from escorting you to heaven directly. Luckily, Awakened Bahamut Cat will almost be off cooldown by that point, so it isn't too difficult to hold her back until eventually nuking her out of existence with a few clean hits. Nothing dangerous spawns anymore, so cleanup is relatively easy.
+
+==Reference==
+*https://battlecats-db.com/stage/s34037-06.html
+
+{{LegendStages}}

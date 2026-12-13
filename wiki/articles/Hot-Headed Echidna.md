@@ -1,0 +1,65 @@
+---
+title: "Hot-Headed Echidna"
+source: https://battlecats.miraheze.org/wiki/Hot-Headed_Echidna
+last_edited: 2026-10-08T16:36:25Z
+categories: ["Articles needing strategies", "Collaboration Stages", "Sonic the Hedgehog", "Stages with Base Barriers"]
+---
+
+# Hot-Headed Echidna
+
+{{StrategyNeeded}}
+{{EnemiesAppearing|Goal Plate Base|Pigeon de Sable|Owlbrow|Dagshund|Knuckles}}
+'''Hot-Headed Echidna''' is the fourth stage in [[Sonic the Hedgehog Collaboration Event#Sky Sanctuary|Sky Sanctuary]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 200
+|enemy castle hp = 240,000 HP
+|enemy castle hp2 = 360,000 HP
+|base = {{Magnification|Goal Plate Base|2,400,000%}}
+|enemies = {{Magnification|Pigeon de Sable|100%
+|Owlbrow|200%
+|Dagshund|200%}}
+|boss = {{Magnification|Knuckles|1,200%}}
+|base2 = {{Magnification|Goal Plate Base|3,600,000%}}
+|enemies2 = {{Magnification|Pigeon de Sable|150%
+|Owlbrow|300%
+|Dagshund|300%}}
+|boss2 = {{Magnification|Knuckles|1,800%}}
+|treasure = - 100,000 XP (10%, unlimited)<br>
+- 70,000 XP (27%, unlimited)<br>
+- 40,000 XP (63%, unlimited)
+|XP = 75,000 XP
+|width = 4,500
+|max enemies = 20
+|star = 2
+|event = [[Sonic the Hedgehog Collaboration Event]]
+|event-chapter = [[Sonic the Hedgehog Collaboration Event#Sky Sanctuary|Sky Sanctuary]]
+|difficulty = ★6
+|prev stage = [[Sonic's Battle Buddy]]
+|next stage = [[Master Emerald's Protector]]<br>
+[[Bonus Stage (StH)|Bonus Stage]] (''Continuation Stage'', 30%)
+}}
+
+==Battleground==
+*The enemy base is protected by a [[Base Barrier]] until the boss is defeated.
+*The enemy base here is a [[Goal Plate Base (Enemy Base)|Goal Plate Base]].
+*Infinite [[Pigeon de Sable]]s spawn after 6.67 seconds<sup>200f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.
+*1 [[Owlbrow]] spawns after 13.33 seconds<sup>400f</sup>.
+*When the base reaches 99% HP:
+**1 [[Knuckles (Enemy)|Knuckles]] spawns as the boss.
+**2 [[Pigeon de Sable]]s spawn, delay 4 seconds<sup>120f</sup>.
+**3 [[Dagshund]]s spawn after 6.67 seconds<sup>200f</sup>, delay 40~46.67 seconds<sup>1,200f~1,400f</sup>.
+**3 [[Owlbrow]]s spawn after 13.33 seconds<sup>400f</sup>, delay 53.33~60 seconds<sup>1,600f~1,800f</sup>.
+**2 [[Pigeon de Sable]]s spawn after 40 seconds<sup>1,200f</sup>, delay 4 seconds<sup>120f</sup>.
+
+==Strategy==
+The peons on this stage prove little to no threat, but if you are having issues with them, use Cats like [[Vaulter Cat (Super Rare Cat)|Polevaulter Cat]] or [[Ancient Egg: N101 (Rare Cat)|Courier Cat]] to deal with them. As the previous stages, this stage is easy, so you shouldn't have many problems.
+
+==Reference==
+*https://battlecats-db.com/stage/s02226-04.html
+
+{{Sonic the Hedgehog}}
+{{CollaborationStages List}}

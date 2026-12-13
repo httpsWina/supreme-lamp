@@ -1,0 +1,61 @@
+---
+title: "Cozy Corpses"
+source: https://battlecats.miraheze.org/wiki/Cozy_Corpses
+last_edited: 2026-11-25T16:53:09Z
+categories: ["Sub-chapter 78 Stages", "Uncanny Legends Stages"]
+---
+
+# Cozy Corpses
+
+{{EnemiesAppearing|Doge Dark|Zroco|Oldhorn|Zamelle}}
+'''Cozy Corpses''' is the second stage in [[Forgotten Graves]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 180
+|enemy castle hp = 1,000,000 HP
+|enemies = {{Magnification|Doge Dark|1,200%
+|Zroco|300%
+|Oldhorn|100%}}
+|boss = {{Magnification|Zamelle|300%}}
+|enemies2 = {{Magnification|Doge Dark|1,560%
+|Zroco|390%
+|Oldhorn|130%}}
+|boss2 = {{Magnification|Zamelle|390%}}
+|enemies3 = {{Magnification|Doge Dark|2,040%
+|Zroco|510%
+|Oldhorn|170%}}
+|boss3 = {{Magnification|Zamelle|510%}}
+|treasure = - [[Battle Items#Speed Up|Speed Up]] +1 (1%, unlimited)
+|XP = 6,840 XP
+|width = 3,000
+|max enemies = 8
+|star = 4
+|sub-chapter = [[Forgotten Graves]]
+|difficulty = ★10
+|prev stage = [[Slumbering Cavern]]
+|next stage = [[Second Unlife]]
+}}
+
+==Battleground==
+*Infinite [[Doge Dark]]s spawn after 6.67 seconds<sup>200f</sup>, delay 13.33~16.67 seconds<sup>400f~500f</sup>.
+*2 [[Zroco]]s spawn after 20 seconds<sup>600f</sup>, delay 6.67~10 seconds<sup>200f~300f</sup>.
+*2 [[Zroco]]s spawn after 106.67 seconds<sup>3,200f</sup>, delay 6.67~10 seconds<sup>200f~300f</sup>.
+*2 [[Zroco]]s spawn after 166.67 seconds<sup>5,000f</sup>, delay 6.67~10 seconds<sup>200f~300f</sup>.
+*When the base reaches 99% HP:
+**1 [[Zamelle]] spawns as the boss.
+**5 [[Oldhorn]]s spawn, delay 16.67~20 seconds<sup>500f~600f</sup>.
+
+==Strategy==
+Use Anti-Relic Crowd-Controllers like [[Cat Gunslinger (Rare Cat)|Rodeo Cat]]. Use [[Delinquent Cat (Super Rare Cat)|Ultra Delinquent Cat]], [[Figure Skating Cats (Super Rare Cat)|Drama Cats]], and/or [[Master Uril (Special Cat)|Master Uril]] to subdue the Oldhorns, and use [[:Category:Wave Attack Cats|Wave Attackers]] like [[Slime Cat (Rare Cat)|Slime Cat]] to chip down Zamelle, or even some Long Distance units. The Zrocos are easily killed with by [[:Category:Anti-Zombie Cats|Anti-Zombie]]/[[:Category:Zombie Killer Cats|Zombie Killer]] Units, such as [[Li'l Bird Cat (Special Cat)|Li'l Flying Cat]], [[Teacher BearCat (Rare Cat)|Cadaver BearCat]], or [[Vaulter Cat (Super Rare Cat)|Housewife Cat]].
+
+If one owns the elusive [[Brainwashed Fish Cat (Super Rare Cat)|Brainwashed Fish Cat]], it can be of great help, being a general stat-stick VS the Doge Dark or Oldhorn, and helping whittle down Zamelle during cleanup.
+
+If one has talented [[Detective Vigler (Uber Rare Cat)]] then this stage becomes much easier.
+
+==Reference==
+*https://battlecats-db.com/stage/s13028-02.html
+
+{{LegendStages}}

@@ -1,0 +1,72 @@
+---
+title: "Round 3 (Mega Cat Cannon)"
+source: https://battlecats.miraheze.org/wiki/Round_3_%28Mega_Cat_Cannon%29
+last_edited: 2026-06-07T22:08:13Z
+categories: ["Articles needing strategies", "Event Stages", "No Continue Stages", "Otherworld Colosseum", "Restriction Stages"]
+---
+
+# Round 3 (Mega Cat Cannon)
+
+{{DISPLAYTITLE:Round 3}}
+{{StrategyNeeded}}
+{{EnemiesAppearing|Metal Doge|Squire Rel|Li'l Bun Bun|Pterowl Hazuku|Metal Hippoe|Haniwanwan}}
+'''Round 3''' is the third stage in [[Otherworld Colosseum#Mega Cat Cannon|Otherworld Colosseum]]. This is a [[No Continues]] stage.
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 200
+|enemy castle hp = 1,600,000 HP
+|enemies = {{Magnification|Metal Doge|300%
+|Squire Rel|4,000%
+|Li'l Bun Bun|1,000%
+|Metal Hippoe|300%
+|Haniwanwan|100%}}
+|boss = {{Magnification|Pterowl Hazuku|100%}}
+|enemies2 = {{Magnification|Metal Doge|360%
+|Squire Rel|4,800%
+|Li'l Bun Bun|1,200%
+|Metal Hippoe|360%
+|Haniwanwan|120%}}
+|boss2 = {{Magnification|Pterowl Hazuku|120%}}
+|restriction = [[No Continues]]
+|XP = 3,800 XP
+|width = 5,600
+|max enemies = 30
+|star = 2
+|event-chapter = [[Otherworld Colosseum#Mega Cat Cannon|Otherworld Colosseum]]
+|difficulty = ★10
+|prev stage = [[Round 2 (Mega Cat Cannon)|Round 2]]
+|next stage = [[Round 4 (Mega Cat Cannon)|Round 4]]
+}}
+
+==Rules==
+{{ColosseumRule|Mega Cat Cannon|100}}
+
+==Battleground==
+*1 [[Metal Doge]] spawns after 3.33 seconds<sup>100f</sup>.
+*7 [[Squire Rel]]s spawn after 10 seconds<sup>300f</sup>, delay 8~11.33 seconds<sup>240f~340f</sup>.
+*1 [[Li'l Bun Bun]] spawns after 23.33 seconds<sup>700f</sup>.
+*When the base reaches 99% HP:
+**1 [[Pterowl Hazuku]] spawns as the boss.
+**3 [[Li'l Bun Bun]]s spawn, delay 13.33~16.67 seconds<sup>400f~500f</sup>.
+**2 [[Metal Doge]]s spawn, delay 20~23.33 seconds<sup>600f~700f</sup>.
+**6 [[Squire Rel]]s spawn, delay 3.33~6.67 seconds<sup>100f~200f</sup>.
+**1 [[Metal Hippoe]] spawns after 33.33 seconds<sup>1,000f</sup>.
+**4 [[Haniwanwan]]s spawn after 40 seconds<sup>1,200f</sup>, delay 26.67~30 seconds<sup>800f~900f</sup>.
+**3 [[Li'l Bun Bun]]s spawn after 53.33 seconds<sup>1,600f</sup>, delay 16.67~20 seconds<sup>500f~600f</sup>.
+**6 [[Squire Rel]]s spawn after 53.33 seconds<sup>1,600f</sup>, delay 3.33~6.67 seconds<sup>100f~200f</sup>.
+**2 [[Haniwanwan]]s spawn after 73.33 seconds<sup>2,200f</sup>, delay 20~23.33 seconds<sup>600f~700f</sup>.
+**2 [[Metal Doge]]s spawn after 96.67 seconds<sup>2,900f</sup>, delay 20~23.33 seconds<sup>600f~700f</sup>.
+**1 [[Metal Hippoe]] spawns after 113.33 seconds<sup>3,400f</sup>.
+**3 [[Li'l Bun Bun]]s spawn after 113.33 seconds<sup>3,400f</sup>, delay 16.67~20 seconds<sup>500f~600f</sup>.
+**7 [[Squire Rel]]s spawn after 113.33 seconds<sup>3,400f</sup>, delay 3.33~6.67 seconds<sup>100f~200f</sup>.
+
+==Strategy==
+-
+
+==Reference==
+*https://battlecats-db.com/stage/s36010-03.html
+
+{{Otherworld Colosseum}}

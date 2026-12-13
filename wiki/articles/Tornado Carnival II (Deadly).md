@@ -1,0 +1,51 @@
+---
+title: "Tornado Carnival II (Deadly)"
+source: https://battlecats.miraheze.org/wiki/Tornado_Carnival_II_%28Deadly%29
+last_edited: 2025-02-12T18:46:55Z
+categories: ["Cyclone Stages", "Event Stages"]
+---
+
+# Tornado Carnival II (Deadly)
+
+{{EnemiesAppearing|Metal Doge|Shibalien|Cosmic Cyclone|The Perfect Cyclone|Metal Cyclone}}
+'''Tornado Carnival II (Deadly)''' is the first stage in [[Deadly Carnival II]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 100
+|enemy castle hp = 900,000 HP
+|enemies = {{Magnification|Metal Doge|100%
+|Shibalien|2,000%}}
+|boss = {{Magnification|Cosmic Cyclone|100%
+|The Perfect Cyclone|100%
+|Metal Cyclone|100%}}
+|treasure = - [[Cat Capsule|Cat Ticket]] +2 (100%, 1 time)
+|XP = 1,900 XP
+|width = 6,000
+|max enemies = 10
+|star = 1
+|event-chapter = [[Deadly Carnival II]]
+|difficulty = ★9
+|prev stage = N/A
+|next stage = [[Awakened Carnival II (Deadly)]]
+}}
+
+==Battleground==
+*5 [[Metal Doge]]s spawn after 40 seconds<sup>1,200f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+*20 [[Shibalien]]s spawn after 220 seconds<sup>6,600f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+*1 [[Cosmic Cyclone]] spawns as the boss after 220 seconds<sup>6,600f</sup>.
+*1 [[The Perfect Cyclone]] spawns as the boss after 140 seconds<sup>4,200f</sup>.
+*1 [[Metal Cyclone]] spawns as the boss after 6.67 seconds<sup>200f</sup>.
+
+==Strategy==
+Using [[:Category:Critter-class Cats|Critters]] with high damage/activation rates (e.g. [[Cheerleader Cat (Super Rare Cat)|Waitress Cat]] and [[Crazed Moneko (Special Cat)|Corrupted Moneko]]) backed by meatshields and [[:Category:Anti-Metal Cats|anti-Metal]] CC units, Metal Cyclone can be disposed of well before the other Cyclones spawn, allowing for the enemy base to be destroyed before any real fighting begins.
+
+==Trivia==
+*Prior to [[Version 13.0 Update|Version 13.0]], Tornado Carnival II dropped 3 [[Cat Capsule|Cat Tickets]] instead of 2.
+
+==Reference==
+*https://battlecats-db.com/stage/s01120-01.html
+
+{{SpecialStages List}}

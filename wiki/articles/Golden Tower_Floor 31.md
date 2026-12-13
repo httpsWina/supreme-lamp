@@ -1,0 +1,46 @@
+---
+title: "Golden Tower/Floor 31"
+source: https://battlecats.miraheze.org/wiki/Golden_Tower/Floor_31
+last_edited: 2026-06-12T22:56:58Z
+categories: ["Download Event Stages", "Golden Tower Floors", "No Continue Stages"]
+---
+
+# Golden Tower/Floor 31
+
+{{EnemiesAppearing|Crazed Cat|Crazed Cow Cat}}
+'''Floor 31''' is the 31st floor of [[Golden Tower]]. This is a [[No Continues]] stage.
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 200
+|enemy castle hp = 650,000 HP
+|enemies = {{Magnification|Crazed Cow Cat|150%}}
+|boss = {{Magnification|Crazed Cat|150%}}
+|treasure = - Bricks +20 (100%, 1 time)
+|restriction = [[No Continues]]
+|XP = 3,800 XP
+|width = 5,200
+|max enemies = 30
+|star = 1
+|event-chapter = [[Golden Tower]]
+|difficulty = ★10
+|prev stage = [[Golden Tower/Floor 30|Floor 30]]
+|next stage = [[Golden Tower/Floor 32|Floor 32]]
+}}
+
+==Battleground==
+*1 [[Crazed Cat (Enemy)|Crazed Cat]] spawns as the boss after 6.67 seconds<sup>200f</sup>.
+*2 [[Crazed Cow Cat (Enemy)|Crazed Cow Cats]] spawn after 26.67 seconds<sup>800f</sup>, delay 16.67~20 seconds<sup>500f~600f</sup>.
+*4 [[Crazed Cow Cat (Enemy)|Crazed Cow Cats]] spawn after 66.67 seconds<sup>2,000f</sup>, delay 3.33~6.67 seconds<sup>100f~200f</sup>.
+*15 [[Crazed Cow Cat (Enemy)|Crazed Cow Cats]] spawn after 103.33 seconds<sup>3,100f</sup>, delay 6.67~8 seconds<sup>200f~240f</sup>.
+*15 [[Crazed Cow Cat (Enemy)|Crazed Cow Cats]] spawn after 133.33 seconds<sup>4,000f</sup>, delay 2.67~3.33 seconds<sup>80f~100f</sup>.
+
+==Strategy==
+:''This floor is identical to the corresponding Heavenly Tower floor. As such, see [[Heavenly Tower/Floor 31#Strategy|Floor 31]] for strategies.''
+
+==Reference==
+*https://battlecats-db.com/stage/s07010-31.html
+
+{{Downloads}}

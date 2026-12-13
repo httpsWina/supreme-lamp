@@ -1,0 +1,55 @@
+---
+title: "Ultimate Shrine"
+source: https://battlecats.miraheze.org/wiki/Ultimate_Shrine
+last_edited: 2025-02-18T19:48:42Z
+categories: ["Stories of Legend Stages", "Sub-chapter 47 Stages"]
+---
+
+# Ultimate Shrine
+
+{{EnemiesAppearing|Master A.|Dagshund|Trolly Blogger}}
+'''Ultimate Shrine''' is the first stage in [[Ends of the Earth]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 180
+|enemy castle hp = 680,000 HP
+|enemies = {{Magnification|Dagshund|1,000%
+|Trolly Blogger|200%}}
+|boss = {{Magnification|Master A.|2,000%}}
+|enemies2 = {{Magnification|Dagshund|1,200%
+|Trolly Blogger|240%}}
+|boss2 = {{Magnification|Master A.|2,400%}}
+|enemies3 = {{Magnification|Dagshund|1,300%
+|Trolly Blogger|260%}}
+|boss3 = {{Magnification|Master A.|2,600%}}
+|treasure = - 342,000 XP (10%, 1 time)<br>
+- [[Battle Items#Speed Up|Speed Up]] +1 (1%, unlimited)
+|XP = 3,420 XP
+|width = 4,000
+|max enemies = 20
+|star = 4
+|sub-chapter = [[Ends of the Earth]]
+|difficulty = ★9
+|prev stage = N/A
+|next stage = [[Valley of the End]]
+}}
+
+==Battleground==
+*1 [[Master A.]] spawns as the boss after 6.67 seconds<sup>200f</sup>.
+*3 [[Dagshund]]s spawn after 10 seconds<sup>300f</sup>, delay 46.67 seconds<sup>1,400f</sup>.
+*Infinite [[Trolly Blogger]]s spawn after 13.33 seconds<sup>400f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.
+*20 [[Trolly Blogger]]s spawn after 20 seconds<sup>600f</sup>, delay 10 seconds<sup>300f</sup>.
+*20 [[Trolly Blogger]]s spawn after 21.33 seconds<sup>640f</sup>, delay 10 seconds<sup>300f</sup>.
+*20 [[Trolly Blogger]]s spawn after 22.67 seconds<sup>680f</sup>, delay 10 seconds<sup>300f</sup>.
+*20 [[Trolly Blogger]]s spawn after 24 seconds<sup>720f</sup>, delay 10 seconds<sup>300f</sup>.
+
+==Strategy==
+The strategy for this stage is very simple. Using [[:Category:Long Distance Cats|Long Distance]] cats and [[:Category:Wave Attack Cats|Wave Attack]] cats is the way to go here. Use the Dagshunds as a stepping stone to kill the Master A. in the back. After the Master A. dies, you can use ranged attackers to kill off the Dagshunds and the stage should be done. You should avoid killing the Dagshunds before Master A. dies. Syncing up the Dagshunds with the cat cannon is very useful to significantly reduce the pushing power of the enemies.
+
+==Reference==
+*https://battlecats-db.com/stage/s00046-01.html
+
+{{LegendStages}}

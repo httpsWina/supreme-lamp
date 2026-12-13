@@ -1,0 +1,47 @@
+---
+title: "Menacing Clouds"
+source: https://battlecats.miraheze.org/wiki/Menacing_Clouds
+last_edited: 2026-06-13T00:21:27Z
+categories: ["Event Stages", "Gauntlets"]
+---
+
+# Menacing Clouds
+
+{{EnemiesAppearing|Those Guys|Doge|Gory}}
+'''Menacing Clouds''' is the second stage in [[Summer Break Cats Castaway (Gauntlet)|Summer Break Cats Castaway]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 35
+|enemy castle hp = 7,000 HP
+|enemies = {{Magnification|Those Guys|100%
+|Doge|100%}}
+|boss = {{Magnification|Gory|100%}}
+|treasure = - [[Summer Break Cats Castaway (Event Gacha)|Legend Trap]] +1 (36%, unlimited)
+|XP = 1,050 XP
+|width = 4,800
+|max enemies = 10
+|star = 1
+|event-chapter = [[Summer Break Cats Castaway (Gauntlet)|Summer Break Cats Castaway]]
+|max clears = 3
+|difficulty = ★1
+|prev stage = [[Awaking on a Beach]]
+|next stage = [[Gaze from the Grass]]
+}}
+
+==Battleground==
+*30 [[Those Guys]] spawn after 0.67 seconds<sup>20f</sup>, delay 13.33~16.67 seconds<sup>400f~500f</sup>.
+*30 [[Doge]]s spawn after 3.33 seconds<sup>100f</sup>, delay 10~20 seconds<sup>300f~600f</sup>.
+*When the base reaches 99% HP:
+**1 [[Gory]] spawns as the boss.
+**2 [[Those Guys]] spawn, delay 6.67~10 seconds<sup>200f~300f</sup>.
+
+==Strategy==
+Use [[Cat (Normal Cat)|Macho Cat]] and [[Tank Cat (Normal Cat)|Wall Cat]] to stall the Gories that come out of the base. [[Gross Cat (Normal Cat)|Sexy Legs Cat]] and [[Lizard Cat (Normal Cat)|Dragon Cat]] can damage the Gories and eventually defeat them. You can also use [[Bird Cat (Normal Cat)|UFO Cat]] as they can outrange the Gories by a small bit.
+
+==Reference==
+*https://battlecats-db.com/stage/s24071-02.html
+
+{{Seasonal}}

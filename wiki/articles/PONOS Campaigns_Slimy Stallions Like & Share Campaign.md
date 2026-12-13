@@ -1,0 +1,95 @@
+---
+title: "PONOS Campaigns/Slimy Stallions Like & Share Campaign"
+source: https://battlecats.miraheze.org/wiki/PONOS_Campaigns/Slimy_Stallions_Like_%26_Share_Campaign
+last_edited: 2026-10-08T17:36:53Z
+categories: ["English Exclusive Content", "Event"]
+---
+
+# PONOS Campaigns/Slimy Stallions Like & Share Campaign
+
+{{ENExclusive}}
+
+==Event Information==
+<tabber>
+Start=
+NEW SPECIAL EVENT: SLIMY STALLIONS invade the Battle Cats!<br>
+June 12th (11am) - June 27th (11am)
+
+SHARE + LIKE this and any other #SlimyStallions tagged campaign post to help unlock the items below in this special celebration campaign!
+
+The Slug Derby is the newest craze in the Cat Empire, and all the Cat Army is off to the races... until the speedy slimers
+escape their stables!
+
+Five NEW Stages in "Sliming to Victory" with Lucky Ticket rewards! Daily login stamps with MORE rewards!<br>
+Plus, half-off energy events and treasure festivals in story modes!
+
+Don't miss out on any of the limited edition content!
+
+☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆<br>
+Download Ver 6.1 of The Battle Cats at the links below!<br>
+<nowiki>----------------------------------------------</nowiki><br>
+iOS: https://apps.apple.com/us/app/the-battle-cats/id850057092<br>
+Android: https://play.google.com/store/apps/details?id=jp.co.ponos.battlecatsen<br>
+☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆
+|-|
+Update 1=<p></p>
+SLIMY STALLIONS CAMPAIGN UPDATE<br>
+June 12th (11am) - June 27th (11am)
+
+SHARE + LIKE this and any other #SlimyStallions tagged campaign post to help unlock the items below in this special celebration campaign!
+
+The first two rewards have been unlocked, so everyone will get an XP boost and 30 Cat Food at the campaign's end! But there's still a lot of prizes available!
+
+This weekend, check out five NEW Stages in "Sliming to Victory" with Lucky Ticket rewards! Plus daily login stamps with MORE rewards, half-off energy events and treasure festivals!
+
+Don't miss out on any of the limited edition content!
+
+☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆<br>
+Download Ver 6.1 of The Battle Cats at the links below!<br>
+<nowiki>----------------------------------------------</nowiki><br>
+iOS: https://apps.apple.com/us/app/the-battle-cats/id850057092<br>
+Android: https://play.google.com/store/apps/details?id=jp.co.ponos.battlecatsen<br>
+☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆
+|-|
+Update 3=<p></p>
+<nowiki>#</nowiki>SLIMYSTALLIONS CAMPAIGN UPDATE #3<br>
+On through June 27th!
+
+SHARE + LIKE this and any other #SlimyStallions tagged campaign post to help unlock the items below in this special celebration campaign!
+
+All players will receive an XP boost, 30 Cat Food and a Cat CPU at the campaign's end, but there's plenty more rewards available! Maybe even a Rare Ticket???
+
+Check out The Battle Cats for this awesome event and even MORE rewards!
+
+☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆<br>
+Download Ver 6.1 of The Battle Cats at the links below!<br>
+<nowiki>----------------------------------------------</nowiki><br>
+iOS: https://apps.apple.com/us/app/the-battle-cats/id850057092<br>
+Android: https://play.google.com/store/apps/details?id=jp.co.ponos.battlecatsen<br>
+☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆
+|-|
+Last Chance=<p></p>
+<nowiki>#</nowiki>SLIMYSTALLIONS CAMPAIGN - LAST CHANCE!<br>
+SHARE and LIKE through June 27th!
+
+Almost there! Everyone will already receive the rewards marked below, but there's still MORE available!
+
+SHARE + LIKE this and any other #SlimyStallions tagged campaign post to help unlock the remaining items below in this special celebration campaign!
+
+Check out The Battle Cats for this awesome event and even MORE rewards!
+
+☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆<br>
+Download Ver 6.1 of The Battle Cats at the links below!<br>
+<nowiki>----------------------------------------------</nowiki><br>
+iOS: https://apps.apple.com/us/app/the-battle-cats/id850057092<br>
+Android: https://play.google.com/store/apps/details?id=jp.co.ponos.battlecatsen<br>
+☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆
+</tabber>
+
+==Appears==
+*June 12th, 2017 to June 27th, 2017
+
+==Gallery==
+
+{{BC Navigation}}
+[[category:Event]]

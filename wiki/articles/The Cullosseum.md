@@ -1,0 +1,69 @@
+---
+title: "The Cullosseum"
+source: https://battlecats.miraheze.org/wiki/The_Cullosseum
+last_edited: 2026-11-27T06:13:40Z
+categories: ["Sub-chapter 129 Stages", "Zero Legends Stages"]
+---
+
+# The Cullosseum
+
+{{EnemiesAppearing|Zomboe|Star Peng|Zollow|Zroco|Miss Haka|Zory|Techn-Old Hyena|Dogenstein|Deathshund}}
+'''The Cullosseum''' is the fifth stage in [[Eden of Evolution]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 220
+|enemy castle hp = 1,700,000 HP
+|enemies = {{Magnification|Zomboe|480%
+|Star Peng|3,000%
+|Zollow|180%
+|Zroco|360%
+|Zory|360%
+|Techn-Old Hyena|100%
+|Dogenstein|100%
+|Deathshund|180%}}
+|boss = {{Magnification|Miss Haka|360%}}
+|treasure = - [[Battle Items#Cat CPU|Cat CPU]] +1 (1%, unlimited)
+|XP = 12,540 XP
+|width = 4,500
+|max enemies = 50
+|star = 1
+|sub-chapter = [[Eden of Evolution]]
+|prev stage = [[Tree of Strife]]
+|next stage = [[Endless Forms Most Beautiful]]
+}}
+
+==Battleground==
+*1 [[Zomboe]] spawns after 10 seconds<sup>300f</sup>.
+*2 [[Star Peng]]s spawn after 16.67 seconds<sup>500f</sup>, delay 26.67~33.33 seconds<sup>800f~1,000f</sup>.
+*1 [[Zollow]] spawns after 23.33 seconds<sup>700f</sup>.
+*3 [[Zroco]]s spawn after 23.33 seconds<sup>700f</sup>, delay 10~16.67 seconds<sup>300f~500f</sup>.
+*When the base reaches 99% HP:
+**1 [[Miss Haka]] spawns as the boss.
+**3 [[Zory|Zories]] spawn, delay 33.33~40 seconds<sup>1,000f~1,200f</sup>.
+**1 [[Techn-Old Hyena]] spawns after 5 seconds<sup>150f</sup>.
+**Infinite [[Zroco]]s spawn after 5 seconds<sup>150f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.
+**5 [[Zollow]]s spawn after 10 seconds<sup>300f</sup>, delay 26.67~33.33 seconds<sup>800f~1,000f</sup>.
+**Infinite [[Dogenstein]]s spawn after 13.33 seconds<sup>400f</sup>, delay 20~23.33 seconds<sup>600f~700f</sup>.
+**3 [[Star Peng]]s spawn after 16.67 seconds<sup>500f</sup>, delay 40~46.67 seconds<sup>1,200f~1,400f</sup>.
+**1 [[Deathshund]] spawns after 23.33 seconds<sup>700f</sup>.
+
+==Strategy==
+A relatively simple stage where your main objective is to kill Deathshund before Miss Haka kills you. Start by stalling the preliminary enemies, preferrably getting a somewhat high-level wallet (albeit money is plentiful throughout the entire stage anyways.) Upon base hit, the support here is actually surprisingly light, which allows you to near perma-stall Deathshund with [[Wushu Cat (Rare Cat)|Shigong Cat]] and [[Crazed Tank Cat (Super Rare Cat)|Manic Eraser Cat]]. [[Master of Logic Newtone (Special Cat)|Master of Logic Mewtone]], [[Teacher BearCat (Rare Cat)|Cadaver BearCat]], and the aforementioned Shigong Cat should assist in slowly whittling Deathshund down. The Techn-Old may seem daunting at first glance, but there is only one, and it can be taken down to critically low HP by a well-timed [[Talents|Talented]] [[Bahamut Cat (Special Cat)|Awakened Bahamut Cat]], something that the rest of your units will have no trouble dealing with. The Star Pengs similarly get melted by the likes of [[Hip Hop Cat (Super Rare Cat)|Can Can Cat]] & [[Slime Cat (Rare Cat)|Jelly Dumpling Cat]]—the latter also aids in sniping the Zollows. Haka, in the meantime, gets perpetually knocked back by the stream of Cadaver BearCats; [[Welterweight Cat (Rare Cat)|Ectoweight Cat]] could help with that, but is not needed. 
+
+Ideally, you'll want to ensure Deathshund is Z-Killed via [[Ototo Corps#Holy Blast|Holy Blast]], otherwise it'll revive and become an utter annoyance who can potentially allow Miss Haka the leeway she needs finish you off. [[Cat Combo|Research Combos]] help immensely, specifically [[Cheating Heart? (Combo)|Cheating Heart]] as it contains [[Sumo Cat (Special Cat)|Riceball Cat]], who possesses Toxic Immunity as a Talent. However, more accesible ones such as [[Biohazard (Combo)|Biohazard]] and [[Bony Bone (Combo)|Bony Bone]] will suffice. 
+
+==Walkthrough==
+{{Walkthrough
+|A1_fHGKDUE0|Maksym the Windy Bee|Starts at 26:33<br>Post UL progress<br>no Ubers, no Cheese, no Awakened Bahamut Cat, no Base Foundations.
+}}
+
+==Trivia==
+*"Culloseum" is a pun on ''cull'' and ''colosseum''.
+
+==Reference==
+*https://battlecats-db.com/stage/s34030-05.html
+
+{{LegendStages}}

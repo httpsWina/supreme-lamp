@@ -1,0 +1,58 @@
+---
+title: "Hotaruika Domain"
+source: https://battlecats.miraheze.org/wiki/Hotaruika_Domain
+last_edited: 2026-06-14T22:57:44Z
+categories: ["Event Stages", "Timed Score Stages"]
+---
+
+# Hotaruika Domain
+
+{{EnemiesAppearing|Bannerman Doge|Snache|Those Guys|Gory|Teacher Bear}}
+:''For the [[Invasion Stage]], see [[Hotaruika Domain/Doge's Rebellion|here]].''
+'''Hotaruika Domain''' is the first stage in [[Road to Unification#Road to Unification Pt. 2|Road to Unification Pt. 2]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 110
+|enemy castle hp = 110,000 HP
+|enemies = {{Magnification|Bannerman Doge|400%
+|Snache|400%
+|Those Guys|400%
+|Gory|400%
+|Teacher Bear|400%}}
+|treasure = - [[Road to Unification#Mechanics|War Funds]] +220 (100%, unlimited)
+|score reward = '''7,700''': [[Battle Items#Cat CPU|Cat CPU]] +1<br>
+'''6,300''': 30,000 XP<br>
+'''500''': 20,000 XP
+|XP = 2,090 XP
+|width = 5,000
+|max enemies = 8
+|star = 1
+|event-chapter = [[Road to Unification#Road to Unification Pt. 2|Road to Unification Pt. 2]]
+|difficulty = ★4
+|prev stage = N/A
+|next stage = [[Ocha Domain]]
+}}
+
+==Rules==
+{{StageRule|12thAnni}}
+
+==Battleground==
+*Infinite [[Bannerman Doge]]s spawn, delay 16.67~20 seconds<sup>500f~600f</sup>.
+*10 [[Snache]]s spawn, delay 6.67~20 seconds<sup>200f~600f</sup>.
+*15 [[Those Guys]] spawn after 40 seconds<sup>1,200f</sup>, delay 6.67~20 seconds<sup>200f~600f</sup>.
+*2 [[Gory|Gories]] spawn after 40 seconds<sup>1,200f</sup>, delay 40 seconds<sup>1,200f</sup>.
+*1 [[Teacher Bear]] spawns.
+
+==Strategy==
+[[Salon Cat (Rare Cat)|Paris Cat]] at lv.20 can beat this stage rather easily.
+
+==Trivia==
+*Hotaruika Domain is named after the Japanese word 蛍烏賊 ''hotaruika'' ([[wikipedia:Firefly squid|firefly squid]]).
+
+==Reference==
+*https://battlecats-db.com/stage/s01388-01.html
+
+{{Anniversary}}

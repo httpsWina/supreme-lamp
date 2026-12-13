@@ -1,0 +1,53 @@
+---
+title: "Temptation's Tower/Floor 13"
+source: https://battlecats.miraheze.org/wiki/Temptation%27s_Tower/Floor_13
+last_edited: 2026-12-12T00:44:18Z
+categories: ["Temptation's Tower Floors"]
+---
+
+# Temptation's Tower/Floor 13
+
+{{EnemiesAppearing|Ginger Snache|Evil Emperor Nyandam|Cerberus Kids|Aku Doge|Malizabeth|Aku Gory}}
+'''Floor 13''' is the 13th floor of [[Temptation's Tower]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 120
+|enemy castle hp = 200,000 HP
+|enemies = {{Magnification|Ginger Snache|100%
+|Cerberus Kids|200%
+|Aku Doge|200%
+|Malizabeth|200%
+|Aku Gory|100%}}
+|boss = {{Magnification|Evil Emperor Nyandam|400%}}
+|treasure = - [[Catfruit|Green Catfruit Seed]] +5 (100%, 1 time)
+|XP = 3,600 XP
+|width = 5,200
+|max enemies = 12
+|star = 1
+|event-chapter = [[Temptation's Tower]]
+|difficulty = ★6
+|prev stage = [[Temptation's Tower/Floor 12|Floor 12]]
+|next stage = [[Temptation's Tower/Floor 14|Floor 14]]
+}}
+
+==Rules==
+{{StageRule|13thAnni}}
+
+==Battleground==
+*10 [[Ginger Snache]]s spawn after 3.33 seconds<sup>100f</sup>, delay 12~15.33 seconds<sup>360f~460f</sup>.
+*1 [[Evil Emperor Nyandam]] spawns as the boss after 10 seconds<sup>300f</sup>.
+*7 [[Cerberus Kids]] spawn after 16.67 seconds<sup>500f</sup>, delay 10~16.67 seconds<sup>300f~500f</sup>.
+*5 [[Aku Doge]]s spawn after 30 seconds<sup>900f</sup>, delay 16.67~23.33 seconds<sup>500f~700f</sup>.
+*2 [[Malizabeth]]s spawn after 40 seconds<sup>1,200f</sup>, delay 30 seconds<sup>900f</sup>.
+*2 [[Aku Gory|Aku Gories]] spawn after 66.67 seconds<sup>2,000f</sup>, delay 33.33 seconds<sup>1,000f</sup>.
+
+==Strategy==
+Aku enemies at this point in the game would normally be scary, but [[Scarf Cat (Special Cat)|Red Nyanko Ranger]] makes quick work of them with the help of [[Ribbon Cat (Special Cat)|Pink Nyanko Ranger]]. Outside of that, use [[Lizard Cat (Normal Cat)|King Dragon Cat]] and [[Gross Cat (Normal Cat)|Macho Leg Cat]] to expedite the Aku-killing process. Once you manage to isolate Evil Emperor Nyandam, start swarming him with [[Fish Cat (Normal Cat)|Island Cats]] to claim your easy victory before you start running low on cash.
+
+==Reference==
+*https://battlecats-db.com/stage/s07011-13.html
+
+{{Anniversary}}

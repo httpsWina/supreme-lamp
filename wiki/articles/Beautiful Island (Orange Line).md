@@ -1,0 +1,71 @@
+---
+title: "Beautiful Island (Orange Line)"
+source: https://battlecats.miraheze.org/wiki/Beautiful_Island_%28Orange_Line%29
+last_edited: 2025-05-16T17:35:56Z
+categories: ["Awakening Stages", "Collaboration Stages", "Kaohsiung Rapid Transit", "Taiwanese Exclusive Content", "Timed Score Stages"]
+---
+
+# Beautiful Island (Orange Line)
+
+{{DISPLAYTITLE:Beautiful Island}}
+{{TWExclusive}}
+{{EnemiesAppearing|Zoge|Zackie Peng|Znache|Zigge|Zory|HAPPI & Maji Cat & Cat}}
+'''Beautiful Island''' is the third stage in [[Kaohsiung Rapid Transit Orange Line]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 150
+|enemy castle hp = 180,000 HP
+|enemies = {{Magnification|Zoge|50%
+|Zackie Peng|50%
+|Znache|50%
+|Zigge|50%
+|Zory|50%}}
+|boss = {{Magnification|HAPPI & Maji Cat & Cat|100%}}
+|enemies2 = {{Magnification|Zoge|75%
+|Zackie Peng|75%
+|Znache|75%
+|Zigge|75%
+|Zory|75%}}
+|boss2 = {{Magnification|HAPPI & Maji Cat & Cat|150%}}
+|enemies3 = {{Magnification|Zoge|100%
+|Zackie Peng|100%
+|Znache|100%
+|Zigge|100%
+|Zory|100%}}
+|boss3 = {{Magnification|HAPPI & Maji Cat & Cat|200%}}
+|treasure = - [[HAPPI (Rare Cat)|HAPPI]]'s [[True Form]] (30%, 1 time)
+|score reward = '''6,000''': [[Battle Items#Rich Cat|Rich Cat]] +1<br>
+'''4,000''': 75,000 XP<br>
+'''500''': 50,000 XP
+|XP = 18,000 XP
+|width = 5,000
+|max enemies = 10
+|star = 3
+|event = [[Kaohsiung Rapid Transit Collaboration Event]]
+|event-chapter = [[Kaohsiung Rapid Transit Orange Line]]
+|difficulty = ★5
+|prev stage = [[Yanchengpu]]
+|next stage = [[Weiwuying]]
+}}
+
+==Battleground==
+*5 [[Zoge]]s spawn after 5 seconds<sup>150f</sup>, delay 6.67~13.33 seconds<sup>200f~400f</sup>.
+*2 [[Zackie Peng]]s spawn after 30 seconds<sup>900f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.
+*When the base reaches 99% HP:
+**1 [[HAPPI & Maji Cat & Cat (Enemy)|HAPPI & Maji Cat & Cat]] spawns as the boss.
+**Infinite [[Znache]]s spawn, delay 20~40 seconds<sup>600f~1,200f</sup>.
+**Infinite [[Zigge]]s spawn, delay 36.67~40 seconds<sup>1,100f~1,200f</sup>.
+**1 [[Zory]] spawns.
+
+==Strategy==
+This is a somewhat easy stage. The Zombie enemies are rather weak, so any strong units such as [[Salon Cat (Rare Cat)|Cyborg Cat]] and [[Vaulter Cat (Super Rare Cat)|Vaulter Cat]] can deal with them. [[HAPPI & Maji Cat & Cat (Enemy)|HAPPI & Maji Cat & Cat]] has 150,000 HP and 6,000 attack, making it rather bulky to deal with, but since it acts like [[HAPPI (Enemy)|its weaker counterpart]] it's easy to deal with.
+
+==Reference==
+*https://battlecats-db.com/stage/s02104-03.html
+
+{{Awakening Stages}}
+{{Kaohsiung Rapid Transit}}
+{{CollaborationStages List}}

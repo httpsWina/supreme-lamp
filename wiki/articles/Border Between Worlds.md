@@ -1,0 +1,67 @@
+---
+title: "Border Between Worlds"
+source: https://battlecats.miraheze.org/wiki/Border_Between_Worlds
+last_edited: 2026-09-02T05:26:54Z
+categories: ["Sub-chapter 86 Stages", "Uncanny Legends Stages"]
+---
+
+# Border Between Worlds
+
+{{EnemiesAppearing|Johnnyleon|Zamelle|Razorback|Angelic Sleipnir|Dread Bore}}
+'''Border Between Worlds''' is the fifth stage in [[Castle of the Sentinels]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 200
+|enemy castle hp = 1,110,000 HP
+|enemies = {{Magnification|Zamelle|300%
+|Razorback|100%
+|Angelic Sleipnir|250%
+|Dread Bore|300%}}
+|boss = {{Magnification|Johnnyleon|100%}}
+|enemies2 = {{Magnification|Zamelle|390%
+|Razorback|130%
+|Angelic Sleipnir|325%
+|Dread Bore|390%}}
+|boss2 = {{Magnification|Johnnyleon|130%}}
+|enemies3 = {{Magnification|Zamelle|480%
+|Razorback|160%
+|Angelic Sleipnir|400%
+|Dread Bore|480%}}
+|boss3 = {{Magnification|Johnnyleon|160%}}
+|treasure = - [[Battle Items#Sniper the Cat|Sniper the Cat]] +1 (1%, unlimited)
+|XP = 7,600 XP
+|width = 5,500
+|max enemies = 8
+|star = 4
+|sub-chapter = [[Castle of the Sentinels]]
+|difficulty = ★11
+|prev stage = [[Pulled Punch Bout]]
+|next stage = [[Hall of the Four Kings]]
+}}
+
+==Battleground==
+*1 [[Johnnyleon]] spawns as the boss after 3.33 seconds<sup>100f</sup>.
+*1 [[Zamelle]] spawns after 20 seconds<sup>600f</sup>.
+*1 [[Razorback]] spawns after 46.67 seconds<sup>1,400f</sup>.
+*1 [[Angelic Sleipnir]] spawns after 80 seconds<sup>2,400f</sup>.
+*1 [[Dread Bore]] spawns after 133.33 seconds<sup>4,000f</sup>.
+
+==Strategy==
+The actually threatening enemies take a while to spawn, so use that time to stack [[:Category:Crowd-Controller-class Cats|crowd-control units]] and/or [[:Category:Long Distance Cats|Long Distance attackers]] to deal with the Bores and the Angelic Sleipnir respectively. Try not to spawn too many meatshields during this phase so as to conserve money. The use of [[:Category:Cats with Knockback ability|cats with the Knockback ability]] is also discouraged due to the risk of pushing into Zamelle's range.
+
+[[Wushu Cat (Rare Cat)|Shigong Cat]] is very useful to stall [[Zamelle]] and [[Dread Bore]] without using too much money. [[Rocker Cat (Rare Cat)|Ramen Cat]] can also be used against the Sleipnir for similar reasons.
+
+The [[Holy Blast|Holy Blast Cannon]] can be used to prevent Dread Bore from burrowing.
+
+If one wishes to finish the stage quickly, it's possible to use Razorback's money drop to send out attackers and kill the remaining enemies before the Dread Bore even spawns.
+
+==Trivia==
+*Border Between Worlds refers to the border between the world of the living and the world after death, hence the [[:Category:Zombie Enemies|Zombies]]; its Japanese name can be literally translated as "Border Between This World and That World", but あの世 ''ano yo'' ("that world") is a euphemism for the world after death.
+
+==Reference==
+*https://battlecats-db.com/stage/s13036-05.html
+
+{{LegendStages}}

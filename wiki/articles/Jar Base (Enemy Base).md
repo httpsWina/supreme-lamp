@@ -1,0 +1,62 @@
+---
+title: "Jar Base (Enemy Base)"
+source: https://battlecats.miraheze.org/wiki/Jar_Base_%28Enemy_Base%29
+last_edited: 2026-10-05T20:13:33Z
+categories: ["Animated Enemy Bases", "Area Attack Enemies", "Enemies with Freeze Immunity", "Enemies with Knockback Immunity", "Enemies with Slow Immunity", "Enemies with Wave Immunity", "Enemies with Weaken Immunity", "Enemy Units", "Typeless Enemies"]
+---
+
+# Jar Base (Enemy Base)
+
+'''Jar Base''' is an [[Enemy Bases|enemy base]] that appears in the [[Anniversary/11th Year#Part 2: Clash in Jar Caves|Part 2: Clash in Jar Caves]]. It was added in [[Version 13.0 Update|Version 13.0]].
+
+{{Enemy Info
+|name = Jar Base
+|image = E 669.png
+|first appearance = [[Anniversary/11th Year#Part 2: Clash in Jar Caves|Part 2: Clash in Jar Caves]]
+}}
+
+==Enemy==
+It does nothing despite its special treatment as an animated base, basically acting as a regular base that can be hurt by [[Surge Attack]]s and [[Explosion]]s.
+
+==Encounters==
+{{Collapsible}}
+===[[Special Events|Event Stages]]===
+*[[Anniversary/11th Year#Part 2: Clash in Jar Caves|Part 2: Clash in Jar Caves]]:
+**[[CLANG!!!]] (250%)
+**[[CRACK!!!]] (3,000%)
+**[[BANG!!!]] (7,500%)
+**[[CLINK!!!]] (22,500%)
+**[[CRASH!!!]] (45,000%)
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = Jar Base
+|Health = 1000
+|Attack Power = 1
+|Attack Range = 0
+|Attack Type = Area
+|Time Between Attacks = 1
+|Movement Speed = 0
+|Knockback = 0
+|Foreswing = 1
+|Backswing = 0
+|Ability = {{AbilityIcon|Immune to Waves|Immune to Knockback|Immune to Freeze|Immune to Slow|Immune to Weaken}} [[Immune to Waves]], [[Immune to Knockback|Knockback]], [[Immune to Freeze|Freeze]], [[Immune to Slow|Slow]] and [[Immune to Weaken|Weaken]]
+|Element = Typeless
+}}
+
+{{UnitViewer|enemy}}
+
+==Gallery==
+
+==Trivia==
+*This enemy base is likely a reference to the pots in the ''Legend of Zelda'' series, as the XP Crystals in the defeat animation resemble Rupees, with their color variance, shape and being released from breaking a pot.
+
+==Reference==
+*https://battlecats-db.com/enemy/671.html
+
+----
+{{EnemyNav|Malevolent Jamiera Cat|King's Mimic}}
+----
+
+{{Enemies}}

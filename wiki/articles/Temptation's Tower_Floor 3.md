@@ -1,0 +1,53 @@
+---
+title: "Temptation's Tower/Floor 3"
+source: https://battlecats.miraheze.org/wiki/Temptation%27s_Tower/Floor_3
+last_edited: 2026-12-08T16:16:24Z
+categories: ["Temptation's Tower Floors"]
+---
+
+# Temptation's Tower/Floor 3
+
+{{EnemiesAppearing|Kaijin Doge|Snache|Those Guys|Squire Rel|Croco|Gory}}
+'''Floor 3''' is the third floor of [[Temptation's Tower]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 40
+|enemy castle hp = 10,000 HP
+|enemies = {{Magnification|Kaijin Doge|150%
+|Snache|100%
+|Those Guys|100%
+|Squire Rel|100%
+|Croco|100%
+|Gory|100%}}
+|treasure = - [[Battle Items#Cat CPU|Cat CPU]] +1 (100%, 1 time)
+|XP = 1,200 XP
+|width = 5,200
+|max enemies = 30
+|star = 1
+|event-chapter = [[Temptation's Tower]]
+|difficulty = ★2
+|prev stage = [[Temptation's Tower/Floor 2|Floor 2]]
+|next stage = [[Temptation's Tower/Floor 4|Floor 4]]
+}}
+
+==Rules==
+{{StageRule|13thAnni}}
+
+==Battleground==
+*Infinite [[Kaijin Doge]]s spawn after 3.33 seconds<sup>100f</sup>, delay 3.33~5.33 seconds<sup>100f~160f</sup>.
+*Infinite [[Snache]]s spawn, delay 5.33~6.67 seconds<sup>160f~200f</sup>.
+*Infinite [[Those Guys]] spawn after 6.67 seconds<sup>200f</sup>, delay 2.67~4 seconds<sup>80f~120f</sup>.
+*Infinite [[Squire Rel]]s spawn after 13.33 seconds<sup>400f</sup>, delay 6.67~10 seconds<sup>200f~300f</sup>.
+*10 [[Croco]]s spawn after 20 seconds<sup>600f</sup>, delay 10~12 seconds<sup>300f~360f</sup>.
+*4 [[Gory|Gories]] spawn after 21.33 seconds<sup>640f</sup>, delay 6.67~8 seconds<sup>200f~240f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s07011-03.html
+
+{{Anniversary}}

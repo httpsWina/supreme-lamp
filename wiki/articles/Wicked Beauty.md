@@ -1,0 +1,60 @@
+---
+title: "Wicked Beauty"
+source: https://battlecats.miraheze.org/wiki/Wicked_Beauty
+last_edited: 2026-11-21T23:16:10Z
+categories: ["Sub-chapter 76 Stages", "Uncanny Legends Stages"]
+---
+
+# Wicked Beauty
+
+{{EnemiesAppearing|Relic Doge Base|Bun Bun Symbiote|Bore|Oldhorn}}
+'''Wicked Beauty''' is the third stage in [[In the Sleeping Forest]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 190
+|enemy castle hp = 1,200,000 HP
+|enemy castle hp2 = 1,560,000 HP
+|enemy castle hp3 = 2,040,000 HP
+|base = {{Magnification|Relic Doge Base|40,000%}}
+|boss = {{Magnification|Bun Bun Symbiote|400%
+|Bore|400%
+|Oldhorn|100%}}
+|base2 = {{Magnification|Relic Doge Base|52,000%}}
+|boss2 = {{Magnification|Bun Bun Symbiote|520%
+|Bore|520%
+|Oldhorn|130%}}
+|base3 = {{Magnification|Relic Doge Base|68,000%}}
+|boss3 = {{Magnification|Bun Bun Symbiote|680%
+|Bore|680%
+|Oldhorn|170%}}
+|treasure = - [[Battle Items#Rich Cat|Rich Cat]] +1 (1%, unlimited)
+|XP = 7,220 XP
+|width = 3,800
+|max enemies = 2
+|star = 4
+|sub-chapter = [[In the Sleeping Forest]]
+|difficulty = ★10
+|prev stage = [[Aria of the Princess]]
+|next stage = [[Glass Slippers]]
+}}
+
+==Battleground==
+*The enemy base here is a [[Relic Doge Base (Enemy Base)|Relic Doge Base]].
+*1 [[Bun Bun Symbiote]] spawns as the boss after 17.33 seconds<sup>520f</sup>.
+*1 [[Bore]] spawns as the boss after 17 seconds<sup>510f</sup>.
+*1 [[Oldhorn]] spawns as the boss after 16.67 seconds<sup>500f</sup>.
+
+==Strategy==
+The enemy limit is 2, but the Relic Doge Base also counts as an enemy, so the bosses will spawn one by one.
+
+Bring [[Delinquent Cat (Super Rare Cat)|Ultra Delinquent]], [[Cat Gunslinger (Rare Cat)|Rodeo]], and [[Boogie Cat (Special Cat)|Gato Amigo]] (for the Oldhorn), [[Apple Cat (Super Rare Cat)|iCat]] and [[Sushi Cat (Super Rare Cat)|Roe]] (for the Bore), [[Surfer Cat (Super Rare Cat)|Seafarer]] or [[Shaman Cat (Rare Cat)|Necrodancer]], and [[Kotatsu Cat (Super Rare Cat)|Octopus]] (for Bun Bun Symbiote). Lure as much as you can to avoid Relic Doge Base's Curse.
+
+If you happen to own [[Healer (Special Cat)|Healer]], you can bring [[Idi:N (Special Cat)|Idi:NX]] to burst down Oldhorn, then the equivalent of a Freeze UP L [[CatCombo]] to freeze Bore at your side of the stage and then stack [[Phantom Cat (Rare Cat)|Bubble Cat]] to kill Bun Bun Symbiote before he lets off any wave attacks.
+
+==Reference==
+*https://battlecats-db.com/stage/s13026-03.html
+
+{{LegendStages}}

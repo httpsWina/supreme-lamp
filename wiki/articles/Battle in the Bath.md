@@ -1,0 +1,81 @@
+---
+title: "Battle in the Bath"
+source: https://battlecats.miraheze.org/wiki/Battle_in_the_Bath
+last_edited: 2026-12-06T21:50:39Z
+categories: ["Uncanny Legends Chapters"]
+---
+
+# Battle in the Bath
+
+'''Battle in the Bath''' (バトル銭湯, ''Batoru Sentō'', '''Battle Bathhouse''') is the 17th sub-chapter of [[Uncanny Legends]], and the 66th sub-chapter overall. It was added in [[Version 8.9 Update|Version 8.9]] and is available up to {{4c}} difficulty.
+
+==Difficulty==
+This sub-chapter features [[:Category:Zombie Enemies|Zombie]]s combined with other traits in most of its levels. It is very diverse, but it shouldn't cause any trouble except for [[Steamworks Ltd.|Stage 1]]. It should also be noted that most of the stages are remakes from [[Low Tide Beach|Low-Tide Beach]] and [[Umibozu's House|stage 5]] is essentially a remake of [[Star Ocean]] as well, so don’t take your time there.
+{{LegendDiff|140|180|100}}
+
+==New Features==
+This sub-chapter introduces [[Into the Future]] Chapter 2's [[Zombie Outbreaks|Zombie Outbreak]] enemies to [[Legend Stages]] alongside one new [[:Category:Relic Enemies|Relic]] enemy:
+*[[Zuche]]: A fast-moving [[:Category:Zombie Enemies|Zombie]] enemy with one burrow. He has low health and very high DPS, making him a low-ranged glass cannon.
+*[[The Thrillerz]]: A Zombie peon that can burrow twice. The first of their kind, they are very annoying when they intercept your meatshields but aren't as annoying if dealt with properly.
+*[[Mr. Puffington]]: A pufferfish that functions similarly to [[Brollow]], but with much more health and knockbacks, along with attacks that extend past his very low attack range.
+
+==List of Stages==
+{| class="article-table"
+! rowspan="2" scope="row" |
+! rowspan="2" scope="col" | 
+! rowspan="2" scope="col" | 
+! colspan="2" scope="col" style="text-align: center; min-width: 210px; line-height: 20px;" |'''Difficulty'''<br>{{Stars|512}}
+|-
+! scope="col" | Translation
+! scope="col" | Energy
+|-
+! scope="row" | Stage 1
+| 
+| 
+| Steam Co., Ltd.
+| 175 {{EnergyIcon}}
+|-
+! scope="row" | Stage 2
+| 
+| 
+| Sticky Shower
+| 180 {{EnergyIcon}}
+|-
+! scope="row" | Stage 3
+| 
+| 
+| Standing Sauna
+| 185 {{EnergyIcon}}
+|-
+! scope="row" | Stage 4
+| 
+| 
+| Chilly Bath
+| 190 {{EnergyIcon}}
+|-
+! scope="row" | Stage 5
+| 
+| 
+| Umibozu's House
+| 195 {{EnergyIcon}}
+|-
+! scope="row" | Stage 6
+| 
+| 
+| Giant Watch Stand
+| 225 {{EnergyIcon}}
+|}
+
+{{MaterialRates|33|5|3|10|0|13|10|15|10}}
+
+{{MaterialDrops|0.75|1|1.25|1.25|4|4|4|4|4|4|4|4|crowns=4|stages=6}}
+
+==Reference==
+*https://battlecats-db.com/stage/s13016.html
+----
+<p style="text-align:center;">[[:Category:Uncanny Legends Chapters|Uncanny Legends Chapters]]:</p>
+
+<p style="text-align:center;">'''[[Heaven's Back Alley|&lt;&lt; Heaven's Back Alley]] | [[Ancient Mountains|Ancient Mountains &gt;&gt;]]'''</p>
+----
+
+{{LegendStages}}

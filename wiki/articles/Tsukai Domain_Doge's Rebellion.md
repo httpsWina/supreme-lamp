@@ -1,0 +1,58 @@
+---
+title: "Tsukai Domain/Doge's Rebellion"
+source: https://battlecats.miraheze.org/wiki/Tsukai_Domain/Doge%27s_Rebellion
+last_edited: 2026-06-14T23:04:59Z
+categories: ["Event Stages", "Invasion Stages"]
+---
+
+# Tsukai Domain/Doge's Rebellion
+
+{{DISPLAYTITLE:Doge's Rebellion}}
+{{EnemiesAppearing|Bannerman Doge|Snache|Duche|Owlbrow|Kory}}
+'''Doge's Rebellion''' is a stage that can be challenged after completing [[Tsukai Domain]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = N/A
+|enemy castle hp = 900,000 HP
+|enemies = {{Magnification|Bannerman Doge|1,200%
+|Snache|1,200%
+|Duche|200%
+|Owlbrow|400%
+|Kory|200%}}
+|boss = {{Magnification|Bannerman Doge|1,200%}}
+|treasure = - [[Road to Unification#Mechanics|War Funds]] +680 (100%, unlimited)
+|stage type = [[Invasion Stage]]
+|XP = 3,610 XP
+|width = 5,200
+|max enemies = 6
+|star = 1
+|event-chapter = [[Road to Unification#Road to Unification Pt. 2|Road to Unification Pt. 2]]
+|difficulty = ★7
+|prev stage = [[Tsukai Domain]]
+|next stage = N/A
+}}
+
+==Rules==
+{{StageRule|12thAnni}}
+
+==Battleground==
+*Infinite [[Bannerman Doge]]s spawn, delay 3~20 seconds<sup>90f~600f</sup>.
+*Infinite [[Snache]]s spawn, delay 3~20 seconds<sup>90f~600f</sup>.
+*2 [[Duche]]s spawn, delay 6.67~20 seconds<sup>200f~600f</sup>.
+*2 [[Owlbrow]]s spawn after 20 seconds<sup>600f</sup>, delay 10~20 seconds<sup>300f~600f</sup>.
+*When the base reaches 99% HP:
+**1 [[Bannerman Doge]] spawns as the boss.
+**3 [[Owlbrow]]s spawn after 20 seconds<sup>600f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+**5 [[Duche]]s spawn, delay 6.67~13.33 seconds<sup>200f~400f</sup>.
+**2 [[Kory|Kories]] spawn, delay 13.33 seconds<sup>400f</sup>.
+
+==Strategy==
+-
+
+==Reference==
+*https://battlecats-db.com/stage/s04071-09.html
+
+{{Anniversary}}

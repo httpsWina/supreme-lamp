@@ -1,0 +1,48 @@
+---
+title: "Trompo Foothills"
+source: https://battlecats.miraheze.org/wiki/Trompo_Foothills
+last_edited: 2026-12-04T09:44:46Z
+categories: ["Sub-chapter 116 Stages", "Zero Legends Stages"]
+---
+
+# Trompo Foothills
+
+{{EnemiesAppearing|Axoloty|Assassin Bear}}
+'''Trompo Foothills''' is the fifth stage in [[Forest Playground]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 100
+|enemy castle hp = 399,999 HP
+|enemies = {{Magnification|Axoloty|1,000%
+|Assassin Bear|10,000%}}
+|boss = {{Magnification|Axoloty|1,000%}}
+|treasure = - [[Battle Items#Speed Up|Speed Up]] +1 (1%, unlimited)
+|XP = 5,700 XP
+|width = 4,000
+|max enemies = 10
+|star = 1
+|sub-chapter = [[Forest Playground]]
+|difficulty = ★11
+|prev stage = [[Waterweed Trumpet]]
+|next stage = [[Beloved Waterfall]]
+}}
+
+==Battleground==
+*1 [[Axoloty]] spawns as the boss.
+*5 [[Axoloty|Axoloties]] spawn after 13.33 seconds<sup>400f</sup>, delay 10~13.33 seconds<sup>300f~400f</sup>.
+*5 [[Assassin Bear]]s spawn after 133.33 seconds<sup>4,000f</sup>, delay 6.67 seconds<sup>200f</sup>.
+
+==Strategy==
+Spam Lv.44+ [[Cossack Cat (Rare Cat)|Royal Guard Cats]] with Attack Up [[Cat Combo]]s to make up the difference on 2 Crown.
+
+==Trivia==
+*A [[wikipedia:Trompo|trompo]] is a top spun by winding a length of string around the body, and launching it so that lands spinning on its point.
+*Trompo Foothills' Japanese name, Butsukegoma Kyūryō (ぶつけゴマ丘陵, "Hitting Top Hills"), is a pun on ぶつける ''butsukeru'' (bumping; hitting) and ベイゴマ ''[[wikipedia:Beigoma|beigoma]]'' (a type of spinning top that makes a humming sound when spun).
+
+==Reference==
+*https://battlecats-db.com/stage/s34017-05.html
+
+{{LegendStages}}

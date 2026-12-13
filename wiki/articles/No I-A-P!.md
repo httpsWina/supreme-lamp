@@ -1,0 +1,71 @@
+---
+title: "No I-A-P!"
+source: https://battlecats.miraheze.org/wiki/No_I-A-P%21
+last_edited: 2025-05-16T17:51:36Z
+categories: ["3DS Stages", "Event Stages", "Timed Score Stages"]
+---
+
+# No I-A-P!
+
+{{EnemiesAppearing|Doge|Snache|Those Guys|Otta-smack-u|The Face}}
+'''No I-A-P!''' is the fifth stage in [[The Battle Cats POP! (Special Event)|The Battle Cats POP!]]
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 70
+|enemy castle hp = 160,000 HP
+|enemies = {{Magnification|Doge|200%
+|Snache|200%
+|Those Guys|200%
+|Otta-smack-u|100%}}
+|boss = {{Magnification|The Face|100%}}
+|enemies2 = {{Magnification|Doge|300%
+|Snache|300%
+|Those Guys|300%
+|Otta-smack-u|150%}}
+|boss2 = {{Magnification|The Face|150%}}
+|enemies3 = {{Magnification|Doge|400%
+|Snache|400%
+|Those Guys|400%
+|Otta-smack-u|200%}}
+|boss3 = {{Magnification|The Face|200%}}
+|enemies4 = {{Magnification|Doge|600%
+|Snache|600%
+|Those Guys|600%
+|Otta-smack-u|300%}}
+|boss4 = {{Magnification|The Face|300%}}
+|treasure = - [[Cat Kart R (Rare Cat)|Cat Kart R]] (5%, 1 time)
+|score reward = '''6,500''': 80,000 XP<br>
+'''5,000''': [[Battle Items#Sniper the Cat|Sniper the Cat]] +1<br>
+'''500''': 20,000 XP
+|XP = 2,700 XP
+|width = 4,200
+|max enemies = 10
+|star = 4
+|event-chapter = [[The Battle Cats POP! (Special Event)|The Battle Cats POP!]]
+|difficulty = ★4
+|prev stage = [[Pay Only Once!]]
+|next stage = [[Get Those Ubers]]
+}}
+
+==Battleground==
+*Infinite [[Doge]]s spawn, delay 4~16 seconds<sup>120f~480f</sup>.
+*100 [[Snache]]s spawn after 10.67 seconds<sup>320f</sup>, delay 13.33~40 seconds<sup>400f~1,200f</sup>.
+*10 [[Those Guys]] spawn, delay 0.07~4 seconds<sup>2f~120f</sup>.
+*3 [[Otta-smack-u]]s spawn after 2 seconds<sup>60f</sup>, delay 30~33.33 seconds<sup>900f~1,000f</sup>.
+*When the base reaches 99% HP:
+**1 [[The Face]] spawns as the boss.
+**200 [[Those Guys]] spawn, delay 40 seconds<sup>1,200f</sup>.
+**10 [[Those Guys]] spawn, delay 0.07~4 seconds<sup>2f~120f</sup>.
+**2 [[Otta-smack-u]]s spawn, delay 2~6 seconds<sup>60f~180f</sup>.
+**2 [[Otta-smack-u]]s spawn, delay 0.07~0.33 seconds<sup>2f~10f</sup>.
+
+==Strategy==
+Bring a spammable Area Attacker such as [[Salon Cat (Rare Cat)|Paris Cat]] for the Otta-smack-us and [[:Category:Anti-Floating Cats|anti-Floating Cats]] such as [[Swimmer Cat (Super Rare Cat)|Butterfly Cat]] for The Face.
+
+==Reference==
+*https://battlecats-db.com/stage/s01065-05.html
+
+{{CollaborationStages List}}

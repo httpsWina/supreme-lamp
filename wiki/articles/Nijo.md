@@ -1,0 +1,58 @@
+---
+title: "Nijo"
+source: https://battlecats.miraheze.org/wiki/Nijo
+last_edited: 2025-05-29T09:31:03Z
+categories: ["Collaboration Stages", "Get On! Kyoto City Subway", "Japanese Exclusive Content"]
+---
+
+# Nijo
+
+{{JPExclusive}}
+{{EnemiesAppearing|Snache|Baa Baa|Jackie Peng|Moe Uzumasa & Doge}}
+'''Nijo''' is the second stage in [[Get On! Kyoto City Subway Collaboration Event#Moe Uzumasa School Attendance|Moe Uzumasa School Attendance]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 60
+|enemy castle hp = 8,000 HP
+|enemies = {{Magnification|Snache|100%
+|Baa Baa|100%
+|Jackie Peng|100%}}
+|boss = {{Magnification|Moe Uzumasa & Doge|15%}}
+|enemies2 = {{Magnification|Snache|150%
+|Baa Baa|150%
+|Jackie Peng|150%}}
+|boss2 = {{Magnification|Moe Uzumasa & Doge|22%}}
+|enemies3 = {{Magnification|Snache|200%
+|Baa Baa|200%
+|Jackie Peng|200%}}
+|boss3 = {{Magnification|Moe Uzumasa & Doge|30%}}
+|treasure = - [[Moe Uzumasa & Cat (Rare Cat)|Moe Uzumasa & Cat]] (3%, 1 time)
+|XP = 1,800 XP
+|width = 4,200
+|max enemies = 20
+|star = 3
+|event = [[Get On! Kyoto City Subway Collaboration Event]]
+|event-chapter = [[Get On! Kyoto City Subway Collaboration Event#Moe Uzumasa School Attendance|Moe Uzumasa School Attendance]]
+|difficulty = ★1
+|prev stage = [[Uzumasa Tenjingawa Station]]
+|next stage = [[Torimaru Oike (Moe Uzumasa)|Torimaru Oike]]
+}}
+
+==Battleground==
+*4 [[Snache]]s spawn, delay 13.33~16.67 seconds<sup>400f~500f</sup>.
+*3 [[Baa Baa]]s spawn after 5.33 seconds<sup>160f</sup>, delay 10~13.33 seconds<sup>300f~400f</sup>.
+*When the base reaches 99% HP:
+**1 [[Moe Uzumasa & Doge]] spawns as the boss.
+**2 [[Jackie Peng]]s spawn, delay 20 seconds<sup>600f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s02071-02.html
+
+{{Get On! Kyoto City Subway}}
+{{CollaborationStages List}}

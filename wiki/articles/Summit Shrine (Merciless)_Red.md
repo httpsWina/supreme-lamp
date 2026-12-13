@@ -1,0 +1,61 @@
+---
+title: "Summit Shrine (Merciless)/Red"
+source: https://battlecats.miraheze.org/wiki/Summit_Shrine_%28Merciless%29/Red
+last_edited: 2025-03-31T19:19:25Z
+categories: ["Enigma Stages"]
+---
+
+# Summit Shrine (Merciless)/Red
+
+{{DISPLAYTITLE:Summit Shrine (Merciless)}}
+{{EnemiesAppearing|Ginger Snache|St. Pigge the 2nd|Berserkory|Capy}}
+'''Summit Shrine (Merciless)''' is one of the many [[Enigma Stages]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 100
+|enemy castle hp = 600,000 HP
+|enemies = {{Magnification|Ginger Snache|300%
+|St. Pigge the 2nd|1,000%
+|Capy|100%}}
+|boss = {{Magnification|Berserkory|100%}}
+|treasure = One of the following (unlimited):<br>
+- Attack Up D [[Talent Orbs|Orb]]: Red +1 (37.8%)<br>
+- Defense Up D [[Talent Orbs|Orb]]: Red +1 (37.8%)<br>
+- Attack Up C [[Talent Orbs|Orb]]: Red +1 (8.5%)<br>
+- Defense Up C [[Talent Orbs|Orb]]: Red +1 (8.5%)<br>
+- Attack Up B [[Talent Orbs|Orb]]: Red +1 (1.5%)<br>
+- Defense Up B [[Talent Orbs|Orb]]: Red +1 (1.5%)<br>
+- Strong Effect Up D [[Talent Orbs|Orb]]: Red +1 (1.5%)<br>
+- Massive Damage Up D [[Talent Orbs|Orb]]: Red +1 (1.5%)<br>
+- Resistant Effect Up D [[Talent Orbs|Orb]]: Red +1 (1.5%)
+|stage type = [[Enigma Stages|Enigma Stage]]
+|XP = 1,900 XP
+|width = 5,200
+|max enemies = 25
+|star = 1
+|event-chapter = Red Summit
+|max clears = 1
+|difficulty = ★9
+|prev stage = N/A
+|next stage = N/A
+}}
+
+==Battleground==
+*Infinite [[Ginger Snache]]s spawn after 3.33 seconds<sup>100f</sup>, delay 13.33~16.67 seconds<sup>400f~500f</sup>.
+*6 [[St. Pigge the 2nd]]s spawn after 13.33 seconds<sup>400f</sup>, delay 40~46.67 seconds<sup>1,200f~1,400f</sup>.
+*When the base reaches 99% HP:
+**1 [[Berserkory]] spawns as the boss.
+**5 [[Ginger Snache]]s spawn, delay 0.67 seconds<sup>20f</sup>.
+**10 [[Ginger Snache]]s spawn, delay 10~13.33 seconds<sup>300f~400f</sup>.
+**3 [[Capy|Capies]] spawn, delay 23.33~26.67 seconds<sup>700f~800f</sup>.
+
+==Strategy==
+:''This Enigma stage is identical to a stage in Island of Hidden Treasure. As such, see [[Crimson Apex|that stage]] for strategies.''
+
+==Reference==
+*https://battlecats-db.com/stage/s25010-01.html
+
+{{EnigmaStages}}

@@ -1,0 +1,61 @@
+---
+title: "Cradle Shrine (Deadly)/Alien"
+source: https://battlecats.miraheze.org/wiki/Cradle_Shrine_%28Deadly%29/Alien
+last_edited: 2025-03-31T19:19:27Z
+categories: ["Enigma Stages"]
+---
+
+# Cradle Shrine (Deadly)/Alien
+
+{{DISPLAYTITLE:Cradle Shrine (Deadly)}}
+{{EnemiesAppearing|Kroxo|Hyppoh|Nimoy Bore|LeMurr|Calamary|Galactic Overseer Nyandam}}
+'''Cradle Shrine (Deadly)''' is one of the many [[Enigma Stages]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 100
+|enemy castle hp = 600,000 HP
+|enemies = {{Magnification|Kroxo|1,000%
+|Hyppoh|1,000%
+|Nimoy Bore|750%
+|LeMurr|600%
+|Calamary|100%}}
+|boss = {{Magnification|Galactic Overseer Nyandam|200%}}
+|treasure = One of the following (unlimited):<br>
+- Attack Up D [[Talent Orbs|Orb]]: Alien +1 (41%)<br>
+- Defense Up D [[Talent Orbs|Orb]]: Alien +1 (41%)<br>
+- Attack Up C [[Talent Orbs|Orb]]: Alien +1 (7.5%)<br>
+- Defense Up C [[Talent Orbs|Orb]]: Alien +1 (7.5%)<br>
+- Strong Effect Up D [[Talent Orbs|Orb]]: Alien +1 (1%)<br>
+- Massive Damage Up D [[Talent Orbs|Orb]]: Alien +1 (1%)<br>
+- Resistant Effect Up D [[Talent Orbs|Orb]]: Alien +1 (1%)
+|stage type = [[Enigma Stages|Enigma Stage]]
+|XP = 1,900 XP
+|width = 4,000
+|max enemies = 10
+|star = 1
+|event-chapter = Cosmic Cradle
+|max clears = 1
+|difficulty = ★8
+|prev stage = N/A
+|next stage = N/A
+}}
+
+==Battleground==
+*Infinite [[Kroxo]]s spawn after 3.33 seconds<sup>100f</sup>, delay 10~16.67 seconds<sup>300f~500f</sup>.
+*2 [[Hyppoh]]s spawn after 6.67 seconds<sup>200f</sup>, delay 16.67~20 seconds<sup>500f~600f</sup>.
+*When the base reaches 99% HP:
+**1 [[Galactic Overseer Nyandam]] spawns as the boss.
+**2 [[Nimoy Bore]]s spawn, delay 20 seconds<sup>600f</sup>.
+**4 [[LeMurr]]s spawn, delay 10 seconds<sup>300f</sup>.
+**1 [[Calamary]] spawns.
+
+==Strategy==
+:''This Enigma stage is identical to a stage in Island of Hidden Treasure. As such, see [[Azure Dawn|that stage]] for strategies.''
+
+==Reference==
+*https://battlecats-db.com/stage/s25021-01.html
+
+{{EnigmaStages}}

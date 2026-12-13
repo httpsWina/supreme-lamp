@@ -1,0 +1,55 @@
+---
+title: "Greeter at the Gates"
+source: https://battlecats.miraheze.org/wiki/Greeter_at_the_Gates
+last_edited: 2026-12-12T00:49:16Z
+categories: ["Stories of Legend Stages", "Sub-chapter 36 Stages"]
+---
+
+# Greeter at the Gates
+
+{{EnemiesAppearing|Evil Emperor Nyandam|Coffin Zoge|Tackey|Zory}}
+'''Greeter at the Gates''' is the first stage in [[Mouseyland]]. [[Coffin Zoge]] is introduced here.
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 120
+|enemy castle hp = 500,000 HP
+|enemies = {{Magnification|Coffin Zoge|200%
+|Tackey|200%
+|Zory|200%}}
+|boss = {{Magnification|Evil Emperor Nyandam|1,600%}}
+|enemies2 = {{Magnification|Coffin Zoge|240%
+|Tackey|240%
+|Zory|240%}}
+|boss2 = {{Magnification|Evil Emperor Nyandam|1,920%}}
+|enemies3 = {{Magnification|Coffin Zoge|260%
+|Tackey|260%
+|Zory|260%}}
+|boss3 = {{Magnification|Evil Emperor Nyandam|2,080%}}
+|treasure = - 228,000 XP (10%, 1 time)<br>
+- [[Battle Items#Cat CPU|Cat CPU]] +1 (1%, unlimited)
+|XP = 2,280 XP
+|width = 4,200
+|max enemies = 13
+|star = 4
+|sub-chapter = [[Mouseyland]]
+|difficulty = ★9
+|prev stage = N/A
+|next stage = [[Rickety Coaster]]
+}}
+
+==Battleground==
+*1 [[Evil Emperor Nyandam]] spawns as the boss after 33.33 seconds<sup>1,000f</sup>.
+*10 [[Coffin Zoge]]s spawn after 6.67 seconds<sup>200f</sup>, delay 10~13.33 seconds<sup>300f~400f</sup>.
+*1 [[Tackey]] spawns after 26.67 seconds<sup>800f</sup>.
+*3 [[Zory|Zories]] spawn after 53.33 seconds<sup>1,600f</sup>, delay 66.67~73.33 seconds<sup>2,000f~2,200f</sup>.
+
+==Strategy==
+It is recommended to bring at least one cat with the [[Zombie Killer]] Ability, such as [[Wushu Cat (Rare Cat)|Shigong Cat]] or [[Mr. (Special Cat)|Hyper Mr]]. This will allow you to dispatch the Coffin Zoges quickly. After all 3 Zories are killed, you can feel free to spam your Zombie Killers. If you send them out beforehand, they will likely be killed by the Zories when they burrow. The Tackey can be killed early on if you lure it and kill it with a high-DPS unit such as [[Bahamut Cat (Special Cat)|Awakened Bahamut Cat]].
+
+==Reference==
+*https://battlecats-db.com/stage/s00035-01.html
+
+{{LegendStages}}

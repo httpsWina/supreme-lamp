@@ -1,0 +1,71 @@
+---
+title: "Exaggeration Falls"
+source: https://battlecats.miraheze.org/wiki/Exaggeration_Falls
+last_edited: 2026-08-16T22:36:32Z
+categories: ["Sub-chapter 67 Stages", "Uncanny Legends Stages"]
+---
+
+# Exaggeration Falls
+
+{{EnemiesAppearing|Doge|Snache|Those Guys|Cyberhorn|Mr. Mole|Camelle}}
+'''Exaggeration Falls''' is the fourth stage in [[Ancient Mountains]]. This stage is a remake of [[Cat Trial]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 180
+|enemy castle hp = 800,000 HP
+|enemies = {{Magnification|Doge|4,000%
+|Snache|4,000%
+|Those Guys|4,000%
+|Cyberhorn|1,200%
+|Mr. Mole|100%}}
+|boss = {{Magnification|Camelle|400%}}
+|enemies2 = {{Magnification|Doge|5,600%
+|Snache|5,600%
+|Those Guys|5,600%
+|Cyberhorn|1,680%
+|Mr. Mole|140%}}
+|boss2 = {{Magnification|Camelle|560%}}
+|enemies3 = {{Magnification|Doge|7,200%
+|Snache|7,200%
+|Those Guys|7,200%
+|Cyberhorn|2,160%
+|Mr. Mole|180%}}
+|boss3 = {{Magnification|Camelle|720%}}
+|treasure = - [[Battle Items#Speed Up|Speed Up]] +1 (1%, unlimited)
+|XP = 6,840 XP
+|width = 4,300
+|max enemies = 7
+|star = 4
+|sub-chapter = [[Ancient Mountains]]
+|difficulty = ★10
+|prev stage = [[Rocky Surface]]
+|next stage = [[Abandoned Desire]]
+}}
+
+==Battleground==
+*Infinite [[Doge]]s spawn, delay 3~20 seconds<sup>90f~600f</sup>.
+*Infinite [[Snache]]s spawn, delay 3~20 seconds<sup>90f~600f</sup>.
+*Infinite [[Those Guys]] spawn, delay 0.33~6.67 seconds<sup>10f~200f</sup>.
+*Infinite [[Those Guys]] spawn, delay 0.33~2 seconds<sup>10f~60f</sup>.
+*When the base reaches 99% HP:
+**1 [[Camelle]] spawns as the boss.
+**4 [[Cyberhorn]]s spawn, delay 33.33 seconds<sup>1,000f</sup>.
+**4 [[Cyberhorn]]s spawn, delay 33.33 seconds<sup>1,000f</sup>.
+**4 [[Cyberhorn]]s spawn, delay 33.33 seconds<sup>1,000f</sup>.
+**4 [[Cyberhorn]]s spawn, delay 33.33 seconds<sup>1,000f</sup>.
+**4 [[Cyberhorn]]s spawn, delay 33.33 seconds<sup>1,000f</sup>.
+**1 [[Mr. Mole]] spawns.
+
+==Strategy==
+This stage is quite simple. If you have [[Slime Cat (Rare Cat)|Slime Cat]], then spawn him at the start to kill the peons and build cash. Hold off the Cyberhorns using crowd-controllers like [[Surfer Cat (Super Rare Cat)|Seafarer Cat]] and DPS dealers like [[Wheel Cat (Rare Cat)|Chill Cat]]. Meatshield well and use [[:Category:Wave Attack Cats|Wave Attackers]] such as [[Crazed Gross Cat (Super Rare Cat)|Manic Macho Legs Cat]] to slowly chip at Camelle and Mr. Mole until they die. Once they do, you've won.
+
+==Trivia==
+*Exaggeration Falls' Japanese name, Kagon no Taki (過言の滝, "Exaggeration Falls"), is a pun on 華厳滝 ''Kegon no Taki'', which is Japanese for the [[wikipedia:Kegon Falls|Kegon Falls]], a famous waterfall in [[wikipedia:Nikkō National Park|Nikkō National Park]], Tochigi Prefecture, Japan.
+
+==Reference==
+*https://battlecats-db.com/stage/s13017-04.html
+
+{{LegendStages}}

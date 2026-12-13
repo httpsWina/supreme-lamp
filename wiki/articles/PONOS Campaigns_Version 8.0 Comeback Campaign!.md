@@ -1,0 +1,106 @@
+---
+title: "PONOS Campaigns/Version 8.0 Comeback Campaign!"
+source: https://battlecats.miraheze.org/wiki/PONOS_Campaigns/Version_8.0_Comeback_Campaign%21
+last_edited: 2025-05-14T01:08:57Z
+categories: ["Event"]
+---
+
+# PONOS Campaigns/Version 8.0 Comeback Campaign!
+
+==Event Information==
+<tabber>
+Start=
+Version 8.0 #BattleCatsComeback Campaign!<br>
+December 3rd - 17th, 2018
+
+LIKE, SHARE, and tell your friends to return to The Battle Cats!
+
+Give Battle Cats another try and help earn item rewards for all! Every inactive user (14 days or more) who logs into or reinstalls the Battle Cats during the event period will help earn everyone awesome prizes!
+
+Tell your friends to get back into Battle Cats for Version 8.0 and collect cool rewards of tickets, XP and more!
+
+Plus, up to 50 players from among those who LIKE #BattleCatsComeback posts will be chosen to earn a special bonus item pack and a Rare Ticket!
+
+☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆<br>
+Download Ver. 8.0 of #BattleCats at the links below!<br>
+<nowiki>----------------------------------------------</nowiki><br>
+iOS: https://apps.apple.com/us/app/the-battle-cats/id850057092<br>
+Android: https://play.google.com/store/apps/details?id=jp.co.ponos.battlecatsen<br>
+<nowiki>----------------------------------------------</nowiki><br>
+☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆
+|-|
+10,000 Comebacks=<p></p>
+Version 8.0 Comeback Campaign!<br>
+★★Thru December 17th★★
+
+10,000 Comebacks reached!<br>
+15,000 XP and 1 Normal Ticket for everyone!
+
+5 players who LIKE #BattleCatsComeback posts will be chosen at the end of the event to earn an extra Rare Ticket and a pack of 6 different battle items!
+
+Tell your friends to check out the newest Version 8.0 update to Battle Cats and help us get to 25,000 comebacks for even bigger prizes!
+
+☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆<br>
+Download Ver. 8.0 of #BattleCats at the links below!<br>
+<nowiki>----------------------------------------------</nowiki><br>
+iOS: https://apps.apple.com/us/app/the-battle-cats/id850057092<br>
+Android: https://play.google.com/store/apps/details?id=jp.co.ponos.battlecatsen<br>
+<nowiki>----------------------------------------------</nowiki><br>
+☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆
+|-|
+25,000 Comebacks=<p></p>
+Version 8.0 Comeback Campaign!<br>
+★★Thru December 17th★★
+
+25,000 Comebacks reached!<br>
+The prize has been raised to 30,000 XP and 3 Normal Tickets!
+
+25 players who LIKE #BattleCatsComeback posts will be chosen at the end of the event to earn an extra Rare Ticket and a pack of 6 different battle items!
+
+Tell your friends to check out the newest Version 8.0 update to Battle Cats and help us get to 40,000 comebacks for even bigger prizes!
+
+☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆<br>
+Download Ver. 8.0 of #BattleCats at the links below!<br>
+<nowiki>----------------------------------------------</nowiki><br>
+iOS: https://apps.apple.com/us/app/the-battle-cats/id850057092<br>
+Android: https://play.google.com/store/apps/details?id=jp.co.ponos.battlecatsen<br>
+<nowiki>----------------------------------------------</nowiki><br>
+☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆
+|-|
+40,000 Comebacks=<p></p>
+Version 8.0 #BattleCatsComeback Campaign!<br>
+40,000 Comebacks reached! Congratulations!<br>
+The prize has been raised to 45,000 XP and 1 Rare Ticket!
+
+50 players who have hit LIKE on #BattleCatsComeback posts will be chosen at the end of the event to earn an extra Rare Ticket and a pack of 6 different battle items!
+
+Thanks for joining in! Look forward to more holiday presents coming up in the following days!
+
+☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆<br>
+Download Ver. 8.0 of #BattleCats at the links below!<br>
+<nowiki>----------------------------------------------</nowiki><br>
+iOS: https://apps.apple.com/us/app/the-battle-cats/id850057092<br>
+Android: https://play.google.com/store/apps/details?id=jp.co.ponos.battlecatsen<br>
+<nowiki>----------------------------------------------</nowiki><br>
+☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆
+</tabber>
+
+==Appears==
+===English Version===
+*December 3rd, 2018 to December 17th, 2018
+
+===Japanese Version===
+*November 23rd, 2018 to December 5th, 2018
+
+==Gallery==
+<tabber>
+English=
+|-|
+Japanese=
+</tabber>
+
+==Trivia==
+*Although the English campaign celebrates the release of the [[Version 8.0 Update]], the Japanese campaign celebrates the [[Anniversary/6th Year|6th Anniversary]].
+
+{{BC Navigation}}
+[[category:Event]]

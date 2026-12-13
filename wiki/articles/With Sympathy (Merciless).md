@@ -1,0 +1,100 @@
+---
+title: "With Sympathy (Merciless)"
+source: https://battlecats.miraheze.org/wiki/With_Sympathy_%28Merciless%29
+last_edited: 2026-12-12T11:48:34Z
+categories: ["Advent Stages", "Awakening Stages", "Event Stages", "No Continue Stages", "Z-Onel Resurrected!"]
+---
+
+# With Sympathy (Merciless)
+
+{{EnemiesAppearing|Gabriel|Death Angel Z-Onel|Doge Dark|Angelic Gory|Shadow Boxer K|St. Dober|Great Angel Chibinel}}
+'''With Sympathy (Merciless)''' is the second and final stage in [[Z-Onel Resurrected!]]. This is a [[No Continues]] stage.
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 200
+|enemy castle hp = 2,000,000 HP
+|enemies = {{Magnification|Death Angel Z-Onel|100%
+|Doge Dark|1,200%
+|Gabriel|500%
+|Angelic Gory|300%
+|Shadow Boxer K|300%
+|St. Dober|100%
+|Great Angel Chibinel|200%}}
+|boss = {{Magnification|Gabriel|500%}}
+|treasure = - [[Phantom Cat (Rare Cat)|Phantom Cat]]'s [[True Form]] (100%, 1 time)
+|restriction = [[No Continues]]
+|XP = 3,800 XP
+|width = 4,500
+|max enemies = 20
+|star = 1
+|event-chapter = [[Z-Onel Resurrected!]]
+|difficulty = ★11
+|prev stage = [[The Final Corpse (Merciless)]]
+|next stage = N/A
+}}
+
+==Battleground==
+*1 [[Gabriel]] spawns as the boss after 3.33 seconds<sup>100f</sup>.
+*1 [[Death Angel Z-Onel]] spawns after 3.33 seconds<sup>100f</sup>.
+*Infinite [[Doge Dark]]s spawn after 6.67 seconds<sup>200f</sup>, delay 33.33~40 seconds<sup>1,000f~1,200f</sup>.
+*2 [[Gabriel]]s spawn after 16.67 seconds<sup>500f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+*When the base reaches 95% HP:
+**1 [[Gabriel]] spawns as the boss.
+**1 [[Death Angel Z-Onel]] spawns.
+**1 [[Angelic Gory]] spawns after 3.33 seconds<sup>100f</sup>.
+**1 [[Doge Dark]] spawns after 6.67 seconds<sup>200f</sup>.
+**1 [[Gabriel]] spawns after 20 seconds<sup>600f</sup>.
+**1 [[Shadow Boxer K]] spawns after 26.67 seconds<sup>800f</sup>.
+*When the base reaches 90% HP:
+**1 [[Gabriel]] spawns as the boss.
+**1 [[Death Angel Z-Onel]] spawns.
+**1 [[St. Dober]] spawns after 3.33 seconds<sup>100f</sup>.
+**1 [[Great Angel Chibinel]] spawns after 23.33 seconds<sup>700f</sup>.
+**3 [[Gabriel]]s spawn after 26.67 seconds<sup>800f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.
+
+==Strategy==
+This fight will not be very difficult, at least until the last phase.
+
+Essentially, you want to fight all 3 Z-Onel waves separately by luring and killing. In the first two waves, Z-Onel is supported by weak peons, making her easy to kill. Do keep in mind that although she is the main threat, she is not spawned as the boss, making her susceptible to being knocked behind the enemy base, which can be a major problem in the next phase.
+
+Avoid spawning too many units so that the dark doges can still kill the stack and allow Z-Onel to be lured back away from the enemy base. Otherwise it is very likely that within the 4 KBs, Z-Onel will reach the enemy base and trigger the next wave.
+
+The most difficult phase (regardless of how many Z-Onels you left alive) will inevitably be the third phase, where you will fight a St. Dober and Chibinel along with a squad of Gabriels. St. Dober must be crowd-controlled to prevent him from setting off [[Surge Attack|Surges]], meaning that meatshielding will be a liability unless you paralyse him with freeze.
+
+==='''Recommended Units'''===
+*[[Wushu Cat (Rare Cat)|Shigong Cat]]: Shigong ends up being one of the best units to finish off Z-Onel once most of the supporting threats are down, as he is Resistant to Zombies and can tank long enough to enter her blindspot.
+*[[Ancient Egg: N110 (Rare Cat)|Farmboy Cat]]: Sporting high range, high attack rate and a high slow chance, this unit is very potent when it comes to slowing down St. Dober. Single Target hardly ever matters because peons don't come out frequently.
+*[[Food Stall Cat (Rare Cat)|Cafeteria Cat]]: Spammability, high speed and high [[:Category:Anti-Angel Cats|anti-Angel]] DPS allow this unit to tear through St. Dober and reach into the blind spot of Chibinel, but beware of his low ranged Single Attacks.
+*[[Ancient Egg: N106 (Rare Cat)|Mushroom Cat]]: Has lower DPS and a longer cooldown compared to Cafeteria, but has higher range, Area Attacks and is generally more accessible.
+*[[Talents|Talented]] [[Hip Hop Cat (Super Rare Cat)|Can Can Cat]]: Dishes out heavy damage against most of the enemies in this stage, but it’s recommended to have the attack, speed and bounty talents. If you’re using them to deal with Z-Onel, make sure that you have only 1 in the blindspot or they can cause Z-Onel to flinch and either revive or reposition behind the enemy base. After the Z-Onel reaches its 3rd knockback, watch them land exactly one hit, and fire your Holy Blast (Level 15 or above recommended), so you can z-kill it.
+*[[Master of Mind Soractes (Special Cat)|Master of Mind Catcrates]]: With a fast attack rate, good DPS and an emergency Conjure, this unit can easily freeze all the [[:Category:Angel Enemies|Angels]] in this stage, but do note he is rather pricey and has a long cooldown, meaning you must make him count when you send him. However, [[Adherence to Virtue|the stage that he comes from]] is rather late game.
+*[[Talents|Talented]] [[Cats in a Box (Special Cat)|Heavy Assault C.A.T.]]: When given the Massive Damage and Attack Buff [[Talents]] (and ideally HP Buff), Heavy Assault C.A.T. can serve as a rusher for the Doge Dark and Shadow Boxer K that appear in the second wave. Their high speed makes them significantly less vulnerable to being hit by Z-Onel than other options such as Pizza Cat or [[Teacher BearCat (Rare Cat)|Assassin BearCat]].
+*[[Weightlifter Cat (Super Rare Cat)|Pizza Cat]]: With massive damage against [[:Category:Dark Enemies|Dark Enemies]], he may pick off Doge Darks and especially Shadow Boxer K, but is otherwise bad versus Z-Onel due to his slow speed. He can still tank a few hits and survive, if boosted well enough.
+*[[Bahamut Cat (Special Cat)|Awakened Bahamut Cat]]: With insanely high speed and DPS (especially after maxing his [[Explosion]] Talent) as well as support from crowd-controllers, Bahamut can quickly decimate St. Dober and will also help with cleaning up the remaining threats.
+*[[Bishop Cat (Rare Cat)|Sanzo Cat]]: The least consistent of all anti-Angel crowd-controllers mentioned, but he is the most accessible, as Farmboy costs Blue Behemoth Gems and Soractes is unlocked from a [[Adherence to Virtue|stage very late into the game]]. He has an unreliable chance to slow, but if luck falls into your favor, he can still make a contribution by slowing down St. Dober.
+*[[Brainwashed Fish Cat (Super Rare Cat)|Brainwashed Island Cat]]: Brainwashed Island is very effective for killing Z-Onel when she's alone, since its Strong Against Zombies and may Curse them to disable her Freeze, making it easier for more and more Brainwashed Islands to get in too. As long as other attackers are used to take care of the peons, Z-Onel will be killed easily.
+*[[Eggy Cat (Rare Cat)|Easter Egg Cat]]: Due to its 100% proc and 100% uptime on slowing angels, Easter Egg Cat is really helpful on helping your Sanzo or Farmboy proc without relying on RNG, especially when you are using holy blast. It can also work on its own, but do note that its uptime barely reaches 100% and it can screw you up after St. Dober's 1st knockback.
+
+==='''Recommended Ubers'''===
+*[[Kalisa (Uber Rare Cat)|Divine Kalisa]]: High speed, anti-Angel DPS and good range enables her to be effective versus St. Dober.
+*[[Issun Boshi (Uber Rare Cat)|Oni Battlepod Kozuchimaru]]: With high speed, anti-Angel Damage and Surge Immunity, if you're able to abuse his multiple rebounds, you can get insanely high damage on St. Dober.
+*[[Ushiwakamaru (Legend Rare Cat)|Colossal Benkei]]: Colossal Benkei's combination of Resistance and Insane Damage to Angels can easily defeat St. Dober and tank multiple attacks, even if St. Dober fires Surges. Do be warned that you must lure St. Dober closer to the base or he wouldn't work.
+*[[Kasa Jizo (Uber Rare Cat)|Kasa Jizo]]/Jizo's Mega Castle: In his first form, he acts similarly to Pizza Cat and Mushroom Cat with a low cooldown and great DPS against Angel and Dark enemies, often saving slots. In his True Form, he acts similar to Benkei in which he deals insanely high damage per hit from a much higher range compared to Benkei.
+*[[Thunder Jack (Uber Rare Cat)|Thunder Jack]]: Thunder Jack's high speed, singular knockback, rapid attack cycle, relatively short cooldown and chance to knockback Angels all work in his favor and can constantly deny St. Dober from gaining any ground, although this can end up pushing Great Angel Chibinel away from other attackers.
+
+==Walkthrough==
+{{Walkthrough
+|JYSiwDbGzEo|SilumanTomcat|Uses Catcrates, starts at 1:45
+|HmubA9G2xUg|Novastrala|Starts at 3:44
+}}
+
+==Trivia==
+*With Sympathy's Japanese name, Magokoro o Neko ni (まごころをネコに, "Sincerely the Cat's"), is a reference to ''Magokoro o, Kimi ni'' (まごころを、君に, "Sincerely Yours"), which is the Japanese title of both ''[[wikipedia:Flowers for Algernon|Flowers for Algernon]]'' and [https://wiki.evageeks.org/Episode_26%27 Episode 26'] of ''[[Neon Genesis Evangelion Collaboration Event|Neon Genesis Evangelion]]''.
+
+==Reference==
+*https://battlecats-db.com/stage/s01393-02.html
+
+{{Awakening Stages}}

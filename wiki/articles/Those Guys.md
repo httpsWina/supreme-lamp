@@ -1,0 +1,174 @@
+---
+title: "Those Guys"
+source: https://battlecats.miraheze.org/wiki/Those_Guys
+last_edited: 2026-12-12T21:00:58Z
+categories: ["Empire of Cats Enemies", "Enemy Units", "Single Attack Enemies", "Traitless Enemies"]
+---
+
+# Those Guys
+
+'''Those Guys''' (例のヤツ, ''Rei no Yatsu'', '''Those Guys''') are a [[:Category:Traitless Enemies|Traitless]] enemy that appears in the [[Main Chapters Levels|Main Chapters]] and [[Legend Stages]]. They were added in [[Version 1.0 Update|Version 1.0]].
+
+{{Enemy Info
+|name = Those Guys
+|image = E 002.png
+|first appearance = '''EoC''': [[China (Empire of Cats)|Chapter 1 - China/Kagoshima]]<br>
+'''ItF''': [[Japan (Into the Future)|Chapter 1 - Japan]]<br>
+'''CotC''': [[Mars (Cats of the Cosmos)|Chapter 1 - Mars]]<br>
+'''Aku Realms''': [[Singapore (Aku Realm)|Singapore/Ehime]]<br>
+'''SoL''': [[Earthshaker|Sub-chapter 1 - Earthshaker]]
+|latest appearance = '''ZL''': [[Pollution Isolation|Sub-chapter 13 - Pollution Isolation]]
+|money drop = 75¢ - 297¢
+}}
+
+==Enemy==
+Those Guys have fairly high health and low damage but attack rather quickly, somewhat like [[Tank Cat (Normal Cat)|Tank Cat]]. Their damage is surprisingly higher than [[Snache]] and [[Doge]], but they aren't threatening at all outside of the early-game.
+
+==Strategy==
+Those Guys can be somewhat hard for newer players because they have above-average health and only one knockback. However, one set of Those Guys is easily killable with an [[Axe Cat (Normal Cat)|Axe Cat]] or even multiple [[Cat (Normal Cat)|Basic Cats]]. Without sufficient [[Treasure]]s or Cat Cannon Power upgrades, Those Guys can even survive one hit from the [[Cat Cannon]].
+
+When there are multiple clumps of them, Those Guys can quickly turn into a nuisance, like in [[Denmark (Empire of Cats)|Denmark/Shizuoka]]. In these cases, [[Bird Cat (Normal Cat)|Bird Cat]], [[Titan Cat (Normal Cat)|Titan Cat]] or any other unit with [[:Category:Area Attack Cats|Area Attack]] can take care of them. Later on, though, they will turn into meatshields for harder enemies, like [[Le'boin]], [[Master A.]] or [[Camelle]]. To clear out a group of them, [[Crazed Gross Cat (Super Rare Cat)|Crazed Gross Cat]] or other [[:Category:Wave Attack Cats|Wave Attackers]] can be used.
+
+Later on, Those Guys become irrelevant since their stats are too low to be a serious threat. They're mostly spawned to give the player quick money, or to stop your attackers from hitting the main threat. The main exception is their appearance in [[The Noble Tribe]].
+
+==Description==
+{{Description
+|Mode = Enemy
+|Number = 002
+|Type = [[:Category:Traitless Enemies|Traitless]]
+|Image1 = Enemy icon 002.png
+|Name1 = Those Guys
+|Desc1 = Terrified of fighting alone, they show up in threes.<br>This squad was recruited via a forum post.<br>Despite fragile looks, all three guys are<br>stinking rich trust-fund babies.
+}}
+
+==Variants==
+{{Variant
+|original = Those Guys
+|Fireworks Guys (High-Yield)
+|A harmless pair of stick figures with a firework cannon. Can be found in many events.
+|Fireworks Guys (Low-Yield)
+|A variant of Fireworks Guys whose fireworks go a little lower for visual diversity. They also have double the range for some reason.
+|Trolly Blogger
+|An enemy commonly seen in later [[Legend Stages]]. Moves faster, with high range for a peon, rapid area attacks and 15% chance to cause knockback.
+|Mr. Angel
+|An [[:Category:Angel Enemies|Angel]] variant of Trolly Blogger. Moves even faster, gets knocked back more times and has a chance to weaken cats.
+|Glowstick Guys
+|A much weaker variant of Those Guys wearing neon colored bandanas and holding penlights with the same color. Found in the [[Crazed Moneko]] and [[Hatsune Miku Collaboration Event#Hatsune Miku|Hatsune Miku]] Stages.
+|The Thrillerz
+|A [[:Category:Zombie Enemies|Zombie]] variant of Those Guys, introduced in [[Into the Future]] Chapter 2's [[Zombie Outbreaks]]. They have higher health, damage and speed, revive once with 100% health and can burrow twice.
+|Cerberus Kids
+|An [[:Category:Aku Enemies|Aku]] variant of Those Guys. They have a chance to [[Freeze|freeze]] units they hit for 4 seconds, but are still [[Single Attack]] and have short range.
+|Miz Devil
+|An Aku variant of Mr. Angel. Has shorter range to allow for easier pushing, has one knockback as opposed to eight, and most of her health comes in the form of a [[Shield]].
+|Archangel Exiel
+|A [[:Category:Colossus Enemies|Colossus]] variant of Mr. Angel that appears in the [[Divine Archangel Strikes]] gauntlet. He has amazing stats across the board as well as [[Omni Strike]], [[Warp]], and [[Weaken]] abilities.
+|Omens
+|A Colossus variant of Cerberus Kids introduced as the boss of [[Attack of the Omens]], with vastly improved stats, occasional [[Surge Attack|Surges]], and the ability to hit three times per attack.
+|Fireworks Gang
+|A bigger trio of stick figures, though not as large as Omens. They have very high health and DPS for a Those Guys variant, attack as fast as a [[:Category:Cyclones|Cyclone]] and have surprisingly long reach, with 250 range, 400 Omni Strike and a 20% chance to create a level 1 Surge at 150~650.
+}}
+
+==Encounters==
+{{Collapsible}}
+{{:Those Guys/Encounters}}
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = Those Guys
+|Health = 200
+|Attack Power = 20
+|Attack Range = 110
+|Attack Type = Single
+|Time Between Attacks = 30
+|Movement Speed = 10
+|Knockback = 1
+|Foreswing = 10
+|Backswing = 20
+|Ability = -
+|Element = Traitless
+}}
+
+{{UnitViewer|enemy}}
+
+==Existence Elsewhere==
+{{Collapsible}}
+===[[Kumanchu Royale]]===
+Those Guys were one of the many returning enemies. Their [[Enemy Guide]] entry was identical to their current Japanese description, except it said "Kumanchu" (クマんちゅ) instead of "[[Nyanko Daisensou]]" (にゃんこ大戦争).
+
+More interestingly, they had a new, [[:Category:Red Enemies|Red]]-traited variant introduced in [[Machu Picchu (Empire of Cats)|Machu Picchu]]: '''Inca no Eraihito''' (インカの偉い人, "Eminent Inca"), a high and mighty [[Cat (Normal Cat)|Cat]] carried by two of Those Guys. This enemy was Kumanchu Royale's equivalent of [[One Horn]], but had longer range and [[Multi-Hit]]. Their attack animation was similar to that of [[Sports Day Cat (Rare Cat)|Rampage Cats]].
+{| class="article-table" border="1" cellpadding="0" cellspacing="0" style="margin:auto;"
+|-
+! scope="row" colspan="2" style="text-align: center;"|例のヤツ (Rei no Yatsu, Those Guys)
+|-
+| colspan="2" |
+|-
+! scope="col" style="text-align: center;"|Description
+! scope="col" style="text-align: center;"|Translation
+|-
+|一人だと心細いので、トリオで参戦。<br>一人目が「クマんちゅ」への参加を<br>インターネットで募集して集まった。<br>三人ともけっこうお金持ち。
+|Joined as a trio because they felt insecure alone.<br>The first person recruited the others to join<br>"Kumanchu" on the internet.<br>All three are pretty rich.
+|}
+
+{| class="article-table" border="1" cellpadding="0" cellspacing="0" style="margin:auto;"
+|-
+! scope="row" colspan="2" style="text-align: center;"|インカの偉い人 (Inka no Eraihito, Eminent Inca)
+|-
+| colspan="2" |
+|-
+! scope="col" style="text-align: center;"|Description
+! scope="col" style="text-align: center;"|Translation
+|-
+|古代イン力帝国で偉い人の末商である。<br>という話をおじいちゃんから聞いて、<br>偉い人になった。担ぎ手はバイトで雇った<br>ため、仕事が難である。
+|Became an eminent figure after his grandfather told him he was<br>the descendant of someone highly regarded from the Inca Empire.<br>The ones carrying him were only hired as part-timers,<br>so work is difficult.
+|}
+
+===[[Nyanko Daibōsō]]===
+Those Guys appeared as a regular enemy.
+{| class="article-table" border="1" cellpadding="0" cellspacing="0" style="margin:auto;"
+|-
+|
+|}
+
+===[[Nyanko Defence Force]]===
+Those Guys made a cameo appearance as a small statue on a floating island in one the backgrounds.
+{| class="article-table" border="1" cellpadding="0" cellspacing="0" style="margin:auto;"
+|-
+! scope="row" style="text-align: center;"|Statue of Those Guys
+|-
+|
+|}
+
+===[[Kyoutou Project]]===
+Those Guys appeared as an enemy during the collaboration event.
+{| class="article-table" border="1" cellpadding="0" cellspacing="0" style="margin:auto;"
+|-
+! scope="col" style="text-align: center;"|例のヤツ (Rei no Yatsu, Those Guys)
+|-
+|
+|}
+</div>
+
+{{Gallery|Enemy icon 002}}
+
+==Trivia==
+*Those Guys are a possible reference to [[wikia:gradius:Koitsu, Aitsu, Soitsu and Doitsu|Koitsu, Aitsu, Soitsu and Doitsu]] from the ''[[wikipedia:Parodius|Parodius]]'' series. In addition to being featureless stick figures, Those Guys have a similar Japanese name (Rei no Yatsu) and their Japanese description states that they are too insecure to fight outside of a group, much like how the ''Parodius'' stickmen are only useful in pairs in ''[[wikia:gradius:Yu-Gi-Oh! (series)|Yu-Gi-Oh!]]''.
+**Although Those Guys only appear in groups of three, one short of the four stickmen in ''Parodius'', there is a fourth member of Those Guys who fights alone: [[Trolly Blogger]].
+*They are currently the only enemy to have multiple [[:Category:Colossus Enemies|Colossus]] variants, those being [[Archangel Exiel]] and [[Omens]].
+*They appear in the most levels throughout the game excluding [[Ms. Sign]], even more than [[Doge]].
+*Those Guys placed #1 in [[Year's End Event#Most Defeated 2019|Most Defeated 2019]], [[Year's End Event#Most Appearances 2020|Most Appearances 2020]] and [[Lunar New Year#Top 5 Most Seen Enemies, 2021!|Top 5 Most Seen Enemies, 2021!]].
+*Prior to [[Version 15.1 Update|Version 15.1]], "all of them are quite rich." had its own line after "Surprisingly," in Those Guys' description.
+*Prior to [[Version 16.0 Update|Version 16.0]], Those Guys' description read as follows:
+<pre>Those Guys
+A bunch of wusses who like to gang up.
+Found each other on the internet.
+Surprisingly, all of them are quite rich.</pre>
+
+==Reference==
+*https://battlecats-db.com/enemy/004.html
+
+----
+{{EnemyNav|Snache|Hippoe}}
+----
+
+{{Enemies}}

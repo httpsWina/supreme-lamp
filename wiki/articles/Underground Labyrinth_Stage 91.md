@@ -1,0 +1,45 @@
+---
+title: "Underground Labyrinth/Stage 91"
+source: https://battlecats.miraheze.org/wiki/Underground_Labyrinth/Stage_91
+last_edited: 2025-02-24T15:28:30Z
+categories: ["Underground Labyrinth stages"]
+---
+
+# Underground Labyrinth/Stage 91
+
+{{EnemiesAppearing|Cerberus Kids|Celeboodle|Dober P.D}}
+'''Stage 91''' is the 91st stage in [[Underground Labyrinth]].
+
+{{Stage Info
+|stage name = 
+|stage location = 
+|enemy castle hp = 200,000 HP
+|enemies = {{Magnification|Cerberus Kids|200%
+|Celeboodle|200%}}
+|boss = {{Magnification|Dober P.D|100%}}
+|width = 5,500
+|max enemies = 20
+|star = 1
+|event-chapter = [[Underground Labyrinth]]
+|prev stage = [[Underground Labyrinth/Stage 90|Stage 90]]
+|next stage = [[Underground Labyrinth/Stage 92|Stage 92]]
+}}
+
+==Battleground==
+*5 [[Cerberus Kids]] spawn after 20 seconds<sup>600f</sup>, delay 0.67~1 seconds<sup>20f~30f</sup>.
+*5 [[Cerberus Kids]] spawn after 33.33 seconds<sup>1,000f</sup>, delay 0.67~1 seconds<sup>20f~30f</sup>.
+*5 [[Cerberus Kids]] spawn after 80 seconds<sup>2,400f</sup>, delay 0.67~1 seconds<sup>20f~30f</sup>.
+*5 [[Cerberus Kids]] spawn after 126.67 seconds<sup>3,800f</sup>, delay 0.67~1 seconds<sup>20f~30f</sup>.
+*5 [[Cerberus Kids]] spawn after 173.33 seconds<sup>5,200f</sup>, delay 0.67~1 seconds<sup>20f~30f</sup>.
+*When the base reaches 99% HP:
+**1 [[Dober P.D]] spawns as the boss.
+**Infinite [[Cerberus Kids]] spawn, delay 13.33~16.67 seconds<sup>400f~500f</sup>.
+**Infinite [[Celeboodle]]s spawn, delay 13.33~16.67 seconds<sup>400f~500f</sup>.
+
+==Strategy==
+The Dober is at a low enough magnification for it to not be a problem. If you're really worried, use Wave Immune Labyrinth fodder.
+
+==Reference==
+*https://battlecats-db.com/stage/s33000-91.html
+
+{{SpecialStages List}}

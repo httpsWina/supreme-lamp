@@ -1,0 +1,63 @@
+---
+title: "That Night"
+source: https://battlecats.miraheze.org/wiki/That_Night
+last_edited: 2026-06-09T19:17:53Z
+categories: ["Event Stages", "Jingle Cat Bell Stages", "Monthly Stages"]
+---
+
+# That Night
+
+{{EnemiesAppearing|Doge|Snache|Those Guys|Gory}}
+'''That Night''' is the first stage in [[Jingle Cat Bell (Monthly Event)|Jingle Cat Bell]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 30
+|enemy castle hp = 10,000 HP
+|enemies = {{Magnification|Doge|100%
+|Snache|100%
+|Those Guys|100%
+|Gory|100%}}
+|enemies2 = {{Magnification|Doge|150%
+|Snache|150%
+|Those Guys|150%
+|Gory|150%}}
+|enemies3 = {{Magnification|Doge|200%
+|Snache|200%
+|Those Guys|200%
+|Gory|200%}}
+|enemies4 = {{Magnification|Doge|300%
+|Snache|300%
+|Those Guys|300%
+|Gory|300%}}
+|treasure = - [[Reindeer Fish Cat (Rare Cat)|Reindeer Fish Cat]] (1%, 1 time)
+|XP = 900 XP
+|width = 4,000
+|max enemies = 5
+|star = 4
+|event-chapter = [[Jingle Cat Bell (Monthly Event)|Jingle Cat Bell]]
+|difficulty = ★1
+|prev stage = N/A
+|next stage = [[That Song]]
+}}
+
+==Battleground==
+*Infinite [[Doge]]s spawn, delay 2~8 seconds<sup>60f~240f</sup>.
+*100 [[Snache]]s spawn after 10.67 seconds<sup>320f</sup>, delay 13.33~40 seconds<sup>400f~1,200f</sup>.
+*200 [[Those Guys]] spawn after 13.33 seconds<sup>400f</sup>, delay 20~40 seconds<sup>600f~1,200f</sup>.
+*When the base reaches 70% HP:
+**10 [[Those Guys]] spawn, delay 0.07~4 seconds<sup>2f~120f</sup>.
+**2 [[Gory|Gories]] spawn, delay 0.07~1.33 seconds<sup>2f~40f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Trivia==
+*This was the first stage in the game using the [[:File:Snd005.ogg|Ending Theme]] soundtrack.
+
+==Reference==
+*https://battlecats-db.com/stage/s01010-01.html
+
+{{Monthly}}

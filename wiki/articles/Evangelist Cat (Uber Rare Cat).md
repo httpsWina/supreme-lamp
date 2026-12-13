@@ -1,0 +1,133 @@
+---
+title: "Evangelist Cat (Uber Rare Cat)"
+source: https://battlecats.miraheze.org/wiki/Evangelist_Cat_%28Uber_Rare_Cat%29
+last_edited: 2026-11-12T20:19:53Z
+categories: ["Anti-Aku Cats", "Anti-Alien Cats", "Anti-Angel Cats", "Anti-Dark Cats", "Anti-Floating Cats", "Anti-Red Cats", "Anti-Relic Cats", "Anti-Traitless Cats", "Anti-Zombie Cats", "Area Attack Cats", "Cat Units", "Cats with Freeze ability", "Crowd-Controller-class Cats", "Item Drop Cats", "Serial Code Cats", "Switch Exclusive Content", "Uber Rare Cats", "Unobtainable Content", "User Rank Dump-class Cats"]
+---
+
+# Evangelist Cat (Uber Rare Cat)
+
+{{Unobtainable}}
+{{SwitchExclusive}}
+{{PageBanner|TBCU Filibuster splash.jpg|custom|width=600px}}
+:''For other uses, see [[Filibuster Cat (disambiguation)]].''
+'''Evangelist Cat''' is an [[:Category:Uber Rare Cats|Uber Rare Cat]] that was added in [[Version 2.0 Update#Version 2.0.4 Update|Version 2.0.4]]. In the '''Japanese''' version of the game, it was unlocked via [[Serial Codes|serial codes]] that were found exclusively on [[PONOS Corporation|PONOS]] employee business cards, however, this method no longer works due to this function being removed in [[Version 4.3 Update|Version 4.3]]. In the '''Korean''' version, a time-limited event would give players a 10% chance to obtain said unit. As of now, it is only available in [[The Battle Cats Unite!]] and replaces [[Filibuster Cat X (Special Cat)|Filibuster Cat X]] as it is the clear reward from clearing [[Cats of the Cosmos]]. In [[The Battle Cats Unite!/Patch 1.0.6 Update|Patch 1.0.6]], it was given the ability to target [[:Category:Zombie Enemies|Zombie]] enemies.
+
+{{Cat Info
+|ID = 53
+|rarity = UR
+|name1 = Evangelist Cat
+|name2 = Filibuster Cat
+}}
+
+==Evolution==
+Evolves into '''Filibuster Cat''' at level 10.
+
+==Strategy/Usage==
+Evangelist Cat shares many similarities with the Uber Rare Cat [[Balaluga (Uber Rare Cat)|Balalan Pasalan]], inflicting a guaranteed freeze from long range, having negligible attack and defense power, and recharging extremely slowly. Evangelist Cat has a longer freeze duration, faster movement speed, and a very cheap production cost, but otherwise behaves in a nearly identical manner.
+
+With his ability and weak stats, Evangelist's main purpose is to briefly stop a group of enemies, which is helpful against groups of enemies with high DPS, like Crazed and Awakened enemies, provided you have a serious defense setup. As his stats are so terrible even at level 50, Evangelist needs proper meatshielding to protect him. Due to his long recharging time, it's rare to see a second Evangelist during a battle.
+
+Due to having low survivability and no immunities, it is highly inadvisable to use him against [[:Category:Mini-Wave Enemies|Mini-Wave]], [[:Category:Wave Attack Enemies|Wave]], [[:Category:Mini-Surge Enemies|Mini-Surge]], or [[:Category:Surge Attack Enemies|Surge]] enemies. However, he is mostly safe from all but the longest-reaching ones, due to his insane range of 1,000.
+
+{{Job|Classification = User Rank Dump & Crowd-Controller}}
+
+==Description==
+{{Description
+|Mode = Cat
+|Number = 53
+|Type = [[:Category:Uber Rare Cats|Uber Rare Cat]]
+|Image1 = Uni053 f00.png
+|Image2 = Uni053 c00.png
+|Name1 = Evangelist Cat
+|Desc1 = Unlocked by meeting all the legends.<br>Freezes enemies in place.<br>Summon when you are losing ground.
+|Name2 = Filibuster Cat
+|Desc2 = Uses special powers to interrupt time.<br>Stops the movement of enemies.<br>Summon when you are losing ground.
+}}
+
+==Cost==
+*Chapter 1: 333¢
+*Chapter 2: 499¢
+*Chapter 3: 666¢
+{{Upgrade Cost|RR|max = 60}}
+
+==Stats==
+{{Cat Stats 1.2
+|Normal Name = Evangelist Cat
+|Normal Base HP = 200
+|Normal Base AP = 60
+|Normal Range = 1000
+|Normal Foreswing = 341
+|Normal Attack Cooldown = 799
+|Normal Attack Length = 401
+|Normal Speed = 18
+|Normal KB = 1
+|Normal Cost = 333
+|Normal Recharge = 10000
+|Normal Attack Type = Area
+|Normal Targets = Red,Floating,Dark,Traitless,Angel,Alien,Zombie,Relic,Aku
+|Normal Abilities = {{AbilityIcon|Freeze}} 100% chance to [[Freeze|freeze]] target traits for 150f <sub>5 seconds</sub>
+|Evolved Name = Filibuster Cat
+|Evolved Base HP = 200
+|Evolved Base AP = 60
+|Evolved Range = 1000
+|Evolved Foreswing = 341
+|Evolved Attack Cooldown = 799
+|Evolved Attack Length = 401
+|Evolved Speed = 18
+|Evolved KB = 1
+|Evolved Cost = 333
+|Evolved Recharge = 10000
+|Evolved Attack Type = Area
+|Evolved Targets = Red,Floating,Dark,Traitless,Angel,Alien,Zombie,Relic,Aku
+|Evolved Abilities = {{AbilityIcon|Freeze}} 100% chance to [[Freeze|freeze]] target traits for 150f <sub>5 seconds</sub>
+|Lv.MAX = Lv.60+70
+|Scaling = 20x6,10x2,5x12
+|Orb = false
+|validation = on
+|val-Normal-Health = 200 HP
+|val-Normal-Attack Power = 60 damage<br>(1.58 DPS)
+|val-Normal-Attack Range = 1,000
+|val-Normal-Attack Frequency = 1,140f <sub>38 seconds</sub>
+|val-Normal-Movement Speed = 18
+|val-Normal-Knockback = 1 time
+|val-Normal-Attack Animation = 341f <sup>11.37s</sup><br>(60f <sup>2s</sup> backswing)
+|val-Normal-Recharge Time = 333.33 ~ 324.53 seconds
+|val-Normal-MaxHP = 3,400 HP
+|val-Normal-MaxAttack = 1,020 damage<br>(26.84 DPS)
+|val-Evolved-Health = 3,400 HP
+|val-Evolved-Attack Power = 1,020 damage<br>(26.84 DPS)
+|val-Evolved-Attack Range = 1,000
+|val-Evolved-Attack Frequency = 1,140f <sub>38 seconds</sub>
+|val-Evolved-Movement Speed = 18
+|val-Evolved-Knockback = 1 time
+|val-Evolved-Attack Animation = 341f <sup>11.37s</sup><br>(60f <sup>2s</sup> backswing)
+|val-Evolved-Recharge Time = 333.33 ~ 324.53 seconds
+}}
+
+{{UnitViewer|cat}}
+
+{{Gallery|Uni053 f00}}
+
+==Trivia==
+*Prior to [[Version 2.2 Update#Version 2.2.6 Update|Version 2.2.6]], Evangelist Cat had a 78-second attack rate and a 666.6-second recharge.
+*The "legends" that Evangelist Cat's description mentions are the [[PONOS Corporation|PONOS]] employees who had the serial code on their business cards.
+*Though Evangelist Cat is unobtainable in the English version, he could be unlocked via hacking but lacks an entry in the [[Cat Guide]].
+*Evangelist Cat is one of the cheapest Uber Rare Cats in the game, only being behind [[Koneko (Uber Rare Cat)|Koneko]], [[Metal Maiden Koneko (Uber Rare Cat)|Metal Maiden Koneko]] and the unobtainable unit [[Cheetah Cat (Uber Rare Cat)|Cheetah Cat]].
+*Evangelist Cat and [[PPT48 (Uber Rare Cat)|PPT48]] are the only Uber Rare Cats that have unusual level-up costs.
+*Evangelist Cat's design was used as a base for [[Filibuster Cat X (Special Cat)|Filibuster Cat X]]. The two also have similar roles and abilities, but Evangelist Cat freezes all enemies except for [[:Category:Metal Enemies|Metal]] enemies whereas Filibuster Cat X only freezes [[:Category:Traitless Enemies|Traitless]] enemies.
+*Evangelist Cat is the only non-[[:Category:Special Cats|Special Cat]] to be obtained via serial code. It and [[Giga-Nyan Rex (Uber Rare Cat)|Giga-Nyan Rex]] are also the only legitimately obtainable Uber Rare Cats to not drop from the [[Cat Capsule#Rare Cat Capsules|Rare Cat Capsule]].
+*Evangelist Cat's design is inspired from [[wikia:dragonball:Frieza|Frieza]]'s True Form from ''Dragon Ball Z''. Its attack also references Frieza's [[wikia:dragonball:Death Ball|Death Ball]].
+**Evangelist Cat also bears some resemblance to [[bulbapedia:Mewtwo (Pokémon)|Mewtwo]].
+*Filibuster Cat's goggles resemble the goggles that [[wikipedia:Cyclops (comics)|Cyclops]] wears.
+*In The Battle Cats Unite!, this unit's Normal and Evolved Forms' names are "Filibuster Cat α" and "Filibuster Cat β" respectively.
+*Though it is unlocked via clearing Cats of the Cosmos, it is possible for it to get up to level 40+20 via save file editing in the Nintendo Switch port.
+
+==Reference==
+*https://battlecats-db.com/unit/054.html
+
+----
+{{CatNav|Shaman Cat|Type 10}}
+----
+
+{{Cats}}

@@ -1,0 +1,67 @@
+---
+title: "Princess Punt Joins the Fight! (Hard)"
+source: https://battlecats.miraheze.org/wiki/Princess_Punt_Joins_the_Fight%21_%28Hard%29
+last_edited: 2025-05-16T17:53:18Z
+categories: ["Collaboration Stages", "Princess Punt Sweets", "Timed Score Stages"]
+---
+
+# Princess Punt Joins the Fight! (Hard)
+
+{{EnemiesAppearing|Swordsman (form 1)|Li'l Gau (form 1)|Squire Rel|Kerihime (form 1)}}
+'''Princess Punt Joins the Fight! (Hard)''' is the second stage in [[Princess Punt Sweets Collaboration Event#Princess Punt|Princess Punt]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 50
+|enemy castle hp = 50,000 HP
+|enemies = {{Magnification|Swordsman (form 1)|400%
+|Li'l Gau (form 1)|2,400%
+|Kerihime (form 1)|400%}}
+|boss = {{Magnification|Squire Rel|100%}}
+|enemies2 = {{Magnification|Swordsman (form 1)|600%
+|Li'l Gau (form 1)|3,600%
+|Kerihime (form 1)|600%}}
+|boss2 = {{Magnification|Squire Rel|150%}}
+|enemies3 = {{Magnification|Swordsman (form 1)|800%
+|Li'l Gau (form 1)|4,800%
+|Kerihime (form 1)|800%}}
+|boss3 = {{Magnification|Squire Rel|200%}}
+|enemies4 = {{Magnification|Swordsman (form 1)|1,200%
+|Li'l Gau (form 1)|7,200%
+|Kerihime (form 1)|1,200%}}
+|boss4 = {{Magnification|Squire Rel|300%}}
+|treasure = - [[Cat Princess (Special Cat)|Cat Princess]] (5%, 1 time)
+|score reward = '''7,800''': 20,000 XP<br>
+'''6,700''': 15,000 XP<br>
+'''500''': 10,000 XP
+|XP = 1,500 XP
+|width = 3,600
+|max enemies = 8
+|star = 4
+|event = [[Princess Punt Sweets Collaboration Event]]
+|event-chapter = [[Princess Punt Sweets Collaboration Event#Princess Punt|Princess Punt]]
+|difficulty = ★3
+|prev stage = [[Princess Punt Takes the Stage!]]
+|next stage = [[Princess Punt Has Arrived! (Expert)]]
+}}
+
+==Battleground==
+*Infinite [[Swordsman (form 1) (Enemy)|Swordsmen (form 1)]] spawn after 40 seconds<sup>1,200f</sup>, delay 20~50 seconds<sup>600f~1,500f</sup>.
+*1 [[Li'l Gau (form 1) (Enemy)|Li'l Gau (form 1)]] spawns after 10 seconds<sup>300f</sup>.
+*1 [[Li'l Gau (form 1) (Enemy)|Li'l Gau (form 1)]] spawns after 10 seconds<sup>300f</sup>.
+*Infinite [[Swordsman (form 1) (Enemy)|Swordsmen (form 1)]] spawn, delay 40~60 seconds<sup>1,200f~1,800f</sup>.
+*When the base reaches 99% HP:
+**1 [[Squire Rel]] spawns as the boss.
+**4 [[Li'l Gau (form 1) (Enemy)|Li'l Gaus (form 1)]] spawn, delay 0.07~1 seconds<sup>2f~30f</sup>.
+**1 [[Kerihime (form 1) (Enemy)|Kerihime (form 1)]] spawns.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win. It's also insanely easy to cheese. Princess Punt is very easy to defeat and you should focus on the Li'l Gaus.
+
+==Reference==
+*https://battlecats-db.com/stage/s02002-02.html
+
+{{Princess Punt}}
+{{CollaborationStages List}}

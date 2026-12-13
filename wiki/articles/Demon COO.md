@@ -1,0 +1,55 @@
+---
+title: "Demon COO"
+source: https://battlecats.miraheze.org/wiki/Demon_COO
+last_edited: 2026-11-09T01:28:22Z
+categories: ["Sub-chapter 69 Stages", "Uncanny Legends Stages"]
+---
+
+# Demon COO
+
+{{EnemiesAppearing|Calamary|Dolphina}}
+'''Demon COO''' is the third stage in [[The Devils' Academy]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 190
+|enemy castle hp = 900,000 HP
+|enemies = {{Magnification|Calamary|500%
+|Dolphina|100%}}
+|enemies2 = {{Magnification|Calamary|700%
+|Dolphina|140%}}
+|enemies3 = {{Magnification|Calamary|900%
+|Dolphina|180%}}
+|treasure = - [[Battle Items#Rich Cat|Rich Cat]] +1 (1%, unlimited)
+|XP = 7,220 XP
+|width = 5,000
+|max enemies = 9
+|star = 4
+|sub-chapter = [[The Devils' Academy]]
+|difficulty = ★10
+|prev stage = [[Lonely Goldfish]]
+|next stage = [[Principal's Rebellion]]
+}}
+
+==Battleground==
+*1 [[Calamary]] spawns after 8.33 seconds<sup>250f</sup>.
+*1 [[Calamary]] spawns after 25 seconds<sup>750f</sup>.
+*1 [[Calamary]] spawns after 41.67 seconds<sup>1,250f</sup>.
+*1 [[Calamary]] spawns after 58.33 seconds<sup>1,750f</sup>.
+*1 [[Dolphina]] spawns after 5 seconds<sup>150f</sup>.
+*1 [[Dolphina]] spawns after 16.67 seconds<sup>500f</sup>.
+*1 [[Dolphina]] spawns after 33.33 seconds<sup>1,000f</sup>.
+*1 [[Dolphina]] spawns after 50 seconds<sup>1,500f</sup>.
+*1 [[Dolphina]] spawns after 66.67 seconds<sup>2,000f</sup>.
+
+==Strategy==
+Nearly any [[:Category:Uber Rare Cats|Uber Rare]] or [[:Category:Legend Rare Cats|Legend Rare]] with [[Resistant|Resistance]] against Floating or Alien can pretty much solo this stage, so use them if you have them, just do not summon shorter ranged cats, as they may cause the Dolphinas to hit such unit.
+
+In spite of this, [[Ancient Egg: N108 (Super Rare Cat)|Soap Cat]] completely trivializes this stage; its high speed, short range, and Resistance to Aliens make it so that the Dolphinas will almost never score hits on the slippery fellow, and Calamary's attacks are reduced to nothing more than a mere tickle. Pair this unit with any [[:Category:Rusher-class Cats|Rushers]] at your disposal, and this stage is as good as won.
+
+==Reference==
+*https://battlecats-db.com/stage/s13019-03.html
+
+{{LegendStages}}

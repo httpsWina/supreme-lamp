@@ -1,0 +1,56 @@
+---
+title: "One more thing... (2019)"
+source: https://battlecats.miraheze.org/wiki/One_more_thing..._%282019%29
+last_edited: 2024-09-19T00:51:46Z
+categories: ["BitSummit Stages", "Continuation Stages", "Japanese Exclusive Content"]
+---
+
+# One more thing... (2019)
+
+{{JPExclusive}}
+{{EnemiesAppearing|Glowstick Guys|Fireworks Guys (High-Yield)|Fireworks Guys (Low-Yield)|Doge}}
+'''One more thing...''' is a [[Continuation Stage]] that is only available during the 7th [[Sponsorship BitSummit Memorial!|BitSummit Indie Festival]]. It can be accessed after clearing the stage [[Held in Miyako Messe! (2019)|Held in Miyako Messe!]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = N/A
+|enemy castle hp = 2,000 HP
+|enemies = {{Magnification|Glowstick Guys|100%
+|Fireworks Guys (High-Yield)|100%
+|Fireworks Guys (Low-Yield)|100%}}
+|boss = {{Magnification|Doge|200%}}
+|treasure = Rare Ticket +1 (100%, 1 time)
+|XP = 1,000 XP
+|width = 3,200
+|max enemies = 40
+|star = 1
+|event = [[Sponsorship BitSummit Memorial!|BitSummit Indie Festival]]
+|event-chapter = 協賛BitSummit記念！
+|difficulty = ★1
+|prev stage = [[Held in Miyako Messe! (2019)|Held in Miyako Messe!]]
+|next stage = N/A
+|occurrence = May 31st, 2019 - June 3rd, 2019
+}}
+
+==Battleground==
+*Infinite [[Glowstick Guys]] spawn after 5 seconds<sup>150f</sup>, delay 10~16.67 seconds<sup>300f~500f</sup>.
+*6 [[Glowstick Guys]] spawn after 5.67 seconds<sup>170f</sup>, delay 2~4 seconds<sup>60f~120f</sup>.
+*6 [[Glowstick Guys]] spawn after 7 seconds<sup>210f</sup>, delay 2.67~5.33 seconds<sup>80f~160f</sup>.
+*6 [[Glowstick Guys]] spawn after 9 seconds<sup>270f</sup>, delay 3.33~6.67 seconds<sup>100f~200f</sup>.
+*6 [[Glowstick Guys]] spawn after 11.67 seconds<sup>350f</sup>, delay 4~8 seconds<sup>120f~240f</sup>.
+*6 [[Glowstick Guys]] spawn after 15 seconds<sup>450f</sup>, delay 5~10 seconds<sup>150f~300f</sup>.
+*Infinite [[Fireworks Guys (High-Yield)]] spawn after 6.67 seconds<sup>200f</sup>, delay 10~16.67 seconds<sup>300f~500f</sup>.
+*Infinite [[Fireworks Guys (Low-Yield)]] spawn after 10 seconds<sup>300f</sup>, delay 6.67~13.33 seconds<sup>200f~400f</sup>.
+*When the base reaches 99% HP:
+**1 [[Doge]] spawns as the boss.
+**Infinite [[Glowstick Guys]] spawn, delay 13.33~20 seconds<sup>400f~600f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s01202-ex.html
+
+{{SpecialStages List}}

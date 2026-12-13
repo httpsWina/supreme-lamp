@@ -1,0 +1,66 @@
+---
+title: "Wrath of the Dreamer (Deadly)"
+source: https://battlecats.miraheze.org/wiki/Wrath_of_the_Dreamer_%28Deadly%29
+last_edited: 2026-03-10T23:09:48Z
+categories: ["A Deeper Dream", "Advent Stages", "Awakening Stages", "No Continue Stages", "Restriction Stages"]
+---
+
+# Wrath of the Dreamer (Deadly)
+
+{{EnemiesAppearing|Bore|Wall Doge|Bakoo|Kang Roo}}
+'''Wrath of the Dreamer (Deadly)''' is the first stage in [[A Deeper Dream]]. Completing this stage for the first time will yield a reward of 1,000,000 XP. This is a [[No Continues]] stage.
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 200
+|enemy castle hp = 800,000 HP
+|enemies = {{Magnification|Bore|300%
+|Wall Doge|400%
+|Kang Roo|3,000%}}
+|boss = {{Magnification|Bakoo|100%}}
+|treasure = - 1,000,000 XP (100%, 1 time)
+|restriction = Rarity: Only [[:Category:Normal Cats|Normal]], [[:Category:Rare Cats|Rare]], [[:Category:Uber Rare Cats|Uber Rare]] and [[:Category:Legend Rare Cats|Legend Rare]]<br>
+[[No Continues]]
+|XP = 3,800 XP
+|width = 4,200
+|max enemies = 10
+|star = 1
+|event-chapter = [[A Deeper Dream]]
+|difficulty = ★9
+|prev stage = N/A
+|next stage = [[Revenge of the Dreamer (Merciless)]]
+|require = Complete [[Bombergirl (Deadly)|Deeply Dreaming]]
+}}
+
+==Restrictions==
+Rarity: Only [[:Category:Normal Cats|Normal]], [[:Category:Rare Cats|Rare]], [[:Category:Uber Rare Cats|Uber Rare]] and [[:Category:Legend Rare Cats|Legend Rare]]
+
+==Battleground==
+*1 [[Bore]] spawns after 3.33 seconds<sup>100f</sup>.
+*When the base reaches 99% HP:
+**1 [[Bakoo]] spawns as the boss.
+**2 [[Bore]]s spawn, delay 26.67 seconds<sup>800f</sup>.
+**20 [[Wall Doge]]s spawn, delay 16.67 seconds<sup>500f</sup>.
+**1 [[Kang Roo]] spawns.
+
+==Strategy==
+Since the Bore spawns immediately, you should bring a cheaper Red crowd controller such as [[Witch Cat (Rare Cat)|Enchantress Cat]]. Use some meatshields so you can start a stack of Enchantresses and once the Bore is perma-slowed, you won't need to spawn meatshields. [[Ancient Egg: N101 (Rare Cat)|Courier Cat]] or any other attackers that outrange Bore will easily take down the Bore at this point.
+
+Once Bakoo spawns, you should try to lure the other enemies in order to separate them from Bakoo, since Bakoo has slow movement speed. If you take them out, Bakoo shouldn't be much of a problem because they have a high number of knockbacks, and hopefully won't be able to attack. Alternatively, if you have units with high piercing range, you won't have to kill the other enemies first for you to be able to repeatedly knockback Bakoo.
+
+Alternatively,  if one has [[Evil Cat (Rare Cat)|Gentleman Bros.]], using Biobone or a good research up combo helps perma-freezing bore due to the extreme cheap cost and recharge time giving the chance of stacking LD cats, being a rare version of [[Apple Cat (Super Rare Cat)|ICat]] that can still demolish this stage.
+
+==Walkthrough==
+{{Walkthrough
+|2UMDpU_30WU|Lucas IV|
+}}
+
+==Trivia==
+*Like [[Bombergirl (Deadly)|Bombergirl]], Wrath of the Dreamer's Japanese name, Bakusui Musume (バクスイ娘), is a pun: while the stage's name directly translates to "Deep Sleep Girl", the word ''bakusui'' (deep sleep) also happens to contain the word ''baku'', which can refer to either a [[wikipedia:Malayan tapir|Malayan tapir]], or a [[wikipedia:Baku (mythology)|dream-eating mythical creature]], both of which served as inspirations for [[Bakoo]]'s design.
+
+==Reference==
+*https://battlecats-db.com/stage/s01214-01.html
+
+{{Awakening Stages}}

@@ -1,0 +1,69 @@
+---
+title: "An Unusual Demon"
+source: https://battlecats.miraheze.org/wiki/An_Unusual_Demon
+last_edited: 2026-03-19T03:29:06Z
+categories: ["Collaboration Stages", "Demon Slayer", "Timed Score Stages"]
+---
+
+# An Unusual Demon
+
+{{EnemiesAppearing|One Horn|Demon Doge|Kang Roo|Le'boin}}
+'''An Unusual Demon''' is the third stage in [[Demon Slayer: Kimetsu no Yaiba Collaboration Event#Demon Slayer Corps Final Selection|Demon Slayer Corps Final Selection]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 80
+|enemy castle hp = 50,000 HP
+|enemies = {{Magnification|One Horn|150%
+|Demon Doge|200%
+|Kang Roo|200%}}
+|boss = {{Magnification|Le'boin|200%}}
+|enemies2 = {{Magnification|One Horn|225%
+|Demon Doge|300%
+|Kang Roo|300%}}
+|boss2 = {{Magnification|Le'boin|300%}}
+|enemies3 = {{Magnification|One Horn|300%
+|Demon Doge|400%
+|Kang Roo|400%}}
+|boss3 = {{Magnification|Le'boin|400%}}
+|enemies4 = {{Magnification|One Horn|300%
+|Demon Doge|400%
+|Kang Roo|400%}}
+|boss4 = {{Magnification|Le'boin|400%}}
+|treasure = - [[Tanjiro Cat (Rare Cat)|Tanjiro Cat]] (15%, 1 time)
+|score reward = '''6,600''': 50,000 XP<br>
+'''5,200''': 30,000 XP<br>
+'''500''': 20,000 XP
+|XP = 2,400 XP
+|width = 5,500
+|max enemies = 10
+|star = 4
+|event = [[Demon Slayer: Kimetsu no Yaiba Collaboration Event]]
+|event-chapter = [[Demon Slayer: Kimetsu no Yaiba Collaboration Event#Demon Slayer Corps Final Selection|Demon Slayer Corps Final Selection]]
+|difficulty = ★3
+|prev stage = [[Fight for Life]]
+|next stage = [[Fruits of Training]]
+}}
+
+==Battleground==
+*1 [[One Horn]] spawns after 3.33 seconds<sup>100f</sup>.
+*30 [[Demon Doge]]s spawn after 6.67 seconds<sup>200f</sup>, delay 16.67~23.33 seconds<sup>500f~700f</sup>.
+*4 [[Demon Doge]]s spawn after 33.33 seconds<sup>1,000f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.
+*2 [[Kang Roo]]s spawn after 73.33 seconds<sup>2,200f</sup>, delay 46.67 seconds<sup>1,400f</sup>.
+*1 [[Le'boin]] spawns as the boss after 33.33 seconds<sup>1,000f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Walkthrough==
+{{Walkthrough
+|PJYlGXCUXg0|Novastrala|Starts at 1:02
+}}
+
+==Reference==
+*https://battlecats-db.com/stage/s02263-03.html
+
+{{Demon Slayer}}
+{{CollaborationStages List}}

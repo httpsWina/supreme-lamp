@@ -1,0 +1,90 @@
+---
+title: "Truth in Extremes"
+source: https://battlecats.miraheze.org/wiki/Truth_in_Extremes
+last_edited: 2026-12-11T21:50:38Z
+categories: ["Zero Legends Chapters"]
+---
+
+# Truth in Extremes
+
+'''Truth in Extremes''' (対極にある真実, ''Taikyoku ni Aru Shinjitsu'', '''Truth in Polarity''') is the 7th sub-chapter of [[Zero Legends]], and the 105th sub-chapter overall. It was introduced in [[Version 12.7 Update|Version 12.7]] and is available up to {{2c}} difficulty.
+
+==Difficulty==
+A very interesting sub-chapter in terms of difficulty, as all of the even stages have nearly the same contents as their predecessor. The first two stages are pretty straightforward and can be won with relative ease. The next two are harder and might cause some trouble, while the last two are going to be pretty difficult and will require a decent strategy to be done. Though the stages are very similar, at the same time, they are very different. For example, [[Blessings in Sand]] and [[Misfortune in Sand]], though having similar names, are vastly different. Blessings in Sand contains [[King Wahwah]], a high-range knockbacking advent boss, while Misfortune in Sand features a [[Mr. Puffington]] stage with an added [[Puffsley's Comet]] to make things interesting.
+{{LegendDiff|120}}
+
+==New Features==
+This sub-chapter introduces five enemies to Zero Legends:
+*[[Le'mammoth]]: A very tanky event variant of [[Le'boin]] that deals heavy damage, moves faster and has 100% chance to generate a level 3 [[Wave Attack]].
+*[[Cosmic Cyclone]]: An [[:Category:Alien Enemies|Alien]]/[[:Category:Floating Enemies|Floating]] enemy with above-average range, lots of health and high DPS. It has a 10% chance to weaken units for 10 seconds and strengthens by 200% at 30% health.
+*[[Mini Angel Cyclone]]: A smaller but extremely fast variant of [[Divine Cyclone]] that deals relatively low damage for a [[:Category:Cyclones|Cyclone]] but has a 25% chance to generate a level 1 [[Mini-Surge]]; considering her crazy fast attack rate, this will result in the area in front of her being constantly flooded with Mini-Surges. Her health is fairly high, but more so is her amount of knockbacks, which will make her hard to hit for slow attackers, but easy to fend off.
+*[[King Wahwah]]: The [[:Category:Advent Bosses|Advent Boss]] of [[N-1 Grand Prix (Deadly)|King Wahwah's Revenge]], this [[:Category:Traitless Enemies|Traitless]] enemy does moderate damage split into three evenly spaced multi-hits, each of which cause knockback. He stands at 600, but his Omni Strike hits up to 1000. Though he has a million health, he is relatively slow and has a whopping 25 knockbacks, so he's easy to ward off if you're able to get to him.
+*[[Puffsley's Comet]]: The Advent Boss of [[Puffer Planet (Merciless)|Puffer Planet]] is a souped-up Alien version of [[Mr. Puffington]]. He has below-average health for an Advent Boss, but does extreme damage and, despite standing at 200 range, his Omni Strikes hit up to 500. He sits still for a while after each attack, but will immediately attack again if knocked back, punishing an overaggressive approach. Luring this enemy is not a good idea.
+
+==List of Stages==
+{| class="article-table"
+! rowspan="2" scope="row" |
+! rowspan="2" scope="col" | 
+! rowspan="2" scope="col" | 
+! colspan="2" scope="col" style="text-align: center; min-width: 210px; line-height: 20px;" |'''Difficulty'''<br>{{Stars|1024}}
+|-
+! scope="col" | Translation
+! scope="col" | Energy
+|-
+! scope="row" | Stage 1
+| 
+| 
+| Giant Elephant of the Raging Plain
+| 200 {{EnergyIcon}}
+|-
+! scope="row" | Stage 2
+| 
+| 
+| Virtual Image of the Quiet Plain
+| 200 {{EnergyIcon}}
+|-
+! scope="row" | Stage 3
+| 
+| 
+| Face Cave King
+| 210 {{EnergyIcon}}
+|-
+! scope="row" | Stage 4
+| 
+| 
+| Beast Cave King
+| 210 {{EnergyIcon}}
+|-
+! scope="row" | Stage 5
+| 
+| 
+| The Blessed One Ruling Over Pebbles
+| 220 {{EnergyIcon}}
+|-
+! scope="row" | Stage 6
+| 
+| 
+| The Unfortunate One Ruling Over Pebbles
+| 220 {{EnergyIcon}}
+|}
+
+{{MaterialRates|33|0|0|0|0|0|0|0|0|9|9|9|0|18|13|9|0|hidenormal=}}
+
+{{MaterialDrops|1|1.25|1.5|1.5|4|4|4|4|4|4|4|4|crowns=1|stages=6}}
+
+==Trivia==
+*Every even-numbered stage is a copy of the stage before it, except the main threat is different.
+*The Japanese names of Furious Field and Mirage Meadow are puns. Both have the word ''kyozō'' in their names, but written with different kanji to form different meanings. Furious Field spells ''kyozō'' as 巨象, meaning "[[Le'mammoth|giant elephant]]", whereas Mirage Meadow uses 虚像, referring to a [[wikipedia:Virtual image|virtual image]].
+*[[Crag of Monte Cristo]] and [[Beast of Monte Cristo]] are references to the novel [[wikipedia:The Count of Monte Cristo|''The Count of Monte Cristo'']]. Within this context, [[THE FOLIVOREAN]] in Beast of Monte Cristo may represent the [[wikia:gankutsuou:The Count of Monte Cristo (character)|titular count]] of the anime ''[[wikipedia:Gankutsuou: The Count of Monte Cristo|Gankutsuou: The Count of Monte Cristo]]'', who turned blue after being demonically possessed by [[wikia:gankutsuou:The King of the Cavern|The King of the Cavern]]. Witch explains why [[King Wahwah]] is in [[Blessings in Sand]].
+*[[Puffsley's Comet]] and [[Mr. Puffington]] are in [[Misfortune in Sand]] for the sake of a pun that was lost in translation. In Japanese, the stage's name is Sareki o Gyūjiru Fugū na Mono (砂礫を牛耳る不遇な者, "The Unfortunate One Ruling Over Pebbles"); the joke is that 不遇 ''fugū'' (misfortune) sounds almost like 河豚 ''fugu'' (pufferfish). Misfortune also links with Greed the sin of [[Puffsley's  Comet]]. That gives us the reasoning of why it has this word.
+
+==Reference==
+*https://battlecats-db.com/stage/s34006.html
+
+----
+<p style="text-align:center;">[[:Category:Zero Legends Chapters|Zero Legends Chapters]]:</p>
+
+<p style="text-align:center;">'''[[Cats of a Common Sea|&lt;&lt; Cats of a Common Sea]] | [[Demon of Deciliter Bay|Demon of Deciliter Bay &gt;&gt;]]'''</p>
+----
+
+{{LegendStages}}

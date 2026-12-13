@@ -1,0 +1,55 @@
+---
+title: "NEO Best of the Best (Gacha Event)"
+source: https://battlecats.miraheze.org/wiki/NEO_Best_of_the_Best_%28Gacha_Event%29
+last_edited: 2026-12-09T09:46:37Z
+categories: ["Event", "Gacha Event"]
+---
+
+# NEO Best of the Best (Gacha Event)
+
+{{PageBanner|Gatya bnr1090 en.png|gacha}}
+'''NEO Best of the Best''' (極選抜祭レアガチャ, ''Goku Senbatsusai Gacha'', '''Extreme Selection Festival Gacha''') is a [[Cat Capsule|Rare Cat Capsule]] event introduced in [[Version 8.7 Update|Version 8.7]]. There are multiple iterations of this set, each featuring different units. This page shows the most recent version of this gacha.
+
+==Chances==
+{{GachaChances
+|UberChance = 5%
+|SuperChance = 25%
+|RareChance = 70%
+}}
+
+==Event==
+{| class="gacha-table" cellpadding="0" cellspacing="4"
+|-
+| class="gacha-table-heading" style="background-color: var(--gacha-rarity-ur);" | ▼Uber Rare Units (Limited)
+|-
+{{GachaDescription|Li'l Valkyrie Dark|Kasli the Bane}}
+|-
+| class="gacha-table-heading" style="background-color: var(--gacha-rarity-ur);" | ▼Uber Super Rare
+|-
+{{GachaDescription|Princess Kaguya|Kalisa|Catman|Thunder God Zeus|Graveflower Verbena|Mizli|Mighty Thermae D-Lux|Amakusa Shiro|Kaoluga|Dynasaurus Cat|Vornado}}
+|-
+| class="gacha-table-heading" style="background-color: var(--gacha-rarity-sr);" | ▼Super Rare
+|-
+{{GachaDescription|Good-Luck Ebisu}}
+|-
+{{GachaList|Bodhisattva Cat|Delinquent Cat|Hip Hop Cat|Kotatsu Cat|Nerd Cat|Swimmer Cat|Apple Cat|Bath Cat|Sushi Cat|Juliet Cat|Weightlifter Cat|Figure Skating Cats|Cat Toaster|Surfer Cat|Vaulter Cat|Fencer Cat|Nymph Cat}}
+|-
+| class="gacha-table-heading" style="background-color: var(--gacha-rarity-rr);" | ▼Rare
+|-
+{{GachaList|Pogo Cat|Wheel Cat|Salon Cat|Jurassic Cat|Viking Cat|Pirate Cat|Thief Cat|Bishop Cat|Fortune Teller Cat|Shaman Cat|Witch Cat|Archer Cat|Swordsman Cat|Cat Gunslinger|Stilts Cat|Tin Cat|Rocker Cat|Mer-Cat|Psychocat|Onmyoji Cat|Gardener Cat|Welterweight Cat|Rover Cat|Matador Cat|Wushu Cat}}
+|}
+
+==See Also==
+*[[NEO Best of the Best (Gacha Event)/5 Year Special|5 Year Special]]
+*[[NEO Best of the Best (Gacha Event)/6 Year Special|6 Year Special]]
+*[[NEO Best of the Best (Gacha Event)/7 Year Special|7 Year Special]]
+*[[NEO Best of the Best (Gacha Event)/8 Year Special|8 Year Special]]
+*[[NEO Best of the Best (Gacha Event)/9 Year Special|9 Year Special]]
+*[[NEO Best of the Best (Gacha Event)/10 Year Special|10 Year Special]]
+*[[NEO Best of the Best (Gacha Event)/11 Year Special|11 Year Special]]
+*[[NEO Best of the Best (Gacha Event)/12 Year Special|12 Year Special]]
+*[[NEO Best of the Best (Gacha Event)/Lunar New Year 2026|Lunar New Year 2026]]
+
+{{Gallery|Gatya btn39}}
+
+{{Gacha Events}}

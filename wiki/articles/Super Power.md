@@ -1,0 +1,64 @@
+---
+title: "Super Power"
+source: https://battlecats.miraheze.org/wiki/Super_Power
+last_edited: 2025-10-10T00:20:41Z
+categories: ["Articles needing strategies", "Collaboration Stages", "English Exclusive Content", "Timed Score Stages", "Tower of Saviors"]
+---
+
+# Super Power
+
+{{ENExclusive}}
+{{StrategyNeeded}}
+{{EnemiesAppearing|Baa Baa|Jackie Peng|B.B.Bunny|Pigge|Madhead}}
+'''Super Power''' is the third stage in [[Tower of Saviors Collaboration Event#Battle with Madhead!|Battle with Madhead!]]
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 90
+|enemy castle hp = 90,000 HP
+|enemies = {{Magnification|Baa Baa|400%
+|Jackie Peng|400%
+|B.B.Bunny|400%
+|Pigge|400%
+|Madhead|100%}}
+|enemies2 = {{Magnification|Baa Baa|600%
+|Jackie Peng|600%
+|B.B.Bunny|600%
+|Pigge|600%
+|Madhead|150%}}
+|enemies3 = {{Magnification|Baa Baa|800%
+|Jackie Peng|800%
+|B.B.Bunny|800%
+|Pigge|800%
+|Madhead|200%}}
+|treasure = - [[Madhead (Rare Cat)|Madhead]] (15%, 1 time)
+|score reward = '''7,400''': 100,000 XP<br>
+'''6,500''': 50,000 XP<br>
+'''500''': 20,000 XP
+|XP = 9,900 XP
+|width = 4,500
+|max enemies = 15
+|star = 3
+|event = [[Tower of Saviors Collaboration Event]]
+|event-chapter = [[Tower of Saviors Collaboration Event#Battle with Madhead!|Battle with Madhead!]]
+|difficulty = ★4
+|prev stage = [[Complete Power]]
+|next stage = [[Perfect Power]]
+}}
+
+==Battleground==
+*3 [[Baa Baa]]s spawn, delay 13.33~20 seconds<sup>400f~600f</sup>.
+*2 [[Jackie Peng]]s spawn after 10 seconds<sup>300f</sup>, delay 6.67~13.33 seconds<sup>200f~400f</sup>.
+*Infinite [[B.B.Bunny|B.B.Bunnies]] spawn after 33.33 seconds<sup>1,000f</sup>, delay 10~20 seconds<sup>300f~600f</sup>.
+*3 [[Pigge]]s spawn after 40 seconds<sup>1,200f</sup>, delay 6.67~13.33 seconds<sup>200f~400f</sup>.
+*1 [[Madhead (Enemy)|Madhead]] spawns after 13.33 seconds<sup>400f</sup>.
+*3 [[Madhead (Enemy)|Madheads]] spawn after 33.33 seconds<sup>1,000f</sup>, delay 6.67~10 seconds<sup>200f~300f</sup>.
+*5 [[Madhead (Enemy)|Madheads]] spawn after 66.67 seconds<sup>2,000f</sup>, delay 3.33~6.67 seconds<sup>100f~200f</sup>.
+
+==Strategy==
+-
+
+{{Tower of Saviors}}
+{{CollaborationStages List}}

@@ -1,0 +1,54 @@
+---
+title: "Dark Clouds Rising"
+source: https://battlecats.miraheze.org/wiki/Dark_Clouds_Rising
+last_edited: 2026-12-04T20:54:48Z
+categories: ["Articles needing strategies", "Event Stages", "No Continue Stages", "Stages with Base Barriers"]
+---
+
+# Dark Clouds Rising
+
+{{StrategyNeeded}}
+{{EnemiesAppearing|B.B.Bunny|Sir Seal|One Horn|Mysterious Calamity|St. Pigge the 2nd}}
+'''Dark Clouds Rising''' is the second stage in [[Anniversary/11th Year#Calamity in Doge Kingdom|Calamity in Doge Kingdom]]. This is a [[No Continues]] stage.
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 100
+|enemy castle hp = 170,000 HP
+|enemies = {{Magnification|B.B.Bunny|800%
+|Sir Seal|800%
+|One Horn|800%
+|St. Pigge the 2nd|400%}}
+|boss = {{Magnification|Mysterious Calamity|150%}}
+|treasure = - [[Cat Capsule#Rare Capsule|Rare Ticket]] +1 (100%, 1 time)
+|restriction = [[No Continues]]
+|XP = 3,000 XP
+|width = 5,200
+|max enemies = 15
+|star = 1
+|event-chapter = [[Anniversary/11th Year#Calamity in Doge Kingdom|Calamity in Doge Kingdom]]
+|difficulty = ★6
+|prev stage = [[Impending Calamity]]
+|next stage = [[Decaying Town]]
+}}
+
+==Battleground==
+*The enemy base is protected by a [[Base Barrier]] until the boss is defeated.
+*20 [[B.B.Bunny|B.B.Bunnies]] spawn after 2 seconds<sup>60f</sup>, delay 10~16.67 seconds<sup>300f~500f</sup>.
+*3 [[Sir Seal]]s spawn after 3.33 seconds<sup>100f</sup>, delay 60~66.67 seconds<sup>1,800f~2,000f</sup>.
+*1 [[One Horn]] spawns after 5.33 seconds<sup>160f</sup>.
+*1 [[Mysterious Calamity]] spawns as the boss after 26.67 seconds<sup>800f</sup>.
+*1 [[Sir Seal]] spawns after 23.33 seconds<sup>700f</sup>.
+*Infinite [[B.B.Bunny|B.B.Bunnies]] spawn after 40 seconds<sup>1,200f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+*5 [[B.B.Bunny|B.B.Bunnies]] spawn after 86.67 seconds<sup>2,600f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.
+*1 [[St. Pigge the 2nd]] spawns after 106.67 seconds<sup>3,200f</sup>.
+
+==Strategy==
+A level 30 [[Ancient Egg: N101 (Rare Cat)|Courier Cat]] can actually handle the red enemies in this stage quite well. [[Swimmer Cat (Super Rare Cat)|Butterfly Cat]], being an [[:Category:Anti-Floating Cats|anti-Floating]] unit with [[Massive Damage]] can deal ample damage to Mysterious Calamity, especially when [[True Form]]ed. With 2 or 3 decently-levelled meatshields&mdash;specifically anti-red & Floating ones&mdash;this stage should be easy.
+
+==Reference==
+*https://battlecats-db.com/stage/s01369-02.html
+
+{{Anniversary}}

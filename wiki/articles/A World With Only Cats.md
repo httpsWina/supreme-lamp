@@ -1,0 +1,52 @@
+---
+title: "A World With Only Cats"
+source: https://battlecats.miraheze.org/wiki/A_World_With_Only_Cats
+last_edited: 2024-09-19T01:09:47Z
+categories: ["Cat Busters", "Collaboration Stages", "Japanese Exclusive Content"]
+---
+
+# A World With Only Cats
+
+{{JPExclusive}}
+{{EnemiesAppearing|Snache|Doge|Those Guys|Neko Hakase}}
+'''A World With Only Cats''' is the first stage in [[Cat Busters Collaboration Event#List of Levels|Cat Busters Charge!]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 20
+|enemy castle hp = 3,000 HP
+|enemies = {{Magnification|Snache|100%
+|Doge|100%
+|Those Guys|100%}}
+|boss = {{Magnification|Neko Hakase|10%}}
+|treasure = - 50,000 XP (100%, 1 time)
+|XP = 600 XP
+|width = 3,600
+|max enemies = 6
+|star = 1
+|event = [[Cat Busters Collaboration Event]]
+|event-chapter = [[Cat Busters Collaboration Event#Charge! Cat Busters|Charge! Cat Busters]]
+|difficulty = ★1
+|prev stage = N/A
+|next stage = [[Stolen Time Machine]]
+}}
+
+==Battleground==
+*5 [[Snache]]s spawn after 16.67 seconds<sup>500f</sup>, delay 10~16.67 seconds<sup>300f~500f</sup>.
+*3 [[Doge]]s spawn after 26.67 seconds<sup>800f</sup>, delay 16.67~20 seconds<sup>500f~600f</sup>.
+*1 [[Those Guys]] spawns after 46.67 seconds<sup>1,400f</sup>.
+*When the base reaches 90% HP:
+**1 [[Neko Hakase (Enemy)|Neko Hakase]] spawns as the boss.
+**8 [[Snache]]s spawn, delay 16.67~23.33 seconds<sup>500f~700f</sup>.
+**Infinite [[Doge]]s spawn, delay 20~26.67 seconds<sup>600f~800f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s02036-01.html
+
+{{Cat Busters}}
+{{CollaborationStages List}}

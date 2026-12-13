@@ -1,0 +1,185 @@
+---
+title: "Mystery Girl Yuki (Uber Rare Cat)"
+source: https://battlecats.miraheze.org/wiki/Mystery_Girl_Yuki_%28Uber_Rare_Cat%29
+last_edited: 2026-11-26T18:47:27Z
+categories: ["Anti-Floating Cats", "Area Attack Cats", "Backliner-class Cats", "Cat Units", "Cats evolving using Epic Catfruit", "Cats evolving using Green Catfruit", "Cats evolving using Yellow Catfruit", "Cats requiring Catfruits for True Form", "Cats with Attack Buff Talent", "Cats with Cost Down Talent", "Cats with Defense Buff Talent", "Cats with Knockback ability", "Cats with Massive Damage ability", "Cats with Talents", "Cats with Weaken Immunity", "Collaboration Event Cats", "Gacha Cats", "Nuker-class Cats", "Resist Toxic Cats", "Shoumetsu Toshi", "Uber Rare Cats", "Unobtainable Content"]
+---
+
+# Mystery Girl Yuki (Uber Rare Cat)
+
+{{Unobtainable}}
+:''This article is about the Cat Unit. For the enemy, see [[Yuki (Enemy)]].''
+'''Mystery Girl Yuki''' is an [[:Category:Uber Rare Cats|Uber Rare Cat]] that could be unlocked by playing the [[Cat Capsule#Rare Capsule|Rare Capsule]] during the [[Shoumetsu Toshi Collaboration Event]]. She was added in [[Version 3.6 Update|Version 3.6]]. [[True Form]] added in [[Version 7.1 Update|Version 7.1]] grants [[Immune to Weaken|Weaken Immunity]], a faster attack rate, and longer range. [[Talents]] were added in [[Version 12.3 Update|Version 12.3]].
+
+{{Cat Info
+|ID = 180
+|rarity = UR
+|name1 = Mystery Girl Yuki
+|name2 = Mystery Yuki & Cat
+|name3 = Mystery Catgirl Yuki
+}}
+
+==Evolution==
+Evolves into '''Mystery Yuki & Cat''' at level 10.
+
+Evolves into '''Mystery Catgirl Yuki''' at level 30 using [[Catfruit]] and XP.
+
+==Strategy/Usage==
+Due to her high damage and decent range, she does well against Floating enemies such as [[Teacher Bun Bun]] and [[The Face]] (or pretty much any Bun Bun or Face variant).
+
+==='''True Form'''===
+Mystery Catgirl Yuki gains a few improvements in her True Form, which are [[Immune to Weaken|Weaken Immunity]], 30 more range and a 1.67 second reduction to her foreswing.
+
+Starting off with range, we find that it is useless for Floating Enemies since no Floatings have a range/[[Omni Strike]] that reaches up to 430-459 range; however, many general enemies have 450 range or under ([[THE SLOTH]] and [[Master A.]], for example), so this greatly improves her performance as a generalist. Next up is Weaken Immunity. The only floating enemies that [[Weaken]] are [[Calamary]] and [[Cli-One]], so this is beneficial in that regard. Finally, the 1.67s reduction to foreswing. This is very good, as it slightly increases Yuki's DPS by allowing her to attack faster, but that's all it does.
+
+In summary, while this True Form doesn't majorly change this unit, it does improve expand upon her generalist and specialist niches. Considering the light Catfruit cost compared to other Ubers, it is recommended to get this.
+
+==='''Talents'''===
+Mysterious Catgirl Yuki's Talents are frankly terrible. [[Knockback]] is hardly beneficial in any scenario given Yuki's status as a nuker and long TBA, not to mention the fact that the activation rate only goes up to 50%. [[Special Abilities#Resist|Resist Toxic]] is irrelevant since she has more than enough range to prevent any Toxic attack from reaching her in the first place, and her effective HP is already so low that she wouldn't be able to tank one regardless. Cost Down only makes her 450¢ cheaper, which is just not worth the 175 NP price tag.
+
+Attack Up is therefore her most worthwhile talent. (However, if you happen to own [[Windy (Uber Rare Cat)|Divine Windy α]], it is generally recommended to invest this NP into her instead.)
+
+==='''Orb'''===
+Mystery Catgirl Yuki benefits from the Strengthen Orb or the Floating Massive Damage Orb, although a Toxic Resist Orb also helps her out a lot against [[Gobble]], but it's not recommended compared to the previous options.
+
+{{Job|Classification = Nuker & Backliner}}
+
+==Description==
+{{Description
+|Mode = Cat
+|Number = 180
+|Type = [[:Category:Uber Rare Cats|Uber Rare Cat]]
+|Image1 = Uni180 f00.png
+|Image2 = Uni180 c00.png
+|Image3 = Uni180 s00.png
+|Name1 = Mystery Girl Yuki
+|Desc1 = Mysteriously reappeared after being lost in<br>the city's destruction, with strange new powers...<br>Massive Area damage to Floating enemies.
+|Name2 = Mystery Yuki & Cat
+|Desc2 = Enigmatic girl with the power to call forth<br>souls (with some help from the Cat).<br>Massive Area damage to Floating enemies.
+|Name3 = Mystery Catgirl Yuki
+|Desc3 = Since growing cat ears to better speak with<br>Cats, her soul communion has also improved?<br>Massive Area damage to Floating enemies.
+}}
+
+==Cost==
+*Chapter 1: 2,880¢
+*Chapter 2: 4,320¢
+*Chapter 3: 5,760¢
+{{Upgrade Cost|UR}}
+
+==Stats==
+{{Cat Stats 1.2
+|Normal Name = Mystery Girl Yuki
+|Normal Base HP = 1220
+|Normal Base AP = 1265
+|Normal Range = 430
+|Normal Foreswing = 43
+|Normal Attack Cooldown = 277
+|Normal Attack Length = 101
+|Normal Speed = 9
+|Normal KB = 5
+|Normal Cost = 2880
+|Normal Recharge = 3400
+|Normal Attack Type = Area
+|Normal Targets = Floating
+|Normal Abilities = {{AbilityIcon|Massive Damage}} Deals [[Massive Damage|massive damage]] to target traits
+|Evolved Name = Mystery Yuki & Cat
+|Evolved Base HP = 2450
+|Evolved Base AP = 2530
+|Evolved Range = 430
+|Evolved Foreswing = 43
+|Evolved Attack Cooldown = 277
+|Evolved Attack Length = 101
+|Evolved Speed = 9
+|Evolved KB = 5
+|Evolved Cost = 2880
+|Evolved Recharge = 3400
+|Evolved Attack Type = Area
+|Evolved Targets = Floating
+|Evolved Abilities = {{AbilityIcon|Massive Damage}} Deals [[Massive Damage|massive damage]] to target traits
+|True Name = Mystery Catgirl Yuki
+|True Base HP = 2450
+|True Base AP = 2530
+|True Range = 460
+|True Foreswing = 43
+|True Attack Cooldown = 227
+|True Attack Length = 101
+|True Speed = 9
+|True KB = 5
+|True Cost = 2880
+|True Recharge = 3400
+|True Attack Type = Area
+|True Targets = Floating
+|True Abilities = {{AbilityIcon|Massive Damage}} Deals [[Massive Damage|massive damage]] to target traits<br>
+{{AbilityIcon|Immune to Weaken}} [[Immune to Weaken]]
+|Lv.MAX = Lv.60+70
+|Scaling = 20x6,10x2,5x12
+|Orb = true
+|validation = on
+|val-Normal-Health = 1,220 HP
+|val-Normal-Attack Power = 1,265 damage<br>(118.59 DPS)
+|val-Normal-Attack Range = 430
+|val-Normal-Attack Frequency = 320f <sub>10.67 seconds</sub>
+|val-Normal-Movement Speed = 9
+|val-Normal-Knockback = 5 times
+|val-Normal-Attack Animation = 43f <sup>1.43s</sup><br>(58f <sup>1.93s</sup> backswing)
+|val-Normal-Recharge Time = 113.33 ~ 104.53 seconds
+|val-Normal-MaxHP = 20,740 HP
+|val-Normal-MaxAttack = 21,505 damage<br>(2,016.09 DPS)
+|val-Evolved-Health = 41,650 HP
+|val-Evolved-Attack Power = 43,010 damage<br>(4,032.19 DPS)
+|val-Evolved-Attack Range = 430
+|val-Evolved-Attack Frequency = 320f <sub>10.67 seconds</sub>
+|val-Evolved-Movement Speed = 9
+|val-Evolved-Knockback = 5 times
+|val-Evolved-Attack Animation = 43f <sup>1.43s</sup><br>(58f <sup>1.93s</sup> backswing)
+|val-Evolved-Recharge Time = 113.33 ~ 104.53 seconds
+|val-True-Health = 41,650 HP
+|val-True-Attack Power = 43,010 damage<br>(4,778.89 DPS)
+|val-True-Attack Range = 460
+|val-True-Attack Frequency = 270f <sub>9 seconds</sub>
+|val-True-Movement Speed = 9
+|val-True-Knockback = 5 times
+|val-True-Attack Animation = 43f <sup>1.43s</sup><br>(58f <sup>1.93s</sup> backswing)
+|val-True-Recharge Time = 113.33 ~ 104.53 seconds
+}}
+
+==Catfruit Evolution==
+{{Catfruit Evolution
+|Evolved Name = Mystery Yuki & Cat
+|Evolved Image = Uni180 c00.png
+|True Name = Mystery Catgirl Yuki
+|True Image = Uni180 s00.png
+|True Description = True Form evolution increases Attack<br>Range and Attack Speed! Plus, gains<br>the Immune to Weaken ability!
+|Catfruit1 = GreenFruit
+|Catfruit2 = YellowFruit
+|Catfruit3 = EpicFruit
+|Quantity Catfruit1 = x3
+|Quantity Catfruit2 = x3
+|Quantity Catfruit3 = x1
+|Quantity XP = 1,000,000
+}}
+
+==Talents==
+*'''[[Knockback|Knockback]]''': Adds a 23% chance to knockback, improves by 3% per level up to 50% (Total Cost: 235 NP)
+*'''[[Special Abilities#Resist|Resist Toxic]]''': Reduces toxic damage by 5% per level up to 50% (Total Cost: 175 NP)
+*'''[[Special Abilities#Stat Enhancements|Cost Down]]''': Reduces cost by 30/45/60¢ per level up to 300/450/600¢ (Total Cost: 175 NP)
+*'''[[Special Abilities#Stat Enhancements|HP Buff]]''': Upgrades health by 2% per level up to 20% (Total Cost: 175 NP)
+*'''[[Special Abilities#Stat Enhancements|Attack Buff]]''': Upgrades attack power by 2% per level up to 20% (Total Cost: 175 NP)
+
+{{UnitViewer|cat}}
+
+{{Gallery|Uni180 f00}}
+
+==Trivia==
+*[[Version 5.1 Update|Version 5.1]] increased her Normal Form's base health from 770 to 1,220 and base attack from 1,045 to 1,265, and increased her Evolved Form's base health from 1,450 to 2,450 and base attack from 2,130 to 2,530. Both forms received a range buff from 415 to 430.
+*This is the second cat unit whose attack animation includes an enemy unit, the first being [[Apple Cat (Super Rare Cat)|Face Cat]].
+
+==Reference==
+*https://battlecats-db.com/unit/181.html
+
+----
+{{CatNav|Takuya & Yuki|Yuki Cat}}
+----
+
+{{Shoumetsu Toshi}}
+{{Cats}}

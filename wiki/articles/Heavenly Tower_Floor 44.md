@@ -1,0 +1,63 @@
+---
+title: "Heavenly Tower/Floor 44"
+source: https://battlecats.miraheze.org/wiki/Heavenly_Tower/Floor_44
+last_edited: 2026-12-11T18:06:48Z
+categories: ["Heavenly Tower Floors", "No Continue Stages"]
+---
+
+# Heavenly Tower/Floor 44
+
+{{EnemiesAppearing|Cruel Angel Clionel|Hannya|Doge Dark|Gory Dark}}
+:''Not to be confused with the [[Infernal Tower]] version of [[Infernal Tower/Floor 44|Floor 44]].''
+'''Floor 44''' is the 44th floor of [[Heavenly Tower]]. This is a [[No Continues]] stage.
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 200
+|enemy castle hp = 1,000,000 HP
+|enemies = {{Magnification|Hannya|100%
+|Doge Dark|1,000%
+|Gory Dark|250%}}
+|boss = {{Magnification|Cruel Angel Clionel|100%}}
+|treasure = - [[Catseye]] [Rare] +5 (100%, 1 time)
+|restriction = [[No Continues]]
+|XP = 3,800 XP
+|width = 4,500
+|max enemies = 10
+|star = 1
+|event-chapter = [[Heavenly Tower]]
+|difficulty = ★11
+|prev stage = [[Heavenly Tower/Floor 43|Floor 43]]
+|next stage = [[Heavenly Tower/Floor 45|Floor 45]]
+}}
+
+==Battleground==
+*1 [[Cruel Angel Clionel]] spawns as the boss after 5 seconds<sup>150f</sup>.
+*1 [[Hannya]] spawns after 10 seconds<sup>300f</sup>.
+*Infinite [[Doge Dark]]s spawn after 20 seconds<sup>600f</sup>, delay 20~40 seconds<sup>600f~1,200f</sup>.
+*2 [[Gory Dark]]s spawn after 40 seconds<sup>1,200f</sup>, delay 40 seconds<sup>1,200f</sup>.
+*4 [[Gory Dark]]s spawn after 120 seconds<sup>3,600f</sup>, delay 30 seconds<sup>900f</sup>.
+
+==Strategy==
+Cruel Angel Clionel and Hannya are a deadly combo, with Hannya attacking cats within Clionel's blindspot and weakening anything that survives. However, [[Sushi Cat (Super Rare Cat)|Roe Cat]] can be used to stall the duo, fitting within Clionel's blindspot and tanking lots of damage from Hannya, though dying quickly to the Doge Darks and Gory Darks. If you happen to have her, [[Rei Ayanami (???) (Super Rare Cat)|Rei Ayanami (???)]] may be more useful than Roe, who tanks damage from the peons much better but takes a bit more damage from Hannya.
+
+Rushers such as [[Express Cat (Super Rare Cat)|Bullet Train Cat]] can be used to deal with the peons, but may not be enough, with Anti-Dark units such as [[Teacher BearCat (Rare Cat)|Assassin BearCat]] or [[Weightlifter Cat (Super Rare Cat)|Pizza Cat]] being useful for clean-up. It is worth mentioning that Bullet Train, when true formed at level 50, is capable of one-shotting Doge Dark with any Attack Up combo. [[Sanada Yukimura (Uber Rare Cat)|Immortal Yukimura]] is especially useful, one-shotting the Gories, and being able to deal good damage to Hannya, do note though, Yukimura will not be able to survive a hit from Hannya or Clionel.
+
+==='''Recommended Units'''===
+* [[Sushi Cat (Super Rare Cat)|Roe Cat]]: Able to stall both Hannya and Clionel effectively, but dies easily to the [[:Category:Dark Enemies|Dark]] peons. Paired with attackers such as Bullet Train Cat or Pizza Cat, Roe Cat becomes the baseline of your defense. However, the absence of attackers to eliminate the peons can prove to be fatal.
+* [[Weightlifter Cat (Super Rare Cat)|Pizza Cat]]: With his massive damage to Dark enemies, he is able to effectively and quickly neutralize the Dark Doges and Gory Darks, but dies quickly to Hannya and Clionel. Due to this, he should only be deployed when the dark enemies rush towards spawn. 
+* [[Express Cat (Super Rare Cat)|Bullet Train Cat]]: With speed, decently high damage and the [[Double Bounty]] ability, Bullet Train Cat can finish off one of the peons, rewarding you with a generous amount of money. However, he must be deployed when the peons are nearly dead in order to receive double bounty, preferably after a hit from Pizza Cat to Gory Dark. 
+*[[Teacher BearCat (Rare Cat)|Assassin BearCat]]: With insane damage to Dark enemies, Assassin BearCat serves as a more spammable alternative to Pizza Cat. He can also be paired with Bullet Train Cat to receive Double Bounty.
+*[[Metal Cat (Super Rare Cat)|Metal Macho]]: Despite being vulnerable to Clionel's Slow, Metal Macho can effectively stall Clionel and Hannya, though he is likely to go down once the peons spawn.
+*[[Cutter Cat (Super Rare Cat)|Neo Cutter Cat]]: With his massive damage to [[:Category:Red Enemies|Red]] enemies, he is able to deal large amounts of damage to Hannya if timed correctly. He can also be used to deal high rush damage to peons.
+
+==='''Recommended Ubers'''===
+*[[Sanada Yukimura (Uber Rare Cat)|Immortal Yukimura]]: Able to deal large amounts of damage quickly, but dies in one hit from either Hannya or Clionel.
+*Any [[UBERFEST (Gacha Event)|UBERFEST]] units can drastically decrease this stage's difficulty, as most of them target all enemies in this stage. However, due to the presence of Hannya, they are not to be solely relied on.
+
+==Reference==
+*https://battlecats-db.com/stage/s07000-44.html
+
+{{SpecialStages List}}

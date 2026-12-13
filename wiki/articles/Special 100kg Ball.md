@@ -1,0 +1,54 @@
+---
+title: "Special 100kg Ball"
+source: https://battlecats.miraheze.org/wiki/Special_100kg_Ball
+last_edited: 2026-09-05T17:01:32Z
+categories: ["Event Stages"]
+---
+
+# Special 100kg Ball
+
+{{EnemiesAppearing|Large Iron Ball}}
+'''Special 100kg Ball''' is the third stage in [[River City Stages#River City Ball-Rolling|River City Ball-Rolling]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 80
+|enemy castle hp = 60,000 HP
+|enemies = {{Magnification|Large Iron Ball|100%}}
+|boss = {{Magnification|Large Iron Ball|10%}}
+|enemies2 = {{Magnification|Large Iron Ball|150%}}
+|boss2 = {{Magnification|Large Iron Ball|15%}}
+|enemies3 = {{Magnification|Large Iron Ball|200%}}
+|boss3 = {{Magnification|Large Iron Ball|20%}}
+|enemies4 = {{Magnification|Large Iron Ball|300%}}
+|boss4 = {{Magnification|Large Iron Ball|30%}}
+|treasure = One of the following (unlimited):<br>
+- 68,000 XP<br>
+- 40,000 XP
+|XP = 2,400 XP
+|width = 3,200
+|max enemies = 20
+|star = 4
+|event = [[River City Stages]]
+|event-chapter = [[River City Stages#River City Ball-Rolling|River City Ball-Rolling]]
+|difficulty = ★4
+|prev stage = [[Kinetic Power]]
+|next stage = [[Red vs White]]
+}}
+
+==Battleground==
+*1 [[Large Iron Ball]] (100%) spawns after 10 seconds<sup>300f</sup>.
+*When the base reaches 99% HP:
+**1 [[Large Iron Ball]] (10%) spawns as the boss.
+**2 [[Large Iron Ball]]s (100%) spawn, delay 16.67~20 seconds<sup>500f~600f</sup>.
+**3 [[Large Iron Ball]]s (100%) spawn, delay 10 seconds<sup>300f</sup>.
+
+==Strategy==
+[[:Category:Critical Hit Cats|Critical Hitters]] or [[:Category:Rusher-class Cats|Rusher Cats]] such as [[Cow Cat (Normal Cat)|Cow Cat]] can easily beat the stage.
+
+==Reference==
+*https://battlecats-db.com/stage/s01260-03.html
+
+{{Seasonal}}

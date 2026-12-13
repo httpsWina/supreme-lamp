@@ -1,0 +1,69 @@
+---
+title: "Luke (Enemy)"
+source: https://battlecats.miraheze.org/wiki/Luke_%28Enemy%29
+last_edited: 2026-10-05T20:12:01Z
+categories: ["Area Attack Enemies", "Collaboration Event Enemies", "Enemy Units", "Omni Strike Enemies", "Savage Blow Enemies", "Street Fighter", "Traitless Enemies"]
+---
+
+# Luke (Enemy)
+
+:''This article is about the enemy. For the Cat Unit, see [[Luke (Uber Rare Cat)]].''
+'''Luke''' (ルーク, ''Rūku'', '''Luke''') is a [[:Category:Traitless Enemies|Traitless]] enemy that appears in [[Collaboration Events|Collaboration Stages]]. He was added in [[Version 11.9 Update|Version 11.9]].
+
+{{Enemy Info
+|name = Luke
+|image = E 623.png
+|appearance = [[Street Fighter Collaboration Event]]
+|money drop = 1,000¢ - 3,950¢
+}}
+
+==Enemy==
+Luke has a lower-sized health pool and moderate damage. His hits have a chance to be a Savage Blow, dealing 3 times the damage. He also has decent range with an Omni Strike reaching Cats up to 400 range.
+
+==Strategy==
+Damage-focused [[:Category:Backliner-class Cats|backliners]] like [[Bahamut Cat (Special Cat)|Bahamut]] and [[Ururun Wolf (Special Cat)|Ururun Cat]] can defeat him easily with proper meat shielding.
+
+==Encounters==
+{{Collapsible}}
+===[[Collaboration Events|Collaboration Stages]]===
+*[[Street Fighter Collaboration Event/New Challenger|New Challenger]]:
+**[[VS LUKE (Easy)]] (5%)
+**[[VS LUKE (Expert)]] (100%)
+*[[Street Fighter Collaboration Event#Street Fighter - VERY HARD -|Street Fighter - VERY HARD -]]:
+**[[Land & Sky Lv.1]] (150%)
+**[[Land & Sky Lv.2]] (187%)
+**[[Land & Sky Lv.3]] (225%)
+**[[Land & Sky Lv.4]] (262%)
+**[[Land & Sky Lv.MAX]] (300%)
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = Luke
+|Health = 360000
+|Attack Power = 5000
+|Attack Range = 300
+|Attack Type = Area
+|Time Between Attacks = 74
+|Movement Speed = 22
+|Knockback = 3
+|Foreswing = 15
+|Backswing = 44
+|Ability = {{AbilityIcon|Omni Strike}} [[Omni Strike]] (Effective range: -400~400)<br>
+{{AbilityIcon|Savage Blow}} 20% chance to land a [[Savage Blow|savage blow]] dealing 3x damage
+|Element = Traitless
+}}
+
+{{UnitViewer|enemy}}
+
+==Gallery==
+
+==Reference==
+*https://battlecats-db.com/enemy/625.html
+
+----
+{{EnemyNav|Sakura|Cumulus Gallus}}
+----
+
+{{Street Fighter}}
+{{Enemies}}

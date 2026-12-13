@@ -1,0 +1,58 @@
+---
+title: "Covered in Dust"
+source: https://battlecats.miraheze.org/wiki/Covered_in_Dust
+last_edited: 2026-09-05T17:01:35Z
+categories: ["Event Stages"]
+---
+
+# Covered in Dust
+
+{{EnemiesAppearing|Large Iron Ball|Large Red Ball}}
+'''Covered in Dust''' is the sixth stage in [[River City Stages#River City Ball-Rolling|River City Ball-Rolling]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 180
+|enemy castle hp = 180,000 HP
+|enemies = {{Magnification|Large Iron Ball|200%
+|Large Red Ball|800%}}
+|enemies2 = {{Magnification|Large Iron Ball|300%
+|Large Red Ball|1,200%}}
+|enemies3 = {{Magnification|Large Iron Ball|400%
+|Large Red Ball|1,600%}}
+|enemies4 = {{Magnification|Large Iron Ball|600%
+|Large Red Ball|2,400%}}
+|treasure = One of the following (unlimited):<br>
+- 220,000 XP<br>
+- 150,000 XP
+|XP = 5,400 XP
+|width = 6,000
+|max enemies = 12
+|star = 4
+|event = [[River City Stages]]
+|event-chapter = [[River City Stages#River City Ball-Rolling|River City Ball-Rolling]]
+|difficulty = ★6
+|prev stage = [[Whose Ball is This?]]
+|next stage = [[Hats Blown Away]]
+}}
+
+==Battleground==
+*1 [[Large Iron Ball]] spawns.
+*1 [[Large Iron Ball]] spawns after 30 seconds<sup>900f</sup>.
+*1 [[Large Iron Ball]] spawns after 56.67 seconds<sup>1,700f</sup>.
+*1 [[Large Iron Ball]] spawns after 80 seconds<sup>2,400f</sup>.
+*4 [[Large Red Ball]]s spawn after 10 seconds<sup>300f</sup>, delay 21.67~23.33 seconds<sup>650f~700f</sup>.
+*3 [[Large Red Ball]]s spawn after 33.33 seconds<sup>1,000f</sup>, delay 21.67~23.33 seconds<sup>650f~700f</sup>.
+*2 [[Large Red Ball]]s spawn after 56.67 seconds<sup>1,700f</sup>, delay 21.67~23.33 seconds<sup>650f~700f</sup>.
+*1 [[Large Red Ball]] spawns after 80 seconds<sup>2,400f</sup>.
+*Infinite [[Large Red Ball]]s spawn after 103.33 seconds<sup>3,100f</sup>, delay 21.67~23.33 seconds<sup>650f~700f</sup>.
+
+==Strategy==
+[[:Category:Critical Hit Cats|Critical Hit Cats]] or [[:Category:Rusher-class Cats|Rusher Cats]] such as [[Cow Cat (Normal Cat)|Cow Cat]] can be used to deal with the Metal Balls. The Red Balls are strong but [[Bahamut Cat (Special Cat)|Awakened Bahamut]] is enough to deal with them.
+
+==Reference==
+*https://battlecats-db.com/stage/s01260-06.html
+
+{{Seasonal}}

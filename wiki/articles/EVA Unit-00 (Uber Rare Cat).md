@@ -1,0 +1,119 @@
+---
+title: "EVA Unit-00 (Uber Rare Cat)"
+source: https://battlecats.miraheze.org/wiki/EVA_Unit-00_%28Uber_Rare_Cat%29
+last_edited: 2026-11-12T20:41:47Z
+categories: ["Anti-Angel Cats", "Anti-Floating Cats", "Area Attack Cats", "Cat Units", "Cats with Resistant ability", "Collaboration Event Cats", "EVA Angel Killer Cats", "Gacha Cats", "Midranger-class Cats", "Neon Genesis Evangelion", "Tanker-class Cats", "Uber Rare Cats", "Wave Shield Cats"]
+---
+
+# EVA Unit-00 (Uber Rare Cat)
+
+'''EVA Unit-00''' is an [[:Category:Uber Rare Cats|Uber Rare Cat]] that can be unlocked by playing the [[Cat Capsule#Rare Capsule|Rare Capsule]] during the [[Neon Genesis Evangelion Collaboration Event|Evangelion Collaboration Event]]. It was added in [[Version 6.10 Update|Version 6.10]].
+
+{{Cat Info
+|ID = 412
+|rarity = UR
+|name1 = EVA Unit-00
+|name2 = EVA Unit-00 & Cat
+}}
+
+==Evolution==
+Evolves into '''EVA Unit-00 & Cat''' at level 10.
+
+==Strategy/Usage==
+Despite its high health and [[Resistant|Resistance]] to Angel/Floating threats, EVA Unit-00 is actually a rather subpar tanker. This is primarily due to its very long cooldown, slow attacks, no offensive abilities for common enemies, as well as how these targets can already be countered fairly easily. Many Angel and Floating enemies are aggressive pushers, and it merely serves as a second line of defense with little hopes of beating them without backup. Instead, its main niche is its range of 350, which allows it to avoid many Wave-generating attacks and still block Waves with its [[Wave Shield]] ability. It is even able to protect all units with less range than itself from such attacks, greatly improving its matchup with all types of support against many Wave attackers. As it tends to avoid threats itself rather than being disposable like its lower-ranged equivalents, EVA Unit-00 is less vulnerable in general, but also may not adapt accordingly to frontline shifts, where any ground gained leaves more room for enemy Wave generation.
+
+{{Job|Classification = Tanker & Midranger}}
+
+==Description==
+{{Description
+|Mode = Cat
+|Number = 412
+|Type = [[:Category:Uber Rare Cats|Uber Rare Cat]]
+|Image1 = Uni412 f00.png
+|Image2 = Uni412 c00.png
+|Name1 = EVA Unit-00
+|Desc1 = Recruited from EVANGELION!<br>A humanoid superweapon prototype.<br>Tough vs Angel/Floating, Wave Shield.
+|Name2 = EVA Unit-00 & Cat
+|Desc2 = Recruited from EVANGELION!<br>Notorious for violent incidents in testing.<br>Tough vs Angel/Floating, Wave Shield.
+}}
+
+==Cost==
+*Chapter 1: 2,950¢
+*Chapter 2: 4,425¢
+*Chapter 3: 5,900¢
+{{Upgrade Cost|UR}}
+
+==Stats==
+{{Cat Stats 1.2
+|Normal Name = EVA Unit-00
+|Normal Base HP = 7500
+|Normal Base AP = 2750
+|Normal Range = 350
+|Normal Foreswing = 51
+|Normal Attack Cooldown = 241
+|Normal Attack Length = 113
+|Normal Speed = 11
+|Normal KB = 2
+|Normal Cost = 2950
+|Normal Recharge = 5500
+|Normal Attack Type = Area
+|Normal Targets = Floating,Angel
+|Normal Abilities = {{AbilityIcon|Resistant}} [[Resistant]] to target traits<br>
+{{AbilityIcon|Wave Shield}} [[Wave Shield]]<br>
+{{AbilityIcon|EVA Angel Killer}} [[EVA Angel Killer]] (Deals 5x damage to [[:Category:EVA Angel Enemies|EVA Angels]], only takes 1/5 damage)
+|Evolved Name = EVA Unit-00 & Cat
+|Evolved Base HP = 7500
+|Evolved Base AP = 2750
+|Evolved Range = 350
+|Evolved Foreswing = 51
+|Evolved Attack Cooldown = 241
+|Evolved Attack Length = 113
+|Evolved Speed = 11
+|Evolved KB = 2
+|Evolved Cost = 2950
+|Evolved Recharge = 5500
+|Evolved Attack Type = Area
+|Evolved Targets = Floating,Angel
+|Evolved Abilities = {{AbilityIcon|Resistant}} [[Resistant]] to target traits<br>
+{{AbilityIcon|Wave Shield}} [[Wave Shield]]<br>
+{{AbilityIcon|EVA Angel Killer}} [[EVA Angel Killer]] (Deals 5x damage to [[:Category:EVA Angel Enemies|EVA Angels]], only takes 1/5 damage)
+|Lv.MAX = Lv.60+70
+|Scaling = 20x6,10x2,5x12
+|Orb = false
+|validation = on
+|val-Normal-Health = 7,500 HP
+|val-Normal-Attack Power = 2,750 damage<br>(282.53 DPS)
+|val-Normal-Attack Range = 350
+|val-Normal-Attack Frequency = 292f <sub>9.73 seconds</sub>
+|val-Normal-Movement Speed = 11
+|val-Normal-Knockback = 2 times
+|val-Normal-Attack Animation = 51f <sup>1.7s</sup><br>(62f <sup>2.07s</sup> backswing)
+|val-Normal-Recharge Time = 183.33 ~ 174.53 seconds
+|val-Normal-MaxHP = 127,500 HP
+|val-Normal-MaxAttack = 46,750 damage<br>(4,803.08 DPS)
+|val-Evolved-Health = 127,500 HP
+|val-Evolved-Attack Power = 46,750 damage<br>(4,803.08 DPS)
+|val-Evolved-Attack Range = 350
+|val-Evolved-Attack Frequency = 292f <sub>9.73 seconds</sub>
+|val-Evolved-Movement Speed = 11
+|val-Evolved-Knockback = 2 times
+|val-Evolved-Attack Animation = 51f <sup>1.7s</sup><br>(62f <sup>2.07s</sup> backswing)
+|val-Evolved-Recharge Time = 183.33 ~ 174.53 seconds
+}}
+
+{{UnitViewer|cat}}
+
+{{Gallery|Uni412 f00}}
+
+==Trivia==
+*EVA Unit-00 is one of the units to have its descriptions rewritten in [[Version 14.5 Update|Version 14.5]], as "negates Waves" was changed to "Wave Shield".
+
+==Reference==
+*https://battlecats-db.com/unit/413.html
+
+----
+{{CatNav|Mari Illustrious|EVA Unit-01}}
+----
+
+{{Neon Genesis Evangelion}}
+{{Cats}}

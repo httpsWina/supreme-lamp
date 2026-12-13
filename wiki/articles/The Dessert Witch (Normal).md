@@ -1,0 +1,79 @@
+---
+title: "The Dessert Witch (Normal)"
+source: https://battlecats.miraheze.org/wiki/The_Dessert_Witch_%28Normal%29
+last_edited: 2025-02-24T23:17:09Z
+categories: ["Collaboration Stages", "Puella Magi Madoka Magica", "Removed Content", "Restriction Stages"]
+---
+
+# The Dessert Witch (Normal)
+
+{{RemovedContent}}
+{{EnemiesAppearing|Dessert Witch|Squire Rel|Doge|Those Guys|Gory|Jackie Peng|Croco|Dessert Witch - Obsession}}
+:''For the new stage, see [[My Body Is Light]].''
+'''The Dessert Witch (Normal)''' is the first stage in [[Puella Magi Madoka Magica Collaboration Event#Witch's Labyrinth|Witch's Labyrinth]] (Dessert).
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 50
+|enemy castle hp = 60,000 HP
+|enemies = {{Magnification|Squire Rel|150%
+|Doge|150%
+|Those Guys|150%
+|Gory|150%
+|Jackie Peng|150%
+|Croco|150%}}
+|boss = {{Magnification|Dessert Witch|20%
+|Dessert Witch - Obsession|20%}}
+|enemies2 = {{Magnification|Squire Rel|300%
+|Doge|300%
+|Those Guys|300%
+|Gory|300%
+|Jackie Peng|300%
+|Croco|300%}}
+|boss2 = {{Magnification|Dessert Witch|40%
+|Dessert Witch - Obsession|40%}}
+|enemies3 = {{Magnification|Squire Rel|450%
+|Doge|450%
+|Those Guys|450%
+|Gory|450%
+|Jackie Peng|450%
+|Croco|450%}}
+|boss3 = {{Magnification|Dessert Witch|60%
+|Dessert Witch - Obsession|60%}}
+|treasure = - [[Kyubey Cat (Rare Cat)|Kyubey Cat]] (10%, 1 time)
+|restriction = Unit Restriction: Cannot use [[Bebe (Uber Rare Cat)|Bebe]]
+|XP = 1,500 XP
+|width = 4,500
+|max enemies = 7
+|star = 3
+|event = [[Puella Magi Madoka Magica Collaboration Event]]
+|event-chapter = [[Puella Magi Madoka Magica Collaboration Event#Witch's Labyrinth|Witch's Labyrinth]] (Dessert)
+|difficulty = ★3
+|prev stage = N/A
+|next stage = [[The Dessert Witch (Expert)]]
+}}
+
+==Restrictions==
+Unit Restriction: Cannot use [[Bebe (Uber Rare Cat)|Bebe]]
+
+==Battleground==
+*1 [[Dessert Witch]] spawns as the boss after 0.67 seconds<sup>20f</sup>.
+*When the base reaches 99% HP:
+**1 [[Dessert Witch - Obsession]] spawns as the boss.
+**Infinite [[Squire Rel]]s spawn, delay 20~30 seconds<sup>600f~900f</sup>.
+**Infinite [[Doge]]s spawn, delay 10~16.67 seconds<sup>300f~500f</sup>.
+**Infinite [[Those Guys]] spawn, delay 10~16.67 seconds<sup>300f~500f</sup>.
+**5 [[Gory|Gories]] spawn, delay 20~30 seconds<sup>600f~900f</sup>.
+**5 [[Jackie Peng]]s spawn, delay 13.33~20 seconds<sup>400f~600f</sup>.
+**20 [[Croco]]s spawn, delay 5~10 seconds<sup>150f~300f</sup>.
+
+==Strategy==
+To beat the stage, simply use three meatshields and spam [[Lizard Cat (Normal Cat)|Dragon Cats]].
+
+==Reference==
+*https://battlecats-db.com/stage/s02033-01.html
+
+{{Puella Magi Madoka Magica}}
+{{CollaborationStages List}}

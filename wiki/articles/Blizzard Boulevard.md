@@ -1,0 +1,79 @@
+---
+title: "Blizzard Boulevard"
+source: https://battlecats.miraheze.org/wiki/Blizzard_Boulevard
+last_edited: 2026-11-08T19:14:15Z
+categories: ["Stories of Legend Chapters"]
+---
+
+# Blizzard Boulevard
+
+'''Blizzard Boulevard''' (ブリザード自動車道 ''Burizādo Jidōshadō'', '''Blizzard Expressway''') is the 45th sub-chapter of [[Stories of Legend]]. It was added in the [[Version 6.8 Update]] and is available up to {{4c}} difficulty.
+
+==Difficulty==
+Harder than your average sub-chapter. The first stage and the last are notably tricky to beat, the second and fifth vary in difficulty based on [[anti-Starred Alien Treasures]], while the stages in the middle are of average late Stories of Legend difficulty. The hardest stage can be considered the last stage, [[Scorched Tollbooth]], in which you are rushed by 400% [[Rain D.|Rain Ds]] and a [[Hackey]] with almost no time to get money or [[Toasty Turnpike]] where a brutal combo appears with [[Cala Maria]]s and [[Brollow]]s with a tanky [[The Face]] making sure you dont push through to the base (this stage can be extremely tricky, especially in 4 crown if you dont have [[Bubble Cat]]).
+{{LegendDiff|120|130|100}}
+
+==New Features==
+This sub-chapter introduces one new enemy:
+*[[Hackey]]: A [[:Category:Red Enemies|Red]] variant of [[Tackey]] with extreme attack power as well as higher health and range, but a bigger blind spot and a longer delay between attacks.
+
+==List of Stages==
+{| class="article-table"
+! rowspan="2" scope="row" |
+! rowspan="2" scope="col" | 
+! rowspan="2" scope="col" | 
+! colspan="2" scope="col" style="text-align: center; min-width: 210px; line-height: 20px;" |'''Difficulty'''<br>{{Stars|256}}
+|-
+! scope="col" | Translation
+! scope="col" | Energy
+|-
+! scope="row" | Stage 1
+| 
+| 
+| Skin-tearing Cold Junction
+| 170 {{EnergyIcon}}
+|-
+! scope="row" | Stage 2
+| 
+| 
+| Dada Leaky Seabed Tunnel
+| 160 {{EnergyIcon}}
+|-
+! scope="row" | Stage 3
+| 
+| 
+| Chilblains Parking Area
+| 150 {{EnergyIcon}}
+|-
+! scope="row" | Stage 4
+| 
+| 
+| Warm Opposite Lane
+| 165 {{EnergyIcon}}
+|-
+! scope="row" | Stage 5
+| 
+| 
+| Sleepy, Sleepy Traffic Guards
+| 175 {{EnergyIcon}}
+|-
+! scope="row" | Stage 6
+| 
+| 
+| Tollbooth Heat Shock
+| 190 {{EnergyIcon}}
+|}
+
+{{MaterialRates|46|8|8|8|0|8|12|12|0}}
+
+{{MaterialDrops|0.75|1|1.25|1.25|4|4|4|4|4|4|4|4|crowns=4|stages=6}}
+
+==Reference==
+*https://battlecats-db.com/stage/s00044.html
+----
+<p style="text-align:center;">[[:Category:Stories of Legend Chapters|Stories of Legend Chapters]]:</p>
+
+<p style="text-align:center;">'''[[Beyond the Savannah|&lt;&lt; Beyond the Savannah]] | [[Singularityville|Singularityville &gt;&gt;]]'''</p>
+----
+
+{{LegendStages}}

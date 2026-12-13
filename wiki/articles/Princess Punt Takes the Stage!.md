@@ -1,0 +1,60 @@
+---
+title: "Princess Punt Takes the Stage!"
+source: https://battlecats.miraheze.org/wiki/Princess_Punt_Takes_the_Stage%21
+last_edited: 2025-05-16T17:53:20Z
+categories: ["Collaboration Stages", "Princess Punt Sweets", "Timed Score Stages"]
+---
+
+# Princess Punt Takes the Stage!
+
+{{EnemiesAppearing|Swordsman (form 1)|Kerihime (form 1)|Li'l Gau (form 1)}}
+'''Princess Punt Takes the Stage!''' is the first stage in [[Princess Punt Sweets Collaboration Event#Princess Punt|Princess Punt]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 15
+|enemy castle hp = 3,000 HP
+|enemies = {{Magnification|Swordsman (form 1)|100%
+|Kerihime (form 1)|100%
+|Li'l Gau (form 1)|100%}}
+|enemies2 = {{Magnification|Swordsman (form 1)|150%
+|Kerihime (form 1)|150%
+|Li'l Gau (form 1)|150%}}
+|enemies3 = {{Magnification|Swordsman (form 1)|200%
+|Kerihime (form 1)|200%
+|Li'l Gau (form 1)|200%}}
+|enemies4 = {{Magnification|Swordsman (form 1)|300%
+|Kerihime (form 1)|300%
+|Li'l Gau (form 1)|300%}}
+|treasure = - [[Cat Princess (Special Cat)|Cat Princess]] (1%, 1 time)
+|score reward = '''8,800''': 15,000 XP<br>
+'''8,200''': 10,000 XP<br>
+'''500''': 5,000 XP
+|XP = 750 XP
+|width = 4,000
+|max enemies = 4
+|star = 4
+|event = [[Princess Punt Sweets Collaboration Event]]
+|event-chapter = [[Princess Punt Sweets Collaboration Event#Princess Punt|Princess Punt]]
+|difficulty = ★2
+|prev stage = N/A
+|next stage = [[Princess Punt Joins the Fight! (Hard)]]
+}}
+
+==Battleground==
+*Infinite [[Swordsman (form 1) (Enemy)|Swordsmen (form 1)]] spawn after 40 seconds<sup>1,200f</sup>, delay 20~50 seconds<sup>600f~1,500f</sup>.
+*2 [[Swordsman (form 1) (Enemy)|Swordsmen (form 1)]] spawn, delay 40~60 seconds<sup>1,200f~1,800f</sup>.
+*When the base reaches 99% HP:
+**1 [[Kerihime (form 1) (Enemy)|Kerihime (form 1)]] spawns.
+**1 [[Li'l Gau (form 1) (Enemy)|Li'l Gau (form 1)]] spawns.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win. It's also insanely easy to [[Cheese]] by killing the base before anything spawns.
+
+==Reference==
+*https://battlecats-db.com/stage/s02002-01.html
+
+{{Princess Punt}}
+{{CollaborationStages List}}

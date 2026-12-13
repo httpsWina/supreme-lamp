@@ -1,0 +1,62 @@
+---
+title: "Kiss and Koi (Enemy)"
+source: https://battlecats.miraheze.org/wiki/Kiss_and_Koi_%28Enemy%29
+last_edited: 2025-10-06T18:52:48Z
+categories: ["Area Attack Enemies", "Enemy Cats", "Enemy Units", "Floating Enemies"]
+---
+
+# Kiss and Koi (Enemy)
+
+:''This article is about the enemy. For the Cat Unit, see [[Koi Cat (Rare Cat)]].''
+'''Kiss and Koi''' (キスヨリ・ス・ゴイ, ''Kisuyori. Su. Goi'') are a [[:Category:Floating Enemies|Floating]] enemy that appear in [[Koi Awakens!]]. They were added in [[Version 5.0 Update|Version 5.0]].
+
+{{Enemy Info
+|name = Kiss and Koi
+|image = E 251.png
+|appearance = [[Koi Awakens!]]
+|money drop = 1,500¢ - 5,925¢
+}}
+
+==Enemy==
+It has rather low HP compared to other awakened units, but it has fast movement speed, attack speed, and range.
+
+==Strategy==
+Unlike most [[:Category:Enemy Cats|Cat counterparts]], this is actually a Floating enemy, so Anti-Floating units, especially those with over 400 range, work well against it.
+
+==Encounters==
+{{Collapsible}}
+This enemy has always appeared at 100% strength magnification.
+===[[Special Events|Event Stages]]===
+*[[Koi Awakens!]]:
+**[[Carp A Diem (Expert)]]
+**[[Carp A Diem (Insane)]]
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = Kiss and Koi
+|Health = 650000
+|Attack Power = 8500
+|Attack Range = 400
+|Attack Type = Area
+|Time Between Attacks = 61
+|Movement Speed = 30
+|Knockback = 4
+|Foreswing = 8
+|Backswing = 11
+|Ability = -
+|Element = Floating
+}}
+
+{{UnitViewer|enemy}}
+
+==Gallery==
+
+==Reference==
+*https://battlecats-db.com/enemy/253.html
+
+----
+{{EnemyNav|Manic Jamiera Cat|Madam the Savannah}}
+----
+
+{{Enemies}}

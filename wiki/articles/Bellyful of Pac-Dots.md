@@ -1,0 +1,58 @@
+---
+title: "Bellyful of Pac-Dots"
+source: https://battlecats.miraheze.org/wiki/Bellyful_of_Pac-Dots
+last_edited: 2026-11-27T15:10:17Z
+categories: ["Pac-Man"]
+---
+
+# Bellyful of Pac-Dots
+
+{{EnemiesAppearing|Those Guys|Inky Doge|Hippoe|Clyde Gory}}
+'''Bellyful of Pac-Dots''' is the second stage in [[PAC-MAN Collaboration Event#PAC-MAN Appears!|PAC-MAN Appears!]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 50
+|enemy castle hp = 10,000 HP
+|enemies = {{Magnification|Those Guys|100%
+|Inky Doge|150%
+|Hippoe|100%
+|Clyde Gory|100%}}
+|boss = {{Magnification|Clyde Gory|100%}}
+|treasure = - [[PAC-MAN Collaboration Event/Event Gacha|Power Pellet]] +1 (70%, unlimited)
+|XP = 1,500 XP
+|width = 4,000
+|max enemies = 15
+|star = 1
+|event = [[PAC-MAN Collaboration Event]]
+|event-chapter = [[PAC-MAN Collaboration Event#PAC-MAN Appears!|PAC-MAN Appears!]]
+|difficulty = ★2
+|prev stage = [[Pac-Dots in the Maze]]
+|next stage = [[Dodge Them Ghosts]]<br>
+[[Bonus Stage]] (''Continuation Stage'', 2%)
+}}
+
+==Battleground==
+*Infinite [[Those Guys]] spawn after 10 seconds<sup>300f</sup>, delay 16.67~23.33 seconds<sup>500f~700f</sup>.
+*5 [[Inky Doge]]s spawn after 16.67 seconds<sup>500f</sup>, delay 10~16.67 seconds<sup>300f~500f</sup>.
+*1 [[Hippoe]] spawns after 23.33 seconds<sup>700f</sup>.
+*When the base reaches 99% HP:
+**1 [[Clyde Gory]] spawns as the boss.
+**1 [[Clyde Gory]] spawns after 20 seconds<sup>600f</sup>.
+**Infinite [[Inky Doge]]s spawn, delay 10~16.67 seconds<sup>300f~500f</sup>.
+**1 [[Hippoe]] spawns after 3.33 seconds<sup>100f</sup>.
+**8 [[Those Guys]] spawn after 1.67 seconds<sup>50f</sup>, delay 6.67~10 seconds<sup>200f~300f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Trivia==
+*In [[Nyanko Daisensou|BCJP]] the [[Continuation Stage]] chance is 10%.
+
+==Reference==
+*https://battlecats-db.com/stage/s02271-02.html
+
+{{Pac-Man}}
+{{CollaborationStages List}}

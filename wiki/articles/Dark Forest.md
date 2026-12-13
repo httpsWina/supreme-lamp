@@ -1,0 +1,51 @@
+---
+title: "Dark Forest"
+source: https://battlecats.miraheze.org/wiki/Dark_Forest
+last_edited: 2026-04-21T15:16:15Z
+categories: ["Event Stages", "Timed Score Stages"]
+---
+
+# Dark Forest
+
+{{EnemiesAppearing|Doge Dark|Gory Dark}}
+'''Dark Forest''' is the second stage in [[Cover of Darkness]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 60
+|enemy castle hp = 90,000 HP
+|enemies = {{Magnification|Doge Dark|100%
+|Gory Dark|100%}}
+|boss = {{Magnification|Doge Dark|1%}}
+|score reward = '''6,700''': 150,000 XP<br>
+'''3,800''': 100,000 XP<br>
+'''2,100''': [[Cat Capsule|Cat Ticket]] +1
+|XP = 1,800 XP
+|width = 4,600
+|max enemies = 10
+|star = 1
+|event = [[Dark Descent Stages|Dark Descent]]
+|event-chapter = [[Cover of Darkness]]
+|max clears = 1
+|difficulty = ★4
+|prev stage = [[Cave of Beginnings]]
+|next stage = [[Eastern Cemetery]]
+}}
+
+==Battleground==
+*Infinite [[Doge Dark]]s (100%) spawn after 20 seconds<sup>600f</sup>, delay 20 seconds<sup>600f</sup>.
+*2 [[Gory Dark]]s spawn after 33.33 seconds<sup>1,000f</sup>, delay 33.33 seconds<sup>1,000f</sup>.
+*When the base reaches 99% HP:
+**1 [[Doge Dark]] (1%) spawns as the boss.
+**3 [[Gory Dark]]s spawn, delay 13.33~16.67 seconds<sup>400f~500f</sup>.
+**1 [[Gory Dark]] spawns.
+
+==Strategy==
+A few meatshields and an attacker such as [[Salon Cat (Rare Cat)|Paris Cat]] is all you need to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s01287-02.html
+
+{{SpecialStages List}}

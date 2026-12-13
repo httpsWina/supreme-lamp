@@ -1,0 +1,43 @@
+---
+title: "Underground Labyrinth/Stage 50"
+source: https://battlecats.miraheze.org/wiki/Underground_Labyrinth/Stage_50
+last_edited: 2025-08-24T03:23:24Z
+categories: ["Underground Labyrinth stages"]
+---
+
+# Underground Labyrinth/Stage 50
+
+{{EnemiesAppearing|Otta-smack-u|Those Guys|Dark Otter}}
+'''Stage 50''' is the 50th stage in [[Underground Labyrinth]].
+
+{{Stage Info
+|stage name = 
+|stage location = 
+|enemy castle hp = 600,000 HP
+|enemies = {{Magnification|Otta-smack-u|400%
+|Those Guys|3,000%
+|Dark Otter|150%}}
+|boss = {{Magnification|Otta-smack-u|100%}}
+|width = 4,500
+|max enemies = 5
+|star = 1
+|event-chapter = [[Underground Labyrinth]]
+|prev stage = [[Underground Labyrinth/Stage 49|Stage 49]]
+|next stage = [[Underground Labyrinth/Stage 51|Stage 51]]
+}}
+
+==Battleground==
+*3 [[Otta-smack-u]]s (400%) spawn after 10 seconds<sup>300f</sup>, delay 20~23.33 seconds<sup>600f~700f</sup>.
+*Infinite [[Those Guys]] spawn after 16.67 seconds<sup>500f</sup>, delay 3.33~10 seconds<sup>100f~300f</sup>.
+*When the base reaches 99% HP:
+**1 [[Otta-smack-u]] (100%) spawns as the boss.
+**10 [[Otta-smack-u]]s (400%) spawn, delay 10~13.33 seconds<sup>300f~400f</sup>.
+**2 [[Dark Otter]]s spawn, delay 46.67~50 seconds<sup>1,400f~1,500f</sup>.
+
+==Strategy==
+A decent meatshield and melee-midrange attacker should be able to deal with this stage rather easily. There is a lot of Otter spam, but a unit like [[Crazed Bird Cat (Super Rare Cat)|Manic Flying Cat]] can deal with this well enough.
+
+==Reference==
+*https://battlecats-db.com/stage/s33000-50.html
+
+{{SpecialStages List}}

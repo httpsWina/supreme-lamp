@@ -1,0 +1,156 @@
+---
+title: "Cat Kart R (Rare Cat)"
+source: https://battlecats.miraheze.org/wiki/Cat_Kart_R_%28Rare_Cat%29
+last_edited: 2026-11-19T04:49:41Z
+categories: ["Cat Units", "Cats requiring Awakening for True Form", "Cats with Money Up ability", "Item Drop Cats", "Multi-Hit Cats", "Rare Cats", "Single Attack Cats", "User Rank Dump-class Cats"]
+---
+
+# Cat Kart R (Rare Cat)
+
+:''This article is about the Cat Unit. For the enemy unit, see [[Cat Kart P (Enemy)]].''
+'''Cat Kart R''' is a [[:Category:Rare Cats|Rare Cat]] that was added in [[Version 3.7 Update|Version 3.7]] and can be unlocked when beating any stage in [[The Battle Cats POP! (Special Event)|The Battle Cats POP!]]. [[Version 6.1 Update|Version 6.1]] adds its [[True Form]] which triples attack power but increases time between attacks, and adds [[Multi-Hit]].
+
+{{Cat Info
+|ID = 183
+|rarity = RR
+|name1 = Cat Kart R
+|name2 = Cat Kart G
+|name3 = Cat Kart P
+}}
+
+==Evolution==
+Evolves into '''Cat Kart G''' at level 10.
+
+Evolves into '''Cat Kart P''' when obtained from [[Cat Kart Awakens!]] (may be dropped on the first stage but guaranteed on the second stage) and is level 20 or above.
+
+==Strategy/Usage==
+This unit has literally no usage whatsoever. [[Thief Cat (Rare Cat)|Thief Cat]] outclasses this unit in every single way: attack speed, cooldown, and stats. In addition to that, Thief Cat's [[True Form]], Goemon, has Area Attack, something that Cat Kart pitifully attempts to replicate with its pathetic excuse of a Multi-Hit.  Assuming your luck is bad enough to somehow never get Thief Cat or [[Hip Hop Cat (Super Rare Cat)|Can Can Cat]], you can always resort to using low-tier letdowns such as [[Reindeer Fish Cat (Rare Cat)|Reindeer Fish Cat]], [[Maneki Cat (Special Cat)|Maneki Cat]], or even [[Farmer Cat (Special Cat)|Farmer Cat]] due to all three having stats that are better than Cat Kart's. While Cat Kart's 320 range at first seems appealing due to this being the highest range out of any spammble Double Bounty unit, this actually does not change anything regarding its viability. Cat Kart has the health of a pickle, meaning its range advantage will not help it out much due to Cat Kart still being extremely vulnerable to any forms of piercing attacks, such as Surges, Waves, or Long Distance attacks. 320 range is also very poor, with most standard backliners like Teacher Bear or Le'Boin being able to outrange and kill Cat Kart. A stack of Cat Karts is very hard to accomplish due to its lengthy cooldown, and even once built, a stack of Cat Karts still does not deal a significant amount of damage; you'll be hardpressed to find any standard peon past early SoL which Cat Kart can score Double Bounty kills on. Even in the [[Underground Labyrinth]], Cat Kart's cooldown and stats are ill-suited for clearing out peons, and its range leaves it vulnerable to many an enemy.
+
+Overall, Cat Kart R is a unit with many cons and little pros to speak of, and you should not bother with using it in your lineup, as it will almost certainly be a waste of a slot. 
+
+{{Job|Classification = User Rank Dump}}
+
+==Description==
+{{Description
+|Mode = Cat
+|Number = 183
+|Type = [[:Category:Rare Cats|Rare Cat]]
+|Image1 = Uni183 f00.png
+|Image2 = Uni183 c00.png
+|Image3 = Uni183 s00.png
+|Name1 = Cat Kart R
+|Desc1 = Celebrate "The Battle Cats POP!" on 3DS!<br>Other hobbies: Parties, Tennis, Medicine.<br>Gets lots of money from defeated enemies!
+|Name2 = Cat Kart G
+|Desc2 = Celebrate "The Battle Cats POP!" on 3DS!<br>Has a complex thanks to his popular brother.<br>Gets lots of money from defeated enemies!
+|Name3 = Cat Kart P
+|Desc3 = Celebrate "The Battle Cats POP!" on 3DS!<br>This Cat always seems to be in another castle.<br>Gets lots of money from defeated enemies!
+}}
+
+==Cost==
+*Chapter 1: 340¢
+*Chapter 2: 510¢
+*Chapter 3: 680¢
+{{Upgrade Cost|EX2}}
+
+==Stats==
+{{Cat Stats 1.2
+|Normal Name = Cat Kart R
+|Normal Base HP = 390
+|Normal Base AP = 60
+|Normal Range = 320
+|Normal Foreswing = 39
+|Normal Attack Cooldown = 69
+|Normal Attack Length = 64
+|Normal Speed = 24
+|Normal KB = 4
+|Normal Cost = 340
+|Normal Recharge = 540
+|Normal Attack Type = Single
+|Normal Targets = -
+|Normal Abilities = {{AbilityIcon|Money Up}} [[Money Up|Double money]] gained when defeating enemies
+|Evolved Name = Cat Kart G
+|Evolved Base HP = 390
+|Evolved Base AP = 60
+|Evolved Range = 320
+|Evolved Foreswing = 39
+|Evolved Attack Cooldown = 69
+|Evolved Attack Length = 64
+|Evolved Speed = 24
+|Evolved KB = 4
+|Evolved Cost = 340
+|Evolved Recharge = 540
+|Evolved Attack Type = Single
+|Evolved Targets = -
+|Evolved Abilities = {{AbilityIcon|Money Up}} [[Money Up|Double money]] gained when defeating enemies
+|True Name = Cat Kart P
+|True Base HP = 390
+|True Base AP = 60,60,60
+|True Range = 320
+|True Foreswing = 25,50,70
+|True Attack Cooldown = 109
+|True Attack Length = 100
+|True Speed = 24
+|True KB = 4
+|True Cost = 340
+|True Recharge = 540
+|True Attack Type = Single
+|True Targets = -
+|True Abilities = {{AbilityIcon|Multi-Hit}} [[Multi-Hit]] (1,020 at 25f <sup>0.83s</sup>, 1,020 at 50f <sup>1.67s</sup>, 1,020 at 70f <sup>2.33s</sup>)<br>
+{{AbilityIcon|Money Up}} [[Money Up|Double money]] gained when defeating enemies
+|Lv.MAX = Lv.50
+|Scaling = 20x7,10x2,5x11
+|Orb = false
+|validation = on
+|val-Normal-Health = 390 HP
+|val-Normal-Attack Power = 60 damage<br>(16.67 DPS)
+|val-Normal-Attack Range = 320
+|val-Normal-Attack Frequency = 108f <sub>3.6 seconds</sub>
+|val-Normal-Movement Speed = 24
+|val-Normal-Knockback = 4 times
+|val-Normal-Attack Animation = 39f <sup>1.3s</sup><br>(25f <sup>0.83s</sup> backswing)
+|val-Normal-Recharge Time = 18 ~ 9.2 seconds
+|val-Normal-MaxHP = 6,630 HP
+|val-Normal-MaxAttack = 1,020 damage<br>(283.33 DPS)
+|val-Evolved-Health = 6,630 HP
+|val-Evolved-Attack Power = 1,020 damage<br>(283.33 DPS)
+|val-Evolved-Attack Range = 320
+|val-Evolved-Attack Frequency = 108f <sub>3.6 seconds</sub>
+|val-Evolved-Movement Speed = 24
+|val-Evolved-Knockback = 4 times
+|val-Evolved-Attack Animation = 39f <sup>1.3s</sup><br>(25f <sup>0.83s</sup> backswing)
+|val-Evolved-Recharge Time = 18 ~ 9.2 seconds
+|val-True-Health = 6,630 HP
+|val-True-Attack Power = 3,060 damage<br>(512.85 DPS)
+|val-True-Attack Range = 320
+|val-True-Attack Frequency = 179f <sub>5.97 seconds</sub>
+|val-True-Movement Speed = 24
+|val-True-Knockback = 4 times
+|val-True-Attack Animation = 25f <sup>0.83s</sup><br>(30f <sup>1s</sup> backswing)
+|val-True-Recharge Time = 18 ~ 9.2 seconds
+}}
+
+{{UnitViewer|cat}}
+
+{{Gallery|Uni183 f00}}
+
+==Trivia==
+*Cat Kart R is a reference to the [[mariowiki:Mario Kart (series)|Mario Kart]] series.
+**Cat Kart R is based on Mario, with the R standing for Red.
+***Cat Kart R's hobbies mentioned in its description are references to various spin-offs of the Mario series, parties for the [[mariowiki:Mario Party (series)|Mario Party]] series, tennis for the [[mariowiki:Mario Tennis (series)|Mario Tennis]] series and medicine for the [[mariowiki:Dr. Mario (series)|Dr. Mario]] series.
+**Cat Kart G is based on Luigi (being slightly taller and a different color), with the G standing for Green.
+***Cat Kart G's description references how Luigi is depicted as being in Mario's shadow as the less popular brother.
+**Cat Kart P is based on Peach, with hair, crown and Mario-Kart-specific ponytail. The P in her name stands for Pink.
+***Cat Kart P's description references the quote "But Our Princess is in Another Castle!" from the Toads at the end of the first seven worlds of the original ''[[mariowiki:Super Mario Bros.|Super Mario Bros.]]'', which became a meme on the internet due to its infamy.
+***Additionally, the three cans of [[Cat Food]] behind her reference the [[mariowiki:Triple Bananas|Triple Bananas]] item, originally from Mario Kart Arcade GP.
+*Although Cat Kart R was made to promote [[The Battle Cats POP!]], it does not appear in said game.
+*Cat Kart R is the only Cat Unit to use [[Cat Food]] as a weapon.
+*The [[Enemy Bases|Enemy Base]] Cat Kart R appears on is altered to resemble the [[mariowiki:Fortress|fortresses]] that appear after beating a stage in ''Super Mario Bros.''.
+
+==Reference==
+*https://battlecats-db.com/unit/184.html
+
+----
+{{CatNav|Cuckoo Crew 12|Mr. Ninja}}
+----
+
+{{Cats}}

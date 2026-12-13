@@ -1,0 +1,48 @@
+---
+title: "Only Brother Left"
+source: https://battlecats.miraheze.org/wiki/Only_Brother_Left
+last_edited: 2026-06-29T21:19:12Z
+categories: ["Collaboration Stages", "Survive! Mola Mola!", "Timed Score Stages"]
+---
+
+# Only Brother Left
+
+{{EnemiesAppearing|Ayumi Manbosaki}}
+'''Only Brother Left''' is the first stage in [[Survive! Mola Mola! Collaboration Event#300 Million Dead Molas|300 Million Dead Molas]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 30
+|enemy castle hp = 3,000 HP
+|boss = {{Magnification|Ayumi Manbosaki|1%}}
+|boss2 = {{Magnification|Ayumi Manbosaki|2%}}
+|boss3 = {{Magnification|Ayumi Manbosaki|3%}}
+|boss4 = {{Magnification|Ayumi Manbosaki|3%}}
+|treasure = - 10,000 XP (10%, unlimited)
+|score reward = '''8,500''': 50,000 XP<br>
+'''6,000''': [[Battle Items#Cat CPU|Cat CPU]] +1<br>
+'''500''': 10,000 XP
+|XP = 900 XP
+|width = 4,500
+|max enemies = 3
+|star = 4
+|event = [[Survive! Mola Mola! Collaboration Event]]
+|event-chapter = [[Survive! Mola Mola! Collaboration Event#300 Million Dead Molas|300 Million Dead Molas]]
+|difficulty = ★1
+|prev stage = N/A
+|next stage = [[Life's Hard Mode]]
+}}
+
+==Battleground==
+*1 [[Ayumi Manbosaki]] spawns as the boss after 5 seconds<sup>150f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s02089-01.html
+
+{{Survive! Mola Mola!}}
+{{CollaborationStages List}}

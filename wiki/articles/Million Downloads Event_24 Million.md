@@ -1,0 +1,44 @@
+---
+title: "Million Downloads Event/24 Million"
+source: https://battlecats.miraheze.org/wiki/Million_Downloads_Event/24_Million
+last_edited: 2026-06-12T22:58:30Z
+categories: ["Download Event Stages", "Event"]
+---
+
+# Million Downloads Event/24 Million
+
+==Event Information==
+<!--unable to obtain proper event info, only assume its the same as 23 million-->
+Thanks to all our loyal players for helping THE BATTLE CATS reach 24 million downloads!
+To show our appreciation, we'll be giving you {{Color|#FF00FF|'''20 Cat Food'''}} once every day until June 28th! ALL RIGHT!!!
+
+Even with 24 million players around the world, the quest of the fighting felines is far, far from over...
+We've got more cool content in the works for you, so keep an eye out as we release more details!
+
+==Stamp Rewards==
+{{Stamps|Cat Food|"[[Cat Food]]" +20
+|Cat Food|"[[Cat Food]]" +20
+|Cat Food|"[[Cat Food]]" +20
+|Cat Food|"[[Cat Food]]" +20
+|Cat Food|"[[Cat Food]]" +20
+|Cat Food|"[[Cat Food]]" +20
+|Cat Food|"[[Cat Food]]" +20
+|Cat Food|"[[Cat Food]]" +20
+|Cat Food|"[[Cat Food]]" +20
+|Cat Food|"[[Cat Food]]" +20
+|Cat Food|"[[Cat Food]]" +20
+|Cat Food|"[[Cat Food]]" +20
+|Cat Food|"[[Cat Food]]" +20
+|Cat Food|"[[Cat Food]]" +20
+}}
+
+==Appears==
+===English Version===
+*June 14th, 2016 to June 28th, 2016
+
+===Japanese Version===
+*June 10th, 2016 to June 24th, 2016
+
+{{Gallery|BCCake|page=Million Downloads Event}}
+
+{{Downloads}}

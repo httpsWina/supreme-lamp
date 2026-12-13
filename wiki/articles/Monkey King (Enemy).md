@@ -1,0 +1,64 @@
+---
+title: "Monkey King (Enemy)"
+source: https://battlecats.miraheze.org/wiki/Monkey_King_%28Enemy%29
+last_edited: 2026-11-07T16:26:54Z
+categories: ["Collaboration Event Enemies", "Dragon Poker", "Enemy Units", "Japanese Exclusive Content", "Single Attack Enemies", "Traitless Enemies"]
+---
+
+# Monkey King (Enemy)
+
+{{JPExclusive}}
+:''This article is about the enemy. For the Cat Unit, see [[Monkey King (Uber Rare Cat)]]. For the second, stronger form, see [[SSS Monkey King (Enemy)]].''
+'''Monkey King''' (猿王 En ō) is a [[:Category:Traitless Enemies|Traitless]] enemy that appears in the [[Dragon Poker Collaboration Event]]. It was added in [[Version 2.2 Update#Version 2.2.3 Update|Version 2.2.3]].
+
+{{Enemy Info
+|name = Monkey King
+|image = E 068.png
+|appearance = [[Dragon Poker Collaboration Event]]
+|money drop = 1,080円 - 4,266円
+}}
+
+==Enemy==
+An enemy with average health and low damage and range.  This enemy is no threat to those that go against it since many attackers are able to outrange it.
+
+==Strategy==
+Units like [[Gross Cat (Normal Cat)|Gross Cat]] as well as [[Lizard Cat (Normal Cat)|both]] [[Crazed Lizard Cat (Super Rare Cat)|lizards]] can deal with this enemy with ease.
+
+==Encounters==
+{{Collapsible}}
+===[[Collaboration Events|Collaboration Stages]]===
+*[[Dragon Poker Collaboration Event#Dragon Poker|Dragon Poker]]:
+**[[Beginning of the Docking]] (100%)
+**[[Ban Coliseum]] (3,000%)
+**[[5vs5]] (3,000%, 3,500%)
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = Monkey King
+|Health = 6640
+|Attack Power = 550
+|Attack Range = 260
+|Attack Type = Single
+|Time Between Attacks = 63
+|Movement Speed = 7
+|Knockback = 3
+|Foreswing = 30
+|Backswing = 33
+|Ability = -
+|Element = Traitless
+}}
+
+{{UnitViewer|enemy}}
+
+==Gallery==
+
+==Reference==
+*https://battlecats-db.com/enemy/070.html
+
+----
+{{EnemyNav|Bears Be Bare|White Cyclone}}
+----
+
+{{Dragon Poker}}
+{{Enemies}}

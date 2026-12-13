@@ -1,0 +1,47 @@
+---
+title: "Still on Vacation"
+source: https://battlecats.miraheze.org/wiki/Still_on_Vacation
+last_edited: 2026-06-09T19:18:33Z
+categories: ["Event Stages", "Ghostly Strangers Stages", "Monthly Stages"]
+---
+
+# Still on Vacation
+
+{{EnemiesAppearing|Lord Enma|Heavenly Le'saint|Dashing Face}}
+'''Still on Vacation''' is the fourth stage in [[Ghostly Strangers (Monthly Event)|Ghostly Strangers]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 250
+|enemy castle hp = 400,000 HP
+|enemies = {{Magnification|Lord Enma|400%
+|Heavenly Le'saint|250%
+|Dashing Face|800%}}
+|treasure = - [[Cat Capsule#Lucky Capsule G|Lucky Ticket G]] +2 (100%, 1 time)<br>
+- [[Cat Capsule#Lucky Capsule G|Lucky Ticket G]] +2 (10%, unlimited)<br>
+- [[Cat Capsule#Lucky Capsule G|Lucky Ticket G]] +1 (67.5%, unlimited)
+|XP = 4,750 XP
+|width = 6,000
+|max enemies = 5
+|star = 1
+|event-chapter = [[Ghostly Strangers (Monthly Event)|Ghostly Strangers]]
+|difficulty = ★7
+|prev stage = [[Charon's Overbooked]]
+|next stage = [[See You Next Year]]
+|require = Complete [[Empire of Cats]] Chapter 3
+}}
+
+==Battleground==
+*1 [[Lord Enma]] spawns after 3.33 seconds<sup>100f</sup>.
+*1 [[Heavenly Le'saint]] spawns after 76.67 seconds<sup>2,300f</sup>.
+*3 [[Dashing Face]]s spawn after 16.67 seconds<sup>500f</sup>, delay 53.33 seconds<sup>1,600f</sup>.
+
+==Strategy==
+Lord Enma and Heavenly Le'saint are both strong midranged attackers. Luckily, they're both outranged by [[Crazed Lizard Cat (Super Rare Cat)|Dual]] [[Lizard Cat (Normal Cat)|Dragons]] and [[Bahamut Cat (Special Cat)|Crazed Bahamut Cat]]! Build up attackers on Dashing Face, then take down Lord Enma as quickly as possible with [[Fish Cat (Normal Cat)|Island Cat]] and/or [[Crazed Fish Cat (Super Rare Cat)|Crazed Whale Cat]]. He should hopefully die before Heavenly Le'saint spawns, which will make he cleanuo process a breeze with [[Rocker Cat (Rare Cat)|Ramen Cat]] and a few cheap meatshields.
+
+==Reference==
+*https://battlecats-db.com/stage/s01167-04.html
+
+{{Monthly}}

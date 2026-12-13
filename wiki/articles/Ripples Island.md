@@ -1,0 +1,61 @@
+---
+title: "Ripples Island"
+source: https://battlecats.miraheze.org/wiki/Ripples_Island
+last_edited: 2024-09-18T22:52:03Z
+categories: ["Stories of Legend Stages", "Sub-chapter 12 Stages"]
+---
+
+# Ripples Island
+
+{{EnemiesAppearing|Doge|Snache|Those Guys|St. Pigge the 2nd}}
+'''Ripples Island''' is the second stage in [[Castle of Fish]]. This stage is a remake of [[Sesamin Ruins]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 90
+|enemy castle hp = 90,000 HP
+|enemies = {{Magnification|Doge|1,200%
+|Snache|1,200%
+|Those Guys|1,200%
+|St. Pigge the 2nd|200%}}
+|enemies2 = {{Magnification|Doge|1,800%
+|Snache|1,800%
+|Those Guys|1,800%
+|St. Pigge the 2nd|300%}}
+|enemies3 = {{Magnification|Doge|2,400%
+|Snache|2,400%
+|Those Guys|2,400%
+|St. Pigge the 2nd|400%}}
+|enemies4 = {{Magnification|Doge|3,600%
+|Snache|3,600%
+|Those Guys|3,600%
+|St. Pigge the 2nd|600%}}
+|treasure = - [[Battle Items#Speed Up|Speed Up]] +1 (1%, unlimited)
+|XP = 1,710 XP
+|width = 4,800
+|max enemies = 4
+|star = 4
+|sub-chapter = [[Castle of Fish]]
+|difficulty = ★6
+|prev stage = [[The Sea Whispers]]
+|next stage = [[Octopus Sea]]
+}}
+
+==Battleground==
+*Infinite [[Doge]]s spawn, delay 3~20 seconds<sup>90f~600f</sup>.
+*Infinite [[Snache]]s spawn, delay 3~20 seconds<sup>90f~600f</sup>.
+*Infinite [[Those Guys]] spawn after 40 seconds<sup>1,200f</sup>, delay 3~20 seconds<sup>90f~600f</sup>.
+*When the base reaches 99% HP:
+**1 [[St. Pigge the 2nd]] spawns.
+**1 [[St. Pigge the 2nd]] spawns.
+**1 [[St. Pigge the 2nd]] spawns.
+
+==Strategy==
+A standard slew of [[:Category:Anti-Red Cats|anti-Red]] and [[:Category:Normal Cats|Normal Cats]] will work fine here. [[Axe Cat (Normal Cat)|Brave Cat]] and [[Fish Cat (Normal Cat)|Whale Cat]] can do good damage to the St. Pigges. If available, [[Salon Cat (Rare Cat)|Paris Cat]] and [[Swordsman Cat (Rare Cat)|Swordsman Cat]] can do great damage to the St. Pigges. With these anti-Reds it should be a walk in the park.
+
+==Reference==
+*https://battlecats-db.com/stage/s00011-02.html
+
+{{LegendStages}}

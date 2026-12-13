@@ -1,0 +1,41 @@
+---
+title: "PONOS Campaigns/Rare Ticket Campaign"
+source: https://battlecats.miraheze.org/wiki/PONOS_Campaigns/Rare_Ticket_Campaign
+last_edited: 2025-05-14T01:17:12Z
+categories: ["Event"]
+---
+
+# PONOS Campaigns/Rare Ticket Campaign
+
+==Event Information==
+<tabber>
+Beginning=
+Who wants a Rare Ticket?!
+
+If this page tops 50,000 "Likes" by the end of Oct. 31, all users score a Rare Ticket they can use to get a random powerful Cat! Tell a friend, and everyone wins!
+
+(This reward will be delivered by the app from Nov. 1st. One Ticket per user.)
+|-|
+Ending=<p></p>
+You did it!!!! 50000 Likes!<br>
+Thank you so so much for your support. Stay tuned to this page for more information about new and exciting events and updates! Please make sure to log in between Nov. 1st and 14th to receive your ticket!* Don't miss out on your reward! (Ф∀Ф)
+
+<nowiki>*</nowiki>One Rare Ticket per user.
+</tabber>
+
+==Appears==
+===English Version===
+*October 24th, 2014 to November 1st, 2014
+
+===Japanese Version===
+*September 20th, 2014 to September 27th, 2014
+
+==Gallery==
+<tabber>
+Beginning=
+|-|
+Japanese=
+</tabber>
+
+{{BC Navigation}}
+[[category:Event]]

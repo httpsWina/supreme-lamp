@@ -1,0 +1,43 @@
+---
+title: "Underground Labyrinth/Stage 64"
+source: https://battlecats.miraheze.org/wiki/Underground_Labyrinth/Stage_64
+last_edited: 2024-09-19T03:15:06Z
+categories: ["Underground Labyrinth stages"]
+---
+
+# Underground Labyrinth/Stage 64
+
+{{EnemiesAppearing|Croconator|Sir Metal Seal}}
+'''Stage 64''' is the 64th stage in [[Underground Labyrinth]].
+
+{{Stage Info
+|stage name = 
+|stage location = 
+|enemy castle hp = 800,000 HP
+|enemies = {{Magnification|Croconator|100%}}
+|boss = {{Magnification|Sir Metal Seal|100%}}
+|width = 3,200
+|max enemies = 30
+|star = 1
+|event-chapter = [[Underground Labyrinth]]
+|prev stage = [[Underground Labyrinth/Stage 63|Stage 63]]
+|next stage = [[Underground Labyrinth/Stage 65|Stage 65]]
+}}
+
+==Battleground==
+*3 [[Croconator]]s spawn, delay 6.67~10 seconds<sup>200f~300f</sup>.
+*50 [[Croconator]]s spawn after 16.67 seconds<sup>500f</sup>, delay 0.07~0.67 seconds<sup>2f~20f</sup>.
+*When the base reaches 99% HP:
+**1 [[Sir Metal Seal]] spawns as the boss.
+**5 [[Croconator]]s spawn after 16.67 seconds<sup>500f</sup>, delay 0.07~0.67 seconds<sup>2f~20f</sup>.
+**6 [[Croconator]]s spawn after 33.33 seconds<sup>1,000f</sup>, delay 0.07~0.67 seconds<sup>2f~20f</sup>.
+**7 [[Croconator]]s spawn after 50 seconds<sup>1,500f</sup>, delay 0.07~0.67 seconds<sup>2f~20f</sup>.
+**8 [[Croconator]]s spawn after 66.67 seconds<sup>2,000f</sup>, delay 0.07~0.67 seconds<sup>2f~20f</sup>.
+
+==Strategy==
+Bring some of your leftover [[:Category:Critical Hit Cats|Critical Hitters]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s33000-64.html
+
+{{SpecialStages List}}

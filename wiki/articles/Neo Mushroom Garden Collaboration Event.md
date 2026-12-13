@@ -1,0 +1,103 @@
+---
+title: "Neo Mushroom Garden Collaboration Event"
+source: https://battlecats.miraheze.org/wiki/Neo_Mushroom_Garden_Collaboration_Event
+last_edited: 2026-10-26T00:35:19Z
+categories: ["Collaboration Events", "Event", "Neo Mushroom Garden"]
+---
+
+# Neo Mushroom Garden Collaboration Event
+
+{{PageBanner|Nameko banner 1.jpg|event}}
+
+A collaboration event between [[The Battle Cats]] and the harvesting game known as '''Neo Mushroom Garden''' (おさわり探偵 なめこ栽培キット O Sawari Tantei Nameko Saibai Kitto) was held from July 28th, 2016 to August 11th, 2016. The collaboration includes includes daily stamps and exclusive stages going on during collab period. The game is published by [http://beeworksgames.com/ Beeworksgames].
+
+==Event Information==
+{{Color|#FF0000|'''Touch Detective: NEO Mushroom Garden'''}} and The Battle Cats Collaborate!<br>
+{{Color|#FF00FF|'''On between July 28th (4:00pm~) and August 11th (~3:59pm)'''}}
+
+{{Color|#FF6D01|'''●Collab Stages available in The Battle Cats!'''}}<br>
+A tide of Funghi are sprouting around the land of The Battle Cats! Will you help the Cats harvest these pesky invaders?<br>
+Characters from Touch Detective: NEO Mushroom Garden will be appearing in The Battle Cats as limited ed. special enemies!<br>
+Select Stories of Legend/Event Stages from the Title Menu of The Battle Cats app to locate the A Fungal Challenge collaboration map!<br>
+<small>※If the collaboration stages do not appear, please update The Battle Cats to the most recent version and reboot the app.</small>
+
+Clearing all stages on this map will give you a one-time reward of {{Color|#FF0000|'''30 Cat Food!'''}}<br>
+Clearing any stage on the map will give you a small chance to collect the special unit [[Funghi (Rare Cat)|{{Color|#FF00FF|'''Funghi'''}}]], only available from this event! Later stages in the map will have a greater chance of {{Color|#FF00FF|'''Funghi'''}} appearing as a drop reward!<br>
+※Using a Treasure Radar will allow you to capture the limited unit in one try from any stage in the A Fungal Challenge map.
+
+{{Color|#FF6D01|'''●Login each day during this event to collect Login Stamps and collect cool Cat Units and items!'''}}<br>
+Logging into The Battle Cats each day during this event will grant you a special Login Stamp.<br>
+Get more Login Stamps to collect rewards and special units like [[Tanky (Special Cat)|{{Color|#FF00FF|'''Tanky'''}}]]{{Color|#FF00FF|''','''}} [[White Cat (Special Cat)|{{Color|#FF00FF|'''White Cat'''}}]] and [[Fortressy (Special Cat)|{{Color|#FF00FF|'''Fortessy'''}}]]{{Color|#FF00FF|'''!'''}} Don't forget to keep coming back each day to make sure you get all the rewards!
+
+For more information on Touch Detective: Neo Mushroom Garden, visit the URL below!<br>
+http://www.namepara.com/neo/en/news/detail/160728_en.html
+
+© Beeworks/SUCCES
+
+==Stamp Rewards==
+{{Stamps|gradient=linear-gradient(#000 0%, #5A8278 40%, #5A8278 60%, #000 100%)
+|XP|Login Stamp No. 1!<br>You got +5,000 XP!
+|Funghi|Login Stamp No. 2!<br>One more until you get Tanky!
+|Tanky|Login Stamp No. 3!<br>You got [[Tanky (Special Cat)|Tanky]]!
+|Speed Up|Login Stamp No. 4!<br>You got 1 [[Battle Items#Speed Up|Speed Up]]!
+|Funghi|Login Stamp No. 5!<br>One more until you get White Cat!
+|White Cat|Login Stamp No. 6!<br>You got [[White Cat (Special Cat)|White Cat]]!
+|Cat CPU|Login Stamp No. 7!<br>You got 1 [[Battle Items#Cat CPU|Cat CPU]]!
+|Funghi|Login Stamp No. 8!<br>One more until you get Fortressy!
+|Fortressy|Login Stamp No. 9!<br>You got [[Fortressy (Special Cat)|Fortressy]]!
+|Rich Cat|Login Stamp No. 10!<br>You got 1 [[Battle Items#Rich Cat|Rich Cat]]!
+|Sniper the Cat|Login Stamp No. 11!<br>You got 1 [[Battle Items#Sniper the Cat|Sniper the Cat]]!
+|Treasure Radar|Login Stamp No. 12!<br>You got 1 [[Battle Items#Treasure Radar|Treasure Radar]]!
+|Rare Ticket|Login Stamp No. 13!<br>You got 1 [[Cat Capsule#Rare Capsule|Rare Ticket]]!
+|Cat Jobs|Login Stamp No. 14!<br>You got 1 [[Battle Items#Cat Jobs|Cat Jobs]]!
+}}
+
+==List of Stages==
+===A Fungal Challenge===
+'''A Fungal Challenge''' (なめこからの挑戦状 Nameko kara no Chōsenjō '''Challenge from Funghi''')
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|-
+! rowspan="2" scope="row" |
+! rowspan="2" scope="col" | 
+! rowspan="2" scope="col" | 
+! colspan="2" scope="col" style="text-align: center; min-width: 210px; line-height: 20px;" |'''Difficulty'''<br>{{Stars|1}}
+|-
+! scope="col" | Translation
+! scope="col" | Energy
+|-
+! scope="row" |Stage 1
+|
+|
+|Fungal Prosperity
+|20 {{EnergyIcon}}
+|-
+! scope="row" |Stage 2
+|
+|
+|Longing for Staple Foods
+|30 {{EnergyIcon}}
+|-
+! scope="row" |Stage 3
+|
+|
+|Nameko Must be Done in One Day
+|50 {{EnergyIcon}}
+|}
+
+{{Gallery|NMG icon}}
+
+==Appears==
+===English Version===
+*July 28th, 2016 (4:00 pm) - August 11th, 2016 (3:59pm)
+
+===Japanese Version===
+*July 28th, 2016 (12:00) - August 11th, 2016 (11:59)
+
+==External Links==
+*[[wikia:funghigardening:NEO Mushroom Garden|NEO Mushroom Garden Wikia]]
+
+==Trivia==
+*This collab is the first event ever to use the Login Stamps System.
+
+{{Neo Mushroom Garden}}
+{{CollaborationStages List}}

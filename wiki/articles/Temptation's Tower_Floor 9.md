@@ -1,0 +1,53 @@
+---
+title: "Temptation's Tower/Floor 9"
+source: https://battlecats.miraheze.org/wiki/Temptation%27s_Tower/Floor_9
+last_edited: 2026-12-08T16:25:31Z
+categories: ["Temptation's Tower Floors"]
+---
+
+# Temptation's Tower/Floor 9
+
+{{EnemiesAppearing|Zoge|Kaijin Doge|Zory|St. Pigge the 2nd|Zroco}}
+'''Floor 9''' is the ninth floor of [[Temptation's Tower]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 80
+|enemy castle hp = 100,000 HP
+|enemies = {{Magnification|Zoge|30%
+|Kaijin Doge|400%
+|Zory|30%
+|Zroco|30%}}
+|boss = {{Magnification|St. Pigge the 2nd|100%}}
+|treasure = - [[Cat Capsule#Rare Capsule|Rare Ticket]] +1 (100%, 1 time)
+|XP = 2,400 XP
+|width = 4,200
+|max enemies = 20
+|star = 1
+|event-chapter = [[Temptation's Tower]]
+|difficulty = ★4
+|prev stage = [[Temptation's Tower/Floor 8|Floor 8]]
+|next stage = [[Temptation's Tower/Floor 10|Floor 10]]
+}}
+
+==Rules==
+{{StageRule|13thAnni}}
+
+==Battleground==
+*3 [[Zoge]]s spawn, delay 13.33~16.67 seconds<sup>400f~500f</sup>.
+*Infinite [[Kaijin Doge]]s spawn after 6.67 seconds<sup>200f</sup>, delay 16.67~20 seconds<sup>500f~600f</sup>.
+*1 [[Zory]] spawns after 16.67 seconds<sup>500f</sup>.
+*When the base reaches 99% HP:
+**1 [[St. Pigge the 2nd]] spawns as the boss.
+**2 [[Zroco]]s spawn, delay 13.33~20 seconds<sup>400f~600f</sup>.
+**1 [[Zory]] spawns after 10 seconds<sup>300f</sup>.
+
+==Strategy==
+The Zombies pose very little threat, as their magnification is far too low to have any meaningful impact. Strong attackers like [[Lizard Cat (Normal Cat)|Dragon Cat]] and [[Gross Cat (Normal Cat)|Sexy Legs Cat]] can easily take care of the two Zories that spawn, as well as the Zrocos. The St. Pigge is the main threat of the stage, but a high level [[Fish Cat (Normal Cat)|Whale Cat]] should be more than enough for her.
+
+==Reference==
+*https://battlecats-db.com/stage/s07011-09.html
+
+{{Anniversary}}

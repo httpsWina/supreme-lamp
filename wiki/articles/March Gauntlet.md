@@ -1,0 +1,58 @@
+---
+title: "March Gauntlet"
+source: https://battlecats.miraheze.org/wiki/March_Gauntlet
+last_edited: 2025-12-10T06:24:26Z
+categories: ["Event Stages", "Gauntlets"]
+---
+
+# March Gauntlet
+
+{{PageBanner|March Gauntlet Splash.png|event}}
+'''March Gauntlet''' (3月強襲！, ''3 Gatsu Kyōshū ！'', '''March Assault!''') is a [[Gauntlet]] that only appears during March and was added in the [[Version 11.2 Update]]. It features enemies from the [[Bears be Bare (Monthly Event)|Bears be Bare]] event.
+
+==Overview==
+===About===
+The March Gauntlet contains a total of 10 [[No Continues]] stages, called '''Be Bare Lvs''' (雛壇 Lvs.). After beating three stages, the player must wait for 90 minutes before they may proceed to the next one (30 minutes for one available). Rewards for the first completion of a Be Bare Lv can include [[Battle Items]], one Platinum Fragment and [[Ototo Corps|Catamins]]. The rewards reset with every appearance of the event.
+
+===Stage Battlegrounds===
+:''See [[March Gauntlet/Be Bare Lv.1~10]].''
+
+==Play Requirements==
+*March Gauntlet is unlocked after clearing [[Bears be Bare (Monthly Event)|Bears be Bare]].
+
+==List of Stages==
+{| border="0" cellpadding="1" cellspacing="1" class="article-table"
+|-
+! rowspan="2" scope="row" |
+! rowspan="2" scope="col" | 
+! rowspan="2" scope="col" | 
+! colspan="2" scope="col" style="text-align: center; min-width: 210px; line-height: 20px;" |'''Difficulty'''<br>{{Stars|240}}
+|-
+! scope="col" | Translation
+! scope="col" | Energy
+|-
+! scope="row"|[[March Gauntlet/Be Bare Lv.1~10|Stages 1~10]]
+|
+|
+|Hinamatsuri Lv.1~10
+|60~100 {{EnergyIcon}}
+|}
+
+==First Appearance==
+*March 1st, 2022 to March 16th, 2022
+
+==Gallery==
+<tabber>
+English=
+|-|
+Japanese=
+|-|
+Taiwanese=
+|-|
+Korean=
+</tabber>
+
+==Reference==
+*https://battlecats-db.com/stage/s24043.html
+
+{{SpecialStages List}}

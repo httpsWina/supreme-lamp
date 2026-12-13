@@ -1,0 +1,68 @@
+---
+title: "Fight your Friends!"
+source: https://battlecats.miraheze.org/wiki/Fight_your_Friends%21
+last_edited: 2025-05-16T17:42:31Z
+categories: ["3DS Stages", "Event Stages", "Timed Score Stages"]
+---
+
+# Fight your Friends!
+
+{{EnemiesAppearing|Doge|Snache|Those Guys|Hippoe|Mooth}}
+'''Fight your Friends!''' is the second stage in [[The Battle Cats POP! (Special Event)|The Battle Cats POP!]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 40
+|enemy castle hp = 20,000 HP
+|enemies = {{Magnification|Doge|100%
+|Snache|100%
+|Those Guys|100%
+|Hippoe|100%
+|Mooth|100%}}
+|enemies2 = {{Magnification|Doge|150%
+|Snache|150%
+|Those Guys|150%
+|Hippoe|150%
+|Mooth|150%}}
+|enemies3 = {{Magnification|Doge|200%
+|Snache|200%
+|Those Guys|200%
+|Hippoe|200%
+|Mooth|200%}}
+|enemies4 = {{Magnification|Doge|300%
+|Snache|300%
+|Those Guys|300%
+|Hippoe|300%
+|Mooth|300%}}
+|treasure = - [[Cat Kart R (Rare Cat)|Cat Kart R]] (2%, 1 time)
+|score reward = '''7,500''': 40,000 XP<br>
+'''5,500''': [[Battle Items#Cat CPU|Cat CPU]] +1<br>
+'''500''': 10,000 XP
+|XP = 1,500 XP
+|width = 3,600
+|max enemies = 10
+|star = 4
+|event-chapter = [[The Battle Cats POP! (Special Event)|The Battle Cats POP!]]
+|difficulty = ★2
+|prev stage = [[Poppin' in 3D!]]
+|next stage = [[Player VS Player]]
+}}
+
+==Battleground==
+*Infinite [[Doge]]s spawn, delay 2~8 seconds<sup>60f~240f</sup>.
+*100 [[Snache]]s spawn after 10.67 seconds<sup>320f</sup>, delay 13.33~40 seconds<sup>400f~1,200f</sup>.
+*4 [[Hippoe]]s spawn after 2 seconds<sup>60f</sup>, delay 40 seconds<sup>1,200f</sup>.
+*When the base reaches 99% HP:
+**200 [[Those Guys]] spawn, delay 40 seconds<sup>1,200f</sup>.
+**10 [[Those Guys]] spawn, delay 0.07~4 seconds<sup>2f~120f</sup>.
+**1 [[Mooth]] spawns.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s01065-02.html
+
+{{CollaborationStages List}}

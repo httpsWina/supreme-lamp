@@ -1,0 +1,57 @@
+---
+title: "Oily Baptism"
+source: https://battlecats.miraheze.org/wiki/Oily_Baptism
+last_edited: 2026-06-13T00:21:30Z
+categories: ["Event Stages"]
+---
+
+# Oily Baptism
+
+{{EnemiesAppearing|B.B.Bunny|Pigge|One Horn|Teacher Bear}}
+'''Oily Baptism''' is the second stage in [[Summer Break Cats Paradise#Sauna of Paradise|Sauna of Paradise]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 50
+|enemy castle hp = 40,000 HP
+|enemy castle hp2 = 60,000 HP
+|enemy castle hp3 = 80,000 HP
+|enemies = {{Magnification|B.B.Bunny|200%
+|Pigge|200%
+|One Horn|200%
+|Teacher Bear|200%}}
+|enemies2 = {{Magnification|B.B.Bunny|300%
+|Pigge|300%
+|One Horn|300%
+|Teacher Bear|300%}}
+|enemies3 = {{Magnification|B.B.Bunny|400%
+|Pigge|400%
+|One Horn|400%
+|Teacher Bear|400%}}
+|treasure = - [[Cat Capsule#Lucky Capsules|Lucky Ticket]] +1 (100%, 1 time)<br>
+- [[Cat Capsule#Lucky Capsules|Lucky Ticket]] +1 (70%, unlimited)
+|XP = 1,500 XP
+|width = 4,500
+|max enemies = 20
+|star = 3
+|event-chapter = [[Summer Break Cats Paradise#Sauna of Paradise|Sauna of Paradise]]
+|difficulty = ★3
+|prev stage = [[Desire for Detox]]
+|next stage = [[Vihta Beating]]
+}}
+
+==Battleground==
+*Infinite [[B.B.Bunny|B.B.Bunnies]] spawn after 13.33 seconds<sup>400f</sup>, delay 23.33~26.67 seconds<sup>700f~800f</sup>.
+*3 [[Pigge]]s spawn after 6.67 seconds<sup>200f</sup>, delay 40~46.67 seconds<sup>1,200f~1,400f</sup>.
+*2 [[One Horn]]s spawn after 33.33 seconds<sup>1,000f</sup>, delay 46.67 seconds<sup>1,400f</sup>.
+*1 [[Teacher Bear]] spawns after 30 seconds<sup>900f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s01408-02.html
+
+{{Seasonal}}

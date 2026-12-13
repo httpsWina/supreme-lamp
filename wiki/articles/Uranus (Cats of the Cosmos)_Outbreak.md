@@ -1,0 +1,122 @@
+---
+title: "Uranus (Cats of the Cosmos)/Outbreak"
+source: https://battlecats.miraheze.org/wiki/Uranus_%28Cats_of_the_Cosmos%29/Outbreak
+last_edited: 2026-11-25T16:45:38Z
+categories: ["Articles needing strategies", "Cats of the Cosmos Zombie Outbreaks", "Main Chapters Levels", "Restriction Stages"]
+---
+
+# Uranus (Cats of the Cosmos)/Outbreak
+
+{{StrategyNeeded}}
+'''Uranus''' is the 8th [[Zombie Outbreaks|Zombie Outbreak]] stage in [[Cats of the Cosmos]].
+
+{{Story Info
+|stage name = 
+|stage location = 
+'''Cats of the Cosmos'''
+|energy = 52
+|energy2 = 62
+|energy3 = 72
+|enemy castle hp = 200,000 HP
+|enemy castle hp2 = 240,000 HP
+|enemy castle hp3 = 280,000 HP
+|enemies = {{Magnification|Zoge|250%
+|Zroco|250%
+|Doge Dark|600%
+|Zapy|100%}}
+|boss = {{Magnification|Dread Bore|150%}}
+|enemies2 = {{Magnification|Shibalien|4,800%
+|Zroco|200%
+|Wild Doge|100%
+|Shibalien Elite|300%
+|Zory|200%}}
+|boss2 = {{Magnification|Nimoy Bore|800%}}
+|enemies3 = {{Magnification|Doge Dark|1,200%
+|Zoge|300%
+|Shibalien|4,000%
+|Zory|300%
+|Dread Bore|300%}}
+|boss3 = {{Magnification|Nimoy Bore|800%}}
+|treasure = - [[Treasure|Purple Clock]]<br>
+- [[Cat Food]] +10
+|max enemies = 10
+|max enemies2 = 10
+|max enemies3 = 20
+|restriction = Max # of Deployable Cats: 15
+|restriction2 = Max # of Deployable Cats: 10
+|restriction3 = Max # of Deployable Cats: 20
+|XP = 3,100 XP
+|width = 4,400<br>
+4,500 (Chapter 2)<br>
+5,000 (Chapter 3)
+|chapter = [[Cats of the Cosmos]]
+|prev stage = [[Sun (Cats of the Cosmos)/Outbreak|Sun Outbreak]]
+|next stage = [[Neptune (Cats of the Cosmos)/Outbreak|Neptune Outbreak]]
+}}
+
+==Restrictions==
+==='''Chapter 1'''===
+Max # of Deployable Cats: 15
+
+==='''Chapter 2'''===
+Max # of Deployable Cats: 10
+
+==='''Chapter 3'''===
+Max # of Deployable Cats: 20
+
+==Battleground==
+===<u>Chapter 1</u>===
+{{EnemiesAppearing|Zoge|Zroco|Doge Dark|Zapy|Dread Bore}}
+*3 [[Zoge]]s spawn after 3.33 seconds<sup>100f</sup>, delay 6~6.67 seconds<sup>180f~200f</sup>.
+*3 [[Zroco]]s spawn after 6.67 seconds<sup>200f</sup>, delay 6~6.67 seconds<sup>180f~200f</sup>.
+*1 [[Doge Dark]] spawns after 46.67 seconds<sup>1,400f</sup>.
+*1 [[Doge Dark]] spawns after 66.67 seconds<sup>2,000f</sup>.
+*When the base reaches 99% HP:
+**1 [[Dread Bore]] spawns as the boss.
+**1 [[Zapy]] spawns.
+
+===<u>Chapter 2</u>===
+{{EnemiesAppearing|Shibalien|Zroco|Wild Doge|Shibalien Elite|Zory|Nimoy Bore}}
+*3 [[Shibalien]]s spawn after 0.07 seconds<sup>2f</sup>, delay 10~20 seconds<sup>300f~600f</sup>.
+*5 [[Zroco]]s spawn after 5.33 seconds<sup>160f</sup>, delay 8~11.33 seconds<sup>240f~340f</sup>.
+*1 [[Wild Doge]] spawns after 30 seconds<sup>900f</sup>.
+*1 [[Wild Doge]] spawns after 53.33 seconds<sup>1,600f</sup>.
+*When the base reaches 99% HP:
+**1 [[Nimoy Bore]] spawns as the boss.
+**5 [[Shibalien Elite]]s spawn, delay 6.67~10 seconds<sup>200f~300f</sup>.
+**3 [[Zory|Zories]] spawn, delay 30~33.33 seconds<sup>900f~1,000f</sup>.
+**2 [[Wild Doge]]s spawn after 13.33 seconds<sup>400f</sup>, delay 6.67~13.33 seconds<sup>200f~400f</sup>.
+
+===<u>Chapter 3</u>===
+{{EnemiesAppearing|Doge Dark|Zoge|Shibalien|Zory|Dread Bore|Nimoy Bore}}
+*3 [[Doge Dark]]s spawn after 13.33 seconds<sup>400f</sup>, delay 16.67~20 seconds<sup>500f~600f</sup>.
+*5 [[Zoge]]s spawn after 16.67 seconds<sup>500f</sup>, delay 26.67~33.33 seconds<sup>800f~1,000f</sup>.
+*Infinite [[Shibalien]]s spawn after 10 seconds<sup>300f</sup>, delay 33.33~40 seconds<sup>1,000f~1,200f</sup>.
+*When the base reaches 99% HP:
+**1 [[Nimoy Bore]] spawns as the boss.
+**2 [[Zory|Zories]] spawn after 3.33 seconds<sup>100f</sup>, delay 46.67~53.33 seconds<sup>1,400f~1,600f</sup>.
+**Infinite [[Doge Dark]]s spawn after 13.33 seconds<sup>400f</sup>, delay 26.67~33.33 seconds<sup>800f~1,000f</sup>.
+**1 [[Dread Bore]] spawns after 16.67 seconds<sup>500f</sup>.
+
+==Strategy==
+==='''Chapter 1'''===
+-
+
+==='''Chapter 2'''===
+-
+
+==='''Chapter 3'''===
+This is risky, but luring close to your base and using Holy Blast when Dread Bore burrows will make managing the Deploy Limit a lot easier. With some Research Combos, [[Wushu Cat (Rare Cat)|Shigong]] will be your main meatshield. You'll want to use [[Surfer Cat (Super Rare Cat)|Seafarer]] to keep Nimoy Bore in place, while you whale on both Bores with [[Cossack Cat (Rare Cat)|Royal Guard]], [[Teacher BearCat (Rare Cat)|Cadaver BearCat]] (or [[The Invisible Cat (Special Cat)|Groom Cat]] also works if you have it), and [[Vaulter Cat (Super Rare Cat)|Housewife]] (who is only useful if you have her [[Savage Blow]] talent unlocked). With this much focused DPS, it's wise to bring [[Ancient Egg: N107 (Rare Cat)|Cat Chief]] (optimally) or some other [[Soulstrike]] Unit to help clean up corpses.
+
+==Gallery==
+
+==Trivia==
+*Uranus's base looks like an [[:Category:Alien Enemies|Alien]] version of the "[https://cdn.clipkit.co/tenants/1415/item_images/images/001/613/206/medium/ed48d45a-1828-4914-846e-7cecc3f6306a.gif?1681105846 Uranus]" robot from [[wikipedia:ja:マーズ (漫画)|''Mars'']], a relatively obscure manga by [[wikipedia:Mitsuteru Yokoyama|Mitsuteru Yokoyama]]. Note that in the OVA, the US government refers to this bot as just "Daruma", while in ''[[wikipedia:Giant Robo: The Day the Earth Stood Still|Giant Robo: The Day the Earth Stood Still]]'', it is renamed to Weranus.
+**While the overall color scheme isn't alike, Uranus does have a yellow eye like the stage's base, as seen [https://youtu.be/EwwdSHXA8-s here].
+
+==Reference==
+*https://battlecats-db.com/stage/s03006z-08.html
+*https://battlecats-db.com/stage/s03007z-08.html
+*https://battlecats-db.com/stage/s03008z-08.html
+
+{{StoryMode Stages}}

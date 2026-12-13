@@ -1,0 +1,66 @@
+---
+title: "PONOS Campaigns/Count the REAL Eggy Cats!"
+source: https://battlecats.miraheze.org/wiki/PONOS_Campaigns/Count_the_REAL_Eggy_Cats%21
+last_edited: 2025-05-14T01:11:21Z
+categories: ["Event"]
+---
+
+# PONOS Campaigns/Count the REAL Eggy Cats!
+
+==Event Information==
+<tabber>
+Start=
+Happy Easter from The Battle Cats! Time for an egg (cat) hunt!
+
+Can YOU find the Eggy Cats in this picture? Pick out the real Eggy Cats from a pile of fakes and vote for the correct number by hitting LIKE on the answer in the comments below!
+
+If total SHARES, LIKES, and VOTES for this post hit 2,500 on both Instagram and Facebook, then all players will get a special prize!
+
+Plus, login to the Battle Cats from April 1st at 11am to take on special springtime challenges in Stories of Legend/Event Stages and try for limited edition Uber/Super Cats at the Rare Capsules!
+
+Check out this post on Instagram at:<br>
+https://www.instagram.com/p/BSWOFtQAkUl/
+
+☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆<br>
+Download Ver. 5.10 of The Battle Cats at the links below!<br>
+<nowiki>----------------------------------------------</nowiki><br>
+iOS: https://apps.apple.com/us/app/the-battle-cats/id850057092<br>
+Android: https://play.google.com/store/apps/details?id=jp.co.ponos.battlecatsen<br>
+☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆
+|-|
+Results=<p></p>
+Thanks for joining in on our Easter Eggy Cat Hunt!<br>
+It was 3 Eggy Cats after all!
+
+Your shares, likes and votes mean that all Battle Cats players can celebrate with a bonus Easter gift of 50 Cat Food on Sunday (4/16), plus a limited edition mobile wallpaper at the link below!
+
+http://i.imgur.com/SZMScGh.jpg
+
+Best wishes for an awesome Spring from all of us at PONOS!
+
+☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆<br>
+Download Ver. 5.10 of The Battle Cats at the links below!<br>
+<nowiki>----------------------------------------------</nowiki><br>
+iOS: https://apps.apple.com/us/app/the-battle-cats/id850057092<br>
+Android: https://play.google.com/store/apps/details?id=jp.co.ponos.battlecatsen<br>
+☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆
+</tabber>
+
+==Appears==
+===English Version===
+*April 1st, 2017 to April 16th, 2017
+
+===Japanese Version===
+*April 7th, 2017 to April 21st, 2017
+
+==Gallery==
+<tabber>
+English=
+|-|
+Japanese=
+|-|
+International=
+</tabber>
+
+{{BC Navigation}}
+[[category:Event]]

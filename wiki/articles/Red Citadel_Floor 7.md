@@ -1,0 +1,47 @@
+---
+title: "Red Citadel/Floor 7"
+source: https://battlecats.miraheze.org/wiki/Red_Citadel/Floor_7
+last_edited: 2025-09-17T12:46:20Z
+categories: ["Citadel Stages"]
+---
+
+# Red Citadel/Floor 7
+
+{{EnemiesAppearing|B.B.Bunny|Pigge|St. Pigge the 2nd|Dark Emperor Santa}}
+:''Not to be confused with the [[Heavenly Tower/Floor 7|Heavenly Tower]] or [[Infernal Tower/Floor 7|Infernal Tower]] versions of Floor 7.''
+'''Floor 7''' is the seventh floor of [[Red Citadel]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 160
+|enemy castle hp = 300,000 HP
+|enemies = {{Magnification|B.B.Bunny|600%
+|Pigge|600%
+|St. Pigge the 2nd|400%}}
+|boss = {{Magnification|Dark Emperor Santa|200%}}
+|treasure = - [[Battle Items#Cat Jobs|Cat Jobs]] +1 (100%, 1 time)
+|XP = 3,040 XP
+|width = 4,800
+|max enemies = 30
+|star = 1
+|event-chapter = [[Red Citadel]]
+|difficulty = ★6
+|prev stage = [[Red Citadel/Floor 6|Floor 6]]
+|next stage = [[Red Citadel/Floor 8|Floor 8]]
+}}
+
+==Battleground==
+*Infinite [[B.B.Bunny|B.B.Bunnies]] spawn after 3.33 seconds<sup>100f</sup>, delay 10~20 seconds<sup>300f~600f</sup>.
+*Infinite [[Pigge]]s spawn after 13.33 seconds<sup>400f</sup>, delay 20~33.33 seconds<sup>600f~1,000f</sup>.
+*3 [[St. Pigge the 2nd]]s spawn after 26.67 seconds<sup>800f</sup>, delay 20 seconds<sup>600f</sup>.
+*1 [[Dark Emperor Santa]] spawns as the boss.
+
+==Strategy==
+Anti-Red units like [[Ancient Egg: N101 (Rare Cat)|Courier]], [[Sushi Cat (Super Rare Cat)|Roe Cat]], [[Crazed Fish Cat (Super Rare Cat)|Crazed Whale Cat]], or [[Hip Hop Cat (Super Rare Cat)|Can Can Cat]] should be more than enough for this stage. You can use Courier, Crazed Whale cat, and Can Can Cat as attackers and simply protect them with meatshields or use Roe Cat to weaken the units and tank them until your attackers finish the enemies off.
+
+==Reference==
+*https://battlecats-db.com/stage/s07001-07.html
+
+{{SpecialStages List}}

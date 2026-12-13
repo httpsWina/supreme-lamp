@@ -1,0 +1,353 @@
+---
+title: "Maeda Keiji (Uber Rare Cat)"
+source: https://battlecats.miraheze.org/wiki/Maeda_Keiji_%28Uber_Rare_Cat%29
+last_edited: 2026-12-03T02:56:25Z
+categories: ["Anti-Dark Cats", "Anti-Floating Cats", "Area Attack Cats", "Cat Units", "Cats evolving using Blue Catfruit", "Cats evolving using Epic Catfruit", "Cats evolving using Green Catfruit", "Cats evolving using Purple Catfruit", "Cats evolving using Red Catfruit", "Cats requiring Catfruits for True Form", "Cats with Attack Buff Talent", "Cats with Cost Down Talent", "Cats with Defense Buff Talent", "Cats with Freeze Immunity", "Cats with Resistant ability", "Cats with Strengthen ability", "Cats with Talents", "Cats with Ultra Talents", "Cats with Wave Immunity", "Gacha Cats", "Midranger-class Cats", "Resist Weaken Cats", "Tanker-class Cats", "Uber Rare Cats", "Wave Attack Cats"]
+---
+
+# Maeda Keiji (Uber Rare Cat)
+
+'''Maeda Keiji''' is an [[:Category:Uber Rare Cats|Uber Rare Cat]] that can be unlocked by playing the [[Cat Capsule#Rare Capsule|Rare Capsule]] during the [[Sengoku Wargods Vajiras (Gacha Event)|Sengoku Wargods Vajiras]] and [[WAVE BUSTERS (Gacha Event)|WAVE BUSTERS]] events. It was added in [[Version 2.0 Update#Version 2.0.9 Update|Version 2.0.9]]. [[True Form]] added in [[Version 5.0 Update|Version 5.0]] increases his health, range, attack rate, and triggers the strengthen ability when his health is below 50% instead of 30%. [[Talents]] were added in [[Version 9.0 Update|Version 9.0]], and Ultra Talents were added in [[Version 14.3 Update|Version 14.3]].
+
+{{Cat Info
+|ID = 72
+|rarity = UR
+|name1 = Maeda Keiji
+|name2 = Wargod Keiji
+|name3 = Immortal Keiji
+}}
+
+==Evolution==
+Evolves into '''Wargod Keiji''' at level 10.
+
+Evolves into '''Immortal Keiji''' at level 30 using [[Catfruit]] and XP.
+
+==Strategy/Usage==
+Maeda Keiji has a lot of promising advantages. First, he has a cheap cost and fast cooldown, allowing him to be used very flexibly. Additionally, this goes well with his [[Resistant|Resistance]] to Dark enemies, allowing him to be a disposable tanker against them. Keiji also packs a near-instant foreswing, making his damage output extremely reliable. Furthermore, Wave Immunity is nice to have, and lets Keiji completely wall [[Two Can]]. Finally, [[Strengthen]] doubles his damage output, which is a huge boost. Unfortunately, due to a lack of stats in his first two forms, Keiji can't utilize these advantages effectively.
+
+It is strongly recommended to unlock Keiji's True Form if you plan to use him.
+
+==='''True Form'''===
+Immortal Keiji gains massive buffs in his True Form that completely remove his problem of low stats. Firstly, his HP is increased by nearly 50%, making him much sturdier. This goes well with a range increase to 320 range, now making him a midrange tank that can outrange melee pushers and effectively hide behind your meatshields, while still being able to tank for your backliners. His attack rate is also improved significantly, almost doubling his DPS. Finally, his Strengthen now activates earlier, making it easier to make use of his strong strengthened DPS.
+
+As a generalist, Immortal Keiji is an amazing midranger. His DPS may be slightly low on paper, but this is more than made up for by Keiji's impressive bulk, and strong cost/cooldown stats, allowing him to get value easily. Besides, Strengthen completely patches Keiji's DPS issue. It is strongly recommended to boost Keiji past Lv.30 using [[Catseye]]s, as he is very stat-based and benefits immensely from the additional stats.
+
+As for his niches, Keiji is also an excellent Dark tanker. His HP is already fantastic for how cheap he is and how often you could deploy him for, but Keiji's aforementioned offense lets him function as a strong bruiser, being able to duel with multiple Dark enemies. Furthermore, his range allows him to synergise well with Dark meatshields like [[Jetpack Cat (Rare Cat)|Jetpack Cat]], allowing you to form a layered defense. This makes Keiji excellent for clearing [[:Category:XP Guerrilla Stages|XP Stages]], as well as other Dark-focused stages. Keiji also synergises well with other anti-Dark units, as he can tank for them. A good example of this is [[Flower Cat (Special Cat)|Bombercat]], who appreciates Keiji's tanking and returns the favour by Freezing aggressive Dark enemies. Both of these units even share a [[In Bloom (Combo)|Freeze Up Cat Combo]]. While his anti-Wave niche is not as important, Keiji still performs well in it, being able to brawl with almost all Wave Enemies in the game, and become an amazing counter to Two Can and [[Dark Dober]]. He is particularly useful in Wave stages where [[Kotatsu Cat (Super Rare Cat)|Octopus Cat]] may struggle in.
+
+Overall, Keiji is an incredible unit to have!
+
+==='''Talents'''===
+Keiji's Talents are all very straight-forward. '''[[Special Abilities#Resist|Resist Weaken]]''' is situational as always, while everything else is a simple and direct improvement to Keiji's performance.
+
+'''[[Strengthen]]''' is a strong boost to his damage output, improving his usage immensely, and it is recommended to go for it first.
+
+'''Cost Down''' is inconsequential, since Keiji is already dirt cheap. It only reduces his cost by a meager 450¢, which is just not worth it no matter how you slice it.
+
+'''HP Buff''' and '''Attack Buff''' also improves Keiji's use by a large margin, as Keiji's stat-based nature means he benefits immensely from these buffs, though they are only recommended after you have boosted Keiji to Lv.50 using Catseyes.
+
+==='''Ultra Talents'''===
+Keiji's Ultra Talents add a lot to his kit. Starting with the new '''Target, Floating''' enemies typically have 2 characteristics that define them: short range, high damage. Keiji has the perfect blend of bulk and DPS to counter them effectively. His status as a midranger makes him the perfect pick over generic melee tankers when oppressive enemies prevent their usage, being especially decent in mixed stages.'''[[Immune to Freeze|Freeze Immunity]]''' transforms him a hard counter to [[Adherence to Virtue]] if you're struggling on that stage. Besides that, it does not find much applicability outside of [[Maawth]], [[I.M. Phace]], and [[Prof. Owlbrowley]], and should only be unlocked after all other relevant talents are out of the way. Regardless, it acts as additional assurance that he doesn't get stunlocked in mixed stages.
+
+Another feature that Keiji received was a '''[[Wave Attack]]''', occurring at a 20% activation rate. These Wave Attack pierce up to 733 range, improving his already high strengthened DPS. Through Wave Attacks, Keiji will have an average of 27K strengthened DPS; factoring in his Attack/Strengthen Up Talents would bring his average DPS to 40K, making him a phenomenal anti-Dark/Floating/generalist DPS. These Talents are a bit pricey for what they do, but you will not regret unlocking his Ultra Talents.
+
+Additionally, it goes without saying that the stat increases and extra Orb slot from getting him to Lv.60 are already ridiculously good.
+
+==='''Orb'''===
+Resistant VS. Dark/Floating Orbs for tanking purposes, Berserker Orb for general damage due his high DPS. Resist weaken A-grade orb with the same talent unlocked for immunity, although it is only particularly helpful against [[Crocodylidae Kurocroc]], and effectively worthless everywhere else.
+
+{{Job|Classification = Midranger & Tanker}}
+
+==Cat Combos==
+{{Combos
+|{{CatCombo|Choppers|Unit Attack Up (Sm)|Executioner|Axe Cat|Wargod Keiji|jpname=斧の達人}}
+|{{CatCombo|In Bloom|"Freeze" Effects Up (Sm)|Wargod Keiji|Flower Cat|jpname=オハナガサイタ}}
+|{{CatCombo|Blossoming|"Resistant" Effects Up (Sm)|Wargod Keiji|Adult Cat|jpname=花見}}
+}}
+
+==Description==
+{{Description
+|Mode = Cat
+|Number = 72
+|Type = [[:Category:Uber Rare Cats|Uber Rare Cat]]
+|Image1 = Uni072 f00.png
+|Image2 = Uni072 c00.png
+|Image3 = Uni072 s00.png
+|Name1 = Maeda Keiji
+|Desc1 = A warrior that was transformed by the Legendary<br>Cat Armour into a Tiger-type General. (Area Attack)<br>Tough vs. Dark, stronger after taking damage.
+|Name2 = Wargod Keiji
+|Desc2 = The Legendary Cat Armour evolved and sprouted<br>a Cherry Tree from his head (Area Attack)<br>Tough vs. Dark, stronger after taking damage.
+|Name3 = Immortal Keiji
+|Desc3 = As the cherries blossom, so does Keiji's battle fury.<br>Tough vs Dark, Immune to Waves. Area<br>attacks grow stronger as he takes damage.
+}}
+
+==Cost==
+*Chapter 1: 2,390¢
+*Chapter 2: 3,585¢
+*Chapter 3: 4,780¢
+{{Upgrade Cost|UR}}
+
+==Stats==
+<tabber>
+Mobile Version=
+{{Cat Stats 1.2
+|Normal Name = Maeda Keiji
+|Normal Base HP = 1500
+|Normal Base AP = 650
+|Normal Range = 250
+|Normal Foreswing = 11
+|Normal Attack Cooldown = 179
+|Normal Attack Length = 61
+|Normal Speed = 8
+|Normal KB = 2
+|Normal Cost = 2390
+|Normal Recharge = 2300
+|Normal Attack Type = Area
+|Normal Targets = Dark
+|Normal Abilities = {{AbilityIcon|Resistant}} [[Resistant]] to target traits<br>
+{{AbilityIcon|Strengthen}} [[Strengthen|Strengthens]] by 100% at 30% health
+|Evolved Name = Wargod Keiji
+|Evolved Base HP = 3800
+|Evolved Base AP = 1300
+|Evolved Range = 250
+|Evolved Foreswing = 11
+|Evolved Attack Cooldown = 179
+|Evolved Attack Length = 61
+|Evolved Speed = 8
+|Evolved KB = 2
+|Evolved Cost = 2390
+|Evolved Recharge = 2300
+|Evolved Attack Type = Area
+|Evolved Targets = Dark
+|Evolved Abilities = {{AbilityIcon|Resistant}} [[Resistant]] to target traits<br>
+{{AbilityIcon|Strengthen}} [[Strengthen|Strengthens]] by 100% at 30% health<br>
+{{AbilityIcon|Immune to Waves}} [[Immune to Waves]]
+|True Name = Immortal Keiji
+|True Base HP = 5800
+|True Base AP = 1300
+|True Range = 320
+|True Foreswing = 11
+|True Attack Cooldown = 99
+|True Attack Length = 61
+|True Speed = 8
+|True KB = 2
+|True Cost = 2390
+|True Recharge = 2300
+|True Attack Type = Area
+|True Targets = Dark
+|True Abilities = {{AbilityIcon|Resistant}} [[Resistant]] to target traits<br>
+{{AbilityIcon|Strengthen}} [[Strengthen|Strengthens]] by 100% at 50% health<br>
+{{AbilityIcon|Immune to Waves}} [[Immune to Waves]]
+|Lv.MAX = Lv.60+70
+|Scaling = 20x6,10x2,5x12
+|Orb = true
+|validation = on
+|val-Normal-Health = 1,500 HP
+|val-Normal-Attack Power = 650 damage<br>(102.63 DPS)
+|val-Normal-Attack Range = 250
+|val-Normal-Attack Frequency = 190f <sub>6.33 seconds</sub>
+|val-Normal-Movement Speed = 8
+|val-Normal-Knockback = 2 times
+|val-Normal-Attack Animation = 11f <sup>0.37s</sup><br>(50f <sup>1.67s</sup> backswing)
+|val-Normal-Recharge Time = 76.67 ~ 67.87 seconds
+|val-Normal-MaxHP = 25,500 HP
+|val-Normal-MaxAttack = 11,050 damage<br>(1,744.74 DPS)
+|val-Evolved-Health = 64,600 HP
+|val-Evolved-Attack Power = 22,100 damage<br>(3,489.47 DPS)
+|val-Evolved-Attack Range = 250
+|val-Evolved-Attack Frequency = 190f <sub>6.33 seconds</sub>
+|val-Evolved-Movement Speed = 8
+|val-Evolved-Knockback = 2 times
+|val-Evolved-Attack Animation = 11f <sup>0.37s</sup><br>(50f <sup>1.67s</sup> backswing)
+|val-Evolved-Recharge Time = 76.67 ~ 67.87 seconds
+|val-True-Health = 98,600 HP
+|val-True-Attack Power = 22,100 damage<br>(6,027.27 DPS)
+|val-True-Attack Range = 320
+|val-True-Attack Frequency = 110f <sub>3.67 seconds</sub>
+|val-True-Movement Speed = 8
+|val-True-Knockback = 2 times
+|val-True-Attack Animation = 11f <sup>0.37s</sup><br>(50f <sup>1.67s</sup> backswing)
+|val-True-Recharge Time = 76.67 ~ 67.87 seconds
+}}
+|-|
+Nintendo Switch Version=
+{{Cat Stats 1.2
+|Normal Name = Maeda Keiji
+|Normal Base HP = 1500
+|Normal Base AP = 650
+|Normal Range = 250
+|Normal Foreswing = 11
+|Normal Attack Cooldown = 179
+|Normal Attack Length = 61
+|Normal Speed = 8
+|Normal KB = 2
+|Normal Cost = 2390
+|Normal Recharge = 2300
+|Normal Attack Type = Area
+|Normal Targets = Dark
+|Normal Abilities = {{AbilityIcon|Resistant}} [[Resistant]] to target traits<br>
+{{AbilityIcon|Strengthen}} [[Strengthen|Strengthens]] by 100% at 30% health
+|Evolved Name = Wargod Keiji
+|Evolved Base HP = 3800
+|Evolved Base AP = 1300
+|Evolved Range = 250
+|Evolved Foreswing = 11
+|Evolved Attack Cooldown = 179
+|Evolved Attack Length = 61
+|Evolved Speed = 8
+|Evolved KB = 2
+|Evolved Cost = 2390
+|Evolved Recharge = 2300
+|Evolved Attack Type = Area
+|Evolved Targets = Dark
+|Evolved Abilities = {{AbilityIcon|Resistant}} [[Resistant]] to target traits<br>
+{{AbilityIcon|Strengthen}} [[Strengthen|Strengthens]] by 100% at 30% health<br>
+|True Name = Immortal Keiji
+|True Base HP = 5800
+|True Base AP = 1300
+|True Range = 320
+|True Foreswing = 11
+|True Attack Cooldown = 99
+|True Attack Length = 61
+|True Speed = 8
+|True KB = 2
+|True Cost = 2390
+|True Recharge = 2300
+|True Attack Type = Area
+|True Targets = Dark
+|True Abilities = {{AbilityIcon|Resistant}} [[Resistant]] to target traits<br>
+{{AbilityIcon|Strengthen}} [[Strengthen|Strengthens]] by 100% at 50% health<br>
+{{AbilityIcon|Immune to Waves}} [[Immune to Waves]]
+|Lv.MAX = Lv.60+70
+|Scaling = 20x6,10x2,5x12
+|Orb = true
+|validation = on
+|val-Normal-Health = 1,500 HP
+|val-Normal-Attack Power = 650 damage<br>(102.63 DPS)
+|val-Normal-Attack Range = 250
+|val-Normal-Attack Frequency = 190f <sub>6.33 seconds</sub>
+|val-Normal-Movement Speed = 8
+|val-Normal-Knockback = 2 times
+|val-Normal-Attack Animation = 11f <sup>0.37s</sup><br>(50f <sup>1.67s</sup> backswing)
+|val-Normal-Recharge Time = 76.67 ~ 67.87 seconds
+|val-Normal-MaxHP = 25,500 HP
+|val-Normal-MaxAttack = 11,050 damage<br>(1,744.74 DPS)
+|val-Evolved-Health = 64,600 HP
+|val-Evolved-Attack Power = 22,100 damage<br>(3,489.47 DPS)
+|val-Evolved-Attack Range = 250
+|val-Evolved-Attack Frequency = 190f <sub>6.33 seconds</sub>
+|val-Evolved-Movement Speed = 8
+|val-Evolved-Knockback = 2 times
+|val-Evolved-Attack Animation = 11f <sup>0.37s</sup><br>(50f <sup>1.67s</sup> backswing)
+|val-Evolved-Recharge Time = 76.67 ~ 67.87 seconds
+|val-True-Health = 98,600 HP
+|val-True-Attack Power = 22,100 damage<br>(6,027.27 DPS)
+|val-True-Attack Range = 320
+|val-True-Attack Frequency = 110f <sub>3.67 seconds</sub>
+|val-True-Movement Speed = 8
+|val-True-Knockback = 2 times
+|val-True-Attack Animation = 11f <sup>0.37s</sup><br>(50f <sup>1.67s</sup> backswing)
+|val-True-Recharge Time = 76.67 ~ 67.87 seconds
+}}
+</tabber>
+
+==Catfruit Evolution==
+{{Catfruit Evolution
+|Evolved Name = Wargod Keiji
+|Evolved Image = Uni072 c00.png
+|True Name = Immortal Keiji
+|True Image = Uni072 s00.png
+|True Description = True Form evolution increases<br>all traits, and allows greater<br>attack power gains.
+|Catfruit1 = GreenFruit
+|Catfruit2 = PurpleFruit
+|Catfruit3 = RedFruit
+|Catfruit4 = BlueFruit
+|Catfruit5 = EpicFruit
+|Quantity Catfruit1 = x3
+|Quantity Catfruit2 = x8
+|Quantity Catfruit3 = x4
+|Quantity Catfruit4 = x6
+|Quantity Catfruit5 = x4
+|Quantity XP = 1,000,000
+}}
+
+==Talents==
+*'''[[Strengthen]]''': Upgrades strengthen attack power by 23%, improves by 3% per level up to 50% (Total Cost: 175 NP)
+*'''[[Special Abilities#Resist|Resist Weaken]]''': Reduces weaken duration by 16%, improves by 6% per level up to 70% (Total Cost: 175 NP)
+*'''[[Special Abilities#Stat Enhancements|Cost Down]]''': Reduces deploy cost by 30/45/60¢ per level up to 300/450/600¢ (Total Cost: 175 NP)
+*'''[[Special Abilities#Stat Enhancements|HP Buff]]''': Upgrades health by 2% per level up to 20% (Total Cost: 175 NP)
+*'''[[Special Abilities#Stat Enhancements|Attack Buff]]''': Upgrades attack power by 2% per level up to 20% (Total Cost: 175 NP)
+
+===Ultra Talents===
+*'''Target [[:Category:Floating Enemies|Floating]]''' (Cost: 150 NP)
+*'''[[Wave Attack]]''': Adds a 2% chance to create a level 3 wave attack, improves by 2% per level up to 20% (Total Cost: 285 NP)
+*'''[[Immune to Freeze]]''' (Cost: 150 NP)
+
+{{UnitViewer|cat}}
+
+==Existence Elsewhere==
+{{Collapsible}}
+===[[Princess Punt Sweets Collaboration Event|Princess Punt Sweets]]===
+Maeda Keiji's gloves can be obtained in Princess Punt Sweets by rolling the collab's gacha.
+{| style="margin:2px 0px;padding:3px;border-radius:5px;border:1px #ddd solid;width:100%;" cellspacing="0" cellpadding="1"
+|-
+| style="padding:2px;border-bottom:1px solid #ddd; border-right:1px solid #ddd" |
+| style="padding:2px;border-bottom:1px solid #ddd" |
+|-
+| style="width:20%;padding:2px;border-right:1px solid #ddd; text-align:center" |Icon
+| style="width:20%;padding:2px;border-right:1px solid #ddd; text-align:center" |Model
+|}
+
+===[[Shoumetsu Toshi Collaboration Event|Shoumetsu Toshi]]===
+Maeda Keiji and its evolution appear in Shoumetsu Toshi as a wood type unit introduced in the second collaboration between the two games. It appears in the collaboration gacha during the event duration and can only be obtained through it.
+{| class="article-table" border="1" cellpadding="0" cellspacing="0" style="margin:auto;"
+|-
+! scope="row" colspan="2" style="text-align: center;"|前田慶次 (Maeda Keiji)
+! scope="row" style="text-align: center;"|武神・前田慶次 (Bushin・Maeda Keiji, Battle God - Maeda Keiji)
+|-
+| colspan="2" |
+|
+|-
+! scope="col" colspan="2" style="text-align: center;"|Stats At Level 35
+! scope="col" style="text-align: center;"|Stats At Level 99
+|-
+! scope="col" |Rarity
+|★4
+|★5
+|-
+! scope="col" |Health
+|1,306
+|2,543
+|-
+! scope="col" |Attack
+|644
+|1,288
+|-
+! scope="col" |Recovery
+|105
+|171
+|-
+! scope="col" |Single Skill
+| colspan="2" |Performs a wood attribute attack equal to x4 your attack power<br>When HP is MAX, attack becomes x6
+|-
+! scope="col" |Leadership Skill
+| colspan="2" |Attack power of allied wood attribute souls is increased by 2
+|}
+</div>
+
+{{Gallery|Uni072 f00}}
+
+==Trivia==
+*Wargod Keiji received a health boost in [[Version 2.2 Update#Update 2.2.9|Version 2.2.9]]. Prior to this update, his base health was 3,000 instead of 3,800.
+*Prior to [[Version 4.0 Update|Version 4.0]], Keiji lacked the [[Strengthen]] ability and prior to [[Version 9.7 Update|Version 9.7]], it lacked [[Immune to Waves|Wave Immunity]].
+*Prior to [[Version 4.7 Update|Version 4.7]], Maeda Keiji was a part of another [[Cat Combo]] called [[The First Vajiras (Removed Combo)|The First Vajiras]].
+*[[wikipedia:Maeda Toshimasu|Maeda Keiji]] was the nephew of Maeda Toshiie. Both were historical figures of the Sengoku period of feudal Japan.
+*Immortal Keiji is one of the units to have his description rewritten in [[Version 14.5 Update|Version 14.5]], as "immune to Wave attacks" was changed to "Immune to Waves".
+
+==Reference==
+*https://battlecats-db.com/unit/073.html
+
+----
+{{CatNav|Sanada Yukimura|Oda Nobunaga}}
+----
+
+{{Cats}}

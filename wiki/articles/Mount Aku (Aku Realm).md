@@ -1,0 +1,63 @@
+---
+title: "Mount Aku (Aku Realm)"
+source: https://battlecats.miraheze.org/wiki/Mount_Aku_%28Aku_Realm%29
+last_edited: 2026-11-28T12:56:59Z
+categories: ["Main Chapters Levels", "No Continue Stages", "The Aku Realms Stages"]
+---
+
+# Mount Aku (Aku Realm)
+
+{{EnemiesAppearing|Aku Altar|Dark Priest Mamon|Aku Doge|Fallen Bear|Condemned Peng}}
+:''For the Invasion stage, see [[Mount Aku (Aku Realm)/Invasion|Mount Aku/Invasion]].''
+'''Mount Aku''' is the 30th stage of [[The Aku Realms]]. When cleared for the first time, it drops an [[Catfruit|Aku Catfruit]], while also unlocking [[:Category:Malevolent Stages|awakening stages]] for [[:Category:Brainwashed Cats|Brainwashed Cats]] and [[Aku Reincarnation (Merciless)|Aku Reincarnation]]. This is a [[No Continues]] stage.
+
+After clearing [[Moon (Aku Realm)|Moon]], this stage will be [[Mount Aku (Aku Realm)/Invasion|invaded]] by [[Lord of Ruin Jagando]].
+
+{{Story Info
+|stage name = 
+
+|stage location = The Aku Realms
+|energy = 200
+|enemy castle hp = 800,000 HP
+|base = {{Magnification|Aku Altar|800%}}
+|enemies = {{Magnification|Aku Doge|300%
+|Fallen Bear|150%
+|Condemned Peng|300%}}
+|boss = {{Magnification|Dark Priest Mamon|100%}}
+|treasure = - [[Catfruit|Aku Catfruit]] +1 (100%, 1 time)
+|restriction = [[No Continues]]
+|XP = 9,700 XP
+|width = 5,700
+|max enemies = 6
+|chapter = [[The Aku Realms]]
+|prev stage = [[Denmark (Aku Realm)|Denmark]]
+|next stage = [[Norway (Aku Realm)|Norway]]
+|chapters = 1
+}}
+
+==Battleground==
+*The enemy base here is an [[Aku Altar (Enemy Base)|Aku Altar]].
+*1 [[Dark Priest Mamon]] spawns as the boss after 10 seconds<sup>300f</sup>.
+*Infinite [[Aku Doge]]s spawn after 20 seconds<sup>600f</sup>, delay 30~36.67 seconds<sup>900f~1,100f</sup>.
+*1 [[Fallen Bear]] spawns after 20 seconds<sup>600f</sup>.
+*6 [[Condemned Peng]]s spawn after 60 seconds<sup>1,800f</sup>, delay 53.33~56.67 seconds<sup>1,600f~1,700f</sup>.
+*1 [[Fallen Bear]] spawns after 146.67 seconds<sup>4,400f</sup>.
+*When the base reaches 75% HP:
+**6 [[Aku Doge]]s spawn, delay 2~4 seconds<sup>60f~120f</sup>.
+
+==Strategy==
+This level is all about getting lucky with shield piercers. You should have [[Aku Researcher (Rare Cat)|Aku Researcher]] at this point, but [[Li'l Gross Cat (Special Cat)|Li'l Macho Legs]] with the [[Shield Piercing]] [[Talents|Talent]] is a great bonus. Since Fallen Bear can one shot Erasers at level 29, you shouldn't bother with expensive meatshields. Due to this insanely high damage, it is important to not let the Fallen Bears near your base, as this will result in an almost instant loss.
+
+==Walkthrough==
+{{Walkthrough
+|EvvjFuO8SeE|Kartoffel|Cap 29
+}}
+
+==Trivia==
+*In the [[Nyanko Daisensou|Japanese Version]], this stage takes place on '''[[wikipedia:Mount Fuji|Mt. Fuji]]'''.
+*Technically, Mount Aku is the only English [[Empire of Cats]] stage to take place in a fictional location.
+
+==Reference==
+*https://battlecats-db.com/stage/s30000-30.html
+
+{{StoryMode Stages}}

@@ -1,0 +1,50 @@
+---
+title: "What We Do In The Woods"
+source: https://battlecats.miraheze.org/wiki/What_We_Do_In_The_Woods
+last_edited: 2026-06-09T19:18:40Z
+categories: ["Bears Be Back Stages", "Event Stages", "Monthly Stages"]
+---
+
+# What We Do In The Woods
+
+{{EnemiesAppearing|Assassin Bear|Teacher Bear|Cadaver Bear|Ursamajor|Bears Be Back}}
+'''What We Do In The Woods''' is the fourth stage in [[Bears Be Back (Monthly Event)|Bears Be Back]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 250
+|enemy castle hp = 400,000 HP
+|enemies = {{Magnification|Assassin Bear|200%
+|Teacher Bear|1,500%
+|Cadaver Bear|100%
+|Ursamajor|500%
+|Bears Be Back|600%}}
+|treasure = - [[Cat Capsule#Lucky Capsule G|Lucky Ticket G]] +2 (100%, 1 time)<br>
+- [[Cat Capsule#Lucky Capsule G|Lucky Ticket G]] +2 (10%, unlimited)<br>
+- [[Cat Capsule#Lucky Capsule G|Lucky Ticket G]] +1 (67.5%, unlimited)
+|XP = 4,750 XP
+|width = 5,500
+|max enemies = 12
+|star = 1
+|event-chapter = [[Bears Be Back (Monthly Event)|Bears Be Back]]
+|difficulty = ★7
+|prev stage = [[Grizzled Veterans]]
+|next stage = [[Bear in Mind]]
+}}
+
+==Battleground==
+*1 [[Assassin Bear]] spawns after 66.67 seconds<sup>2,000f</sup>.
+*4 [[Teacher Bear]]s spawn, delay 20 seconds<sup>600f</sup>.
+*1 [[Cadaver Bear]] spawns after 86.67 seconds<sup>2,600f</sup>.
+*1 [[Ursamajor]] spawns after 23.33 seconds<sup>700f</sup>.
+*1 [[Bears Be Back]] spawns after 30 seconds<sup>900f</sup>.
+
+==Strategy==
+Generic rusher units clears this stage easily. For Cadaver Bear, add [[Shigong Cat]] to wall him while [[Seafarer Cat]] is good for Ursamajor. Use the default Cannon for the Assassin Bear jumpscare and you win.
+
+==Reference==
+*https://battlecats-db.com/stage/s01192-04.html
+
+{{Monthly}}

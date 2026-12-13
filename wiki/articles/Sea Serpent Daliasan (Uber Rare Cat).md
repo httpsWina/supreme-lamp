@@ -1,0 +1,206 @@
+---
+title: "Sea Serpent Daliasan (Uber Rare Cat)"
+source: https://battlecats.miraheze.org/wiki/Sea_Serpent_Daliasan_%28Uber_Rare_Cat%29
+last_edited: 2026-12-08T02:36:31Z
+categories: ["Anti-Angel Cats", "Anti-Floating Cats", "Area Attack Cats", "Cat Units", "Cats evolving using Epic Catfruit", "Cats evolving using Green Catfruit", "Cats evolving using Yellow Catfruit", "Cats requiring Catfruits for True Form", "Cats with Attack Buff Talent", "Cats with Defense Buff Talent", "Cats with Knockback Immunity", "Cats with Slow ability", "Cats with Talents", "Cats with Wave Immunity", "Cats with Weaken Immunity", "Colossus Slayer Cats", "Gacha Cats", "Lethal Strike Resistant Cats", "Long Distance Cats", "Savage Blow Cats", "Sniper-class Cats", "Super-Backliner-class Cats", "Uber Rare Cats"]
+---
+
+# Sea Serpent Daliasan (Uber Rare Cat)
+
+'''Sea Serpent Daliasan''' is an [[:Category:Uber Rare Cats|Uber Rare Cat]] that can be obtained by playing the [[Cat Capsule#Rare Capsule|Rare Capsule]] during the [[Lords of Destruction DRAGON EMPERORS (Gacha Event)|Lords of Destruction DRAGON EMPERORS]] and [[Colossus Busters (Gacha Event)|Colossus Busters]] events. It was added in [[Version 11.6 Update|Version 11.6]]. [[True Form]] added in [[Version 14.1 Update|Version 14.1]] increases health, Savage Blow chance and speed. [[Talents]] were added in [[Version 16.0 Update|Version 16.0]].
+
+{{Cat Info
+|ID = 660
+|rarity = UR
+|name1 = Sea Serpent Daliasan
+|name2 = Sea King Daliasan
+|name3 = God-Emperor Daliasan
+}}
+
+==Evolution==
+Evolves into '''Sea King Daliasan''' at level 10.
+
+Evolves into '''God-Emperor Daliasan''' at level 30 using [[Catfruit]] and XP.
+
+==Strategy/Usage==
+Daliasan has good health, high damage (especially with [[Savage Blow]]), and long standing range. Use Daliasan as you would [[Radiant Aphrodite (Uber Rare Cat)|Radiant Aphrodite]], as it is an amazing backliner to snipe enemies that otherwise would be protected. The ability to [[Slow]] Angel and Floating enemies keeps them from pushing forward, improving its attacks and overall support for other units. [[Colossus Slayer]] greatly enhances its niche in [[Gauntlet]]s, especially [[Mega Menace]] and [[Divine Archangel Strikes]] being Floating- and Angel- focused respectively.
+
+The presence of a blind spot enforces the need to protect Daliasan. Use [[:Category:Meatshield-class Cats|meatshields]] or similar to constantly protect Daliasan against close-ranged enemies that can enter its blind spot. Finally, it is also worth noting that this unit is also part of a very efficient [[Cat Combo]]: [[Dragon Aquarium (Combo)|Dragon Aquarium]], which gives a 15% percent speed boost to all your units for the cost of only two slots! Moreover, if you have the units, this can be paired with the [[Enter The Ninja (Combo)|Enter The Ninja]] Cat Combo, giving a whopping 30% boost.
+
+==='''True Form'''===
+True Form increases Daliasan's chance to perform a Savage Blow by 10%, giving a substantial effective 18.3% DPS increase (+811 DPS at Lv.30), in addition to a more consistent chance. Naturally, this directly bolsters Daliasan's usage from an already good Super-Backliner to a great one.
+
+The increased HP serves to improve Daliasan's already great flexibility & survivability with its 7 knockback count. Alone finding itself more worthwhile than Radiant Aphrodite's True Form; with Daliasan's lower standing range, this stat increase is a nice bonus to its kit.
+
+Daliasan receives a rather substantial speed increase, nearly doubling its movement speed from 5 to 8. Daliasan can now more easily reach the front line and provide better pushing power to your army too. Although, while a large boost percentage-wise, in practice, Daliasan is still rather slow.
+
+Finally, a very important thing to note is Daliasan's cheap True Form evolve materials, being only 3 [[Catfruit|Green Catfruit]], 3 Yellow Catfruit, and 4 Epic Catfruit. True forming an Uber is usually much more expensive, which makes unlocking Daliasan's True Form an easy task.
+
+Overall, this True Form is worth your Catfruit, improving Daliasan's utility and capabilities in the ways that matter most, solidifying it as a mainstay Generalist Super-Backliner & Sniper.
+
+==='''Talents'''===
+'''[[Survive]]''' is some real eye candy here, and to its credit, it's an extremely valuable ability on a superbackliner like Daliasan. Its recharge rate is abysmally long, so this is a means to solidify its longevity by ensuring an additional opportunity to reposition regardless of the situation at hand.
+
+'''[[Immune to Waves]]''' has a lot more generalist application than it does specialist. Daliasan's endurance is practically non-existent, so it was previously very prone to getting juggled to death by Wave Attacks of any kind. This Talent makes it much more reliable overall, excelling in confrontations against a plethora of non-targets without the need for Wave Shields. Notably, in [[Divine Archangel Strikes/Blessing Lv.1~20|Blessing Lv.11~20]], it now entirely counters the stage and its supports.
+
+'''[[Immune to Weaken]]''' is significantly less noteworthy, being situationally good against [[Calamary]], [[Cli-One]], and [[Great Angel Chibinel]], with not much use elsewhere. You could hypothetically use Daliasan against [[Mini Perfect Cyclone]], but it's outranged by the Cyclone's effective Long Distance reach, which leads to this leviathan getting juggled to death if the Cyclone's constantly attacking. None of these scenarios warrant this Talent, but the option is there for players looking for a counter.
+
+Finally, '''Attack buff''' is never a bad idea, but invest into Daliasan with [[Catseye]]s before seriously considering it. '''HP Buff''' doesn't fix its poor endurance, but can allow it to survive for an additional reposition depending on the situation. It's still generally not worth the NP for such a minute upgrade.
+
+{{Job|Classification = Super-Backliner & Sniper}}
+
+==Cat Combos==
+{{Combos
+|{{CatCombo|Dragon Aquarium|Unit Speed Up (M)|Sea Serpent Daliasan|Li'l Fish Cat|jpname=海龍館}}
+}}
+
+==Description==
+{{Description
+|Mode = Cat
+|Number = 660
+|Type = [[:Category:Uber Rare Cats|Uber Rare Cat]]
+|Image1 = Uni660 f00.png
+|Image2 = Uni660 c00.png
+|Image3 = Uni660 s00.png
+|Name1 = Sea Serpent Daliasan
+|Desc1 = A dragon that ruled over the seas long ago under the<br>Gods' watch. Crushes foes with fearsome Long-range<br>Area attacks, Slows Floating/Angel, Colossus Slayer.
+|Name2 = Sea King Daliasan
+|Desc2 = A dragon housing the unrelenting power of the raging<br>sea. Crushes foes with fearsome Long-range Area<br>attacks, Slows Floating/Angel, Colossus Slayer.
+|Name3 = God-Emperor Daliasan
+|Desc3 = Wields the blistering heat of an undersea volcano, with<br>ferocious strikes that divide the very oceans in twain.<br>Ranged strikes Slow Floating/Angels. Colossus Slayer.
+}}
+
+==Cost==
+*Chapter 1: 4,000¢
+*Chapter 2: 6,000¢
+*Chapter 3: 8,000¢
+{{Upgrade Cost|UR}}
+
+==Stats==
+{{Cat Stats 1.2
+|Normal Name = Sea Serpent Daliasan
+|Normal Base HP = 3300
+|Normal Base AP = 1600
+|Normal Range = 510
+|Normal Foreswing = 67
+|Normal Attack Cooldown = 163
+|Normal Attack Length = 147
+|Normal Speed = 5
+|Normal KB = 7
+|Normal Cost = 4000
+|Normal Recharge = 4800
+|Normal Attack Type = Area
+|Normal Targets = Floating,Angel
+|Normal Abilities = {{AbilityIcon|Long Distance}} [[Long Distance]] (Effective range: 310~710)<br>
+{{AbilityIcon|Slow}} 100% chance to [[Slow|slow]] target traits for 90f <sub>3 seconds</sub><br>
+{{AbilityIcon|Colossus Slayer}} [[Colossus Slayer]] (Deals 1.6x damage to [[:Category:Colossus Enemies|Colossus]] enemies, only takes 0.7x damage)<br>
+{{AbilityIcon|Immune to Knockback}} [[Immune to Knockback]]
+|Evolved Name = Sea King Daliasan
+|Evolved Base HP = 4000
+|Evolved Base AP = 2000
+|Evolved Range = 510
+|Evolved Foreswing = 67
+|Evolved Attack Cooldown = 163
+|Evolved Attack Length = 147
+|Evolved Speed = 5
+|Evolved KB = 7
+|Evolved Cost = 4000
+|Evolved Recharge = 4800
+|Evolved Attack Type = Area
+|Evolved Targets = Floating,Angel
+|Evolved Abilities = {{AbilityIcon|Long Distance}} [[Long Distance]] (Effective range: 310~710)<br>
+{{AbilityIcon|Slow}} 100% chance to [[Slow|slow]] target traits for 120f <sub>4 seconds</sub><br>
+{{AbilityIcon|Savage Blow}} 20% chance to land a [[Savage Blow|savage blow]] dealing 3x damage to non-[[:Category:Metal Enemies|Metal]] enemies<br>
+{{AbilityIcon|Colossus Slayer}} [[Colossus Slayer]] (Deals 1.6x damage to [[:Category:Colossus Enemies|Colossus]] enemies, only takes 0.7x damage)<br>
+{{AbilityIcon|Immune to Knockback}} [[Immune to Knockback]]
+|True Name = God-Emperor Daliasan
+|True Base HP = 4500
+|True Base AP = 2000
+|True Range = 510
+|True Foreswing = 67
+|True Attack Cooldown = 163
+|True Attack Length = 147
+|True Speed = 8
+|True KB = 7
+|True Cost = 4000
+|True Recharge = 4800
+|True Attack Type = Area
+|True Targets = Floating,Angel
+|True Abilities = {{AbilityIcon|Long Distance}} [[Long Distance]] (Effective range: 310~710)<br>
+{{AbilityIcon|Slow}} 100% chance to [[Slow|slow]] target traits for 120f <sub>4 seconds</sub><br>
+{{AbilityIcon|Savage Blow}} 30% chance to land a [[Savage Blow|savage blow]] dealing 3x damage to non-[[:Category:Metal Enemies|Metal]] enemies<br>
+{{AbilityIcon|Colossus Slayer}} [[Colossus Slayer]] (Deals 1.6x damage to [[:Category:Colossus Enemies|Colossus]] enemies, only takes 0.7x damage)<br>
+{{AbilityIcon|Immune to Knockback}} [[Immune to Knockback]]
+|Lv.MAX = Lv.60+70
+|Scaling = 20x6,10x2,5x12
+|Orb = false
+|validation = on
+|val-Normal-Health = 3,300 HP
+|val-Normal-Attack Power = 1,600 damage<br>(208.7 DPS)
+|val-Normal-Attack Range = 510
+|val-Normal-Attack Frequency = 230f <sub>7.67 seconds</sub>
+|val-Normal-Movement Speed = 5
+|val-Normal-Knockback = 7 times
+|val-Normal-Attack Animation = 67f <sup>2.23s</sup><br>(80f <sup>2.67s</sup> backswing)
+|val-Normal-Recharge Time = 160 ~ 151.2 seconds
+|val-Normal-MaxHP = 56,100 HP
+|val-Normal-MaxAttack = 27,200 damage<br>(3,547.83 DPS)
+|val-Evolved-Health = 68,000 HP
+|val-Evolved-Attack Power = 34,000 damage<br>(4,434.78 DPS)
+|val-Evolved-Attack Range = 510
+|val-Evolved-Attack Frequency = 230f <sub>7.67 seconds</sub>
+|val-Evolved-Movement Speed = 5
+|val-Evolved-Knockback = 7 times
+|val-Evolved-Attack Animation = 67f <sup>2.23s</sup><br>(80f <sup>2.67s</sup> backswing)
+|val-Evolved-Recharge Time = 160 ~ 151.2 seconds
+|val-True-Health = 76,500 HP
+|val-True-Attack Power = 34,000 damage<br>(4,434.78 DPS)
+|val-True-Attack Range = 510
+|val-True-Attack Frequency = 230f <sub>7.67 seconds</sub>
+|val-True-Movement Speed = 8
+|val-True-Knockback = 7 times
+|val-True-Attack Animation = 67f <sup>2.23s</sup><br>(80f <sup>2.67s</sup> backswing)
+|val-True-Recharge Time = 160 ~ 151.2 seconds
+}}
+
+==Catfruit Evolution==
+{{Catfruit Evolution
+|Evolved Name = Sea King Daliasan
+|Evolved Image = Uni660 c00.png
+|True Name = God-Emperor Daliasan
+|True Image = Uni660 s00.png
+|True Description = True Form evolution gains improved<br>defense, faster movement speed and<br>improved chance of Savage Blows!
+|Catfruit1 = GreenFruit
+|Catfruit2 = YellowFruit
+|Catfruit3 = EpicFruit
+|Quantity Catfruit1 = x3
+|Quantity Catfruit2 = x3
+|Quantity Catfruit3 = x4
+|Quantity XP = 1,000,000
+}}
+
+==Talents==
+*'''[[Immune to Waves]]''' (Cost: 100 NP)
+*'''[[Survive|Survives]]''': Adds a 10% chance to survive a lethal strike, improves by 10% per level up to 100% (Cost: 235 NP)
+*'''[[Immune to Weaken]]''' (Cost: 100 NP)
+*'''[[Special Abilities#Stat Enhancements|HP Buff]]''': Upgrades health by 2% per level up to 20% (Total Cost: 175 NP)
+*'''[[Special Abilities#Stat Enhancements|Attack Buff]]''': Upgrades attack power by 2% per level up to 20% (Total Cost: 175 NP)
+
+{{UnitViewer|cat}}
+
+{{Gallery|Uni660 f00}}
+
+==Trivia==
+*The name Daliasan appears to be a portmanteau of ''[[wikipedia:Darius (series)|Darius]]'', a shoot 'em up video game series which features many fish-like enemies, and ''[[wikipedia:Leviathan|Leviathan]]'', a sea monster mentioned in the Bible. It seems to have been mistranslated, as while ダライアサン can be read as "Daliasan", an equally valid reading is "Dariathan", which makes both of the references more apparent.
+**Daliasan's design is somewhat reminiscent of [[wikia:darius:King Fossil|King Fossil]], the most iconic boss of the ''Darius'' series, while its attack animation is likely a reference to the [[wikia:darius:Dimension Diver|Dimension Diver]] from ''[[wikia:darius:G-Darius|G-Darius]]''.
+**Sea King Daliasan is the only unit in the game to have a [[Brainwashed Cat (Super Rare Cat)|Brainwashed Cat]] on either side of its body, unlike other units that have [[Cat (Normal Cat)|Normal Cat]]/[[Crazed Cat (Super Rare Cat)|Crazed Cat]]. Since Daliasan has horns and Brainwashed Cat is the allied counterpart of [[Wicked Cat (Enemy)|Wicked Cat]], an [[:Category:Aku Enemies|Aku]], this may be a reference to how Leviathan has both been identified with the Devil and considered one of the Princes of Hell.
+***In this regard, [[Jumbo Jones]] can be seen as a foil to Daliasan, an [[:Category:Anti-Angel Cats|anti-Angel]] Colossus Slayer. Daliasan exhibits demonic traits, but is on the player's side, whereas Jumbo Jones is an [[:Category:Angel Enemies|Angel]], perhaps representing the interpretation of Leviathan as simply another of God's creations, but is on the enemies' side. Both also have Long Distance and Slow abilities.
+
+==Reference==
+*https://battlecats-db.com/unit/661.html
+
+----
+{{CatNav|Ancient Egg: N102|Chronos the Bride}}
+----
+
+{{Cats}}

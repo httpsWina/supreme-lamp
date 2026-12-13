@@ -1,0 +1,43 @@
+---
+title: "Ancient Heroes ULTRA SOULS (Gacha Event)/3DS Version"
+source: https://battlecats.miraheze.org/wiki/Ancient_Heroes_ULTRA_SOULS_%28Gacha_Event%29/3DS_Version
+last_edited: 2026-11-25T01:37:04Z
+categories: ["3DS Exclusive Content", "Gacha Event", "Removed Content"]
+---
+
+# Ancient Heroes ULTRA SOULS (Gacha Event)/3DS Version
+
+{{3DSExclusive}}
+{{PageBanner|Gatyabanner 4 en.png|event}}
+'''Ancient Heroes ULTRA SOULS''' (超古代勇者ウルトラソウルズ, ''chō kodai yūsha urutora souruzu'', '''Super Ancient Heroes Ultra Souls)''' is the final [[Cat Capsule#Rare Capsule|Rare Capsule]] unlocked in [[The Battle Cats POP!]] A feature unique with the Nintendo 3DS version is that Super Rare and Rare Units are unlocked over time thus expanding the regular pool of the game. To unlock this banner, it requires beating [[Plumpit (Cats of the Cosmos)|Plumpit]].
+
+{{GachaChances
+|UberChance = 15%
+|SuperChance = 20%
+|RareChance = 65%
+}}
+==Event==
+Players have a chance to get the following Uber Rare characters:
+{| class="gacha-table" cellpadding="0" cellspacing="4"
+| class="gacha-table-heading" style="background-color: var(--gacha-rarity-ur);" | ▼Uber Super Rare
+|-
+{{GachaDescription|Urashima Taro|The Grateful Crane|Momotaro|Kasa Jizo|Princess Kaguya|Nekoluga
+|}}
+|-
+| class="gacha-table-heading" style="background-color: var(--gacha-rarity-sr);" | ▼Super Rare
+|-
+|Regular Super Rare drops
+|-
+{{GachaList|Metal Cat|Gold Cat|Crazed Cat|Crazed Tank Cat|Crazed Axe Cat|Crazed Gross Cat|Crazed Cow Cat|Crazed Bird Cat|Crazed Fish Cat|Crazed Lizard Cat|Crazed Titan Cat|Moneko|Cabaret Cat|Bean Cats|Flower Cat}}
+|-
+| class="gacha-table-heading" style="background-color: var(--gacha-rarity-rr);" | ▼Rare
+|-
+|Regular Rare drops
+|-
+{{GachaList|Sports Day Cat|Salaryman Cat|Reindeer Fish Cat|Adult Cat|Evil Cat|Doll Cats|Maiden Cat|Koi Cat|Madam Bride|Vacation Queen|Vengeful Cat|Kung Fu Cat X|Bronze Cat|Space Cat|Rope Jump Cat|Clockwork Cat}}
+|}
+
+==Trivia==
+*Since this banner was unlocked after Cosmic Club, it is the only banner where it receives no updated common pool.
+
+{{Gacha Events}}

@@ -1,0 +1,57 @@
+---
+title: "The 222 Incident"
+source: https://battlecats.miraheze.org/wiki/The_222_Incident
+last_edited: 2026-04-21T22:12:31Z
+categories: ["Day of the Cat Stages", "Event Stages", "Removed Content"]
+---
+
+# The 222 Incident
+
+{{RemovedContent}}
+{{EnemiesAppearing|Corrupted Cat Base|Killer Cat}}
+'''The 222 Incident''' is the third and final stage in [[Day of the Cat]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 150
+|enemy castle hp = 600,000 HP
+|enemy castle hp2 = 780,000 HP
+|enemy castle hp3 = 900,000 HP
+|base = {{Magnification|Corrupted Cat Base|20,000%}}
+|enemies = {{Magnification|Killer Cat|8,000%}}
+|base2 = {{Magnification|Corrupted Cat Base|26,000%}}
+|enemies2 = {{Magnification|Killer Cat|10,400%}}
+|base3 = {{Magnification|Corrupted Cat Base|30,000%}}
+|enemies3 = {{Magnification|Killer Cat|12,000%}}
+|treasure = - [[Killer Cat (Rare Cat)|Killer Cat]] (100%, 1 time)
+|XP = 2,850 XP
+|width = 3,000
+|max enemies = 40
+|star = 3
+|event-chapter = [[Day of the Cat]]
+|difficulty = ★9
+|prev stage = [[Bloodstained Claws]]
+|next stage = N/A
+|occurrence = Feb 22nd - March 1st
+}}
+
+==Battleground==
+*The enemy base here is a [[Corrupted Cat Base (Enemy Base)|Corrupted Cat Base]].
+*Infinite [[Killer Cat (Enemy)|Killer Cats]] spawn after 20 seconds<sup>600f</sup>, delay 120 seconds<sup>3,600f</sup>.
+*When the base reaches 99% HP:
+**1 [[Killer Cat (Enemy)|Killer Cat]] spawns.
+**45 [[Killer Cat (Enemy)|Killer Cats]] spawn, delay 1.33~2 seconds<sup>40f~60f</sup>.
+**30 [[Killer Cat (Enemy)|Killer Cats]] spawn, delay 2.67~4 seconds<sup>80f~120f</sup>.
+
+==Strategy==
+The real deal of the event... massively buffed Killer Cats come in humongous stacks to plow down your army. An extreme challenge without [[Flower Cat (Special Cat)|Bombercat]] and [[Tank Cat (Normal Cat)|dual]] [[Crazed Tank Cat (Super Rare Cat)|Erasers]] or [[Nono (Rare Cat)|Nono]]. Kill the Killer Cats as fast as possible before they kill you, but don't get too close to the enemy base unless you're ready to destroy it. If you do, it will fire a cannon blast with enough power to kill almost all of your meatshields and attackers. If you do not use at least 3-4 meatshields, the Killer Cats will easily get through them, destroy your base, and you will lose. Use highly damaging [[:Category:Area Attack Cats|Area Attackers]] like [[Bahamut Cat (Special Cat)|Awakened Bahamut Cat]] or [[:Category:Anti-Dark Cats|anti-Dark]]s like [[Talents|Talented]] [[Cats in a Box (Special Cat)|Heavy Assault C.A.T]], [[Weightlifter Cat (Super Rare Cat)|Ring Girl Cat]], or any other heavy hitters to kill the Killer Cats. If you manage to survive the onslaught, then victory is yours!
+
+==Trivia==
+*The 222 Incident is a reference to the [[wikipedia:February 26 Incident|2-26 Incident]], an attempted coup d'état in the Empire of Japan on 26 February 1936.
+
+==Reference==
+*https://battlecats-db.com/stage/s01127-03.html
+
+{{SpecialStages List}}

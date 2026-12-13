@@ -1,0 +1,58 @@
+---
+title: "Two-Step Choke"
+source: https://battlecats.miraheze.org/wiki/Two-Step_Choke
+last_edited: 2026-12-08T04:13:12Z
+categories: ["Sub-chapter 136 Stages", "Zero Legends Stages"]
+---
+
+# Two-Step Choke
+
+{{EnemiesAppearing|Trolly Blogger|Pigeon de Sable|Mooth|Gobble|Those Guys|Bakoo|Dark Dober}}
+'''Two-Step Choke''' is the third stage in [[Boogie Boroughs]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 210
+|enemy castle hp = 2,000,000 HP
+|enemies = {{Magnification|Trolly Blogger|360%
+|Pigeon de Sable|480%
+|Mooth|4,800%
+|Gobble|120%
+|Those Guys|4,800%
+|Dark Dober|100%}}
+|boss = {{Magnification|Bakoo|120%}}
+|treasure = - [[Battle Items#Sniper the Cat|Sniper the Cat]] +1 (1%, unlimited)
+|XP = 11,970 XP
+|width = 5,000
+|max enemies = 30
+|star = 1
+|sub-chapter = [[Boogie Boroughs]]
+|prev stage = [[Groveling in 3/4]]
+|next stage = [[Hip-Hop Congress]]
+}}
+
+==Battleground==
+*Infinite [[Trolly Blogger]]s spawn after 6.67 seconds<sup>200f</sup>, delay 6.67~10 seconds<sup>200f~300f</sup>.
+*1 [[Pigeon de Sable]] spawns after 13.33 seconds<sup>400f</sup>.
+*1 [[Mooth]] spawns after 13.33 seconds<sup>400f</sup>.
+*Infinite [[Trolly Blogger]]s spawn after 13.33 seconds<sup>400f</sup>, delay 3.33~6.67 seconds<sup>100f~200f</sup>.
+*1 [[Gobble]] spawns after 26.67 seconds<sup>800f</sup>.
+*3 [[Pigeon de Sable]]s spawn after 50 seconds<sup>1,500f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+*Infinite [[Those Guys]] spawn after 53.33 seconds<sup>1,600f</sup>, delay 3.33~6.67 seconds<sup>100f~200f</sup>.
+*1 [[Bakoo]] spawns as the boss after 53.33 seconds<sup>1,600f</sup>.
+*30 [[Trolly Blogger]]s spawn after 54.67 seconds<sup>1,640f</sup>, delay 2~3.33 seconds<sup>60f~100f</sup>.
+*5 [[Pigeon de Sable]]s spawn after 56.67 seconds<sup>1,700f</sup>, delay 10~13.33 seconds<sup>300f~400f</sup>.
+*1 [[Mooth]] spawns after 60 seconds<sup>1,800f</sup>.
+*1 [[Dark Dober]] spawns after 66.67 seconds<sup>2,000f</sup>.
+*5 [[Pigeon de Sable]]s spawn after 76.67 seconds<sup>2,300f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.
+*1 [[Gobble]] spawns after 83.33 seconds<sup>2,500f</sup>.
+
+==Strategy==
+Unlike in [[The Farthest Point]], there's only a single Bakoo here, and you have exactly 13.34 seconds to deal as much damage to Bakoo before Dark Dober shows up. Save up enough to afford [[Master of Logic Newtone (Special Cat)|Master of Logic Newtone]], then kill Mooth with [[Swimmer Cat (Super Rare Cat)|Fishman Cat]] to get some cash and start chaining Gobble with [[Talents|Talented]] [[Bahamut Cat (Special Cat)|Awakened Bahamut Cat]]. With good enough luck, he should completely brutalize Gobble, before moving on to Bakoo as soon as she spawns. Swarm Bakoo with Fishmen, [[Hip Hop Cat (Super Rare Cat)|Can Can Cats]], and Talented [[Cats in a Box (Special Cat)|Heavy Assault C.A.T.]]s, who will each work together to tear through her entire health bar in seconds. Beyond that point, cleanup isn't too bad: Newtone, [[Master Uril (Special Cat)|Esoteric Uril]], and Talented [[Dom Cat (Special Cat)|Dark Lazer]] get the job done.
+
+==Reference==
+*https://battlecats-db.com/stage/s34037-03.html
+
+{{LegendStages}}

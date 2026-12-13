@@ -1,0 +1,133 @@
+---
+title: "Version 5.3 Update"
+source: https://battlecats.miraheze.org/wiki/Version_5.3_Update
+last_edited: 2026-11-12T19:37:03Z
+categories: ["Versions"]
+---
+
+# Version 5.3 Update
+
+==Release Dates==
+*'''Japanese:''' August 1st, 2016
+*'''International:''' August 9th, 2016
+
+==Cats==
+Added 4 new units, CRO ranges from 281 and 283~285:
+{{Update|mode=cats
+|Futenyan
+|
+|Pai-Pai
+|
+|Express Cat
+|
+|Crazed Baozi Cat
+|
+}}
+
+*Added 4 new [[True Form]]s:
+{{Update|mode=trueforms
+|Witch Cat
+|'''HP:''' 7,480 → 11,220 (+50%)<br>
+'''Range:''' 200 → 250<br>
+{{AbilityIcon|Slow|size=40|nolink=on}} 120f<sup>4s</sup> → 150f<sup>5s</sup>
+|Marauder Cat
+|'''HP:''' 30,600 → 39,100 (+27.78%)<br>
+'''ATT:''' 5,100 → 6,800 (+33.33%)<br>
+'''DPS:''' 1,020 → 1,360 (+33.33%)<br>
+'''Range:''' 195 → 245<br>
+'''Backswing:''' 1s → 1.17s<br>
+{{AbilityIcon|Critical|size=40|nolink=on}} 40% → 50%<br>
+{{AbilityIcon|Immune to Knockback|size=40|nolink=on}}
+|Kung Fu Cat X
+|'''ATT:''' 23,937 → 31,414 (+31.24%)<br>
+'''DPS:''' 3,414 → 5,236 (+53.11%)<br>
+'''Atk Freq:''' 7s → 6s<br>
+'''Atk Cooldown:''' 5.83s → 4.83s<br>
+{{AbilityIcon|Immune to Weaken|size=40|nolink=on}} {{AbilityIcon|Immune to Warp|size=40|nolink=on}}
+|Tecoluga
+|'''Range:''' 620 → 720<br>
+{{AbilityIcon|Critical|size=40|nolink=on}} 10% → 20%
+}}
+
+==Enemies==
+{{Update|mode=enemies
+|Iron Claw X
+|Henry
+|Hannya
+|Package Doge
+|Futenyan
+}}
+
+==Stages==
+===New Additions===
+{| border="0" cellpadding="1" cellspacing="1" class="article-table"
+|-
+! scope="row" |
+! scope="col" |Stage Name
+|-
+! scope="row" |[[Stories of Legend]]
+|
+|-
+! scope="row" |[[Special Events|Events]]
+|  
+|-
+! scope="row" |[[Collaboration Events|Collaboration]]
+|
+|}
+
+===Stage Changes===
+{| border="0" cellpadding="1" cellspacing="1" class="article-table"
+|-
+! scope="row" |
+! scope="col" |Stage Name
+! scope="col" |Changes
+|-
+! scope="row" |2 Star Additions
+|
+|'''Magnification:''' x1 → x1.2
+|-
+! scope="row" |3 Star Additions
+|
+|'''Magnification:''' x1 → x1.4
+|}
+
+==Cat Combos==
+{{Combos|basic=1
+|{{CatCombo|Cursed Strength|Cannon Recharge Up (M)|Grudge Cat|Marauder Cat|jpname=呪われた力}}
+|{{CatCombo|Secret Agency|Worker Max Up (Sm)|Ninja Cat|Urashima Taro|jpname=スパイ活動}}
+|{{CatCombo|Living in Love|Cannon Attack Up (Sm)|Maiden Cat|Radiant Aphrodite|jpname=愛に生きる者}}
+|{{CatCombo|Jungle Women|"Strong" Effects Up (Sm)|Ururun Wolf|Kuu|jpname=犬猿の仲}}
+|{{CatCombo|Dreams of Flying|"Knockback" Effects Up (Sm)|The Grateful Crane|Flying Ninja Cat|jpname=空への憧れ}}
+|{{CatCombo|Offering to the Gods|Base Defense Up (M)|Shining Amaterasu|Sashimi Cat|jpname=神へのお供え}}
+|{{CatCombo|Blessed Strength|Cannon Start Level Up (M)|Holy Valkyrie Cat|Megidora|jpname=聖なる力}}
+|{{CatCombo|Gang of Killers|Bounty Up (Sm)|The Black Cat|Red Riding Mina|jpname=暗殺者コンビ}}
+}}
+
+==Gacha Events==
+===Banner Changes===
+{| border="0" cellpadding="1" cellspacing="1" class="article-table"
+|-
+! scope="col" |Banner
+! scope="col" |Added Units
+! scope="col" |Removed Units
+|-
+|
+|<center>{{CatIcon|Pai-Pai|size=80px}}</center>
+|<center>N/A</center>
+|}
+
+==Miscellaneous==
+*Increased [[Gamatoto Expedition|Gamatoto]] level cap to 50.
+*Added 4 new Abilities:
+**'''[[Immune to Weaken]]''' (攻撃力ダウン無効)
+**'''[[Immune to Freeze]]''' (動きを止める無効)
+**'''[[Immune to Slow]]''' (動きを遅くする無効)
+**'''[[Immune to Knockback]]''' (ふっとばす無効)
+*[[Lesser Demon Cat (Uber Rare Cat)|Lesser Demon Cat]], [[Kuu (Uber Rare Cat)|Divine Kuu γ]] and [[Akira (Uber Rare Cat)|Akira]] gain [[Immune to Weaken]].
+*[[Baby Cat (Uber Rare Cat)|Baby Cat]] gains [[Immune to Freeze]].
+*[[Dioramos (Uber Rare Cat)|Dioramos]], [[Anubis the Protector (Uber Rare Cat)|Anubis the Protector]] and [[Hayabusa (Uber Rare Cat)|Hayabusa]] gain [[Immune to Slow]].
+*[[Sodom (Uber Rare Cat)|Sodom]] gains [[Immune to Knockback]].
+*Added [[Cat Units]] abilities when tapping description in [[Main Menu]].
+*[[Droid Cat (Rare Cat)|Droid Cat]] now appears in the [[Cat Guide]].
+
+{{Versions}}

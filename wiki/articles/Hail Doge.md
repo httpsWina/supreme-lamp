@@ -1,0 +1,61 @@
+---
+title: "Hail Doge"
+source: https://battlecats.miraheze.org/wiki/Hail_Doge
+last_edited: 2026-06-13T00:17:17Z
+categories: ["Event Stages"]
+---
+
+# Hail Doge
+
+{{EnemiesAppearing|Package Doge|Doge|Doge Dark|Gabriel}}
+'''Hail Doge''' is the first stage in [[Snow Doges]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 100
+|enemy castle hp = 150,000 HP
+|enemies = {{Magnification|Doge|400%
+|Doge Dark|200%
+|Gabriel|100%}}
+|boss = {{Magnification|Package Doge|100%}}
+|treasure = - [[Catseye]] [Super Rare] +3 (100%, 1 time)
+|XP = 1,900 XP
+|width = 6,000
+|max enemies = 30
+|star = 1
+|event-chapter = [[Snow Doges]]
+|difficulty = ★5
+|prev stage = N/A
+|next stage = [[Snow Falls Forevermore]]
+}}
+
+==Battleground==
+*1 [[Package Doge]] spawns as the boss after 0.07 seconds<sup>2f</sup>.
+*1 [[Doge]] spawns after 3.33 seconds<sup>100f</sup>.
+*1 [[Doge Dark]] spawns after 6.67 seconds<sup>200f</sup>.
+*1 [[Gabriel]] spawns after 13.33 seconds<sup>400f</sup>.
+*Infinite [[Doge]]s spawn after 16.67 seconds<sup>500f</sup>, delay 6.67~20 seconds<sup>200f~600f</sup>.
+*Infinite [[Doge Dark]]s spawn after 20 seconds<sup>600f</sup>, delay 60~60.67 seconds<sup>1,800f~1,820f</sup>.
+*Infinite [[Doge Dark]]s spawn after 20.67 seconds<sup>620f</sup>, delay 60~60.67 seconds<sup>1,800f~1,820f</sup>.
+*Infinite [[Gabriel]]s spawn after 30 seconds<sup>900f</sup>, delay 60~60.67 seconds<sup>1,800f~1,820f</sup>.
+*Infinite [[Gabriel]]s spawn after 30.33 seconds<sup>910f</sup>, delay 60~60.67 seconds<sup>1,800f~1,820f</sup>.
+*Infinite [[Gabriel]]s spawn after 31 seconds<sup>930f</sup>, delay 60~60.67 seconds<sup>1,800f~1,820f</sup>.
+*Infinite [[Doge Dark]]s spawn after 43.33 seconds<sup>1,300f</sup>, delay 60~60.67 seconds<sup>1,800f~1,820f</sup>.
+*Infinite [[Doge Dark]]s spawn after 43.67 seconds<sup>1,310f</sup>, delay 60~60.67 seconds<sup>1,800f~1,820f</sup>.
+*Infinite [[Doge Dark]]s spawn after 44.33 seconds<sup>1,330f</sup>, delay 60~60.67 seconds<sup>1,800f~1,820f</sup>.
+*Infinite [[Doge Dark]]s spawn after 45.33 seconds<sup>1,360f</sup>, delay 60~60.67 seconds<sup>1,800f~1,820f</sup>.
+*Infinite [[Gabriel]]s spawn after 60 seconds<sup>1,800f</sup>, delay 60~60.67 seconds<sup>1,800f~1,820f</sup>.
+*Infinite [[Gabriel]]s spawn after 60.2 seconds<sup>1,806f</sup>, delay 60~60.67 seconds<sup>1,800f~1,820f</sup>.
+*Infinite [[Gabriel]]s spawn after 60.6 seconds<sup>1,818f</sup>, delay 60~60.67 seconds<sup>1,800f~1,820f</sup>.
+*Infinite [[Gabriel]]s spawn after 61.2 seconds<sup>1,836f</sup>, delay 60~60.67 seconds<sup>1,800f~1,820f</sup>.
+*Infinite [[Gabriel]]s spawn after 62 seconds<sup>1,860f</sup>, delay 60~60.67 seconds<sup>1,800f~1,820f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s01366-01.html
+
+{{Seasonal}}

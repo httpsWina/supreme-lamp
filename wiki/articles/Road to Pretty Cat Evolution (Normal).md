@@ -1,0 +1,56 @@
+---
+title: "Road to Pretty Cat Evolution (Normal)"
+source: https://battlecats.miraheze.org/wiki/Road_to_Pretty_Cat_Evolution_%28Normal%29
+last_edited: 2025-08-05T22:51:33Z
+categories: ["Awakening Stages", "Castle & Dragon", "Collaboration Stages", "Japanese Exclusive Content"]
+---
+
+# Road to Pretty Cat Evolution (Normal)
+
+{{JPExclusive}}
+{{EnemiesAppearing|Doge|Doge Dark|Celeboodle|Cyber Pretty Cat}}
+'''Road to Pretty Cat Evolution (Normal)''' is the sixth stage in [[Castle and Dragon Awakens!]]
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 40
+|enemy castle hp = 150,000 HP
+|enemies = {{Magnification|Doge|200%
+|Doge Dark|100%
+|Celeboodle|100%
+|Cyber Pretty Cat|100%}}
+|boss = {{Magnification|Doge|100%}}
+|treasure = - [[Pretty Cat (Rare Cat)|Pretty Cat]]'s [[True Form]] (3%, 1 time)
+|XP = 1,200 XP
+|width = 4,400
+|max enemies = 9
+|star = 1
+|event = [[Castle & Dragon Collaboration Event]]
+|event-chapter = [[Castle and Dragon Awakens!]]
+|difficulty = ★4
+|prev stage = [[Road to Dragon Rider Evolution (Normal)]]
+|next stage = [[Road to Cyclops Evolution (Hard)]]
+}}
+
+==Battleground==
+*3 [[Doge]]s (200%) spawn, delay 4~8 seconds<sup>120f~240f</sup>.
+*5 [[Doge]]s (200%) spawn after 10 seconds<sup>300f</sup>, delay 6.67~10 seconds<sup>200f~300f</sup>.
+*1 [[Doge Dark]] spawns after 20 seconds<sup>600f</sup>.
+*1 [[Doge Dark]] spawns after 26.67 seconds<sup>800f</sup>.
+*3 [[Celeboodle]]s spawn after 40 seconds<sup>1,200f</sup>, delay 10 seconds<sup>300f</sup>.
+*Infinite [[Doge]]s (200%) spawn after 60 seconds<sup>1,800f</sup>, delay 10~20 seconds<sup>300f~600f</sup>.
+*Infinite [[Doge Dark]]s spawn after 66.67 seconds<sup>2,000f</sup>, delay 20~30 seconds<sup>600f~900f</sup>.
+*When the base reaches 99% HP:
+**1 [[Doge]] (100%) spawns as the boss.
+**10 [[Doge Dark]]s spawn, delay 13.33~20 seconds<sup>400f~600f</sup>.
+**4 [[Cyber Pretty Cat (Enemy)|Cyber Pretty Cats]] spawn, delay 13.33~20 seconds<sup>400f~600f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s02025-06.html
+{{Castle & Dragon}}
+{{Awakening Stages}}
+{{CollaborationStages List}}

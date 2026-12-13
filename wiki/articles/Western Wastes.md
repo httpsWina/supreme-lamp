@@ -1,0 +1,60 @@
+---
+title: "Western Wastes"
+source: https://battlecats.miraheze.org/wiki/Western_Wastes
+last_edited: 2026-12-12T00:43:48Z
+categories: ["Event Stages", "Timed Score Stages"]
+---
+
+# Western Wastes
+
+{{EnemiesAppearing|Shy Boy|Sir Seal|St. Pigge the 2nd|Pigge|One Horn|B.B.Bunny|Evil Emperor Nyandam}}
+'''Western Wastes''' is the fourth stage in [[The March of Flames]].
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 110
+|enemy castle hp = 150,000 HP
+|enemies = {{Magnification|Shy Boy|800%
+|Sir Seal|1,200%
+|St. Pigge the 2nd|800%
+|Pigge|1,200%
+|One Horn|1,200%
+|B.B.Bunny|1,200%}}
+|boss = {{Magnification|Evil Emperor Nyandam|800%}}
+|score reward = '''8,000''': [[Cat Capsule|Cat Ticket]] +1<br>
+'''7,200''': 300,000 XP<br>
+'''6,300''': 250,000 XP<br>
+'''4,200''': [[Cat Capsule#Rare Capsule|Rare Ticket]] +1<br>
+'''2,100''': 50,000 XP
+|XP = 3,300 XP
+|width = 3,600
+|max enemies = 20
+|star = 1
+|event = [[Seeing Red Stages|Seeing Red]]
+|event-chapter = [[The March of Flames]]
+|max clears = 1
+|difficulty = ★7
+|prev stage = [[Eastern Sands]]
+|next stage = [[Southern Peaks]]
+}}
+
+==Battleground==
+*1 [[Shy Boy]] spawns after 46.67 seconds<sup>1,400f</sup>.
+*5 [[Sir Seal]]s spawn after 36.67 seconds<sup>1,100f</sup>, delay 1.67~3.33 seconds<sup>50f~100f</sup>.
+*1 [[St. Pigge the 2nd]] spawns after 30 seconds<sup>900f</sup>.
+*5 [[Pigge]]s spawn after 30 seconds<sup>900f</sup>, delay 20~30 seconds<sup>600f~900f</sup>.
+*5 [[One Horn]]s spawn after 3.33 seconds<sup>100f</sup>, delay 3 seconds<sup>90f</sup>.
+*Infinite [[B.B.Bunny|B.B.Bunnies]] spawn after 3.33 seconds<sup>100f</sup>, delay 3.33~5 seconds<sup>100f~150f</sup>.
+*Infinite [[B.B.Bunny|B.B.Bunnies]] spawn, delay 1.67~3.33 seconds<sup>50f~100f</sup>.
+*1 [[Evil Emperor Nyandam]] spawns as the boss.
+
+==Strategy==
+
+* This stage is no joke, a lot of [[:Category:Anti-Red Cats|anti-Reds]] such as [[Sushi Cat (Super Rare Cat)|Sushi Cat]] would work well.
+* If you have anti-Red Super Rares and Ubers, they are surely welcomed. [[Thundia (Uber Rare Cat)|Thundia]] and [[Ancient Egg: N101 (Rare Cat)|Courier Cat]] work really well for damage, and if you have trouble with the Shy Boy, bring a good [[:Category:Anti-Floating Cats|anti-Floating]] or anti-Red [[:Category:Crowd-Controller-class Cats|crowd controller]] such as [[Bishop Cat (Rare Cat)|Sanzo Cat]] or [[Apple Cat (Super Rare Cat)|iCat]].
+
+==Reference==
+*https://battlecats-db.com/stage/s01289-04.html
+
+{{SpecialStages List}}

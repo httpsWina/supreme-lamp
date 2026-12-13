@@ -1,0 +1,67 @@
+---
+title: "Nisetama Army (Enemy)"
+source: https://battlecats.miraheze.org/wiki/Nisetama_Army_%28Enemy%29
+last_edited: 2025-10-06T18:56:20Z
+categories: ["Area Attack Enemies", "Collaboration Event Enemies", "Enemies with unique death animations", "Enemy Units", "Gudetama", "Japanese Exclusive Content", "Traitless Enemies"]
+---
+
+# Nisetama Army (Enemy)
+
+{{JPExclusive}}
+:''This article is about the enemy. For the Cat Unit, see [[Nisetama Army (Uber Rare Cat)]].''
+'''Nisetama Army''' (ニセたま軍団) is an enemy that appears in the [[Gudetama Collaboration Event]]. It was added in [[Version 6.2 Update|Version 6.2]].
+
+{{Enemy Info
+|name = Nisetama Army
+|image = E 353.png
+|appearance = [[Gudetama Collaboration Event]]
+|money drop = 900円 - 3,555円
+}}
+
+==Enemy==
+The supposed real deal of the event, with over 100,000 health, quite good speed and ~5000 damage. It has a strange 332 range and does not have any traits, usually appearing with 100% or 200% strength magnification.
+
+This enemy usually comes in by itself or with some peons, but in the last level there are 3~4 of them with a 200% strength magnification, so beware.
+
+==Strategy==
+Though it does have decent range, there are a multitude of cats capable of outranging it; [[Gross Cat (Normal Cat)|Gross Cat]], [[Salon Cat (Rare Cat)|Paris Cat]], [[Nerd Cat (Super Rare Cat)|Hacker Cat]], [[Bahamut Cat (Special Cat)|Bahamut Cat]], [[Ururun Wolf (Special Cat)|Ururun Wolf]] and a large amount of [[:Category:Uber Rare Cats|Uber Rares]] come to mind.
+
+==Encounters==
+{{Collapsible}}
+===[[Collaboration Events|Collaboration Stages]]===
+*[[Gudetama Collaboration Event#I Can Eat It Anyway|I Can Eat It Anyway]]:
+**[[Lots of Clinging]] (100%)
+**[[Stability Orientation]] (100%)
+**[[Good Morning]] (200%)
+*[[Gudetama Cat Awakens!]]: [[Road to Gudetama Cat Evolution (Insane)]] (300%)
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = Nisetama Army
+|Health = 120000
+|Attack Power = 4999
+|Attack Range = 330
+|Attack Type = Area
+|Time Between Attacks = 84
+|Movement Speed = 24
+|Knockback = 2
+|Foreswing = 53
+|Backswing = 31
+|Ability = -
+|Element = Traitless
+}}
+
+{{UnitViewer|enemy}}
+
+==Gallery==
+
+==Reference==
+*https://battlecats-db.com/enemy/355.html
+
+----
+{{EnemyNav|Gudegude à la mode|Hermit Cat}}
+----
+
+{{Gudetama}}
+{{Enemies}}

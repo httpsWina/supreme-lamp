@@ -1,0 +1,60 @@
+---
+title: "2013 Debut"
+source: https://battlecats.miraheze.org/wiki/2013_Debut
+last_edited: 2026-06-14T22:48:36Z
+categories: ["Event Stages", "Timed Score Stages"]
+---
+
+# 2013 Debut
+
+{{EnemiesAppearing|Snache|Those Guys|Hippoe|Jackie Peng|Gory|Doge Dark|Master A.}}
+'''2013 Debut''' is the second stage in [[Pt. 2: Enemy Maneuvers]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 80
+|enemy castle hp = 60,000 HP
+|enemies = {{Magnification|Snache|400%
+|Those Guys|400%
+|Hippoe|400%
+|Jackie Peng|400%
+|Gory|400%
+|Doge Dark|100%}}
+|boss = {{Magnification|Master A.|100%}}
+|score reward = '''7,000''': 20,000 XP<br>
+'''5,500''': [[Battle Items#Cat CPU|Cat CPU]] +1<br>
+'''500''': [[Battle Items#Speed Up|Speed Up]] +1
+|XP = 1,520 XP
+|width = 4,500
+|max enemies = 15
+|star = 1
+|event-chapter = [[Pt. 2: Enemy Maneuvers]]
+|difficulty = ★4
+|prev stage = [[2012 Debut]]
+|next stage = [[2014 Debut]]
+}}
+
+==Battleground==
+*10 [[Snache]]s spawn, delay 3.33~10 seconds<sup>100f~300f</sup>.
+*10 [[Those Guys]] spawn, delay 5~15 seconds<sup>150f~450f</sup>.
+*1 [[Hippoe]] spawns after 6.67 seconds<sup>200f</sup>.
+*1 [[Hippoe]] spawns after 26.67 seconds<sup>800f</sup>.
+*1 [[Hippoe]] spawns after 40 seconds<sup>1,200f</sup>.
+*1 [[Jackie Peng]] spawns after 50 seconds<sup>1,500f</sup>.
+*1 [[Jackie Peng]] spawns after 60 seconds<sup>1,800f</sup>.
+*When the base reaches 99% HP:
+**1 [[Master A.]] spawns as the boss.
+**Infinite [[Snache]]s spawn, delay 10~30 seconds<sup>300f~900f</sup>.
+**Infinite [[Those Guys]] spawn, delay 15~45 seconds<sup>450f~1,350f</sup>.
+**5 [[Gory|Gories]] spawn, delay 10~16.67 seconds<sup>300f~500f</sup>.
+**5 [[Doge Dark]]s spawn, delay 6.67~10 seconds<sup>200f~300f</sup>.
+
+==Strategy==
+A very easy stage any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s01322-02.html
+
+{{Anniversary}}

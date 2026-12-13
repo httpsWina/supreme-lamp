@@ -1,0 +1,64 @@
+---
+title: "Golden Tower/Floor 30"
+source: https://battlecats.miraheze.org/wiki/Golden_Tower/Floor_30
+last_edited: 2026-06-12T22:56:53Z
+categories: ["Download Event Stages", "Golden Tower Floors", "No Continue Stages"]
+---
+
+# Golden Tower/Floor 30
+
+{{EnemiesAppearing|Hermit Cat|Trolly Blogger|Ginger Snache|Doge Dark}}
+'''Floor 30''' is the 30th floor of [[Golden Tower]]. This is a [[No Continues]] stage.
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 200
+|enemy castle hp = 1,000,000 HP
+|enemies = {{Magnification|Trolly Blogger|200%
+|Ginger Snache|400%
+|Doge Dark|1,000%}}
+|boss = {{Magnification|Hermit Cat|100%}}
+|treasure = - [[Cat Capsule#Rare Capsule|Rare Ticket]] +4 (100%, 1 time)
+|restriction = [[No Continues]]
+|XP = 3,800 XP
+|width = 5,000
+|max enemies = 10
+|star = 1
+|event-chapter = [[Golden Tower]]
+|difficulty = ★10
+|prev stage = [[Golden Tower/Floor 29|Floor 29]]
+|next stage = [[Golden Tower/Floor 31|Floor 31]]
+}}
+
+==Battleground==
+*1 [[Hermit Cat (Enemy)|Hermit Cat]] spawns as the boss after 10 seconds<sup>300f</sup>.
+*Infinite [[Trolly Blogger]]s spawn after 40 seconds<sup>1,200f</sup>, delay 50~60 seconds<sup>1,500f~1,800f</sup>.
+*Infinite [[Ginger Snache]]s spawn after 80 seconds<sup>2,400f</sup>, delay 50~60 seconds<sup>1,500f~1,800f</sup>.
+*Infinite [[Doge Dark]]s spawn after 120 seconds<sup>3,600f</sup>, delay 50~60 seconds<sup>1,500f~1,800f</sup>.
+*Infinite [[Trolly Blogger]]s spawn after 160 seconds<sup>4,800f</sup>, delay 60~80 seconds<sup>1,800f~2,400f</sup>.
+*Infinite [[Ginger Snache]]s spawn after 200 seconds<sup>6,000f</sup>, delay 60~80 seconds<sup>1,800f~2,400f</sup>.
+*Infinite [[Doge Dark]]s spawn after 240 seconds<sup>7,200f</sup>, delay 60~80 seconds<sup>1,800f~2,400f</sup>.
+*Infinite [[Trolly Blogger]]s spawn after 280 seconds<sup>8,400f</sup>, delay 80~120 seconds<sup>2,400f~3,600f</sup>.
+*Infinite [[Ginger Snache]]s spawn after 320 seconds<sup>9,600f</sup>, delay 80~120 seconds<sup>2,400f~3,600f</sup>.
+*Infinite [[Doge Dark]]s spawn after 360 seconds<sup>10,800f</sup>, delay 80~120 seconds<sup>2,400f~3,600f</sup>.
+*When the base reaches 99% HP:
+**1 [[Doge Dark]] spawns.
+*When the base reaches 90% HP:
+**1 [[Doge Dark]] spawns.
+*When the base reaches 80% HP:
+**1 [[Doge Dark]] spawns.
+
+==Strategy==
+:''This floor is identical to the corresponding Heavenly Tower floor. As such, see [[Heavenly Tower/Floor 30#Strategy|Floor 30]] for strategies.''
+
+==Missions==
+{{MissionTable
+|{{Mission|Clear Floor 30 of the Golden Tower.<br>(This reward can only be claimed once.)|[[Hermit Cat (Special Cat)|Hermit Cat]]|misc|type = special}}
+}}
+
+==Reference==
+*https://battlecats-db.com/stage/s07010-30.html
+
+{{Downloads}}

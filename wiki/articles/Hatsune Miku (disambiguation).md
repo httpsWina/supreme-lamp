@@ -1,0 +1,24 @@
+---
+title: "Hatsune Miku (disambiguation)"
+source: https://battlecats.miraheze.org/wiki/Hatsune_Miku_%28disambiguation%29
+last_edited: 2024-09-19T01:13:31Z
+categories: ["Disambiguations"]
+---
+
+# Hatsune Miku (disambiguation)
+
+{{DisambigPage|Hatsune Miku}}
+'''Hatsune Miku''' may refer to:
+*The [[Hatsune Miku Collaboration Event]].
+*The [[Hatsune Miku Collaboration Event/Gacha Drop|Hatsune Miku Collab Gacha]].
+*[[Hatsune Miku (Uber Rare Cat)|Hatsune Miku]], an [[:Category:Uber Rare Cats|Uber Rare Cat]] from the Hatsune Miku Collaboration Event.
+*[[Hatsune Miku (Enemy)|Hatsune Miku]], a [[:Category:Floating Enemies|Floating]] enemy encountered in Hatsune Miku stages.
+*[[Hatsune Miku: MM2020 Osaka (Uber Rare Cat)|Hatsune Miku: MM2020 Osaka]], an Uber Rare Cat from the Hatsune Miku Collaboration Event.
+*[[Hatsune Miku: MM2020 Tokyo (Uber Rare Cat)|Hatsune Miku: MM2020 Tokyo]], an Uber Rare Cat from the Hatsune Miku Collaboration Event.
+*[[Miku Cat (Rare Cat)|Miku Cat]], a [[:Category:Rare Cats|Rare Cat]] from the Hatsune Miku Collaboration Event.
+*[[Sakura Miku (Uber Rare Cat)|Sakura Miku]], an Uber Rare Cat from the Hatsune Miku Collaboration Event.
+*[[Sakura Miku (Enemy)|Sakura Miku]], a Floating enemy encountered in Hatsune Miku stages.
+*[[Snow Miku 2021 (Uber Rare Cat)|Snow Miku 2021]], an Uber Rare Cat from the Hatsune Miku Collaboration Event.
+*[[Snow Miku 2021 (Enemy)|Snow Miku 2021]], a Floating enemy encountered in Hatsune Miku stages.
+*[[Hatsune Miku XVI (Uber Rare Cat)|Hatsune Miku XVI]], an Uber Rare Cat from the Hatsune Miku Collaboration Event.
+*[[Hatsune Miku XVI (Enemy)|Hatsune Miku XVI]], a Floating enemy encountered in Hatsune Miku stages.

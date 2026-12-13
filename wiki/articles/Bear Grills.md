@@ -1,0 +1,69 @@
+---
+title: "Bear Grills"
+source: https://battlecats.miraheze.org/wiki/Bear_Grills
+last_edited: 2026-06-09T19:14:56Z
+categories: ["Bears be Bare Stages", "Event Stages", "Monthly Stages"]
+---
+
+# Bear Grills
+
+{{EnemiesAppearing|Doge|Snache|Those Guys|Hippoe|Jackie Peng}}
+'''Bear Grills''' is the first stage in [[Bears be Bare (Monthly Event)|Bears be Bare]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 30
+|enemy castle hp = 10,000 HP
+|enemies = {{Magnification|Doge|100%
+|Snache|100%
+|Those Guys|100%
+|Hippoe|100%
+|Jackie Peng|100%}}
+|enemies2 = {{Magnification|Doge|150%
+|Snache|150%
+|Those Guys|150%
+|Hippoe|150%
+|Jackie Peng|150%}}
+|enemies3 = {{Magnification|Doge|200%
+|Snache|200%
+|Those Guys|200%
+|Hippoe|200%
+|Jackie Peng|200%}}
+|enemies4 = {{Magnification|Doge|300%
+|Snache|300%
+|Those Guys|300%
+|Hippoe|300%
+|Jackie Peng|300%}}
+|treasure = - [[Doll Cats (Rare Cat)|Doll Cats]] (1%, 1 time)
+|XP = 900 XP
+|width = 4,000
+|max enemies = 5
+|star = 4
+|event-chapter = [[Bears be Bare (Monthly Event)|Bears be Bare]]
+|difficulty = ★1
+|prev stage = N/A
+|next stage = [[Bearly Dressed]]
+}}
+
+==Battleground==
+*100 [[Doge]]s spawn, delay 4~8 seconds<sup>120f~240f</sup>.
+*Infinite [[Snache]]s spawn after 3.33 seconds<sup>100f</sup>, delay 4~6.67 seconds<sup>120f~200f</sup>.
+*100 [[Those Guys]] spawn after 13.33 seconds<sup>400f</sup>, delay 20~40 seconds<sup>600f~1,200f</sup>.
+*1 [[Hippoe]] spawns after 20 seconds<sup>600f</sup>.
+*When the base reaches 90% HP:
+**1 [[Jackie Peng]] spawns.
+*When the base reaches 70% HP:
+**10 [[Those Guys]] spawn, delay 0.07~4 seconds<sup>2f~120f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Trivia==
+*The name of this stage is a reference to the adventurer and television star [[wikipedia:Bear Grylls|Bear Grylls]].
+
+==Reference==
+*https://battlecats-db.com/stage/s01013-01.html
+
+{{Monthly}}

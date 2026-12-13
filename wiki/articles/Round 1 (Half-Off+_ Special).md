@@ -1,0 +1,70 @@
+---
+title: "Round 1 (Half-Off+: Special)"
+source: https://battlecats.miraheze.org/wiki/Round_1_%28Half-Off%2B%3A_Special%29
+last_edited: 2026-12-02T12:25:02Z
+categories: ["Event Stages", "No Continue Stages", "Otherworld Colosseum", "Restriction Stages"]
+---
+
+# Round 1 (Half-Off+: Special)
+
+{{DISPLAYTITLE:Round 1}}
+{{EnemiesAppearing|UltraBaaBaa|B.B.Bunny|Ginger Snache|General GreGory|J.K. Bun Bun|Bun Bun Symbiote|Alpacky}}
+'''Round 1''' is the first stage in [[Otherworld Colosseum#Half-Off+: Special|Otherworld Colosseum]]. This is a [[No Continues]] stage.
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 200
+|enemy castle hp = 1,200,000 HP
+|enemies = {{Magnification|UltraBaaBaa|1,200%
+|B.B.Bunny|4,000%
+|Ginger Snache|500%
+|General GreGory|2,500%
+|Bun Bun Symbiote|400%
+|Alpacky|400%}}
+|boss = {{Magnification|J.K. Bun Bun|500%}}
+|enemies2 = {{Magnification|UltraBaaBaa|1,440%
+|B.B.Bunny|4,800%
+|Ginger Snache|600%
+|General GreGory|3,000%
+|Bun Bun Symbiote|480%
+|Alpacky|480%}}
+|boss2 = {{Magnification|J.K. Bun Bun|600%}}
+|restriction = [[No Continues]]
+|XP = 3,800 XP
+|width = 4,500
+|max enemies = 20
+|star = 2
+|event-chapter = [[Otherworld Colosseum#Half-Off+: Special|Otherworld Colosseum]]
+|prev stage = N/A
+|next stage = [[Round 2 (Half-Off+: Special)|Round 2]]
+}}
+
+==Rules==
+{{ColosseumRule|Half-Off+: Special}}
+
+==Battleground==
+*2 [[UltraBaaBaa]]s spawn after 6.67 seconds<sup>200f</sup>, delay 16.67~20 seconds<sup>500f~600f</sup>.
+*5 [[B.B.Bunny|B.B.Bunnies]] spawn after 10 seconds<sup>300f</sup>, delay 6.67~8 seconds<sup>200f~240f</sup>.
+*3 [[Ginger Snache]]s spawn after 13.33 seconds<sup>400f</sup>, delay 6.67~8 seconds<sup>200f~240f</sup>.
+*1 [[General GreGory]] spawns after 20 seconds<sup>600f</sup>.
+*When the base reaches 99% HP:
+**1 [[J.K. Bun Bun]] spawns as the boss.
+**3 [[UltraBaaBaa]]s spawn, delay 46.67~50 seconds<sup>1,400f~1,500f</sup>.
+**10 [[Ginger Snache]]s spawn after 3.33 seconds<sup>100f</sup>, delay 13.33~16.67 seconds<sup>400f~500f</sup>.
+**8 [[Ginger Snache]]s spawn after 10 seconds<sup>300f</sup>, delay 13.33~16.67 seconds<sup>400f~500f</sup>.
+**3 [[UltraBaaBaa]]s spawn after 6.67 seconds<sup>200f</sup>, delay 23.33~26.67 seconds<sup>700f~800f</sup>.
+**Infinite [[B.B.Bunny|B.B.Bunnies]] spawn after 13.33 seconds<sup>400f</sup>, delay 13.33~16.67 seconds<sup>400f~500f</sup>.
+**1 [[UltraBaaBaa]] spawns after 16.67 seconds<sup>500f</sup>.
+**3 [[General GreGory|General GreGories]] spawn after 20 seconds<sup>600f</sup>, delay 46.67~50 seconds<sup>1,400f~1,500f</sup>.
+**1 [[Bun Bun Symbiote]] spawns after 23.33 seconds<sup>700f</sup>.
+**1 [[Alpacky]] spawns after 46.67 seconds<sup>1,400f</sup>.
+
+==Strategy==
+This Otherworld Colosseum's ruleset especially benefits your [[:Category:Mythic Cats|Mythic Cats]], allowing you to easily overwhelm most stages with a barrage of [[Red Riding Mina (Special Cat)|Awakened Minas]], [[Urs & Fenrir (Special Cat)|Urs & Minkas]], [[Elder Mask Doron (Special Cat)|Cat Mask Dorons]], and/or [[Talents|Talented]] [[Bahamut Cat (Special Cat)|Awakened Bahamut Cats]]. Furthermore, you have access to a multitude of powerful meatshield options that can hold the line for dirt cheap—[[Sumo Cat (Special Cat)|Riceball Cat]], [[Li'l Cat (Special Cat)|Li'l Mohawk Cat]], [[Li'l Tank Cat (Special Cat)|Li'l Eraser Cat]]—allowing you to allocate more resources into spamming attackers. For this stage in particular, just make sure bring [[Fencer Cat (Super Rare Cat)|The Kitty of Liberty]] and [[Ancient Egg: N101 (Rare Cat)|Courier Cat]] to deal with the respective threats. There's nothing else to it, really.
+
+==Reference==
+*https://battlecats-db.com/stage/s36026-01.html
+
+{{Otherworld Colosseum}}

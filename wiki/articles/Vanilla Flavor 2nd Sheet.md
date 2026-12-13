@@ -1,0 +1,50 @@
+---
+title: "Vanilla Flavor 2nd Sheet"
+source: https://battlecats.miraheze.org/wiki/Vanilla_Flavor_2nd_Sheet
+last_edited: 2025-08-05T22:51:50Z
+categories: ["Event Stages", "Japanese Exclusive Content"]
+---
+
+# Vanilla Flavor 2nd Sheet
+
+{{JPExclusive}}
+{{EnemiesAppearing|One Horn|Wafer Cat XL}}
+'''Vanilla Flavor 2nd Sheet''' is the second stage in [[Wafer Cat Advent]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 100
+|enemy castle hp = 15,000 HP
+|enemies = {{Magnification|Wafer Cat XL|100%}}
+|boss = {{Magnification|One Horn|100%}}
+|treasure = - 100,000 XP (100%, 1 time)
+|XP = 12,000 XP
+|width = 5,500
+|max enemies = 15
+|star = 1
+|event-chapter = [[Wafer Cat Advent]]
+|difficulty = ★2
+|prev stage = [[Vanilla Flavor 1st Sheet]]
+|next stage = [[Vanilla Flavor 3rd Sheet]]
+}}
+
+==Battleground==
+*1 [[One Horn]] spawns as the boss.
+*6 [[Wafer Cat XL (Enemy)|Wafer Cat XL]]s spawn after 10 seconds<sup>300f</sup>, delay 10~20 seconds<sup>300f~600f</sup>.
+*6 [[Wafer Cat XL (Enemy)|Wafer Cat XL]]s spawn after 20 seconds<sup>600f</sup>, delay 9.33~18.67 seconds<sup>280f~560f</sup>.
+*6 [[Wafer Cat XL (Enemy)|Wafer Cat XL]]s spawn after 30 seconds<sup>900f</sup>, delay 8.67~17.33 seconds<sup>260f~520f</sup>.
+*6 [[Wafer Cat XL (Enemy)|Wafer Cat XL]]s spawn after 40 seconds<sup>1,200f</sup>, delay 8~16 seconds<sup>240f~480f</sup>.
+*6 [[Wafer Cat XL (Enemy)|Wafer Cat XL]]s spawn after 50 seconds<sup>1,500f</sup>, delay 7.33~14.67 seconds<sup>220f~440f</sup>.
+*Infinite [[Wafer Cat XL (Enemy)|Wafer Cat XL]]s spawn after 66.67 seconds<sup>2,000f</sup>, delay 10~20 seconds<sup>300f~600f</sup>.
+*When the base reaches 99% HP:
+**3 [[Wafer Cat XL (Enemy)|Wafer Cat XL]]s spawn, delay 3.33~6.67 seconds<sup>100f~200f</sup>.
+
+==Strategy==
+A very easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s01249-02.html
+
+{{SpecialStages List}}

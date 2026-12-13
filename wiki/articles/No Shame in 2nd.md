@@ -1,0 +1,52 @@
+---
+title: "No Shame in 2nd"
+source: https://battlecats.miraheze.org/wiki/No_Shame_in_2nd
+last_edited: 2026-06-13T00:19:42Z
+categories: ["Event Stages", "Silver Week Stages"]
+---
+
+# No Shame in 2nd
+
+{{EnemiesAppearing|Snache|Those Guys|Doge|Metal Snache}}
+'''No Shame in 2nd ''' is the first stage in [[Silver Week]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 30
+|enemy castle hp = 4,000 HP
+|enemies = {{Magnification|Snache|100%
+|Those Guys|100%
+|Doge|100%}}
+|boss = {{Magnification|Metal Snache|100%}}
+|treasure = - [[Cat Capsule#Lucky Capsules|Lucky Ticket]] +1 (100%, 1 time)<br>
+- [[Cat Capsule#Lucky Capsules|Lucky Ticket]] +1 (30%, unlimited)
+|XP = 570 XP
+|width = 4,000
+|max enemies = 8
+|star = 1
+|event-chapter = [[Silver Week]]
+|difficulty = ★1
+|prev stage = N/A
+|next stage = [[Silver Anniversary]]
+}}
+
+==Battleground==
+*1 [[Snache]] spawns after 0.07 seconds<sup>2f</sup>.
+*1 [[Snache]] spawns after 10 seconds<sup>300f</sup>.
+*2 [[Those Guys]] spawn after 0.07 seconds<sup>2f</sup>, delay 6.67~10 seconds<sup>200f~300f</sup>.
+*When the base reaches 90% HP:
+**1 [[Metal Snache]] spawns as the boss.
+**1 [[Doge]] spawns.
+**3 [[Doge]]s spawn, delay 28.67 seconds<sup>860f</sup>.
+**5 [[Doge]]s spawn, delay 16.67 seconds<sup>500f</sup>.
+**5 [[Those Guys]] spawn, delay 2.67 seconds<sup>80f</sup>.
+
+==Strategy==
+An easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s01154-01.html
+
+{{Seasonal}}

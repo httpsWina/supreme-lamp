@@ -1,0 +1,59 @@
+---
+title: "No Gift This Year"
+source: https://battlecats.miraheze.org/wiki/No_Gift_This_Year
+last_edited: 2026-06-13T00:20:25Z
+categories: ["Event Stages"]
+---
+
+# No Gift This Year
+
+{{EnemiesAppearing|Large White Ball|Large Red Ball|Large Iron Ball}}
+'''No Gift This Year''' is the eigth and final stage in [[New Year's Bling]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 300
+|enemy castle hp = 360,000 HP
+|enemies = {{Magnification|Large White Ball|12,000%
+|Large Red Ball|1,200%
+|Large Iron Ball|300%}}
+|boss = {{Magnification|Large White Ball|100%}}
+|enemies2 = {{Magnification|Large White Ball|18,000%
+|Large Red Ball|1,800%
+|Large Iron Ball|450%}}
+|boss2 = {{Magnification|Large White Ball|150%}}
+|enemies3 = {{Magnification|Large White Ball|24,000%
+|Large Red Ball|2,400%
+|Large Iron Ball|600%}}
+|boss3 = {{Magnification|Large White Ball|200%}}
+|treasure = - 500,000 XP (100%, 1 time)<br>
+- 250,000 XP (20%, unlimited)
+|XP = 60,000 XP
+|width = 4,800
+|max enemies = 20
+|star = 3
+|event-chapter = [[New Year's Bling]]
+|difficulty = ★7
+|prev stage = [[Grandpa's Lettering]]
+|next stage = [[Lucky! New Year's Loot!]] (''Continuation Stage'', 15%)
+}}
+
+==Battleground==
+*1 [[Large White Ball]] (12,000%) spawns after 16.67 seconds<sup>500f</sup>.
+*1 [[Large Red Ball]] spawns after 16.67 seconds<sup>500f</sup>.
+*1 [[Large Iron Ball]] spawns after 16.67 seconds<sup>500f</sup>.
+*When the base reaches 99% HP:
+**1 [[Large White Ball]] (100%) spawns as the boss.
+**4 [[Large Iron Ball]]s spawn, delay 23.33~26.67 seconds<sup>700f~800f</sup>.
+**10 [[Large Red Ball]]s spawn, delay 8.33~11.67 seconds<sup>250f~350f</sup>.
+**12 [[Large White Ball]]s (12,000%) spawn, delay 6.67~10 seconds<sup>200f~300f</sup>.
+
+==Strategy==
+Bring good area attackers that can dispose of the [[Large White Ball|White Balls]], as their mass amount can quickly destroy your troops.
+
+==Reference==
+*https://battlecats-db.com/stage/s01286-08.html
+
+{{Seasonal}}

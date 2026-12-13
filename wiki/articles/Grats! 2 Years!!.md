@@ -1,0 +1,102 @@
+---
+title: "Grats! 2 Years!!"
+source: https://battlecats.miraheze.org/wiki/Grats%21_2_Years%21%21
+last_edited: 2026-06-14T22:55:37Z
+categories: ["Event Stages"]
+---
+
+# Grats! 2 Years!!
+
+{{EnemiesAppearing|2nd Anniversary Birthday Cake|Doge|Snache|Those Guys}}
+'''Grats! 2 Years!!''' is a limited time event from the [[Anniversary|Happy Birthday!]] stages that only appeared during [[Nyanko Daisensou|BCJP's]] [[Anniversary/2nd Year|2nd Anniversary Event]] and [[The Battle Cats|BCEN's]] [[Anniversary/1st Year|1st Anniversary Event]]. It was added in [[Version 3.0 Update|Version 3.0]].
+
+<tabber>
+|-|No. 1=
+{{Stage Info
+|stage name = 
+|stage location = 
+
+|energy = 2
+|enemy castle hp = 20,000 HP
+|enemies = {{Magnification|Doge|100%
+|Snache|100%
+|Those Guys|100%}}
+|boss = {{Magnification|2nd Anniversary Birthday Cake|100%}}
+|XP = 22 XP
+|width = 3,600
+|max enemies = 9
+|difficulty = ★1
+}}
+
+==Battleground==
+*1 [[Birthday Cake|2nd Anniversary Birthday Cake]] spawns as the boss after 13.33 seconds<sup>400f</sup>.
+*8 [[Doge]]s spawn after 26.67 seconds<sup>800f</sup>, delay 6.67~20 seconds<sup>200f~600f</sup>.
+*8 [[Snache]]s spawn after 13.33 seconds<sup>400f</sup>, delay 6.67~26.67 seconds<sup>200f~800f</sup>.
+*8 [[Those Guys]] spawn, delay 6.67~33.33 seconds<sup>200f~1,000f</sup>.
+
+==Strategy==
+An easy stage, just spam [[Cow Cat (Normal Cat)|Cow Cat]], [[Crazed Cow Cat (Super Rare Cat)|Crazed Cow Cat]] or any other fast moving and attacking units.
+
+==Reference==
+*https://battlecats-db.com/stage/s01040-01.html
+
+|-|No. 2=
+{{Stage Info
+|stage name = 
+|stage location = 
+
+|energy = 2
+|enemy castle hp = 20,000 HP
+|enemies = {{Magnification|Doge|100%
+|Snache|100%
+|Those Guys|100%}}
+|boss = {{Magnification|2nd Anniversary Birthday Cake|100%}}
+|XP = 22 XP
+|width = 3,600
+|max enemies = 9
+|difficulty = ★1
+}}
+
+==Battleground==
+*1 [[Birthday Cake|2nd Anniversary Birthday Cake]] spawns as the boss after 13.33 seconds<sup>400f</sup>.
+*8 [[Doge]]s spawn after 26.67 seconds<sup>800f</sup>, delay 6.67~20 seconds<sup>200f~600f</sup>.
+*8 [[Snache]]s spawn after 13.33 seconds<sup>400f</sup>, delay 6.67~26.67 seconds<sup>200f~800f</sup>.
+*8 [[Those Guys]] spawn, delay 6.67~33.33 seconds<sup>200f~1,000f</sup>.
+
+==Strategy==
+An easy stage, just spam [[Cow Cat (Normal Cat)|Cow Cat]], [[Crazed Cow Cat (Super Rare Cat)|Crazed Cow Cat]] or any other fast moving and attacking units.
+
+==Reference==
+*https://battlecats-db.com/stage/s01041-01.html
+
+|-|No. 3=
+{{Stage Info
+|stage name = 
+|stage location = 
+
+|energy = 2
+|enemy castle hp = 20,000 HP
+|enemies = {{Magnification|Doge|100%
+|Snache|100%
+|Those Guys|100%}}
+|boss = {{Magnification|2nd Anniversary Birthday Cake|100%}}
+|XP = 22 XP
+|width = 3,600
+|max enemies = 9
+|difficulty = ★1
+}}
+
+==Battleground==
+*1 [[Birthday Cake|2nd Anniversary Birthday Cake]] spawns as the boss after 13.33 seconds<sup>400f</sup>.
+*8 [[Doge]]s spawn after 26.67 seconds<sup>800f</sup>, delay 6.67~20 seconds<sup>200f~600f</sup>.
+*8 [[Snache]]s spawn after 13.33 seconds<sup>400f</sup>, delay 6.67~26.67 seconds<sup>200f~800f</sup>.
+*8 [[Those Guys]] spawn, delay 6.67~33.33 seconds<sup>200f~1,000f</sup>.
+
+==Strategy==
+An easy stage, just spam [[Cow Cat (Normal Cat)|Cow Cat]], [[Crazed Cow Cat (Super Rare Cat)|Crazed Cow Cat]] or any other fast moving and attacking units.
+
+==Reference==
+*https://battlecats-db.com/stage/s01042-01.html
+</tabber>
+
+{{Anniversary}}

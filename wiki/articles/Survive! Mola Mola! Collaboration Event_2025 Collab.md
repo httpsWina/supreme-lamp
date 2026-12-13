@@ -1,0 +1,198 @@
+---
+title: "Survive! Mola Mola! Collaboration Event/2025 Collab"
+source: https://battlecats.miraheze.org/wiki/Survive%21_Mola_Mola%21_Collaboration_Event/2025_Collab
+last_edited: 2026-08-28T08:41:09Z
+categories: ["Collaboration Events", "Event", "Survive! Mola Mola!"]
+---
+
+# Survive! Mola Mola! Collaboration Event/2025 Collab
+
+{{PageBanner|Clb l 008 1 en.png|event}}
+
+==Event Information==
+The fragile giant sunfish Mola Mola returns to the Cat Army for one more adventure with the Battle Cats...<br>
+{{Color|#FF00FF|'''On from August 25th (11am) thru September 15th (10:59am)!'''}}
+
+{{Color|#FF0000|'''● "Survive! Mola Mola!" Limited Capsule Set!'''}}<br>
+Only now, visit the Rare Capsule Machine and tap the "Survive! Mola Mola!" tab at the top of the menu to draw for a special set including Mola Mola! units available only from this collaboration event!<br>
+Also, Uber Rare unit {{Color|#00FFFF|'''Mola King'''}} has had new {{Color|#FF0000|'''Talents'''}} added!<br>
+Limited edition heroes in this set include:<br>
+[[Mola King (Uber Rare Cat)|{{Color|#00CCFF|'''King Mola (Uber Rare)'''}}]]<br>
+No enemy can withstand the area attack of his piercing cry! Stun baddies into submission from a safe distance!<br>
+[[Baby Mola (Super Rare Cat)|{{Color|#800080|'''Baby Mola (Super Rare)'''}}]]<br>
+A living miracle, the only survivor of a family of millions! Suffers from low HP, but is a fierce long-distance attacker when protected by high-defense Cats!
+
+※Please note that draws from the Survive! Mola Mola! rare capsule setmay provide regularly appearing rare Cat units. "Survive! Mola Mola!" collab units will not be available from other scheduled Rare Capsule sets appearing during the collaboration.<br>
+※If "Survive! Mola Mola!" content does not appear in your version of The Battle Cats, please update to the most recent version of the app.
+
+{{Color|#FF6D01|'''●Collab Map "Survive! Mola Mola!" Returns!'''}}<br>
+Visit the Legend Stories during this campaign, tap "Battle", and select the {{Color|#00CCFF|'''Survive! Mola Mola!'''}} Map to begin the challenge!<br>
+Clearing any stage in this map will give a small chance to pick up the {{Color|#FF0000|'''Limited Collab Unit "'''}}[[Meowla Meowla (Special Cat)|{{Color|#FF0000|'''Meowla Meowla'''}}]]{{Color|#FF0000|'''"'''}}as a reward!<br>
+Later, more difficult stages in the map will give a higher chance to collect Meowla Meowla as a clear reward!<br>
+(Use a Treasure Radar for a 100% chance to collect stage clear rewards!)<br>
+Also, {{Color|#FF00FF|'''Timed Score Rewards have been reset'''}}, so those who have cleared the collab content before have another chance at useful prizes!
+
+※ Meowla Meowla cannot be collected again if already picked up from a previous Survive! Mola Mola! event.<br>
+※ Meowla Meowla can be activated at the Special Cats section of the Upgrade menu after being collected as a stage reward.
+
+{{Color|#FF6D01|'''● Collab Map "300 Million Dead Molas" Returns!'''}}<br>
+In these Timed Score stages, you will earn bigger and better rewards the higher your final score result! Clear the stage faster to earn a better score and get the best prizes!<br>
+Also, {{Color|#FF00FF|'''Timed Score Rewards have been reset'''}}, so those who have cleared the collab content before have another chance at useful prizes!
+
+※ Tap the Timed Score button on the "300 Million Dead Molas" map screen to view all possible score rewards.<br>
+※ If the collab stages do not appear, please ensure that your Battle Cats app is updated to the most recent version available.
+
+{{Color|#FF6D01|'''● Gauntlet Map: "Manbosaki Strikes!"'''}}<br>
+Put your skills to the test with a limited edition "Survive! Mola Mola" challenge: the extra-tough Gauntlet map "Manbosaki Strikes!", found at the Legend/Event Stages!<br>
+Each stage, your fearsome foe Ayumi Manbosaki will grow stronger... Can you make it all the way to the ultimate challenge at Level 20 and earn all the glorious rewards?
+
+{{Color|#FF0000|'''● Special Missions in the Catnip Challenges!'''}}<br>
+Collect limited-time mission rewards by completing Survive! Mola Mola stages!<br>
+Once you've met the requirements, head to the Catnip Challenges and accept your prizes!
+
+※These Special missions can only be completed until September 11th at 10:59am, so don't forget to claim your rewards before then!
+
+©SELECT BUTTON inc.
+
+==Missions==
+{{MissionTable
+|{{Mission|Evolve [[Meowla Meowla (Special Cat)|Meowla Meowla]] at Level 10!<br>This mission can only be completed during the Survive! Mola Mola event!|10 [[Cat Food]](s)|food|type = special}}
+|{{Mission|Mega-Extra Credit ①: Sea-Life Research<br>Clear "Survive! Mola Mola!" Stage 1 with Kabuto Cat|1 [[Cat Ticket]](s)|catticket|type = special}}
+|{{Mission|Mega-Extra Credit ②: Sea-Life Research<br>Clear "Survive! Mola Mola!" Stage 3 with Kuwagata Cat|1 [[Cat Ticket]](s)|catticket|type = special}}
+|{{Mission|Mega-Extra Credit ③: Further Sea Research<br>Clear "300 Million Dead Molas" 3 times with Kabuto Cat (0/3 Cleared)|1 [[Cat Ticket]](s)|catticket|type = special}}
+|{{Mission|Mega-Extra Credit ④: Further Sea Research<br>Clear "300 Million Dead Molas" 5 times with Kuwagata Cat (0/5 Cleared)|1 [[Cat Ticket]](s)|catticket|type = special}}
+|{{Mission|Island Escape ①<br>Add Squid to your army and clear Survive! Mola Mola! stage 1.|1 [[Cat Ticket]](s)|catticket|type = special}}
+|{{Mission|Island Escape ②<br>Add Sardine to your army and clear 300 Million Dead Molas stage 3.|1 [[Cat Ticket]](s)|catticket|type = special}}
+|{{Mission|Island Escape ③ Add Ancient Egg: N206 to your<br>army and clear 300 Million Dead Molas 3 times (0 of 3)|1 [[Cat Ticket]](s)|catticket|type = special}}
+}}
+
+==[[Survive! Mola Mola! Collaboration Event/Gacha Drop|Gacha]]==
+{{GachaBanner|Survive! Mola Mola!|bnr = 485 1|color = linear-gradient(#48F2FC, #F5F9F9, #48F2FC)|units =
+Baby Mola
+Mola King
+}}
+
+==List of Stages==
+===Survive! Mola Mola!===
+'''Survive! Mola Mola!''' (生きろ！マンボウ！, ''Ikiro! Manbou!'', '''Survive! Sunfish!''')
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|-
+! rowspan="2" scope="row" |
+! rowspan="2" scope="col" | 
+! rowspan="2" scope="col" | 
+! colspan="2" scope="col" style="text-align: center; min-width: 210px; line-height: 20px;" |'''Difficulty'''<br>{{Stars|13}}
+|-
+! scope="col" | Translation
+! scope="col" | Energy
+|-
+! scope="row" |Stage 1
+|
+|
+|Eating Too Much Squid
+|50 {{EnergyIcon}}
+|-
+! scope="row" |Stage 2
+|
+|
+|The Morning Sun is Too Strong
+|75 {{EnergyIcon}}
+|-
+! scope="row" |Stage 3
+|
+|
+|To Reach the End Of Life
+|100 {{EnergyIcon}}
+|}
+
+===300 Million Dead Molas===
+'''300 Million Dead Molas''' (3億匹の仲間はみな死んだ, ''3 Oku Hiki no Nakama wa Mina Shinda'', '''300 Million Friends Are All Dead''')
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|-
+! rowspan="2" scope="row" |
+! rowspan="2" scope="col" | 
+! rowspan="2" scope="col" | 
+! colspan="2" scope="col" style="text-align: center; min-width: 210px; line-height: 20px;" |'''Difficulty'''<br>{{Stars|61}}
+|-
+! scope="col" | Translation
+! scope="col" | Energy
+|-
+! scope="row" |Stage 1
+|
+|
+|Brother Annihilation
+|80 {{EnergyIcon}}
+|-
+! scope="row" |Stage 2
+|
+|
+|Fish Life Hard Mode
+|100 {{EnergyIcon}}
+|-
+! scope="row" |Stage 3
+|
+|
+|Sardine Bone
+|120 {{EnergyIcon}}
+|-
+! scope="row" |Stage 4
+|
+|
+|Sudden Death
+|150 {{EnergyIcon}}
+|-
+! scope="row" |Stage 5
+|
+|
+|The Closest Creatures to Heaven
+|200 {{EnergyIcon}}
+|}
+
+===[[Manbosaki Strikes!]]===
+'''Manbosaki Strikes!''' (ハマンボ崎あゆみ 強襲！, ''Hamanbo Saki Ayumi Kyōshū!'', '''Hamambo Ayumi Saki Assault!''')
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|-
+! rowspan="2" scope="row" |
+! rowspan="2" scope="col" | 
+! rowspan="2" scope="col" | 
+! colspan="2" scope="col" style="text-align: center; min-width: 210px; line-height: 20px;" |'''Difficulty'''<br>{{Stars|4095}}
+|-
+! scope="col" | Translation
+! scope="col" | Energy
+|-
+! scope="row" |Stages 1~20
+|
+|
+|Sudden Death Lv1~20
+|30~150 {{EnergyIcon}}
+|}
+
+==Appears==
+===English Version===
+*August 25th, 2025 to September 15th, 2025
+*September 9th, 2024 to September 16th, 2024
+*August 28th, 2023 to September 11th, 2023
+*August 29th, 2022 to September 12th, 2022
+*September 16th, 2021 to September 17th, 2021
+*February 10th, 2020 to February 24th, 2020
+*March 18th, 2019 to April 1st, 2019
+*April 27th, 2015 to May 29th, 2015
+
+===Japanese Version===
+*August 11th, 2026 to September 1st, 2026
+*July 28th, 2025 to August 18th, 2025
+*August 19th, 2024 to September 2nd, 2024
+*August 18th, 2023 to September 1st, 2023
+*August 15th, 2022 to August 29th, 2022
+*August 18th, 2021 to September 1st, 2021
+*April 6th, 2020 to April 20th, 2020
+*March 18th, 2019 to April 1st, 2019
+*November 19th, 2015 to December 3rd, 2015
+*April 3rd, 2015 to May 3rd, 2015
+
+===Taiwanese Version===
+*March 9th, 2020 to March 23rd, 2020
+
+{{Gallery|SMM icon|page=Survive! Mola Mola! Collaboration Event}}
+
+{{Survive! Mola Mola!}}
+{{CollaborationStages List}}

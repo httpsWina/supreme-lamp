@@ -1,0 +1,72 @@
+---
+title: "The Rose Garden Witch (Veteran)"
+source: https://battlecats.miraheze.org/wiki/The_Rose_Garden_Witch_%28Veteran%29
+last_edited: 2025-03-06T14:16:08Z
+categories: ["Collaboration Stages", "Puella Magi Madoka Magica", "Removed Content"]
+---
+
+# The Rose Garden Witch (Veteran)
+
+{{RemovedContent}}
+{{EnemiesAppearing|Mooth|Those Guys|Doge Dark|Dagshund|St. Pigge the 2nd|One Horn|The Rose Garden Witch}}
+:''For the new stage, see [[Some Cleaning Up]].''
+'''The Rose Garden Witch (Veteran)''' is the second and final stage in [[Puella Magi Madoka Magica Collaboration Event#Witch's Labyrinth|Witch's Labyrinth]] (Rose Garden).
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 100
+|enemy castle hp = 150,000 HP
+|enemies = {{Magnification|Mooth|400%
+|Those Guys|400%
+|Doge Dark|200%
+|Dagshund|200%
+|St. Pigge the 2nd|400%
+|One Horn|400%}}
+|boss = {{Magnification|The Rose Garden Witch|400%}}
+|enemies2 = {{Magnification|Mooth|800%
+|Those Guys|800%
+|Doge Dark|400%
+|Dagshund|400%
+|St. Pigge the 2nd|800%
+|One Horn|800%}}
+|boss2 = {{Magnification|The Rose Garden Witch|800%}}
+|enemies3 = {{Magnification|Mooth|1,200%
+|Those Guys|1,200%
+|Doge Dark|600%
+|Dagshund|600%
+|St. Pigge the 2nd|1,200%
+|One Horn|1,200%}}
+|boss3 = {{Magnification|The Rose Garden Witch|1,200%}}
+|treasure = - [[Kyubey Cat (Rare Cat)|Kyubey Cat]] (25%, 1 time)
+|XP = 3,000 XP
+|width = 5,000
+|max enemies = 7
+|star = 3
+|event = [[Puella Magi Madoka Magica Collaboration Event]]
+|event-chapter = [[Puella Magi Madoka Magica Collaboration Event#Witch's Labyrinth|Witch's Labyrinth]] (Rose Garden)
+|difficulty = ★5
+|prev stage = [[The Rose Garden Witch (Easy)]]
+|next stage = N/A
+}}
+
+==Battleground==
+*1 [[Mooth]] spawns after 10 seconds<sup>300f</sup>.
+*3 [[Those Guys]] spawn after 23.33 seconds<sup>700f</sup>, delay 5~10 seconds<sup>150f~300f</sup>.
+*When the base reaches 99% HP:
+**1 [[The Rose Garden Witch]] spawns as the boss.
+**Infinite [[Doge Dark]]s spawn, delay 20~26.67 seconds<sup>600f~800f</sup>.
+**3 [[Dagshund]]s spawn, delay 30 seconds<sup>900f</sup>.
+**12 [[Those Guys]] spawn, delay 5~10 seconds<sup>150f~300f</sup>.
+**3 [[St. Pigge the 2nd]]s spawn, delay 33.33~50 seconds<sup>1,000f~1,500f</sup>.
+**1 [[One Horn]] spawns.
+**1 [[Doge Dark]] spawns.
+**1 [[Doge Dark]] spawns.
+**1 [[Doge Dark]] spawns.
+
+==Reference==
+*https://battlecats-db.com/stage/s02032-02.html
+
+{{Puella Magi Madoka Magica}}
+{{CollaborationStages List}}

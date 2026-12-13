@@ -1,0 +1,63 @@
+---
+title: "Face the Threat"
+source: https://battlecats.miraheze.org/wiki/Face_the_Threat
+last_edited: 2026-10-27T04:45:24Z
+categories: ["Articles needing strategies", "Collaboration Stages", "Pac-Man", "Timed Score Stages"]
+---
+
+# Face the Threat
+
+{{StrategyNeeded}}
+{{EnemiesAppearing|Doge Dark|Inky Doge|Rain D.|Shadow Boxer K|Otta-smack-u|Pinky Bear}}
+'''Face the Threat''' is the seventh stage in [[PAC-MAN Collaboration Event#PAC-MAN & Cat|PAC-MAN & Cat]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 120
+|enemy castle hp = 200,000 HP
+|enemies = {{Magnification|Doge Dark|200%
+|Inky Doge|3,000%
+|Rain D.|100%
+|Shadow Boxer K|100%
+|Otta-smack-u|200%}}
+|boss = {{Magnification|Pinky Bear|2,000/800%}}
+|enemies2 = {{Magnification|Doge Dark|300%
+|Inky Doge|4,500%
+|Rain D.|150%
+|Shadow Boxer K|150%
+|Otta-smack-u|300%}}
+|boss2 = {{Magnification|Pinky Bear|3,000/1,200%}}
+|score reward = '''6,800''': 100,000 XP<br>
+'''5,200''': [[Cat Capsule|Cat Ticket]] +1<br>
+'''500''': [[PAC-MAN Collaboration Event/Event Gacha|Power Pellet]] +2
+|XP = 3,600 XP
+|width = 4,800
+|max enemies = 15
+|star = 2
+|event = [[PAC-MAN Collaboration Event]]
+|event-chapter = [[PAC-MAN Collaboration Event#PAC-MAN & Cat|PAC-MAN & Cat]]
+|difficulty = ★6
+|prev stage = [[Endless Scavenging]]
+|next stage = [[Invitation to a High Score]]
+}}
+
+==Battleground==
+*Infinite [[Doge Dark]]s spawn after 10 seconds<sup>300f</sup>, delay 16.67~23.33 seconds<sup>500f~700f</sup>.
+*Infinite [[Inky Doge]]s spawn after 20 seconds<sup>600f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+*Infinite [[Inky Doge]]s spawn after 26.67 seconds<sup>800f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+*2 [[Rain D.|Rain Ds]] spawn after 40 seconds<sup>1,200f</sup>, delay 60~66.67 seconds<sup>1,800f~2,000f</sup>.
+*2 [[Shadow Boxer K]]s spawn after 60 seconds<sup>1,800f</sup>, delay 46.67~53.33 seconds<sup>1,400f~1,600f</sup>.
+*2 [[Otta-smack-u]]s spawn after 80 seconds<sup>2,400f</sup>, delay 46.67 seconds<sup>1,400f</sup>.
+*1 [[Shadow Boxer K]] spawns after 133.33 seconds<sup>4,000f</sup>.
+*1 [[Pinky Bear]] spawns as the boss after 6.67 seconds<sup>200f</sup>.
+
+==Strategy==
+-
+
+==Reference==
+*https://battlecats-db.com/stage/s02272-07.html
+
+{{Pac-Man}}
+{{CollaborationStages List}}

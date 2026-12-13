@@ -1,0 +1,68 @@
+---
+title: "Neko-Musume (Enemy)"
+source: https://battlecats.miraheze.org/wiki/Neko-Musume_%28Enemy%29
+last_edited: 2026-10-05T19:32:34Z
+categories: ["Area Attack Enemies", "Collaboration Event Enemies", "Enemies with Knockback ability", "Enemy Units", "Japanese Exclusive Content", "Traitless Enemies", "Yuru-i GeGeGe no Kitarou: Youkai Dotabata Daisensou"]
+---
+
+# Neko-Musume (Enemy)
+
+{{JPExclusive}}
+:''This article is about the enemy. For the Cat Unit, see [[Neko-Musume (Rare Cat)]].''
+'''Neko-Musume''' (ねこ娘, ''Cat Girl'') is a [[:Category:Traitless Enemies|Traitless]] enemy that appears in the [[Yuru-i GeGeGe no Kitarou: Youkai Dotabata Daisensou Collaboration Event]]. She was added in [[Version 8.5 Update|Version 8.5]].
+
+{{Enemy Info
+|name = Neko-Musume
+|image = E 460.png
+|appearance = [[Yuru-i GeGeGe no Kitarou: Youkai Dotabata Daisensou Collaboration Event]]
+|money drop = 1,000円 - 3,950円
+}}
+
+==Enemy==
+Neko-Musume is a quick and weak enemy that only appears in the Yuru-i GeGeGe no Kitarou: Youkai Dotabata Daisensou Collaboration Event.  Her rapid attacks with the addition of knockback and Area Attacks can provide a hinderance if not constantly meatshielding,
+
+==Strategy==
+Due to her somewhat low range, units such as [[Gross Cat (Normal Cat)|Gross Cat]], [[Lizard Cat (Normal Cat)|Dragon Cat]], their crazed variants, [[Bahamut Cat (Special Cat)|Crazed Bahamut Cat]] and more can deal with her at a safe range. However [[:Category:Rusher-class Cats|Rusher-class Cats]] can also deal with her since every knockback can help reposition the unit without being attacked by the support in her stages.
+
+==Encounters==
+{{Collapsible}}
+===[[Collaboration Events|Collaboration Stages]]===
+*[[Yuru-i GeGeGe no Kitarou: Youkai Dotabata Daisensou Collaboration Event#Yuru-i! Neko-Musume Attacks!|Yuru-i! Neko-Musume Attacks!]]:
+**[[I Love Fish]] (4%)
+**[[Bake-Neko Changes When Angry]] (100%)
+**[[What I Hate is Nezumi-Otoko]] (250%)
+*[[Yuru-i GeGeGe no Kitarou: Youkai Dotabata Daisensou Collaboration Event#Yuru-i GeGeGe no Kitarou|Yuru-i GeGeGe no Kitarou]]:
+**[[Unprecedented Youkai Changes?!]] (200%)
+**[[Gross-cute? Dull-cute?]] (700%)
+**[[Save Japan from Dangerous Youkai!]] (900%)
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = Neko-Musume
+|Health = 15000
+|Attack Power = 1500
+|Attack Range = 280
+|Attack Type = Area
+|Time Between Attacks = 42
+|Movement Speed = 15
+|Knockback = 4
+|Foreswing = 13
+|Backswing = 15
+|Ability = {{AbilityIcon|Knockback}} 100% chance to [[Knockback|knockback]] Cat Units
+|Element = Traitless
+}}
+
+{{UnitViewer|enemy}}
+
+==Gallery==
+
+==Reference==
+*https://battlecats-db.com/enemy/462.html
+
+----
+{{EnemyNav|Medama-Oyaji|Kano & Souma}}
+----
+
+{{Yuru-i GeGeGe no Kitarou: Youkai Dotabata Daisensou}}
+{{Enemies}}

@@ -1,0 +1,53 @@
+---
+title: "Way of the Ninja (Insane)"
+source: https://battlecats.miraheze.org/wiki/Way_of_the_Ninja_%28Insane%29
+last_edited: 2026-09-23T14:09:15Z
+categories: ["Awakening Stages", "Event Stages", "Ninja Awakens!"]
+---
+
+# Way of the Ninja (Insane)
+
+{{EnemiesAppearing|Flying Ninja Cat|Doge}}
+'''Way of the Ninja (Insane)''' is the second and final stage in [[Ninja Awakens!]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 150
+|enemy castle hp = 900,000 HP
+|enemies = {{Magnification|Doge|300,000%}}
+|boss = {{Magnification|Flying Ninja Cat|200%}}
+|treasure = - [[Ninja Cat (Special Cat)|Ninja Cat]]'s [[True Form]] (100%, 1 time)
+|XP = 4,000 XP
+|width = 5,700
+|max enemies = 10
+|star = 1
+|event-chapter = [[Ninja Awakens!]]
+|difficulty = ★7
+|prev stage = [[Way of the Ninja (Veteran)]]
+|next stage = N/A
+|require = Complete [[Empire of Cats]] Chapter 2
+|occurrence = - The 17th day in any month (07:00~14:00)
+- The 18th day in any month (17:00~00:00)
+}}
+
+==Battleground==
+*1 [[Flying Ninja Cat (Enemy)|Flying Ninja Cat]] spawns as the boss after 13.33 seconds<sup>400f</sup>.
+*1 [[Doge]] spawns after 13.33 seconds<sup>400f</sup>.
+*2 [[Doge]]s spawn after 233.33 seconds<sup>7,000f</sup>, delay 2~4 seconds<sup>60f~120f</sup>.
+*3 [[Doge]]s spawn after 300 seconds<sup>9,000f</sup>, delay 2~4 seconds<sup>60f~120f</sup>.
+*Infinite [[Doge]]s spawn after 366.67 seconds<sup>11,000f</sup>, delay 10~20 seconds<sup>300f~600f</sup>.
+
+==Strategy==
+The main problem of this stage isn't the boss, but the insanely buffed Doges that come in pairs. There is no need to bring expensive meatshields as they will die in one hit anyways. At least 4 meatshields are recommended due to the Doges' huge pushing power; the crazed cats can help immensely here, mainly [[Crazed Cat (Super Rare Cat)|Crazed Cat]] and [[Crazed Tank Cat (Super Rare Cat)|Crazed Tank]]. Knockback against Floating Enemies is really valuable in this stage as the boss only has 3 knockbacks. [[Sniper the Recruit (Super Rare Cat)|Sniper the Recruit]], no matter what level or form, can carry this stage as long as you can stall the boss decently.
+
+==Walkthrough==
+{{Walkthrough
+|W-arj4Nfxkg|The Cattle Bats|
+}}
+
+==Reference==
+*https://battlecats-db.com/stage/s01053-02.html
+
+{{Awakening Stages}}

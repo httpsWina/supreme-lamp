@@ -1,0 +1,65 @@
+---
+title: "In USA"
+source: https://battlecats.miraheze.org/wiki/In_USA
+last_edited: 2025-05-29T10:13:58Z
+categories: ["Collaboration Stages", "Hatsune Miku", "Timed Score Stages"]
+---
+
+# In USA
+
+{{EnemiesAppearing|Glowstick Guys|Dagshund|Squire Rel|Kagamine Rin & Len|MikuBear}}
+'''in USA''' is the fourth stage in the [[Hatsune Miku Collaboration Event#MIKU EXPO|MIKU EXPO]] stages.
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 200
+|enemy castle hp = 200,000 HP
+|enemies = {{Magnification|Glowstick Guys|100%
+|Dagshund|200%
+|Squire Rel|800%
+|Kagamine Rin & Len|75%
+|MikuBear|75%}}
+|boss = {{Magnification|Kagamine Rin & Len|75%}}
+|enemies2 = {{Magnification|Glowstick Guys|150%
+|Dagshund|300%
+|Squire Rel|1,200%
+|Kagamine Rin & Len|112%
+|MikuBear|112%}}
+|boss2 = {{Magnification|Kagamine Rin & Len|112%}}
+|enemies3 = {{Magnification|Glowstick Guys|200%
+|Dagshund|400%
+|Squire Rel|1,600%
+|Kagamine Rin & Len|150%
+|MikuBear|150%}}
+|boss3 = {{Magnification|Kagamine Rin & Len|150%}}
+|treasure = - 100,000 XP (10%, unlimited)
+|score reward = '''6,500''': 250,000 XP<br>
+'''4,500''': 125,000 XP<br>
+'''500''': 75,000 XP
+|XP = 30,000 XP
+|width = 6,000
+|max enemies = 20
+|star = 3
+|event = [[Hatsune Miku Collaboration Event]]
+|event-chapter = [[Hatsune Miku Collaboration Event#MIKU EXPO|MIKU EXPO]]
+|difficulty = ★6
+|prev stage = [[in JAPAN (MIKU EXPO)|in JAPAN]]
+|next stage = [[in EUROPE]]
+}}
+
+==Battleground==
+*Infinite [[Glowstick Guys]] spawn, delay 6.67~13.33 seconds<sup>200f~400f</sup>.
+*1 [[Dagshund]] spawns.
+*10 [[Squire Rel]]s spawn, delay 3.33~5 seconds<sup>100f~150f</sup>.
+*1 [[Kagamine Rin & Len (Enemy)|Kagamine Rin & Len]] spawns after 13.33 seconds<sup>400f</sup>.
+*1 [[MikuBear]] spawns after 26.67 seconds<sup>800f</sup>.
+
+==Strategy==
+Focus on killing the Dagshund with Cats like [[Salon Cat (Rare Cat)|Paris Cat]] or [[Vaulter Cat (Super Rare Cat)|Polevaulter Cat]]. After it's dead, the stage will be easy due to Kagamine Rin & Len's blind spot and the MikuBear's lack of Area Attack.
+
+==Reference==
+*https://battlecats-db.com/stage/s02127-04.html
+
+{{Hatsune Miku}}
+{{CollaborationStages List}}

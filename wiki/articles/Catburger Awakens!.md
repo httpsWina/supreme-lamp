@@ -1,0 +1,37 @@
+---
+title: "Catburger Awakens!"
+source: https://battlecats.miraheze.org/wiki/Catburger_Awakens%21
+last_edited: 2025-09-10T12:44:27Z
+categories: ["Awakening Stages", "English Exclusive Content", "Removed Content"]
+---
+
+# Catburger Awakens!
+
+{{RemovedContent}}
+{{ENExclusive}}
+'''Catburger Awakens!''' (そのー, ''Sono Ichi'', '''Part 1''') introduces the [[True Form]] of [[Catburger (Special Cat)|Catburger]] - Value Meal Cat. This event was added in [[Version 6.3 Update|Version 6.3]].
+
+==List of Stages==
+{| class="article-table" cellspacing="1" cellpadding="1" border="0"
+|-
+! rowspan="2" scope="row" |
+! rowspan="2" scope="col" | 
+! rowspan="2" scope="col" | 
+! colspan="2" scope="col" style="text-align: center; min-width: 210px; line-height: 20px;" |'''Difficulty'''<br>{{Stars|4}}
+|-
+! scope="col" | Translation
+! scope="col" | Energy
+|-
+! scope="row" |Stage 1
+|
+|
+|Part 1
+|150 {{EnergyIcon}}
+|}
+
+==Appears==
+===English Version===
+*September 17th, 2017 to October 1st, 2017
+*September 17th, 2018 to October 1st, 2018
+*February 4th, 2019 to February 10th, 2019
+{{Awakening Stages}}

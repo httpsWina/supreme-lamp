@@ -1,0 +1,16 @@
+---
+title: "The Battle Cats Unite!/Patch 1.0.3 Update"
+source: https://battlecats.miraheze.org/wiki/The_Battle_Cats_Unite%21/Patch_1.0.3_Update
+last_edited: 2026-10-26T01:09:35Z
+categories: ["Game Features"]
+---
+
+# The Battle Cats Unite!/Patch 1.0.3 Update
+
+[[The Battle Cats Unite!]] has three distinct versions (International, Japanese, and Southeast Asia), each of which may receive independent updates that introduce different content. Consequently, the same patch number can refer to entirely different updates across versions, with one version potentially receiving content years after another version has already passed that patch.
+
+==Subpages==
+Due to this conflict, the following contains subpages to the corresponding version's update:
+*[[The_Battle_Cats_Unite!/Patch_1.0.3_Update/WW|Patch 1.0.3 (WW)]]
+*[[The_Battle_Cats_Unite!/Patch_1.0.3_Update/JP|Patch 1.0.3 (JP)]]
+{{BC Navigation}}

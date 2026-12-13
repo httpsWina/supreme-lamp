@@ -1,0 +1,123 @@
+---
+title: "Red EnerG"
+source: https://battlecats.miraheze.org/wiki/Red_EnerG
+last_edited: 2026-11-12T19:35:40Z
+categories: ["Area Attack Enemies", "Enemies with Knockback ability", "Enemy Units", "Red Enemies", "Surge Attack Enemies", "Uncanny Legends Enemies"]
+---
+
+# Red EnerG
+
+'''Red EnerG''' (レッド・エナG ''Reddo EnaG'', '''Red EnaG''') is a [[:Category:Red Enemies|Red]] variant of [[H. Nah]] that appears in [[Legend Stages]]. He was added in [[Version 11.1 Update|Version 11.1]].
+
+{{Enemy Info
+|name = Red EnerG
+|image = E 592.png
+|first appearance = '''UL''': [[Burning Sunset|Sub-chapter 41 - Burning Sunset]]
+|latest appearance = '''ZL''': [[Coral Housing|Sub-chapter 19 - Coral Housing]]
+|money drop = 1,313¢ - 5,186¢
+}}
+
+==Enemy==
+Red EnerG is one hell of a support enemy, boasting 370 range, at least 680k health in Uncanny and Zero Legends and only 3 knockbacks. At that point, he has slightly over 3 times of H. Nah's health with less damage per hit (18,303 vs 13,580), but his 100% chance to create a Lv.2 [[Surge Attack]] more than makes up for that. His knockback ability can synergize with the Surge to create a near-impenetrable wall that essentially counters rushers like [[Bahamut Cat (Special Cat)|Awakened Bahamut Cat]]. On top of that, the Surge extends his attacks to a maximum of 475 range, meaning most non-[[:Category:Uber Rare Cats|Uber]] Cats will never be completely safe.
+
+==Strategy==
+The Surge mostly invalidates the sync + [[Bahamut Cat (Special Cat)|Awakened Bahamut Cat]] strategy commonly used on H. Nah, so [[Idi:N (Special Cat)|Idi:N2]] is your best bet to chain this monstrosity with her Surge Immunity, unless Bahamut's [[Explosion]] talent has been unlocked, which gives him the burst of damage needed to repeatedly stagger Red EnerG. You can bait out Red EnerG's initial attack with fast units such as Bullet Train Cat to allow Idi:N2 to safely land a hit. It is ideal to chain Red EnerG with both Awakened Bahamut and Idi:N2 to quickly end the fight against him. Take note that while [[Cutter Cat (Super Rare Cat)|Power Cutter Cat]] is not very reliable against this foe due to a lack of Surge Immunity, it is still wise to bring Cutter for its [[Brave Cutter (Combo)|Attack UP Combo]] with [[Li'l Axe Cat (Special Cat)|Li'l Brave Cat]], and any damage you deal to Red EnerG is invaluable either way.
+
+When accompanied by other frontliners such as [[Lord Gravey]], you can duke it out on Red EnerG from safety with [[:Category:Long Distance Cats|Long Distance units]] such as [[Red Riding Mina (Special Cat)|Awakened Mina]]. This is your safest method to slowly kill him without the risk of your cats walking into his dangerous Surges. [[Li'l Nyandam (Special Cat)|Schoolbus Nyandam]] or other longer-ranged units can also work due if they somehow stand outside his Surge distance. If you happen to have other [[:Category:Cats with Surge Immunity|Surge-immune units]] able to deal meaningful damage to him, you can consider using them.
+
+[[Ancient Egg: N101 (Rare Cat)|Courier Cat]] is fast enough to hit Red EnerG before dying as a quick and cheap burst of damage. [[Bath Cat (Super Rare Cat)|Luxury Bath Cat]] can be used in a desperate situation as he can strike Red EnerG once before getting hit if no units are in the way, although he is helpless against the Surges.
+
+With his Surge Immunity [[Talents|Talent]], [[Boogie Cat (Special Cat)|Gato Amigo]] becomes highly effective at stalling this foe, and his slow speed helps to clog up the battlefield against Red EnerG's favor. Meatshields with the Dodge ability can also halt his progress for a good while, particularly Talented [[Bondage Cat (Special Cat)|Ultimate Bondage Cat]] and [[Matador Cat (Rare Cat)|Bellydance Cat]]. The latter also has a Target [[:Category:Aku Enemies|Aku]] Talent, allowing her to work especially well in Red EnerG's debut stage, [[Burning Sunset]]. However, Dodge-only meatshields can be rather unreliable and will fall easily if they don't dodge. You might want to try [[Stone Cat (Rare Cat)|Boulder Cat]] with Research [[Cat Combo|Combos]] instead, due to its Surge and Knockback Immunities preventing Red EnerG from pushing for a brief second.
+
+A Talented [[Sumo Cat (Special Cat)|Riceball Cat]] may seem appealing due to his Knockback Immunity. However, while he's fast and can clog up the field to ensure Red EnerG does not advance, the Surges will tear through his health quickly, which isn't ideal for such an expensive meatshield.
+
+Notably, you can get [[Apple Cat (Super Rare Cat)|iCat]] to freeze Red EnerG if it has a minimum Move Speed Talent level of 5 by catching Red EnerG after the Surge ends, which gives you a little more breathing room. Due to iCat's long recharge time, it is unlikely for you to actually be able to stack them, so you will have to rely on Combos in order to perma-freeze Red EnerG or just forgo this option entirely and save your slots for something else.
+
+==Description==
+{{Description
+|Mode = Enemy
+|Number = 592
+|Type = Red
+|Image1 = Enemy icon 592.png
+|Name1 = Red EnerG
+|Desc1 = H. Nah got hooked on counterfeit<br>Catamin C and lost his grip on reality,<br>claiming to be a born-to-battle Berserker.<br>Surge Attacks keep his foes at a distance.
+}}
+
+==Encounters==
+{{Collapsible}}
+===[[Uncanny Legends]]===
+*Stage 41-6: [[Burning Sunset]] (200%)
+*Stage 42-3: [[Ashes Just Ahead]] (200%)
+*Stage 43-4: [[Border Soil]] (200%)
+*Stage 47-4: [[Infinity Ridge]] (200%)
+
+===[[Zero Legends]]===
+*Stage 3-3: [[Loony Lakeside]] (200%)
+*Stage 17-5: [[Illuminated Trapdoor]] (200%)
+*Stage 19-2: [[Coral Housing]] (200%)
+*Stage 21-3: [[Tick-Tock Terraces]] (240%)
+*Stage 25-4: [[Plaza of Queues]] (240%)
+*Stage 30-5: [[Sluggish Sketching]] (240%)
+*Stage 36-5: [[Backstage Baker]] (240%)
+
+===[[Special Events|Event Stages]]===
+*[[Empress' Excavation 4]]: [[Archaeology 401: Methods]] (150%)
+*[[The March of Flames]]: [[Final Battleground (The March of Flames)|Final Battleground]] (100%)
+*[[Invasion of the Swamplord]]: [[Ghost King III (Merciless)]] (200%)
+*[[Infernal Tower]]: [[Infernal Tower/Floor 39|Floor 39]] (200%)
+*[[Duel Stages Challenge]]: [[Duel Under the Sea (Commander)]] (100%)
+*[[Otherworld Colosseum#Cheap Labor|Otherworld Colosseum]]: [[Round 3 (Cheap Labor)|Round 3]] (100%)
+*[[Otherworld Colosseum#Limited Stock|Otherworld Colosseum]]: [[Round 3 (Limited Stock)|Round 3]] (100%)
+*[[Otherworld Colosseum#Dirt Cheap|Otherworld Colosseum]]: [[Round 1 (Dirt Cheap)|Round 1]] (100%)
+*[[Otherworld Colosseum#Uber Clearance 2|Otherworld Colosseum]]: [[Round 2 (Uber Clearance 2)|Round 2]] (100%)
+*[[Otherworld Colosseum#Half-Off: S. Rare|Otherworld Colosseum]]: [[Round 1 (Half-Off: S. Rare)|Round 1]] (100%)
+*[[Otherworld Colosseum#Half-Off+: Special|Otherworld Colosseum]]: [[Round 3 (Half-Off+: Special)|Round 3]] (100%)
+
+===[[Underground Labyrinth]]===
+*[[Underground Labyrinth/Stage 61|Stage 61]] (100%)
+
+===[[Collaboration Events|Collaboration Stages]]===
+*[[Rurouni Kenshin Collaboration Event#挑戦！飛天御剣流修業|挑戦！飛天御剣流修業]]: [[この俺から一本取ってみろ]] (100%)
+
+===[[Enigma Stages]]===
+*[[Hunter's Map IV]]: [[Yellow Stone Volcano IV]] (200%)
+
+===[[Catclaw Dojo]]===
+*[[Arena of Destiny]]: [[Arena of Destiny/Talent for Battle (Freeze)|Talent for Battle]] (100%)
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = Red EnerG
+|Health = 340000
+|Attack Power = 6790
+|Attack Range = 370
+|Attack Type = Area
+|Time Between Attacks = 89
+|Movement Speed = 10
+|Knockback = 3
+|Foreswing = 30
+|Backswing = 30
+|Ability = {{AbilityIcon|Knockback}} 100% chance to [[Knockback|knockback]] Cat Units<br>
+{{AbilityIcon|Surge Attacks}} 100% chance to create a level 2 [[Surge Attack]] between 150 and 350 range
+|Element = Red
+}}
+
+{{UnitViewer|enemy}}
+
+==Gallery==
+
+==Trivia==
+*Until [[Version 13.3 Update|Version 13.3]], Red EnerG's name was styled as [Red EnerG] in the [[Enemy Guide]]. This may have been a leftover from [[Nyanko Daisensou|BCJP]]'s Enemy Guide, which puts all enemies' names inside brackets.
+*Red EnerG's Japanese name, Red EnaG, is a play on ''red energy'' and ''(hy)ena'', as well as [[H. Nah]]'s Japanese name, "High Energy" (ハイ・エナジー).
+*Red EnerG's Japanese description plays off of how the "hy" in ''hyena'' sounds like ''high'' (euphoria from alcohol or drugs).
+*Just like how H. Nah is a parody of [[wikia:lionking:Ed|Ed]], Red EnerG's hairstyle may be a reference to the hyena [[wikia:lionking:Shenzi|Shenzi]] from ''The Lion King''.
+
+==Reference==
+*https://battlecats-db.com/enemy/594.html
+
+----
+{{EnemyNav|9th Anniversary Dummy|Archangel Exiel}}
+----
+
+{{Enemies}}

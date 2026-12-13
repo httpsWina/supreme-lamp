@@ -1,0 +1,113 @@
+---
+title: "Mega Baa Baa"
+source: https://battlecats.miraheze.org/wiki/Mega_Baa_Baa
+last_edited: 2026-11-27T13:08:55Z
+categories: ["Colossus Enemies", "Counter-Surge Enemies", "Enemy Units", "Multi-Hit Enemies", "Omni Strike Enemies", "Single Attack Enemies", "Traitless Enemies", "Zero Legends Enemies"]
+---
+
+# Mega Baa Baa
+
+'''Mega Baa Baa''' (メガメェメェ, ''Mega Me~e Me~e'', '''Mega Mee Mee''') is a [[:Category:Traitless Enemies|Traitless]]/[[:Category:Colossus Enemies|Colossus]] variant of [[Baa Baa]] that appears in [[Legend Stages]] and [[Cats of the Cosmos]] Chapter 3's [[Zombie Outbreaks]]. It was added in [[Version 12.6 Update|Version 12.6]].
+
+{{Enemy Info
+|name = Mega Baa Baa
+|image = E 654.png
+|first appearance = '''ZL''': [[Great Barrier-free|Sub-chapter 6 - Great Barrier-free]]<br>'''CotC''': [[Jupiter (Cats of the Cosmos)/Outbreak|Chapter 3 - Jupiter Outbreak]]
+|latest appearance = '''ZL''': [[Cheerful Heretic|Sub-chapter 17 - Cheerful Heretic]]
+|money drop = 200¢ - 790¢
+}}
+
+==Enemy==
+Mega Baa Baa is a Colossus peon balanced similarly to [[J.J. Jackrabbit]], but with much higher damage. It attacks from 200 range by curling into a ball and rolling into [[Cat Units]], dealing heavy damage distributed equally into three closely-spaced multi-hits with 30 piercing range. While each of these hits is fairly strong to begin with, things have potential to get exponentially worse if you are using [[:Category:Surge Attack Cats|Surge Attackers]], as Mega Baa Baa will retaliate with a [[Surge Attack]] of its own for every Surge that hits it. Besides having relatively low health and range, its main weakness is that it has [[Single Attack]], meaning that it will not push much if many Cat Units are deployed.
+
+At the minimum '''200%''' buff it appears with in Zero Legends, Mega Baa Baa has '''96,000''' HP and '''78,000''' total damage ('''26,000''' per hit).
+
+==Strategy==
+Being an enemy with Single Attack, meatshielding is heavily recommended as Mega Baa Baa's high damage can cripple your attackers, especially with its [[Multi-Hit]]. Using Surge Attackers such as [[Elder Mask Doron (Special Cat)|Doron]] will result in your non-[[:Category:Cats with Surge Immunity|Surge-immune units]] taking a heavy amount of damage. It's advised to defeat it as quickly as possible to avoid bringing devastation to your attackers.
+
+Because the majority of its offense come from its Single Attack and Multi-Hits, [[Stone Cat (Rare Cat)|Boulder Cat]] can be used to absorb all three of its hits, shielding more fragile units in the process.
+
+==Description==
+{{Description
+|Mode = Enemy
+|Number = 654
+|Type = [[:Category:Traitless Enemies|Traitless]]/[[:Category:Colossus Enemies|Colossus]]
+|Image1 = Enemy icon 654.png
+|Name1 = Mega Baa Baa
+|Desc1 = A secret lab used unethical genome editing to<br>create a superior sheep. At first pleased with<br>its idiosyncratic body, soon wished that its<br>transformation had been a bit more ambitious.
+}}
+
+==Encounters==
+{{Collapsible}}
+===[[Cats of the Cosmos]] [[Zombie Outbreaks|Outbreaks]]===
+*Stage 3-3: [[Jupiter (Cats of the Cosmos)/Outbreak|Jupiter]] (200%)
+*Stage 3-24: [[Cosmic Lounge (Cats of the Cosmos)/Outbreak|Cosmic Lounge]] (200%)
+*Stage 3-35: [[Mertoz (Cats of the Cosmos)/Outbreak|Mertoz]] (200%)
+
+===[[Zero Legends]]===
+*Stage 6-2: [[Great Barrier-free]] (200%)
+*Stage 6-5: [[Sea Cave Habitat]] (200%)
+*Stage 7-5: [[Blessings in Sand]] (200%)
+*Stage 7-6: [[Misfortune in Sand]] (200%)
+*Stage 8-6: [[The Farthest Point]] (200%)
+*Stage 11-6: [[Phantom Bluebird]] (200%)
+*Stage 12-3: [[Candy Downpour]] (200%)
+*Stage 13-2: [[Putrid Prison]] (200%)
+*Stage 16-1: [[Mysterious Captain]] (200%)
+*Stage 17-4: [[Cheerful Heretic]] (200%)
+*Stage 18-4: [[Waterweed Trumpet]] (200%)
+*Stage 23-5: [[Wicked Clergyman]] (240%)
+*Stage 24-5: [[No Sleeping In]] (240%)
+*Stage 30-4: [[Grave Mockery]] (240%)
+*Stage 32-5: [[Arbor Aflame]] (240%)
+*Stage 34-2: [[Dumbbell Danglers]] (240%)
+
+===[[Special Events|Event Stages]]===
+*The Malevolent Lizard: [[Spitting Death (Merciless)]] (100%)
+*[[Papuu's Paradox]]: [[Requiem for Angels (Merciless)]] (200%)
+*[[Food Stall Cat Awakes!]]: [[Stalled Evolution 2 (Merciless)]] (200%)
+*[[Otherworld Colosseum#Only One Rarity 2|Otherworld Colosseum]]: [[Round 1 (Only One Rarity 2)|Round 1]] (200%)
+*[[Otherworld Colosseum#Uber Clearance|Otherworld Colosseum]]: [[Round 3 (Uber Clearance)|Round 3]] (200%)
+*[[Otherworld Colosseum#Mega Cat Cannon 2|Otherworld Colosseum]]: [[Round 5 (Mega Cat Cannon 2)|Round 5]] (200%)
+*[[Otherworld Colosseum#Half-Off: S. Rare|Otherworld Colosseum]]: [[Round 5 (Half-Off: S. Rare)|Round 5]] (200%)
+
+===[[Collaboration Events|Collaboration Stages]]===
+*[[Rurouni Kenshin Collaboration Event#幕末の亡霊・志々雄真実|幕末の亡霊・志々雄真実]]: [[所詮この世は弱肉強食]] (200%)
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = Mega Baa Baa
+|Health = 48000
+|Attack Power = 39000
+|Attack Range = 200
+|Attack Type = Single
+|Time Between Attacks = 79
+|Movement Speed = 8
+|Knockback = 1
+|Foreswing = 12
+|Backswing = 36
+|Ability = {{AbilityIcon|Multi-Hit}} [[Multi-Hit]] (<span class="scaled" data-type="ap">13,000</span> at 12f <sup>0.4s</sup>, <span class="scaled" data-type="ap">13,000</span> at 16f <sup>0.53s</sup>, <span class="scaled" data-type="ap">13,000</span> at 20f <sup>0.67s</sup>)<br>
+{{AbilityIcon|Omni Strike}} [[Omni Strike]] (Effective range: -70~230)<br>
+{{AbilityIcon|Counter-Surge}} [[Surge Attack#Counter-Surge|Counter-Surge]] (When hit by a [[Surge Attack]], creates its own Surge of equal level and spawn range)
+|Element = Traitless/Colossus
+}}
+
+{{UnitViewer|enemy}}
+
+==Gallery==
+
+==Trivia==
+*Mega Baa Baa's attack animation may be a reference to the Pokémon [[bulbapedia:Wooloo (Pokémon)|Wooloo]] or the [[wgg:eldenring:Ram|sheep]] from ''Elden Ring'', both of which can avoid danger by curling into a ball and rolling.
+*In most versions, this enemy's name is just [[Baa Baa]]'s with "Mega" in front, but in the Taiwanese version, the prefix used instead of "Mega" or any equivalent is 機械 ''jīxiè'', meaning machine. The translator may have mistaken メガ ''mega'' for メカ ''meka'' (machine).
+*Mega Baa Baa may have been created specifically for [[Warlock and Pierre (Uber Rare Cat)|Mad Doctor Klay]]'s Target [[:Category:Traitless Enemies|Traitless]], Immune to [[Surge Attack|Surge]] and Colossus Slayer Ultra [[Talents]] (or vice-versa), which were added in [[Version 12.6 Update|Version 12.6]] alongside Mega Baa Baa.
+**Klay is a mad scientist, while Mega Baa Baa became a [[:Category:Colossus Enemies|Colossus]] through a mad science experiment.
+
+==Reference==
+*https://battlecats-db.com/enemy/656.html
+
+----
+{{EnemyNav|Kappy Kawano|Crocodylidae Kurocroc}}
+----
+
+{{Enemies}}

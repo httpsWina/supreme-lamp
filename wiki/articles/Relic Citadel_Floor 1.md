@@ -1,0 +1,46 @@
+---
+title: "Relic Citadel/Floor 1"
+source: https://battlecats.miraheze.org/wiki/Relic_Citadel/Floor_1
+last_edited: 2025-09-17T12:48:52Z
+categories: ["Citadel Floors", "No Continue Stages"]
+---
+
+# Relic Citadel/Floor 1
+
+{{EnemiesAppearing|Relic Doge|Oldhorn}}
+:''Not to be confused with the [[Heavenly Tower/Floor 1|Heavenly Tower]] or [[Infernal Tower/Floor 1|Infernal Tower]] versions of Floor 1.''
+'''Floor 1''' is the first floor of [[Relic Citadel]]. This is a [[No Continues]] stage.
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 170
+|enemy castle hp = 900,000 HP
+|enemies = {{Magnification|Relic Doge|100%}}
+|boss = {{Magnification|Oldhorn|100%}}
+|treasure = - [[Cat Capsule|Cat Ticket]] +1 (100%, 1 time)
+|restriction = [[No Continues]]
+|XP = 3,230 XP
+|width = 4,000
+|max enemies = 3
+|star = 1
+|event-chapter = [[Relic Citadel]]
+|difficulty = ★9
+|prev stage = N/A
+|next stage = [[Relic Citadel/Floor 2|Floor 2]]
+}}
+
+==Battleground==
+*2 [[Relic Doge]]s spawn after 6.67 seconds<sup>200f</sup>, delay 26.67~33.33 seconds<sup>800f~1,000f</sup>.
+*2 [[Relic Doge]]s spawn after 16.67 seconds<sup>500f</sup>, delay 26.67~33.33 seconds<sup>800f~1,000f</sup>.
+*Infinite [[Relic Doge]]s spawn after 66.67 seconds<sup>2,000f</sup>, delay 40~46.67 seconds<sup>1,200f~1,400f</sup>.
+*1 [[Oldhorn]] spawns as the boss after 3.33 seconds<sup>100f</sup>.
+
+==Strategy==
+This stage is essentially just [[Annin Pass]] but with Relic Doge as support. [[Primordial Cat (Rare Cat)|Modern Cat]] and some stackable DPS units like [[Figure Skating Cats (Super Rare Cat)|Slapstick Cats]] will completely solo this stage. Do note that if you're worried about the Oldhorn pushing, a [[Talents|talented]] [[Cat Gunslinger (Rare Cat)|Rodeo]] can be used to slow the enemies.
+
+==Reference==
+*https://battlecats-db.com/stage/s07009-01.html
+
+{{SpecialStages List}}

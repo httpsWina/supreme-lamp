@@ -1,0 +1,51 @@
+---
+title: "Golden Tower/Floor 48"
+source: https://battlecats.miraheze.org/wiki/Golden_Tower/Floor_48
+last_edited: 2026-06-12T23:00:11Z
+categories: ["Download Event Stages", "Golden Tower Floors", "No Continue Stages"]
+---
+
+# Golden Tower/Floor 48
+
+{{EnemiesAppearing|Metal Snache|Super Metal Hippoe|THE METAL SLOTH|Metal Doge|Mecha-Bun}}
+'''Floor 48''' is the 48th floor of [[Golden Tower]]. This is a [[No Continues]] stage.
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 200
+|enemy castle hp = 1,500,000 HP
+|enemies = {{Magnification|Metal Snache|300%
+|Super Metal Hippoe|300%
+|THE METAL SLOTH|300%
+|Metal Doge|300%}}
+|boss = {{Magnification|Mecha-Bun|100%}}
+|treasure = - [[Catseye]] [Uber Rare] +10 (100%, 1 time)
+|restriction = [[No Continues]]
+|XP = 3,800 XP
+|width = 4,000
+|max enemies = 12
+|star = 1
+|event-chapter = [[Golden Tower]]
+|difficulty = ★11
+|prev stage = [[Golden Tower/Floor 47|Floor 47]]
+|next stage = [[Golden Tower/Floor 49|Floor 49]]
+}}
+
+==Battleground==
+*3 [[Metal Snache]]s spawn after 6.67 seconds<sup>200f</sup>, delay 6.67~10 seconds<sup>200f~300f</sup>.
+*5 [[Metal Snache]]s spawn after 50 seconds<sup>1,500f</sup>, delay 3.33~6.67 seconds<sup>100f~200f</sup>.
+*When the base reaches 99% HP:
+**1 [[Mecha-Bun (Enemy)|Mecha-Bun]] spawns as the boss.
+**5 [[Super Metal Hippoe]]s spawn, delay 36.67~40 seconds<sup>1,100f~1,200f</sup>.
+**3 [[THE METAL SLOTH]]s spawn, delay 46.67~50 seconds<sup>1,400f~1,500f</sup>.
+**Infinite [[Metal Doge]]s spawn, delay 13.33~20 seconds<sup>400f~600f</sup>.
+
+==Strategy==
+:''This floor is identical to the corresponding Heavenly Tower floor. As such, see [[Heavenly Tower/Floor 48#Strategy|Floor 48]] for strategies.''
+
+==Reference==
+*https://battlecats-db.com/stage/s07010-48.html
+
+{{Downloads}}

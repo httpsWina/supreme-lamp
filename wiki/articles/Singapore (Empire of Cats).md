@@ -1,0 +1,71 @@
+---
+title: "Singapore (Empire of Cats)"
+source: https://battlecats.miraheze.org/wiki/Singapore_%28Empire_of_Cats%29
+last_edited: 2025-09-05T22:58:04Z
+categories: ["Empire of Cats Stages", "Main Chapters Levels"]
+---
+
+# Singapore (Empire of Cats)
+
+:''For the [[Zombie Outbreaks|Zombie Outbreak]] version of this stage, see [[Singapore (Empire of Cats)/Outbreak|here]].''
+'''Singapore''' is the 9th stage in [[Empire of Cats]]. Upon completion in Chapter 1, [[Cow Cat (Normal Cat)|Cow Cat]] and [[Sumo Cat (Special Cat)|Sumo Cat]] will be available to unlock from the [[Upgrade Menu]].
+
+{{Story Info
+|stage name = 
+|stage location = 
+'''Empire of Cats'''
+|energy = 12
+|energy2 = 22
+|energy3 =  32
+|enemy castle hp = 3,000 HP
+|enemy castle hp2 = 6,000 HP
+|enemy castle hp3 = 9,000 HP
+|enemies = {{Magnification|Doge|100%
+|Snache|100%
+|Those Guys|100%}}
+|enemies2 = {{Magnification|Doge|150%
+|Snache|150%
+|Those Guys|150%}}
+|enemies3 = {{Magnification|Doge|400%
+|Snache|400%
+|Those Guys|400%}}
+|treasure = - [[Treasure|Merlion]]<br>
+- [[Cow Cat (Normal Cat)|Cow Cat]] (100%, 1 time only)<br>
+- [[Sumo Cat (Special Cat)|Sumo Cat]] (100%, 1 time only)
+|treasure2 = - [[Treasure|Merlion]]
+|treasure3 = - [[Treasure|Merlion]]
+|max enemies = 10
+|max enemies2 = 10
+|max enemies3 = 10
+|XP = 3,400 XP
+|width = 6,000
+|chapter = [[Empire of Cats]]
+|prev stage = [[Australia (Empire of Cats)|Australia]]
+|next stage = [[Maldives (Empire of Cats)|Maldives]]
+}}
+
+==Battleground==
+*Infinite [[Doge]]s spawn, delay 4~10 seconds<sup>120f~300f</sup>.
+*Infinite [[Doge]]s spawn after 30 seconds<sup>900f</sup>, delay 6~30 seconds<sup>180f~900f</sup>.
+*Infinite [[Snache]]s spawn after 60 seconds<sup>1,800f</sup>, delay 10~30 seconds<sup>300f~900f</sup>.
+*Infinite [[Those Guys]] spawn after 90 seconds<sup>2,700f</sup>, delay 10~30 seconds<sup>300f~900f</sup>.
+*When the base reaches 60% HP:
+**20 [[Those Guys]] spawn, delay 0.07~0.13 seconds<sup>2f~4f</sup>.
+
+==Strategy==
+Start the battle by upgrading the [[Worker Cat]]. When the enemies come near the [[Cat Base]], spawn some [[Tank Cat (Normal Cat)|Tank Cats]] (you will need at least 3 of them out at all times). When Those Guys appear, fire the [[Cat Cannon]]. Once you have upgraded your Worker Cat to max level, you can start spamming [[Axe Cat (Normal Cat)|Axe Cats]] along with meatshields. This stage will be much easier if you have the [[Energy Drink]], which is unlocked by obtaining all [[Treasure]]s from the previous stages.
+
+==Gallery==
+
+==Trivia==
+*In the [[Nyanko Daisensou|Japanese version]], this stage takes place in '''Ehime Prefecture'''.
+*Singapore's base is a statue of a [[wikipedia:Merlion|merlion]], the national symbol of Singapore.
+**In [[Kumanchu Royale]], the merlion appeared as an actual enemy, [[Mr. Mer]], who would later be reimported to [[The Battle Cats]] in [[Nasi-Go-Round]].
+*Ehime Prefecture's base is the bathhouse of [[wikipedia:Dōgo Onsen|Dōgo Onsen]], one of the oldest hot springs in Japan.
+
+==Reference==
+*https://battlecats-db.com/stage/s03000z-09.html
+*https://battlecats-db.com/stage/s03001z-09.html
+*https://battlecats-db.com/stage/s03002z-09.html
+
+{{StoryMode Stages}}

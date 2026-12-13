@@ -1,0 +1,45 @@
+---
+title: "Survive! Mola Mola! Collaboration Event/Gacha Drop"
+source: https://battlecats.miraheze.org/wiki/Survive%21_Mola_Mola%21_Collaboration_Event/Gacha_Drop
+last_edited: 2026-07-28T15:23:05Z
+categories: ["Collaboration Events", "Gacha Event"]
+---
+
+# Survive! Mola Mola! Collaboration Event/Gacha Drop
+
+{{PageBanner|Gatya bnr1002 2.png|gacha}}
+Listed all possible drops when the player spins this collaboration gacha.
+
+==Chances==
+{{GachaChances
+|UberChance = 5%
+|SuperChance = 25%
+|RareChance = 70%
+}}
+
+==Event==
+{| class="gacha-table" cellpadding="0" cellspacing="4"
+|-
+| class="gacha-table-heading" style="background-color: var(--gacha-rarity-ur);" | ▼Uber Super Rare
+|-
+{{GachaDescription|Mola King}}
+|-
+| class="gacha-table-heading" style="background-color: var(--gacha-rarity-sr);" | ▼Super Rare
+|-
+{{GachaDescription|Baby Mola}}
+|-
+{{GachaList|Bodhisattva Cat|Delinquent Cat|Hip Hop Cat|Kotatsu Cat|Nerd Cat|Swimmer Cat|Apple Cat|Bath Cat|Sushi Cat|Juliet Cat|Weightlifter Cat|Figure Skating Cats|Cat Toaster|Surfer Cat|Vaulter Cat|Fencer Cat|Nymph Cat|Gold Cat|Neneko|Cat Base Mini|Metal Cat|Freshman Cat Jobs|Rich Cat III|Sniper the Recruit}}
+|-
+|※ The Units marked in Red are available only during the indicated campaign.
+|-
+| class="gacha-table-heading" style="background-color: var(--gacha-rarity-rr);" | ▼Rare
+|-
+{{GachaList|Pogo Cat|Wheel Cat|Salon Cat|Jurassic Cat|Viking Cat|Pirate Cat|Thief Cat|Bishop Cat|Fortune Teller Cat|Shaman Cat|Witch Cat|Archer Cat|Swordsman Cat|Cat Gunslinger|Stilts Cat|Tin Cat|Rocker Cat|Mer-Cat|Psychocat|Onmyoji Cat|Gardener Cat|Welterweight Cat|Rover Cat|Matador Cat|Wushu Cat}}
+|}
+
+{{Gallery|Gatya btn14}}
+
+==Reference==
+*https://battlecats-db.com/unit/lot011.html
+
+{{Gacha Events}}

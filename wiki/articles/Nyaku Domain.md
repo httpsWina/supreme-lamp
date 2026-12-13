@@ -1,0 +1,59 @@
+---
+title: "Nyaku Domain"
+source: https://battlecats.miraheze.org/wiki/Nyaku_Domain
+last_edited: 2026-12-12T00:44:05Z
+categories: ["Event Stages", "Timed Score Stages"]
+---
+
+# Nyaku Domain
+
+{{EnemiesAppearing|B.B.Bunny|Pigge|Sir Seal|One Horn|Evil Emperor Nyandam}}
+:''For the [[Invasion Stage]], see [[Nyaku Domain/Doge's Rebellion|here]].''
+'''Nyaku Domain''' is the fourth stage in [[Road to Unification#Road to Unification Pt. 2|Road to Unification Pt. 2]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 140
+|enemy castle hp = 90,000 HP
+|enemies = {{Magnification|B.B.Bunny|500%
+|Pigge|500%
+|Sir Seal|500%
+|One Horn|500%}}
+|boss = {{Magnification|Evil Emperor Nyandam|400%}}
+|treasure = - [[Road to Unification#Mechanics|War Funds]] +280 (100%, unlimited)
+|score reward = '''7,600''': [[Battle Items#Rich Cat|Rich Cat]] +1<br>
+'''4,900''': [[Battle Items#Cat CPU|Cat CPU]] +1<br>
+'''500''': 100,000 XP
+|XP = 2,660 XP
+|width = 3,500
+|max enemies = 10
+|star = 1
+|event-chapter = [[Road to Unification#Road to Unification Pt. 2|Road to Unification Pt. 2]]
+|difficulty = ★5
+|prev stage = [[Taka Domain]]
+|next stage = [[Koi Domain]]
+}}
+
+==Rules==
+{{StageRule|12thAnni}}
+
+==Battleground==
+*Infinite [[B.B.Bunny|B.B.Bunnies]] spawn after 13.33 seconds<sup>400f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.
+*4 [[Pigge]]s spawn after 13.33 seconds<sup>400f</sup>, delay 33.33~40 seconds<sup>1,000f~1,200f</sup>.
+*4 [[Sir Seal]]s spawn after 13.33 seconds<sup>400f</sup>, delay 33.33~40 seconds<sup>1,000f~1,200f</sup>.
+*2 [[One Horn]]s spawn after 13.33 seconds<sup>400f</sup>, delay 3.33~6.67 seconds<sup>100f~200f</sup>.
+*2 [[One Horn]]s spawn after 66.67 seconds<sup>2,000f</sup>, delay 3.33~6.67 seconds<sup>100f~200f</sup>.
+*1 [[Evil Emperor Nyandam]] spawns as the boss after 13.33 seconds<sup>400f</sup>.
+
+==Strategy==
+This stage has exclusively Red enemies, with Nyandam as the boss, spawning couple of seconds after the stage starts. None are too strong, so your normal anti-Red CC and DPS units like [[Fish Cat (Normal Cat)|Whale Cat]] will demolish this stage.
+
+==Trivia==
+*Nyaku Domain is named after the Japanese word 蒟蒻 ''konnyaku'' (konjac).
+
+==Reference==
+*https://battlecats-db.com/stage/s01388-04.html
+
+{{Anniversary}}

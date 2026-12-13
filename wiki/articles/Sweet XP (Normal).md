@@ -1,0 +1,60 @@
+---
+title: "Sweet XP (Normal)"
+source: https://battlecats.miraheze.org/wiki/Sweet_XP_%28Normal%29
+last_edited: 2026-06-24T19:19:57Z
+categories: ["Daily Stages", "Event Stages", "Guerrilla Stages", "XP Guerrilla Stages"]
+---
+
+# Sweet XP (Normal)
+
+{{EnemiesAppearing|Doge|Snache|Those Guys|Gory|Kang Roo|Teacher Bear|Le'boin}}
+'''Sweet XP (Normal)''' is the second stage in [[XP Stage|Weekend Stage/XP Stage]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 100
+|catamins = [[Catamin]] [A] x2
+|enemy castle hp = 80,000 HP
+|enemies = {{Magnification|Doge|400%
+|Snache|400%
+|Those Guys|400%
+|Gory|200%
+|Kang Roo|800%
+|Teacher Bear|400%}}
+|boss = {{Magnification|Le'boin|400%}}
+|treasure = - 40,000 XP (10%, unlimited)<br>
+- 25,000 XP (27%, unlimited)<br>
+- 15,000 XP (63%, unlimited)
+|XP = 40,000 XP
+|width = 4,000
+|max enemies = 7
+|star = 1
+|event-chapter = [[XP Stage|Weekend Stage/XP Stage]]
+|difficulty = ★3
+|prev stage = [[Sweet XP (Easy)]]
+|next stage = [[Sweet XP (Hard)]]
+|occurrence = See [[XP Stage]]
+}}
+
+==Battleground==
+*Infinite [[Doge]]s spawn, delay 3~20 seconds<sup>90f~600f</sup>.
+*Infinite [[Snache]]s spawn, delay 3~20 seconds<sup>90f~600f</sup>.
+*Infinite [[Those Guys]] spawn, delay 3~20 seconds<sup>90f~600f</sup>.
+*3 [[Gory|Gories]] spawn, delay 4~13.33 seconds<sup>120f~400f</sup>.
+*When the base reaches 80% HP:
+**1 [[Le'boin]] spawns as the boss.
+**1 [[Kang Roo]] spawns.
+**1 [[Kang Roo]] spawns.
+**1 [[Teacher Bear]] spawns.
+
+==Strategy==
+Use [[Cats in a Box (Special Cat)|Cats in a Box]] to knockback Teacher Bear. Alternatively, using any ranged attackers such as [[Gross Cat (Normal Cat)|Sexy Legs]]/[[Lizard Cat (Normal Cat)|Dragon]] can suffice. Use meatshields and anything with long range.
+
+==Reference==
+*https://battlecats-db.com/stage/s01027-02.html
+*https://battlecats-db.com/stage/s01028-02.html
+
+{{Daily}}
+{{Guerrilla}}

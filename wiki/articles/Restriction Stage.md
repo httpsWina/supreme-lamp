@@ -1,0 +1,46 @@
+---
+title: "Restriction Stage"
+source: https://battlecats.miraheze.org/wiki/Restriction_Stage
+last_edited: 2026-12-05T21:07:44Z
+categories: ["Game Features"]
+---
+
+# Restriction Stage
+
+'''Restriction Stages''' are a type of rule introduced in the [[Version 5.7 Update]]. As their name suggests, these stages contain '''restrictions''' (also known as '''Battle Restrictions''') which limit the [[Cat Units]] that can be used or reduce the Cat Deploy Limit. When viewing a Restriction Stage on the map, the word "{{Color|#FE72FE|'''Restrictions'''}}" will appear under the level name and there will be a magenta button with the word "'''Conditions'''" can be tapped on to see what restriction is applied to the stage.
+
+Cats that don't meet a stage's restriction can still be included in a player's lineup and activate [[Cat Combo]]s, but their icons will have a red tint and trying to deploy them will cause the message "{{Color|#FFFF00|'''This unit cannot be deployed!'''}}" to appear on screen.
+
+==Regular Restrictions==
+*'''Rarity: Only''' - Only allow Cats of certain rarities.
+*'''Max # of Deployable Cats''' - Changes the Cat Deploy Limit.
+*'''Deploy from Row only''' - Prevents spawning of any Cats in a certain row.
+*'''Cat Deploy Cost''' - Makes the player unable to spawn Cats above or below a certain cost.
+*'''Unit Restriction''' - Either prevents spawning of specific Cats or only allow specific cats.
+
+For a list of all Restriction stages, see the [[:Category:Restriction Stages|Restriction Stages]] category.
+
+==Road to Unification==
+Introduced in [[Nyanko Daisensou|BCJP]]'s [[Anniversary/12th Year|12th Anniversary]] during [[Version 14.0 Update|Version 14.0]] and [[Version 14.4 Update|Version 14.4]] for [[The Battle Cats|BCEN]], features a wallet-like rule that changes it to [[War Funds]].
+
+:''Main article: [[Road to Unification]].''
+
+==Otherworld Colosseum==
+Introduced in [[Version 13.5 Update|Version 13.5]], features a set of stages with a cycling ruleset.
+
+:''Main article: [[Otherworld Colosseum]].''
+
+==脱獄物語==
+Introduced in [[Version 16.0 Update|Version 16.0]] during the [[Anniversary/14th Year|14th Anniversary]], features a rougelike ruleset.
+
+:''Main article: [[脱獄物語]].''
+
+==Gallery==
+
+==Trivia==
+*[[Black Hole (Cats of the Cosmos)|Black Hole]], [[Dogsville Annex (Merciless)|Dogsville Annex]] and the {{4c}} versions of [[Merc Storia Collaboration Event#Merc Storia: Mystery|Merc Storia: Mystery]]'s stages are currently the only stages to have two different restrictions.
+*Prior to [[Version 8.5 Update|version 8.5]], [[:Category:Legend Rare Cats|Legend Rare Cats]] were not usable on any stage with a Rarity Restriction.
+*The [[:Category:Advent Stages|Advent Stages]] [[Babies First (Merciless)|Babies First]] and [[The Devil's Rhythm (Merciless)|The Devil's Rhythm]] are the only Restriction Stages to allow [[:Category:Uber Rare Cats|Uber Rare Cats]] but not Legend Rare Cats.
+*Even though the [[Ototo Corps#Iron Wall|Iron Wall Cat]] normally counts toward the Cat Deploy Limit, it can still be used when the max number of units is reached in stages with the Max # of Deployable Cats restriction.
+
+{{BC Navigation}}

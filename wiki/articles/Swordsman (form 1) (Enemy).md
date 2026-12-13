@@ -1,0 +1,64 @@
+---
+title: "Swordsman (form 1) (Enemy)"
+source: https://battlecats.miraheze.org/wiki/Swordsman_%28form_1%29_%28Enemy%29
+last_edited: 2026-03-26T16:48:39Z
+categories: ["Collaboration Event Enemies", "Enemy Units", "Princess Punt Sweets", "Single Attack Enemies", "Traitless Enemies"]
+---
+
+# Swordsman (form 1) (Enemy)
+
+{{DISPLAYTITLE:Swordsman (Enemy)}}
+:''For other uses, see [[Swordsman (disambiguation)]].''
+'''Swordsman''' (剣士, ''Kenshi'', '''Swordsman''') is a [[:Category:Traitless Enemies|Traitless]] enemy that appears in the [[Princess Punt Sweets Collaboration Event]]. He was added in [[Version 1.4 Update|Version 1.4]].
+
+{{Enemy Info
+|name = Swordsman
+|image = E 025.png
+|first appearance = [[How Do You Say Yurinchi?]]
+|latest appearance = [[Princess Punt Joins the Fight! (Hard)]]
+|money drop = 800¢ - 3,160¢
+}}
+
+==Enemy==
+A pathetic enemy with extremely low health, attack power and range. This enemy serves no threat to any player that comes across it. Use anything to defeat it as it will most likely die in one hit anyway.
+
+==Encounters==
+{{Collapsible}}
+===[[Collaboration Events|Collaboration Stages]]===
+*[[Princess Punt Sweets Collaboration Event#Alluring Princess|Alluring Princess]]:
+**[[How Do You Say Yurinchi?]] (100%)
+**[[For The Princess' Eyes Only]] (400%)
+*[[Princess Punt Sweets Collaboration Event#Princess Punt|Princess Punt]]:
+**[[Princess Punt Takes the Stage!]] (100%)
+**[[Princess Punt Joins the Fight! (Hard)]] (400%)
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = Swordsman
+|Health = 100
+|Attack Power = 10
+|Attack Range = 110
+|Attack Type = Single
+|Time Between Attacks = 106
+|Movement Speed = 4
+|Knockback = 2
+|Foreswing = 27
+|Backswing = 29
+|Ability = -
+|Element = Traitless
+}}
+
+{{UnitViewer|enemy|spritesheet=064 f.png}}
+
+==Gallery==
+
+==Reference==
+*https://battlecats-db.com/enemy/027.html
+
+----
+{{EnemyNav|Teacher Bun Bun|Li'l Gau (form 1)}}
+----
+
+{{Princess Punt}}
+{{Enemies}}

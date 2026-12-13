@@ -1,0 +1,53 @@
+---
+title: "Warm Smile (Easy)"
+source: https://battlecats.miraheze.org/wiki/Warm_Smile_%28Easy%29
+last_edited: 2025-08-05T22:51:51Z
+categories: ["Collaboration Stages", "Power Pro Baseball"]
+---
+
+# Warm Smile (Easy)
+
+{{EnemiesAppearing|Kang Roo|Pigge|B.B.Bunny|Those Guys|Le'boin|Misaki Konno}}
+'''Warm Smile (Easy)''' is the first stage in [[Power Pro Baseball Collaboration Event#Date Chance: Misaki|Date Chance: Misaki]].
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 75
+|enemy castle hp = 20,000 HP
+|enemies = {{Magnification|Kang Roo|100%
+|Pigge|100%
+|B.B.Bunny|100%
+|Those Guys|100%
+|Le'boin|100%}}
+|boss = {{Magnification|Misaki Konno|2%}}
+|treasure = - [[Misaki Konno (Rare Cat)|Misaki Konno]] (5%, 1 time)
+|XP = 2,250 XP
+|width = 3,600
+|max enemies = 10
+|star = 1
+|event = [[Power Pro Baseball Collaboration Event]]
+|event-chapter = [[Power Pro Baseball Collaboration Event#Date Chance: Misaki|Date Chance: Misaki]]
+|difficulty = ★2
+|prev stage = N/A
+|next stage = [[Warm Smile (Expert)]]
+}}
+
+==Battleground==
+*1 [[Kang Roo]] spawns after 21.33 seconds<sup>640f</sup>.
+*1 [[Pigge]] spawns after 6.67 seconds<sup>200f</sup>.
+*Infinite [[B.B.Bunny|B.B.Bunnies]] spawn after 10 seconds<sup>300f</sup>, delay 20~23.33 seconds<sup>600f~700f</sup>.
+*10 [[Those Guys]] spawn after 0.07 seconds<sup>2f</sup>, delay 10~13.33 seconds<sup>300f~400f</sup>.
+*When the base reaches 99% HP:
+**1 [[Misaki Konno (Enemy)|Misaki Konno]] spawns as the boss.
+**1 [[Le'boin]] spawns.
+**7 [[Those Guys]] spawn, delay 13.33~16.67 seconds<sup>400f~500f</sup>.
+
+==Strategy==
+An easy stage that any unit can beat. Bring any of the [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s02061-01.html
+
+{{Power Pro Baseball}}
+{{CollaborationStages List}}

@@ -1,0 +1,83 @@
+---
+title: "Red Slug"
+source: https://battlecats.miraheze.org/wiki/Red_Slug
+last_edited: 2025-10-06T18:57:56Z
+categories: ["Enemy Units", "Event Enemies", "Red Enemies", "Single Attack Enemies"]
+---
+
+# Red Slug
+
+'''Red Slug''' (なめ（赤）''Name (Aka)'') is a [[:Category:Red Enemies|Red]] enemy that appears in [[Special Events|Event Stages]]. It was added in [[Version 6.1 Update|Version 6.1]].
+
+{{Enemy Info
+|name = Red Slug
+|image = E 341.png
+|appearance = [[Sliming to Victory]]<br>
+[[Citadel#Red|Red Citadel]]
+|money drop = 200¢ - 790¢
+}}
+
+==Enemy==
+The weakest of the slugs. Hardly not a threat but mainly support for enemies like [[Angelic Slug]] or [[Angelic Sleipnir]] in [[Slimy Stallions]].
+
+==Strategy==
+[[:Category:Anti-Red Cats|Anti-Red cats]] can easily kill it in earlier stages, but in later stages [[Bahamut Cat (Special Cat)|Awakened Bahamut]] would be a better choice. However, anti-Red [[:Category:Uber Rare Cats|Ubers]] can be used to kill him in every stage.
+
+==Encounters==
+{{Collapsible}}
+===[[Special Events|Event Stages]]===
+*[[Sliming to Victory]]:
+**[[Rainy Day Races]] (40%)
+**[[Tinpot Trophy]] (40%)
+**[[Stormcloud Stakes]] (100%)
+**[[Paradise Derby]] (300%)
+**[[Slimy Stallions]] (600%)
+*[[Pt. 2: Enemy Maneuvers]]: [[2017 Debut]] (600%)
+*[[Red Citadel]]:
+**[[Red Citadel/Floor 3|Floor 3]] (100%)
+**[[Red Citadel/Floor 6|Floor 6]] (400%)
+**[[Red Citadel/Top Floor|Top Floor]] (2,000%)
+*[[Monthly Event All-Stars Grateful Gathering]]:
+**[[Monthly Event All-Stars Grateful Gathering/Grateful XP Lv.1~10#Stages 9~10|Grateful XP Lv.9]] (1,200%)
+**[[Monthly Event All-Stars Grateful Gathering/Grateful XP Lv.1~10#Stages 9~10|Grateful XP Lv.MAX]] (1,800%)
+
+===[[:Category:Removed Content|Removed Stages]]===
+*[[Sliming to Victory#Sliming to Victory 2|Sliming to Victory]]:
+**[[Rainy Day Races (Old)|Rainy Day Races]] (40%)
+**[[Tinpot Trophy (Old)|Tinpot Trophy]] (40%)
+**[[Stormcloud Stakes (Old)|Stormcloud Stakes]] (100%)
+**[[Paradise Derby (Old)|Paradise Derby]] (300%)
+**[[Slimy Stallions (Old)|Slimy Stallions]] (600%)
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = Red Slug
+|Health = 10000
+|Attack Power = 750
+|Attack Range = 140
+|Attack Type = Single
+|Time Between Attacks = 56
+|Movement Speed = 8
+|Knockback = 2
+|Foreswing = 27
+|Backswing = 11
+|Ability = -
+|Element = Red
+}}
+
+{{UnitViewer|enemy}}
+
+==Gallery==
+
+==Trivia==
+*In the [[Media:Eve l 051 en.png|event poster]] for [[Sliming to Victory]], Red Slug, [[Black Slug]] and [[Angelic Slug]] are all referred to as Sluggy, which was the only name they had until they were added to the [[Enemy Guide]] in [[Version 13.3 Update|Version 13.3]].
+
+==Reference==
+*https://battlecats-db.com/enemy/343.html
+
+----
+{{EnemyNav|Cala Maria|Black Slug}}
+----
+
+{{Enemies}}

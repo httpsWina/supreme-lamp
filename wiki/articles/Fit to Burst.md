@@ -1,0 +1,70 @@
+---
+title: "Fit to Burst"
+source: https://battlecats.miraheze.org/wiki/Fit_to_Burst
+last_edited: 2026-12-09T13:22:19Z
+categories: ["Collaboration Stages", "Pac-Man", "Timed Score Stages"]
+---
+
+# Fit to Burst
+
+{{EnemiesAppearing|Zroco|Inky Doge|Clyde Gory|Znache|Zir Zeal|Blinky Kory}}
+'''Fit to Burst''' is the 10th and final stage in [[PAC-MAN Collaboration Event#PAC-MAN & Cat|PAC-MAN & Cat]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 200
+|enemy castle hp = 500,000 HP
+|enemies = {{Magnification|Zroco|200%
+|Inky Doge|10,000%
+|Clyde Gory|3,200%
+|Znache|200%
+|Zir Zeal|200%}}
+|boss = {{Magnification|Blinky Kory|400%}}
+|enemies2 = {{Magnification|Zroco|300%
+|Inky Doge|15,000%
+|Clyde Gory|4,800%
+|Znache|300%
+|Zir Zeal|300%}}
+|boss2 = {{Magnification|Blinky Kory|600%}}
+|score reward = '''6,200''': [[PAC-MAN Collaboration Event/Event Gacha|Power Pellet]] +3<br>
+'''3,800''': 200,000 XP<br>
+'''500''': [[Cat Capsule#Rare Capsule|Rare Ticket]] +1
+|XP = 6,000 XP
+|width = 5,500
+|max enemies = 15
+|star = 2
+|event = [[PAC-MAN Collaboration Event]]
+|event-chapter = [[PAC-MAN Collaboration Event#PAC-MAN & Cat|PAC-MAN & Cat]]
+|difficulty = ★8
+|prev stage = [[Pac-Dots or Cat Food?]]
+|next stage = N/A
+}}
+
+==Battleground==
+*3 [[Zroco]]s spawn after 13.33 seconds<sup>400f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+*3 [[Inky Doge]]s spawn after 26.67 seconds<sup>800f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+*1 [[Clyde Gory]] spawns after 40 seconds<sup>1,200f</sup>.
+*When the base reaches 99% HP:
+**1 [[Blinky Kory]] spawns as the boss.
+**Infinite [[Znache]]s spawn, delay 30~36.67 seconds<sup>900f~1,100f</sup>.
+**2 [[Clyde Gory|Clyde Gories]] spawn after 3.33 seconds<sup>100f</sup>, delay 53.33~60 seconds<sup>1,600f~1,800f</sup>.
+**3 [[Zroco]]s spawn after 6.67 seconds<sup>200f</sup>, delay 30~33.33 seconds<sup>900f~1,000f</sup>.
+**Infinite [[Inky Doge]]s spawn after 16.67 seconds<sup>500f</sup>, delay 13.33~16.67 seconds<sup>400f~500f</sup>.
+**2 [[Zroco]]s spawn after 20 seconds<sup>600f</sup>, delay 13.33~20 seconds<sup>400f~600f</sup>.
+**1 [[Clyde Gory]] spawns after 26.67 seconds<sup>800f</sup>.
+**1 [[Zir Zeal]] spawns.
+
+==Strategy==
+Blinky Kory and Zir Zeal can become an annoying synergy, so [[Teacher BearCat (Rare Cat)|Cadaver BearCat]] and [[Wushu Cat (Rare Cat)|Shigong Cat]] with any [[:Category:Wave Shield Cats|Wave Shield Cat]]&mdash;namely [[Kotatsu Cat (Super Rare Cat)|Octopus Cat]]&mdash;will protect them from Blinky Kory's Mini Wave while the [[Z-Killer]]s remove the zombies. Bring [[Ancient Egg: N101 (Rare Cat)|Courier Cat]] to deal with the Kory. [[Bahamut Cat (Special Cat)|Awakened Bahamut Cat]] in particular can take advantage of Blinky Kory's low DPH to debound multiple times.
+
+==='''Recommended Cats'''===
+*Any [[:Category:Wave Shield Cats|Wave Shield Cat]] - Since Blinky Kory is present, bringing a Wave Shield Cat is very useful to negate its waves from reaching your backliners.
+*[[Wushu Cat (Rare Cat)|Shigong Cat]] - With the presence of the Zombie trait, Shigong is incredibly useful for tanking and dealing damage to the Zrocos, Clyde Gories, and Zir Zeal. Shigong may also land the [[Z-Killer]] ability for clearing the Zrocos and opening up the stage for your other units to damage Blinky Kory.
+
+==Reference==
+*https://battlecats-db.com/stage/s02272-10.html
+
+{{Pac-Man}}
+{{CollaborationStages List}}

@@ -1,0 +1,53 @@
+---
+title: "Staff of Healing"
+source: https://battlecats.miraheze.org/wiki/Staff_of_Healing
+last_edited: 2026-12-12T00:43:56Z
+categories: ["Event Stages", "Gauntlets"]
+---
+
+# Staff of Healing
+
+{{EnemiesAppearing|B.B.Bunny|Pigge|Sir Seal|One Horn|Evil Emperor Nyandam}}
+'''Staff of Healing''' is the twelfth stage in [[Part 1: Adventurer Cats]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 120
+|enemy castle hp = 90,000 HP
+|enemies = {{Magnification|B.B.Bunny|400%
+|Pigge|400%
+|Sir Seal|400%
+|One Horn|400%}}
+|boss = {{Magnification|Evil Emperor Nyandam|200%}}
+|treasure = One of the following (unlimited):<br>
+- [[Medal King's Palace (Event Gacha)|Small Medal]] +1 (83%)<br>
+- [[Medal King's Palace (Event Gacha)|Small Medal]] +2 (14%)<br>
+- [[Medal King's Palace (Event Gacha)|Small Medal]] +3 (3%)
+|XP = 2,280 XP
+|width = 3,500
+|max enemies = 7
+|star = 1
+|event-chapter = [[Part 1: Adventurer Cats]]
+|max clears = 3
+|difficulty = ★4
+|prev stage = [[It's a Trap!]]
+|next stage = [[Cursed Equipment]]
+}}
+
+==Battleground==
+*Infinite [[B.B.Bunny|B.B.Bunnies]] spawn after 13.33 seconds<sup>400f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.
+*4 [[Pigge]]s spawn after 13.33 seconds<sup>400f</sup>, delay 33.33~40 seconds<sup>1,000f~1,200f</sup>.
+*6 [[Sir Seal]]s spawn after 13.33 seconds<sup>400f</sup>, delay 33.33~40 seconds<sup>1,000f~1,200f</sup>.
+*3 [[One Horn]]s spawn after 13.33 seconds<sup>400f</sup>, delay 6.67~13.33 seconds<sup>200f~400f</sup>.
+*3 [[One Horn]]s spawn after 66.67 seconds<sup>2,000f</sup>, delay 6.67~13.33 seconds<sup>200f~400f</sup>.
+*1 [[Evil Emperor Nyandam]] spawns as the boss after 13.33 seconds<sup>400f</sup>.
+
+==Strategy==
+Bring your anti-red tanks and units. As this is a very early game stage, [[Ninja Cat (Special Cat)|Ninja]] is rather helpful here, and so is [[Axe Cat (Normal Cat)|Axe Cat]]. This stage isn't too hard due to the lack of any serious enemy respawning.
+
+==Reference==
+*https://battlecats-db.com/stage/s24062-12.html
+
+{{Anniversary}}

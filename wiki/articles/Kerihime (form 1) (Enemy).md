@@ -1,0 +1,63 @@
+---
+title: "Kerihime (form 1) (Enemy)"
+source: https://battlecats.miraheze.org/wiki/Kerihime_%28form_1%29_%28Enemy%29
+last_edited: 2025-10-06T18:52:33Z
+categories: ["Collaboration Event Enemies", "Enemy Units", "Princess Punt Sweets", "Single Attack Enemies", "Traitless Enemies"]
+---
+
+# Kerihime (form 1) (Enemy)
+
+{{DISPLAYTITLE:Kerihime (Enemy)}}
+:''For the Cat Unit, see [[Kerihime (Special Cat)]]. For the stronger forms, see [[Kerihime (form 2) (Enemy)]] and [[Bridal Princess Punt (Enemy)]].''
+'''Kerihime''' (ケリ姫 Kerihime, '''Kick Princess''') is a [[:Category:Collaboration Event Enemies|Collaboration Event]] enemy that appears in the [[Princess Punt Sweets Collaboration Event]]. She was added in [[Version 1.4 Update|Version 1.4]].
+
+{{Enemy Info
+|name = Kerihime
+|image = E 027.png
+|appearance = [[Princess Punt Sweets Collaboration Event]]
+|money drop = 1,500¢ - 5,295¢
+}}
+
+==Enemy==
+An enemy with an incredibly high knockback count but with very pitiful health and attack power. Due to her having Single Target attacks she won't be able to do much damage to your army. Her 8,000 knockbacks may seem like a threat but since she has the same amount of health she will be knocked back every time she has been attacked, making dealing with her trivial.
+
+==Strategy==
+Any [[:Category:Normal Cats|Normal Cat]] can take out Kerihime easily as she is never a threat.
+
+==Encounters==
+{{Collapsible}}
+===[[Collaboration Events|Collaboration Stages]]===
+*[[Princess Punt Sweets Collaboration Event#Princess Punt|Princess Punt]]:
+**[[Princess Punt Takes the Stage!]] (100%)
+**[[Princess Punt Joins the Fight! (Hard)]] (400%)
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = Kerihime
+|Health = 8000
+|Attack Power = 200
+|Attack Range = 109
+|Attack Type = Single
+|Time Between Attacks = 153
+|Movement Speed = 35
+|Knockback = 8000
+|Foreswing = 4
+|Backswing = 97
+|Ability = -
+|Element = Traitless
+}}
+
+{{UnitViewer|enemy}}
+
+==Gallery==
+
+==Reference==
+*https://battlecats-db.com/enemy/029.html
+
+----
+{{EnemyNav|Li'l Gau (form 1)|Swordsman (form 2)}}
+----
+
+{{Princess Punt}}
+{{Enemies}}

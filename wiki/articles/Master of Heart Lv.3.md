@@ -1,0 +1,58 @@
+---
+title: "Master of Heart Lv.3"
+source: https://battlecats.miraheze.org/wiki/Master_of_Heart_Lv.3
+last_edited: 2026-04-23T18:17:56Z
+categories: ["Collaboration Stages", "Street Fighter"]
+---
+
+# Master of Heart Lv.3
+
+{{EnemiesAppearing|Chickful A|Aku Gory|Helmut Krabbe|Pigeon de Sable|Sakura|Ryu}}
+'''Master of Heart Lv.3''' is the fifth stage in [[Street Fighter Collaboration Event#Street Fighter - VERY HARD -|Street Fighter - VERY HARD -]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 190
+|enemy castle hp = 950,000 HP
+|enemies = {{Magnification|Chickful A|226%
+|Aku Gory|252%
+|Helmut Krabbe|2,100%
+|Pigeon de Sable|300%
+|Sakura|226%}}
+|boss = {{Magnification|Ryu|226%}}
+|treasure = - [[Catseye]] [Legend] +3 (100%, 1 time)
+|XP = 5,700 XP
+|width = 6,000
+|max enemies = 6
+|star = 1
+|event = [[Street Fighter Collaboration Event]]
+|event-chapter = [[Street Fighter Collaboration Event#Street Fighter - VERY HARD -|Street Fighter - VERY HARD -]]
+|difficulty = ★10
+|prev stage = [[Land & Sky Lv.2]]
+|next stage = [[Land & Sky Lv.3]]
+}}
+
+==Battleground==
+*1 [[Chickful A]] spawns after 33.33 seconds<sup>1,000f</sup>.
+*3 [[Aku Gory|Aku Gories]] spawn after 40 seconds<sup>1,200f</sup>, delay 33.33~40 seconds<sup>1,000f~1,200f</sup>.
+*6 [[Helmut Krabbe]]s spawn after 10 seconds<sup>300f</sup>, delay 13.33~26.67 seconds<sup>400f~800f</sup>.
+*5 [[Pigeon de Sable]]s spawn after 6.67 seconds<sup>200f</sup>, delay 3.33~10 seconds<sup>100f~300f</sup>.
+*5 [[Pigeon de Sable]]s spawn after 46.67 seconds<sup>1,400f</sup>, delay 5~8.33 seconds<sup>150f~250f</sup>.
+*1 [[Sakura (Enemy)|Sakura]] spawns after 56.67 seconds<sup>1,700f</sup>.
+*1 [[Ryu (Enemy)|Ryu]] spawns as the boss after 50 seconds<sup>1,500f</sup>.
+
+==Strategy==
+:''See [[Master of Heart Lv.MAX]] for strategies.''
+
+==Walkthrough==
+{{Walkthrough
+|EBqFIh8m86c|Novastrala|Starts at 10:16
+}}
+
+==Reference==
+*https://battlecats-db.com/stage/s02193-05.html
+
+{{Street Fighter}}
+{{CollaborationStages List}}

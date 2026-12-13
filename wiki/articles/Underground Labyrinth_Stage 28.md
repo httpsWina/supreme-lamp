@@ -1,0 +1,41 @@
+---
+title: "Underground Labyrinth/Stage 28"
+source: https://battlecats.miraheze.org/wiki/Underground_Labyrinth/Stage_28
+last_edited: 2025-02-24T05:54:13Z
+categories: ["Underground Labyrinth stages"]
+---
+
+# Underground Labyrinth/Stage 28
+
+{{EnemiesAppearing|Doge|Those Guys|H. Nah|Otta-smack-u}}
+'''Stage 28''' is the 28th stage in [[Underground Labyrinth]].
+
+{{Stage Info
+|stage name = 
+|stage location = 
+|enemy castle hp = 600,000 HP
+|enemies = {{Magnification|Doge|3,000%
+|Those Guys|3,000%
+|H. Nah|100%
+|Otta-smack-u|400%}}
+|width = 3,000
+|max enemies = 9
+|star = 1
+|event-chapter = [[Underground Labyrinth]]
+|prev stage = [[Underground Labyrinth/Stage 27|Stage 27]]
+|next stage = [[Underground Labyrinth/Stage 29|Stage 29]]
+}}
+
+==Battleground==
+*Infinite [[Doge]]s spawn after 3.33 seconds<sup>100f</sup>, delay 10~13.33 seconds<sup>300f~400f</sup>.
+*Infinite [[Those Guys]] spawn after 3.33 seconds<sup>100f</sup>, delay 6.67~13.33 seconds<sup>200f~400f</sup>.
+*2 [[H. Nah]]s spawn after 20 seconds<sup>600f</sup>, delay 40~43.33 seconds<sup>1,200f~1,300f</sup>.
+*5 [[Otta-smack-u]]s spawn after 33.33 seconds<sup>1,000f</sup>, delay 20~23.33 seconds<sup>600f~700f</sup>.
+
+==Strategy==
+While a very basic stage, fodder units capable of outranging H. Nah are recommended lest you wish to chip them down for an unnecessarily long amount of time.
+
+==Reference==
+*https://battlecats-db.com/stage/s33000-28.html
+
+{{SpecialStages List}}

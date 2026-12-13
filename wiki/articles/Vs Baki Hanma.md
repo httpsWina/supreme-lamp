@@ -1,0 +1,48 @@
+---
+title: "Vs Baki Hanma"
+source: https://battlecats.miraheze.org/wiki/Vs_Baki_Hanma
+last_edited: 2025-05-26T01:25:55Z
+categories: ["Baki Hanma", "Collaboration Stages", "Gauntlets"]
+---
+
+# Vs Baki Hanma
+
+'''Vs Baki Hanma''' (VS範馬刃牙, ''VS Hanma Baki'', '''VS Baki Hanma''') is a [[Baki Hanma Collaboration Event|Hanma Baki: Son of Ogre]] collaboration stage added in the [[Version 14.3 Update]]. The boss of this [[Gauntlet]] is [[Baki Hanma (Enemy)|Baki Hanma]].
+
+==Overview==
+===About===
+Vs Baki Hanma contains a total of 10 [[No Continues]] levels, called '''The Strongest Student Lvs'''. After beating three stages, the player must wait for 90 minutes before they may proceed to the next one (30 minutes for one available). Rewards for the first completion of a The Strongest Student Lv. can include XP, [[Cat Capsule|Tickets]] and Legend Dumbbells. The rewards reset with every appearance of the event.
+
+===Stage Battlegrounds===
+:''See [[Vs Baki Hanma/The Strongest Student Lv.1~10]].''
+
+==Play Requirements==
+*Vs Baki Hanma is unlocked after clearing [[Empire of Cats]] Chapter 3.
+
+==List of Stages==
+'''Vs Baki Hanma''' (VS範馬刃牙, ''VS Hanma Baki'', '''VS Baki Hanma''')
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|-
+! rowspan="2" scope="row" |
+! rowspan="2" scope="col" | 
+! rowspan="2" scope="col" | 
+! colspan="2" scope="col" style="text-align: center; min-width: 210px; line-height: 20px;" |'''Difficulty'''<br>{{Stars|2046}}
+|-
+! scope="col" | Translation
+! scope="col" | Energy
+|-
+! scope="row" |Stage 1~10
+|
+|
+|The World's Strongest Senior Lv.X
+|50~200 {{EnergyIcon}}
+|}
+
+==First Schedule==
+*?
+
+==Reference==
+*https://battlecats-db.com/stage/s27022.html
+
+{{Baki Hanma}}
+{{CollaborationStages List}}

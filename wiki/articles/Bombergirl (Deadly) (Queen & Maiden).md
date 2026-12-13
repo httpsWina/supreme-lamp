@@ -1,0 +1,53 @@
+---
+title: "Bombergirl (Deadly) (Queen & Maiden)"
+source: https://battlecats.miraheze.org/wiki/Bombergirl_%28Deadly%29_%28Queen_%26_Maiden%29
+last_edited: 2026-07-07T18:05:37Z
+categories: ["Advent Stages", "Continuation Stages", "Event Stages", "No Continue Stages"]
+---
+
+# Bombergirl (Deadly) (Queen & Maiden)
+
+{{DISPLAYTITLE:Bombergirl (Deadly)}}
+{{EnemiesAppearing|Bore|Wall Doge|Kang Roo|Bakoo}}
+'''Bombergirl (Deadly)''' is a [[Continuation Stage]] that appears after clearing [[Honey Trap (Deadly) (Queen & Maiden)|Honey Trap (Deadly)]], the first stage in [[The Queen & The Maiden]]. This is a [[No Continues]] stage.
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = N/A
+|enemy castle hp = 800,000 HP
+|enemies = {{Magnification|Bore|300%
+|Wall Doge|400%
+|Kang Roo|3,000%}}
+|boss = {{Magnification|Bakoo|100%}}
+|treasure = - [[Catseye]] [Legend] +3 (via Catnip Challenges)
+|restriction = [[No Continues]]
+|XP = 3,800 XP
+|width = 4,200
+|max enemies = 10
+|event-chapter = [[The Queen & The Maiden]]
+|difficulty = Deadly
+|prev stage = [[Honey Trap (Deadly) (Queen & Maiden)|Honey Trap (Deadly)]]
+|next stage = N/A
+|require = Clear [[Honey Trap (Deadly)|Queen's Coronation]] and [[Bombergirl (Deadly)|Deeply Dreaming]]
+}}
+
+==Battleground==
+*1 [[Bore]] spawns after 3.33 seconds<sup>100f</sup>.
+*When the base reaches 99% HP:
+**1 [[Bakoo]] spawns as the boss.
+**2 [[Bore]]s spawn, delay 26.67 seconds<sup>800f</sup>.
+**20 [[Wall Doge]]s spawn, delay 16.67 seconds<sup>500f</sup>.
+**1 [[Kang Roo]] spawns.
+
+==Strategy==
+Assuming you've followed the [[Honey Trap (Deadly) (Queen & Maiden)#Strategy|advice]] for the previous stage, you should have an [[:Category:Anti-Red Cats|anti-Red]] and [[:Category:Long Distance Cats|Long Distance]] units in your lineup. Simply control the Bore, stack Long Distance units, and then sit back and watch total Bakoo destruction.
+
+==Trivia==
+*Bombergirl's seemingly arbitrary name is a pun that only works in Japanese. The Japanese word for bomb, ''bakudan'', happens to contain the word ''baku'', which can refer to either a [[wikipedia:Malayan tapir|Malayan tapir]], or a [[wikipedia:Baku (mythology)|dream-eating mythical creature]], both of which served as inspirations for [[Bakoo]].
+
+==Reference==
+*https://battlecats-db.com/stage/s01306-ex.html
+
+{{Advent}}

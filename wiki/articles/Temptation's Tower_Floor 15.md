@@ -1,0 +1,53 @@
+---
+title: "Temptation's Tower/Floor 15"
+source: https://battlecats.miraheze.org/wiki/Temptation%27s_Tower/Floor_15
+last_edited: 2026-12-08T17:13:09Z
+categories: ["Temptation's Tower Floors"]
+---
+
+# Temptation's Tower/Floor 15
+
+{{EnemiesAppearing|Kroxo|Baron Face|Kaijin Doge|Hyppoh|Elizabeth the LVIth|LeMurr}}
+'''Floor 15''' is the 15th floor of [[Temptation's Tower]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 160
+|enemy castle hp = 205,000 HP
+|enemies = {{Magnification|Kroxo|100%
+|Kaijin Doge|1,000%
+|Hyppoh|250%
+|Elizabeth the LVIth|100%
+|LeMurr|100%}}
+|boss = {{Magnification|Baron Face|1,000%}}
+|treasure = - [[Cat Capsule|Cat Ticket]] +5 (100%, 1 time)
+|XP = 4,800 XP
+|width = 5,500
+|max enemies = 12
+|star = 1
+|event-chapter = [[Temptation's Tower]]
+|difficulty = ★6
+|prev stage = [[Temptation's Tower/Floor 14|Floor 14]]
+|next stage = [[Temptation's Tower/Floor 16|Floor 16]]
+}}
+
+==Rules==
+{{StageRule|13thAnni}}
+
+==Battleground==
+*10 [[Kroxo]]s spawn after 3.33 seconds<sup>100f</sup>, delay 16.67~23.33 seconds<sup>500f~700f</sup>.
+*1 [[Baron Face]] spawns as the boss after 6.67 seconds<sup>200f</sup>.
+*14 [[Kaijin Doge]]s spawn after 10 seconds<sup>300f</sup>, delay 10~16.67 seconds<sup>300f~500f</sup>.
+*3 [[Hyppoh]]s spawn after 16.67 seconds<sup>500f</sup>, delay 26.67~33.33 seconds<sup>800f~1,000f</sup>.
+*1 [[Elizabeth the LVIth]] spawns after 40 seconds<sup>1,200f</sup>.
+*2 [[LeMurr]]s spawn after 56.67 seconds<sup>1,700f</sup>, delay 50 seconds<sup>1,500f</sup>.
+
+==Strategy==
+This stage won't pose much of an issue as long as you've collected the [[Anti-unstarred Alien Treasures]] from [[Into the Future]] Chapter 1. Chip down Elizabeth with a combonation of [[Fish Cat (Normal Cat)|Island Cats]] and [[Gross Cat (Normal Cat)|Macho Leg Cats]] while simultaniously stacking Nyanko Rangers on her (assuming you have [[Yellow Strike (Combo)|Yellow Strike]] to resist her Wave Attacks). Once she bites the dust, Baron Face won't be an issue.
+
+==Reference==
+*https://battlecats-db.com/stage/s07011-15.html
+
+{{Anniversary}}

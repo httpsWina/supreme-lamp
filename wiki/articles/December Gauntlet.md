@@ -1,0 +1,58 @@
+---
+title: "December Gauntlet"
+source: https://battlecats.miraheze.org/wiki/December_Gauntlet
+last_edited: 2025-12-10T06:24:13Z
+categories: ["Event Stages", "Gauntlets"]
+---
+
+# December Gauntlet
+
+{{PageBanner|December Gauntlet Splash.png|event}}
+'''December Gauntlet''' (12月強襲！, ''12 Gatsu Kyōshū！'', '''December Assault!''') is a [[Gauntlet]] that only appears during December and was added in the [[Version 11.0 Update]]. It features enemies from the [[Jingle Cat Bell (Monthly Event)|Jingle Cat Bell]] event.
+
+==Overview==
+===About===
+The December Gauntlet contains a total of 10 [[No Continues]] stages, called '''Jingle Cat Lvs''' (来た！ Lvs.). After beating three stages, the player must wait for 90 minutes before they may proceed to the next one (30 minutes for one available). Rewards for the first completion of a Jingle Cat Lv can include [[Battle Items]], one Platinum Fragment and [[Ototo Corps|Catamins]]. The rewards reset with every appearance of the event.
+
+===Stage Battlegrounds===
+:''See [[December Gauntlet/Jingle Cat Lv.1~10]].''
+
+==Play Requirements==
+*December Gauntlet is unlocked after clearing [[Jingle Cat Bell (Monthly Event)|Jingle Cat Bell]].
+
+==List of Stages==
+{| border="0" cellpadding="1" cellspacing="1" class="article-table"
+|-
+! rowspan="2" scope="row" |
+! rowspan="2" scope="col" | 
+! rowspan="2" scope="col" | 
+! colspan="2" scope="col" style="text-align: center; min-width: 210px; line-height: 20px;" |'''Difficulty'''<br>{{Stars|240}}
+|-
+! scope="col" | Translation
+! scope="col" | Energy
+|-
+! scope="row"|[[December Gauntlet/Jingle Cat Lv.1~10|Stages 1~10]]
+|
+|
+|Came! Lv.1~10
+|60~100 {{EnergyIcon}}
+|}
+
+==First Appearance==
+*December 1st, 2021 to December 16th, 2021
+
+==Gallery==
+<tabber>
+English=
+|-|
+Japanese=
+|-|
+Taiwanese=
+|-|
+Korean=
+</tabber>
+
+==Reference==
+*https://battlecats-db.com/stage/s24030.html
+
+{{SpecialStages List}}

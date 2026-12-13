@@ -1,0 +1,74 @@
+---
+title: "Soul Leasing"
+source: https://battlecats.miraheze.org/wiki/Soul_Leasing
+last_edited: 2026-12-12T00:49:26Z
+categories: ["Event Stages", "Monthly Stages", "Ritual Happiness Stages"]
+---
+
+# Soul Leasing
+
+{{EnemiesAppearing|Doge|Snache|Those Guys|The Face|Otta-smack-u|Evil Emperor Nyandam}}
+'''Soul Leasing''' is the fifth stage in [[Ritual Happiness (Monthly Event)|Ritual Happiness]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 90
+|enemy castle hp = 160,000 HP
+|enemies = {{Magnification|Doge|200%
+|Snache|200%
+|Those Guys|200%
+|The Face|100%
+|Otta-smack-u|100%}}
+|boss = {{Magnification|Evil Emperor Nyandam|100%}}
+|enemies2 = {{Magnification|Doge|300%
+|Snache|300%
+|Those Guys|300%
+|The Face|150%
+|Otta-smack-u|150%}}
+|boss2 = {{Magnification|Evil Emperor Nyandam|150%}}
+|enemies3 = {{Magnification|Doge|400%
+|Snache|400%
+|Those Guys|400%
+|The Face|200%
+|Otta-smack-u|200%}}
+|boss3 = {{Magnification|Evil Emperor Nyandam|200%}}
+|enemies4 = {{Magnification|Doge|500%
+|Snache|500%
+|Those Guys|500%
+|The Face|250%
+|Otta-smack-u|250%}}
+|boss4 = {{Magnification|Evil Emperor Nyandam|250%}}
+|treasure = - [[Evil Cat (Rare Cat)|Evil Cat]] (5%, 1 time)
+|XP = 2,700 XP
+|width = 4,800
+|max enemies = 10
+|star = 4
+|event-chapter = [[Ritual Happiness (Monthly Event)|Ritual Happiness]]
+|difficulty = ★4
+|prev stage = [[Sunbathing Mummies]]
+|next stage = [[Lucifer Likes to Smile]]
+}}
+
+==Battleground==
+*Infinite [[Doge]]s spawn, delay 0.67~6.67 seconds<sup>20f~200f</sup>.
+*Infinite [[Snache]]s spawn, delay 0.67~6.67 seconds<sup>20f~200f</sup>.
+*Infinite [[Those Guys]] spawn, delay 0.67~6.67 seconds<sup>20f~200f</sup>.
+*20 [[Those Guys]] spawn, delay 0.07~4 seconds<sup>2f~120f</sup>.
+*1 [[The Face]] spawns after 66.67 seconds<sup>2,000f</sup>.
+*1 [[The Face]] spawns after 13.33 seconds<sup>400f</sup>.
+*1 [[The Face]] spawns after 26.67 seconds<sup>800f</sup>.
+*Infinite [[Otta-smack-u]]s spawn after 23.33 seconds<sup>700f</sup>, delay 36.67~43.33 seconds<sup>1,100f~1,300f</sup>.
+*1 [[Evil Emperor Nyandam]] spawns as the boss.
+
+==Strategy==
+A very easy stage that most units can beat. Bring all of your [[:Category:Normal Cats|Normal Cats]] to win.
+
+==Trivia==
+*This is the only stage in which [[Evil Emperor Nyandam]] appears with 100% magnification.
+
+==Reference==
+*https://battlecats-db.com/stage/s01012-05.html
+
+{{Monthly}}

@@ -1,0 +1,56 @@
+---
+title: "Out of Despair"
+source: https://battlecats.miraheze.org/wiki/Out_of_Despair
+last_edited: 2026-01-12T23:45:38Z
+categories: ["Stories of Legend Stages", "Sub-chapter 27 Stages"]
+---
+
+# Out of Despair
+
+{{EnemiesAppearing|Capy}}
+'''Out of Despair''' is the sixth stage in [[Body & Soul]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 100
+|enemy castle hp = 666,666 HP
+|enemies = {{Magnification|Capy|100%}}
+|enemies2 = {{Magnification|Capy|120%}}
+|enemies3 = {{Magnification|Capy|140%}}
+|treasure = - 190,000 XP (10%, 1 time)<br>
+- [[Battle Items#Rich Cat|Rich Cat]] +1 (1%, unlimited)
+|XP = 1,900 XP
+|width = 5,500
+|max enemies = 10
+|star = 4
+|sub-chapter = [[Body & Soul]]
+|difficulty = ★8
+|prev stage = [[Sign of the Cat]]
+|next stage = [[Metabolic Syndrome]]
+}}
+
+==Battleground==
+*1 [[Capy]] spawns.
+*1 [[Capy]] spawns after 36.67 seconds<sup>1,100f</sup>.
+*1 [[Capy]] spawns after 45 seconds<sup>1,350f</sup>.
+*1 [[Capy]] spawns after 53.33 seconds<sup>1,600f</sup>.
+*1 [[Capy]] spawns after 133.33 seconds<sup>4,000f</sup>.
+*1 [[Capy]] spawns after 138.33 seconds<sup>4,150f</sup>.
+*1 [[Capy]] spawns after 143.33 seconds<sup>4,300f</sup>.
+*1 [[Capy]] spawns after 148.33 seconds<sup>4,450f</sup>.
+*1 [[Capy]] spawns after 153.33 seconds<sup>4,600f</sup>.
+
+==Strategy==
+Use 3-5 cheap meatshield for this stage. Capy only has a [[Single Attack]], so having a massive stack of meatshields is reccomended. Meatshields with a [[Survive]] ability such as [[Pogo Cat (Rare Cat)|Jiangshi Cat]] or [[Kyubey Cat (Rare Cat)|Kyubey Cat]] can be of use too. Having [[Sushi Cat (Super Rare Cat)|Roe Cat]] is extremely useful, due to their high resistance to Red enemies. As for the attackers, any good Anti-Red will suffice. Some useful options include [[Ancient Egg: N101 (Rare Cat)|Courier Cat]], [[Crazed Fish Cat (Super Rare Cat)|Manic Island Cat]], [[Thundia (Uber Rare Cat)|Thundia]], and [[Hip Hop Cat (Super Rare Cat)|Can Can Cat]]. As soon as the battle starts, get a Roe Cat out, then spam your meatshields until you have a good stack, then send out your attackers. Simple!
+
+==Walkthrough==
+{{Walkthrough
+|1JxjJrTwwIM|Evan c|[[True Form]]s
+}}
+
+==Reference==
+*https://battlecats-db.com/stage/s00026-06.html
+
+{{LegendStages}}

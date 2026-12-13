@@ -1,0 +1,151 @@
+---
+title: "J.J. Jackrabbit"
+source: https://battlecats.miraheze.org/wiki/J.J._Jackrabbit
+last_edited: 2026-12-08T03:49:33Z
+categories: ["Area Attack Enemies", "Colossus Enemies", "Enemies with Knockback ability", "Enemies with different effective ranges", "Enemy Units", "Long Distance Enemies", "Multi-Hit Enemies", "Red Enemies", "Uncanny Legends Enemies"]
+---
+
+# J.J. Jackrabbit
+
+'''J.J. Jackrabbit''' (オオウサ銀, ''Ōusagin'') is a [[:Category:Red Enemies|Red]]/[[:Category:Colossus Enemies|Colossus]] variant of [[B.B.Bunny]] that appears in [[Legend Stages]] and [[Cats of the Cosmos]]'s [[Zombie Outbreaks]]. It was added in [[Version 11.5 Update|Version 11.5]].
+
+{{Enemy Info
+|name = J.J. Jackrabbit
+|image = E 607.png
+|first appearance = '''UL''': [[Ancient Sea Blues|Sub-chapter 44 - Ancient Sea Blues]]<br>'''CotC''': [[Saturn (Cats of the Cosmos)/Outbreak|Chapter 2 - Saturn Outbreak]]
+|latest appearance = '''ZL''': [[The Farthest Point|Sub-chapter 8 - The Farthest Point]]
+|money drop = 200¢ - 790¢
+}}
+
+==Enemy==
+A B.B.Bunny with bigger ears, bigger range (150), and a slightly bigger money drop. At the 200% strength magnification it's usually buffed to, it has 130k HP and about 12.5k DPS, which is delivered through two consecutive hits that deal 9k damage each. Interestingly enough, the second hit also adds 100 piercing range, meaning units with under 150 range will suffer double damage. With their piercing range and 30% chance to knockback cats, groups of J.J. Jackrabbits can push at an alarming rate.
+
+==Strategy==
+J.J. Jackrabbit's strengths are defined by its swift, piercing multi-hits. Units like [[Express Cat (Super Rare Cat)|Maglev Cat]], [[Bath Cat (Super Rare Cat)|Luxury Bath Cat]], and [[Ancient Egg: N101 (Rare Cat)|Courier Cat]] are recommended to take it out, as when supported properly, they can deal high quantities of reliable damage to it. Alternatively, you can use [[Slime Cat (Rare Cat)|Jellycat]] if there are no meatshields in the way to snipe them. Its Colossus attribute is harder to exploit, but there are still a handful of units able to capitalize on this, such as [[Urs & Fenrir (Special Cat)|Awakened Urs]] and [[Cat Tengu (Uber Rare Cat)|Cat Tengu]].
+
+==Description==
+{{Description
+|Mode = Enemy
+|Number = 607
+|Type = [[:Category:Red Enemies|Red]]/[[:Category:Colossus Enemies|Colossus]]
+|Image1 = Enemy icon 607.png
+|Name1 = J.J. Jackrabbit
+|Desc1 = This bunny fled a secret lab that used unethical<br>genome editing. The stores it manages all went<br>bankrupt during its absence, but the jewel in its<br>rear predicts good fortune in its future.
+}}
+
+==Encounters==
+{{Collapsible}}
+===[[Cats of the Cosmos]] [[Zombie Outbreaks|Outbreaks]]===
+*Stage 2-4: [[Saturn (Cats of the Cosmos)/Outbreak|Saturn]] (100%)
+*Stage 2-5: [[Venus (Cats of the Cosmos)/Outbreak|Venus]] (100%)
+*Stage 2-7: [[Sun (Cats of the Cosmos)/Outbreak|Sun]] (100%)
+*Stage 2-12: [[Red Rectangle (Cats of the Cosmos)/Outbreak|Red Rectangle]] (100%)
+*Stage 2-23: [[Deneb (Cats of the Cosmos)/Outbreak|Deneb]] (100%)
+*Stage 2-27: [[Magellanic (Cats of the Cosmos)/Outbreak|Magellanic]] (100%)
+*Stage 2-32: [[Plumpit (Cats of the Cosmos)/Outbreak|Plumpit]] (100%)
+*Stage 2-48: [[The Big Bang (Cats of the Cosmos)/Outbreak|The Big Bang]] (100%)
+*Stage 3-12: [[Red Rectangle (Cats of the Cosmos)/Outbreak|Red Rectangle]] (200%)
+*Stage 3-27: [[Magellanic (Cats of the Cosmos)/Outbreak|Magellanic]] (200%)
+*Stage 3-36: [[Urura (Cats of the Cosmos)/Outbreak|Urura]] (200%)
+*Stage 3-46: [[Andromeda (Cats of the Cosmos)/Outbreak|Andromeda]] (200%)
+
+===[[Uncanny Legends]]===
+*Stage 44-6: [[Ancient Sea Blues]] (200%)
+*Stage 45-4: [[Chiefs' Smoking Area]] (200%)
+*Stage 46-6: [[Inn-Dependence Day]] (200%)
+*Stage 49-IN: [[Revival of Origin/Invasion|Revival of Origin Invasion]] (200%)
+
+===[[Zero Legends]]===
+*Stage 2-6: [[Neutrino Snowlands]] (200%)
+*Stage 3-3: [[Loony Lakeside]] (200%)
+*Stage 3-6: [[Hokey Pokey Forest]] (200%)
+*Stage 5-7: [[So-So City Center]] (200%)
+*Stage 8-6: [[The Farthest Point]] (200%)
+*Stage 23-6: [[Round-trip to Heaven]] (240%)
+*Stage 25-3: [[Deja-Vu Lunch]] (240%)
+*Stage 27-4: [[Everyday Rush]] (240%)
+*Stage 30-1: [[Aquatic Avant-garde]] (240%)
+*Stage 33-1: [[Plastic Pastures]] (240%)
+*Stage 34-1: [[Bristle Bodysuit]] (240%)
+
+===[[Special Events|Event Stages]]===
+*[[The Greatest Diablo]]: [[Fury of Hell (Merciless)]] (200%)
+*Peril in the Volcano III: [[Cursed Flaming Party]] (200%)
+*[[Invasion of the Swamplord]]: [[Ghost King II (Merciless)]] (200%)
+*[[Super Smash Families]]: [[Heinous Road (Brutal)]] (200%)
+*[[Food Stall Cat Awakes!]]: [[Stalled Evolution 1 (Merciless)]] (200%)
+*[[Anniversary/12 1/2 Year#Arrival of the Red Ship|Arrival of the Red Ship]]: [[The Red Ship Meets its End]] (100%)
+*[[Anniversary/12 1/2 Year#Please Open the Country|Please Open the Country]]: [[The Commodore Demands a Decision (Deadly)]] (100%)
+*[[Anniversary/13th Year#Ep. 6: An Encroaching Darkness|Ep. 6: An Encroaching Darkness]]: [[Justice Unyielding]] (100%)
+*[[Temptation's Tower]]: [[Temptation's Tower/Floor 22|Floor 22]] (100%)
+*[[Hidden Forest of Gapra]]: [[Deep Jungle Area 7]] (100%)
+*[[Ashvini Desert]]: [[Scorching Sands Area 12]] (200%)
+*[[Jinfore Volcano]]:
+**[[Magma Tunnel Area 2]] (100%)
+**[[Magma Tunnel Area 4]] (100%)
+**[[Lava Caves Area 9]] (200%)
+*[[Otherworld Colosseum#Trust Fund|Otherworld Colosseum]]: [[Round 1 (Trust Fund)|Round 1]] (200%)
+*[[Otherworld Colosseum#Cooldown Equality 2|Otherworld Colosseum]]: [[Round 3 (Cooldown Equality 2)|Round 3]] (200%)
+*[[Otherworld Colosseum#Special Clearance|Otherworld Colosseum]]: [[Round 1 (Special Clearance)|Round 1]] (200%)
+*[[Otherworld Colosseum#Plus One: Uber|Otherworld Colosseum]]: [[Round 2 (Plus One: Uber)|Round 2]] (200%)
+*[[Otherworld Colosseum#Only One Rarity 2|Otherworld Colosseum]]: [[Round 2 (Only One Rarity 2)|Round 2]] (200%)
+*[[Otherworld Colosseum#Mega Cat Cannon|Otherworld Colosseum]]: [[Round 4 (Mega Cat Cannon)|Round 4]] (200%)
+*[[Otherworld Colosseum#Plus One: Special|Otherworld Colosseum]]: [[Round 1 (Plus One: Special)|Round 1]] (200%)
+*[[Otherworld Colosseum#Uber Clearance|Otherworld Colosseum]]: [[Round 1 (Uber Clearance)|Round 1]] (200%)
+*[[Otherworld Colosseum#Pay Day|Otherworld Colosseum]]: [[Round 5 (Pay Day)|Round 5]] (200%)
+*[[Otherworld Colosseum#Dirt Cheap|Otherworld Colosseum]]: [[Round 4 (Dirt Cheap)|Round 4]] (200%)
+*[[Otherworld Colosseum#Grand Battle|Otherworld Colosseum]]: [[Round 1 (Grand Battle)|Round 1]] (200%)
+*[[Otherworld Colosseum#Uber Clearance 2|Otherworld Colosseum]]: [[Round 2 (Uber Clearance 2)|Round 2]] (200%)
+*[[Otherworld Colosseum#Inflation: Uber Rare|Otherworld Colosseum]]: [[Round 5 (Inflation: Uber Rare)|Round 5]] (200%)
+*[[Otherworld Colosseum#Half-Off+: Special|Otherworld Colosseum]]: [[Round 3 (Half-Off+: Special)|Round 3]] (200%)
+
+===[[Underground Labyrinth]]===
+*[[Underground Labyrinth/Stage 25|Stage 25]] (100%)
+*[[Underground Labyrinth/Stage 29|Stage 29]] (100%)
+*[[Underground Labyrinth/Stage 46|Stage 46]] (100%)
+*[[Underground Labyrinth/Stage 68|Stage 68]] (100%)
+*[[Underground Labyrinth/Stage 90|Stage 90]] (100%)
+*[[Underground Labyrinth/Stage 94|Stage 94]] (100%)
+*[[Underground Labyrinth/Stage 110|Stage 110]] (100%)
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = J.J. Jackrabbit
+|Health = 65000
+|Attack Power = 9000
+|Attack Range = 150
+|Attack Type = Area
+|Time Between Attacks = 43
+|Movement Speed = 22
+|Knockback = 3
+|Foreswing = 12
+|Backswing = 10
+|Ability = {{AbilityIcon|Multi-Hit}} [[Multi-Hit]] (<span class="scaled" data-type="ap">4,500</span> at 12f <sup>0.4s</sup>, <span class="scaled" data-type="ap">4,500</span> at 14f <sup>0.47s</sup>)<br>
+{{AbilityIcon|Long Distance}} [[Long Distance]] (Effective range: 1~151 on 1st hit, 100~250 on 2nd hit)<br>
+{{AbilityIcon|Knockback}} 30% chance to [[Knockback|knockback]] Cat Units
+|Element = Red/Colossus
+}}
+
+{{UnitViewer|enemy}}
+
+==Gallery==
+
+==Trivia==
+*Although J.J.Jackrabbit's description calls it a bunny (meaning a rabbit), [[wikipedia:Jackrabbit|jackrabbits]] are hares, not rabbits.
+*J.J. Jackrabbit's Japanese name, オオウサ銀 ''Ōusagin'', is derived from 大 ''ō'' (big), 兎 ''usagi'' (rabbit), 銀 ''gin'' (money) and いぶしぎん ''ibushigin'' (something that is impressive without being flashy; this term is used in [[B.B.Bunny]]'s Japanese description). It may also involve the obsolete word 大小 ''ōsa'' (size) or 多さ ''ōsa'' ("much-ness"/"many-ness").
+*According to J.J. Jackrabbit's Japanese description, B.B.Bunny was set to become the first [[:Category:Red Enemies|Red]] [[:Category:Colossus Enemies|Colossus]] but switched places with [[Sir Seal]] partway through, leading to an incomplete J.J. Jackrabbit and the creation of [[Baron Seal]].
+*J.J. Jackrabbit is the first Colossus enemy to:
+**Appear outside of [[Gauntlet]]s.
+**Lack its own Gauntlet.
+**Be a peon rather than a singular threat.
+**Have had the Colossus type from the start rather than gaining it retroactively.
+
+==Reference==
+*https://battlecats-db.com/enemy/609.html
+
+----
+{{EnemyNav|Crustaceous Scissorex|Li'l Doge}}
+----
+
+{{Enemies}}

@@ -1,0 +1,52 @@
+---
+title: "Z-Onel Resurrected!"
+source: https://battlecats.miraheze.org/wiki/Z-Onel_Resurrected%21
+last_edited: 2026-08-25T06:25:11Z
+categories: ["Advent Stages", "Awakening Stages"]
+---
+
+# Z-Onel Resurrected!
+
+'''Z-Onel Resurrected!''' (絶・死霊妖精クオリネム降臨, ''Zetsu・Shiryō Yōsei Kuorinemu Kōrin'', '''Absolute・Death Fairy Kuolinem Advent''') is a set of special stages that was added in [[Version 14.2 Update|Version 14.2]] and appears on the '''7th''', '''8th''', '''21st''', and '''22nd''' days of every month. It is unlocked after clearing [[Last of the Dead (Merciless)|Z-Onel Rises!]]. The first stage yields 1 million XP when first completed, while the second stage drops the [[True Form]] of [[Phantom Cat (Rare Cat)|Phantom Cat]] - Bubble Cat.
+
+==List of Stages==
+{| border="0" cellpadding="1" cellspacing="1" class="article-table"
+|-
+! rowspan="2" scope="row" |
+! rowspan="2" scope="col" | 
+! rowspan="2" scope="col" | 
+! colspan="2" scope="col" style="text-align: center; min-width: 210px; line-height: 20px;" |'''Difficulty'''<br>{{Stars|1536}}
+|-
+! scope="col" | Translation
+! scope="col" | Energy
+|-
+! scope="row"|Stage 1
+|
+|
+|The Final Corpse Super Extreme
+|200 {{EnergyIcon}}
+|-
+! scope="row"|Stage 2
+|
+|
+|Sincerely the Cat's Super Extreme
+|200 {{EnergyIcon}}
+|}
+
+==Appears==
+===English Version===
+*The 7th, 8th, 21st, and 22nd days in any month
+*First appearance: March 7th, 2025 to March 8th, 2025
+
+===Japanese Version===
+*The 7th, 8th, 21st, and 22nd days in any month
+*First appearance: February 7th, 2025 to February 8th, 2025
+
+==Trivia==
+*[[The Final Corpse (Merciless)|The Final Corpse]]'s Japanese name, Saigo no Shisha (最後の屍者, "The Final Corpse"), is almost the same as [[Last of the Dead (Merciless)|Last of the Dead]]'s, with the only difference being that The Final Corpse spells ''Shisha'' (死者, dead person) as 屍者, replacing the kanji 死 (death) with 屍 (corpse). Saigo no Shisha is also the Japanese title of ''[[Neon Genesis Evangelion Collaboration Event|Neon Genesis Evangelion]]'' [https://wiki.evageeks.org/Episode_24 Episode 24], except the episode's title spells ''Shisha'' as シ者, allowing it to be interpreted as either "The Final Dead Person" or "The Final Messenger"; this wordplay is used in [[Cruel Angel Clionel]]'s Japanese description as well.
+*[[With Sympathy (Merciless)|With Sympathy]]'s Japanese name, Magokoro o Neko ni (まごころをネコに, "Sincerely the Cat's"), is a reference to ''Magokoro o, Kimi ni'' (まごころを、君に, "Sincerely Yours"), which is the Japanese title of both ''[[wikipedia:Flowers for Algernon|Flowers for Algernon]]'' and [https://wiki.evageeks.org/Episode_26%27 Episode 26'] of ''Neon Genesis Evangelion''.
+
+==Reference==
+*https://battlecats-db.com/stage/s01393.html
+
+{{Awakening Stages}}

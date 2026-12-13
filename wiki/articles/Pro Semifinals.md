@@ -1,0 +1,48 @@
+---
+title: "Pro Semifinals"
+source: https://battlecats.miraheze.org/wiki/Pro_Semifinals
+last_edited: 2024-10-08T12:49:34Z
+categories: ["Event Stages", "Gauntlets", "Restriction Stages", "Tag Arena Stages"]
+---
+
+# Pro Semifinals
+
+{{EnemiesAppearing|Cyberhorn|Zigge|Assassin Bear}}
+'''Pro Semifinals''' is the eleventh stage in [[Tag Arena Challenge]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 200
+|enemy castle hp = 250,000 HP
+|enemies = {{Magnification|Cyberhorn|100%
+|Zigge|150%
+|Assassin Bear|1,000%}}
+|treasure = - [[Battle Items#Rich Cat|Rich Cat]] +1 (100%, 1 time)
+|restriction = Max # of Deployable Cats: 2
+|XP = 3,800 XP
+|width = 4,800
+|max enemies = 2
+|star = 1
+|event-chapter = [[Tag Arena Challenge]]
+|difficulty = ★7
+|prev stage = [[Pro Quarterfinals]]
+|next stage = [[Pro Finals]]
+}}
+
+==Restrictions==
+Max # of Deployable Cats: 2
+
+==Battleground==
+*1 [[Cyberhorn]] spawns after 10 seconds<sup>300f</sup>.
+*2 [[Zigge]]s spawn after 40 seconds<sup>1,200f</sup>, delay 30~33.33 seconds<sup>900f~1,000f</sup>.
+*1 [[Assassin Bear]] spawns after 900 seconds<sup>27,000f</sup>.
+
+==Strategy==
+Spawn a [[Hip Hop Cat (Super Rare Cat)|Can Can Cat]], no talent needed, although preferably with the Target Alien talent. Once you have enough cash, spawn [[Bahamut Cat (Special Cat)|Awakened Bahamut Cat]]. Those two should easily kill the Cyberhorn, Awakened Bahamut would rush to the base, the Zigges would burrow under him, and Awakened Bahamut would at most need 3 hits to destroy the base. If you have not unlocked Awakened Bahamut Cat yet, you could spam Can Can Cats/[[Swimmer Cat (Super Rare Cat)|Fishman Cats]] instead. Those two would be enough to destroy the base, along with the Zigges, if they accidentally hit one of them.
+
+==Reference==
+*https://battlecats-db.com/stage/s24054-11.html
+
+{{SpecialStages List}}

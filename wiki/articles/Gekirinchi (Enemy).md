@@ -1,0 +1,65 @@
+---
+title: "Gekirinchi (Enemy)"
+source: https://battlecats.miraheze.org/wiki/Gekirinchi_%28Enemy%29
+last_edited: 2026-01-26T20:05:31Z
+categories: ["Area Attack Enemies", "Collaboration Event Enemies", "Enemy Units", "Floating Enemies", "Princess Punt Sweets"]
+---
+
+# Gekirinchi (Enemy)
+
+:''For the Cat Unit, see [[Yurinchi (Super Rare Cat)]]. Not to be confused with [[Yurinchi (Enemy)]].''
+'''Gekirinchi''' (ゲキリンチー) is a [[:Category:Floating Enemies|Floating]] enemy appearing in the [[Princess Punt Sweets Collaboration Event]]. It was added in [[Version 8.7 Update|Version 8.7]].
+
+{{Enemy Info
+|name = Gekirinchi
+|image = E 462.png
+|appearance = [[Princess Punt Sweets Collaboration Event]]
+|money drop = 750¢ - 2,962¢
+}}
+
+==Enemy==
+Much more terrifying than its [[Yurinchi (Enemy)|greyscale counterpart]], sporting high health with moderate damage and range makes this enemy more threatening that it should be.
+
+==Strategy==
+Since this enemy it is a [[:Category:Floating Enemies|Floating Enemy]], using units such as [[Swimmer Cat (Super Rare Cat)|Butterfly Cat]], [[Archer Cat (Rare Cat)|Cataur]] and anything that is above 340 range will deal with this enemy in no time.
+
+==Encounters==
+{{Collapsible}}
+===[[Collaboration Events|Collaboration Stages]]===
+*[[Princess Punt Sweets Collaboration Event#To Battle! The Great Sweets War!|To Battle! The Great Sweets War!]]:
+**[[There's Always Room for Sweets]] (100%)
+**[[Forbidden Sweets Are Like Nectar]] (300%)
+
+===[[Catclaw Dojo]]===
+*[[Arena of Honor]]: [[Arena of Honor/Princess Punt's Army|Princess Punt's Army]] (70%, 150%, 200%, 250%, 300%, 350%, 400%, 450%, 500%, 550%)
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = Gekirinchi
+|Health = 220000
+|Attack Power = 17000
+|Attack Range = 340
+|Attack Type = Area
+|Time Between Attacks = 72
+|Movement Speed = 18
+|Knockback = 2
+|Foreswing = 33
+|Backswing = 35
+|Ability = -
+|Element = Floating
+}}
+
+{{UnitViewer|enemy}}
+
+==Gallery==
+
+==Reference==
+*https://battlecats-db.com/enemy/464.html
+
+----
+{{EnemyNav|Kano & Souma|Judgment}}
+----
+
+{{Princess Punt}}
+{{Enemies}}

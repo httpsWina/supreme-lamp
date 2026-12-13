@@ -1,0 +1,67 @@
+---
+title: "Rathalos (Enemy)"
+source: https://battlecats.miraheze.org/wiki/Rathalos_%28Enemy%29
+last_edited: 2026-10-05T19:23:22Z
+categories: ["Area Attack Enemies", "Collaboration Event Enemies", "Enemies with Strengthen ability", "Enemy Units", "Floating Enemies", "Japanese Exclusive Content", "Monster Hunter"]
+---
+
+# Rathalos (Enemy)
+
+{{JPExclusive}}
+:''This article is about the enemy. For the Cat Unit, see [[Rathalos (Special Cat)]].''
+'''Rathalos''' (リオレウス '''Rioreusu''') is an enemy that only appears in the [[Monster Hunter Collaboration Event]]. It was added in [[Version 4.2 Update|Version 4.2]].
+
+{{Enemy Info
+|name = Rathalos
+|image = E 187.png
+|appearance = [[Monster Hunter Collaboration Event]]
+|money drop = 2,250円 - 8,887円
+}}
+
+==Enemy==
+The weaker beast out of the [[Rathian (Enemy)|two]], this "king" is easily a threat in nearly every stage he appears in!  High health, average attack, high range as well as a 25% Strengthen increase when at 75% health. Although the 25% doesn't seem like much, it can be very deadly in stages where he is at a high magnification.
+
+==Strategy==
+In the first three times you encounter Rathalos, you can easily take him down with the [[:Category:Normal Cats|Normal Cats]] but in his fourth encounter it is recommended to bring units that outrange or work effectively against Floating.<br>
+In the [[Hunt Sky And Fire Dragons! 【G Class】|final stage]], he is at his highest magnification being 350%, giving him 1,050,000 health and 24,640 damage, not counting the Strengthen increase or the Weaken effect from [[Rathian (Enemy)|Rathian]]! [[:Category:Anti-Floating Cats|Anti-Floating]] units are practically required to beat the final encounter.
+
+==Encounters==
+{{Collapsible}}
+===[[Collaboration Events|Collaboration Stages]]===
+*[[Monster Hunter Collaboration Event#MonHun Great Hunting Quest|MonHun Great Hunting Quest]]:
+**[[King Of The Sky・Rathalos 【Inferior】]] (25%)
+**[[Proud and Strongest Couple! 【Superior】]] (100%)
+*[[Monster Hunter Collaboration Event#【Emergency】MonHun Great Hunting Quest|【Emergency】MonHun Great Hunting Quest]]:
+**[[The Sky Has Fallen, King Of The Sky! 【Superior】]] (250%)
+**[[Hunt Sky And Fire Dragons! 【G Class】]] (350%)
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = Rathalos
+|Health = 300000
+|Attack Power = 7040
+|Attack Range = 520
+|Attack Type = Area
+|Time Between Attacks = 342
+|Movement Speed = 4
+|Knockback = 4
+|Foreswing = 73
+|Backswing = 48
+|Ability = {{AbilityIcon|Strengthen}} [[Strengthen|Strengthens]] by 25% at 75% health
+|Element = Floating
+}}
+
+{{UnitViewer|enemy}}
+
+==Gallery==
+
+==Reference==
+*https://battlecats-db.com/enemy/189.html
+
+----
+{{EnemyNav|DL Anniv. Doge Cake|Rathian}}
+----
+
+{{Monster Hunter}}
+{{Enemies}}

@@ -1,0 +1,52 @@
+---
+title: "A Joyful Song"
+source: https://battlecats.miraheze.org/wiki/A_Joyful_Song
+last_edited: 2025-08-12T00:06:06Z
+categories: ["Sub-chapter 61 Stages", "Uncanny Legends Stages"]
+---
+
+# A Joyful Song
+
+{{EnemiesAppearing|Relic Doge|Maawth|Othom}}
+'''A Joyful Song''' is the first stage in [[Depths of My Heart]]. This stage is a remake of [[Flamenco Hole]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 180
+|enemy castle hp = 800,000 HP
+|enemies = {{Magnification|Relic Doge|100%
+|Maawth|2,400%}}
+|boss = {{Magnification|Othom|100%}}
+|enemies2 = {{Magnification|Relic Doge|140%
+|Maawth|3,360%}}
+|boss2 = {{Magnification|Othom|140%}}
+|enemies3 = {{Magnification|Relic Doge|180%
+|Maawth|4,320%}}
+|boss3 = {{Magnification|Othom|180%}}
+|treasure = - [[Battle Items#Speed Up|Speed Up]] +1 (1%, unlimited)
+|XP = 6,840 XP
+|width = 4,000
+|max enemies = 7
+|star = 4
+|sub-chapter = [[Depths of My Heart]]
+|difficulty = ★10
+|prev stage = N/A
+|next stage = [[Cave Maidens]]
+}}
+
+==Battleground==
+*Infinite [[Relic Doge]]s spawn, delay 3~20 seconds<sup>90f~600f</sup>.
+*When the base reaches 99% HP:
+**1 [[Othom]] spawns as the boss.
+**2 [[Maawth]]s spawn, delay 20 seconds<sup>600f</sup>.
+**10 [[Relic Doge]]s spawn, delay 2~6 seconds<sup>60f~180f</sup>.
+
+==Strategy==
+Having [[Ururun Wolf (Special Cat)|Awakened Ururun]] and [[Figure Skating Cats (Super Rare Cat)|Slapstick Cats]] for the first wave of Relic Doges is enough to beat the stage. Using 4 meatshields is practically necessary: use a mix of slow and fast meatshields for the best effect.
+
+==Reference==
+*https://battlecats-db.com/stage/s13011-01.html
+
+{{LegendStages}}

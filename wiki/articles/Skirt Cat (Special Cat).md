@@ -1,0 +1,200 @@
+---
+title: "Skirt Cat (Special Cat)"
+source: https://battlecats.miraheze.org/wiki/Skirt_Cat_%28Special_Cat%29
+last_edited: 2026-11-21T15:18:44Z
+categories: ["Anti-Alien Cats", "Barrier Breaker Cats", "Breaker-class Cats", "Cat Units", "Cats requiring Awakening for True Form", "Cats with Attack Buff Talent", "Cats with Defense Buff Talent", "Cats with Talents", "Cats with Warp Immunity", "Cats with Weaken ability", "Combo Slave-class Cats", "Midranger-class Cats", "Single Attack Cats", "Special Cats"]
+---
+
+# Skirt Cat (Special Cat)
+
+:''This article is about the Cat Unit. For the enemy, see [[Loincloth Cat (Enemy)]].''
+'''Skirt Cat''' is a [[:Category:Special Cats|Special Cat]] that was added in [[Version 1.0 Update|Version 1.0]] and can be purchased for 90 [[Cat Food]] in the [[Upgrade Menu]] after completing [[Greece (Empire of Cats)|Greece]] in [[Empire of Cats]] Chapter 2. [[True Form]] added in [[Version 3.3 Update|Version 3.3]] gains a faster attack rate and grants [[Barrier Breaker]]. [[Talents]] were added in [[Version 10.0 Update|Version 10.0]]. In [[The Battle Cats POP!]], they are unlocked from clearing [[Saturn (Cats of the Cosmos)|Saturn]] and costs 18000 XP. in Chapter 3. In [[The Battle Cats Unite!]], Skirt Cat is unlocked from clearing [[France (Into the Future)|France]] in the [[Into the Future]] chapter and costs 45 Cat Food.
+
+{{Cat Info
+|ID = 23
+|rarity = EX
+|name1 = Skirt Cat
+|name2 = Tights Cat
+|name3 = Loincloth Cat
+}}
+
+==Evolution==
+Evolves into '''Tights Cat''' at level 10.
+
+Evolves into '''Loincloth Cat''' when obtained from the [[Skirt Awakens!]] (may drop on the first stage but guaranteed on the second) and is level 20 or above.
+
+==Strategy/Usage==
+This cat has underwhelming stats outside of the very beginning of the game. Its use is, therefore, not recommended aside from an assortment of [[Cat Combo]]s.
+
+==='''True Form'''===
+For the most part, Loincloth Cat is a weaker, budgeted [[Li'l Gross Cat (Special Cat)|Li'l Macho Legs Cat]]. However, it does stand out in [[Cats of the Cosmos]], in stages with the [[Restriction Stage|restriction]] of [[:Category:Special Cats|Special Cats]] only. Loincloth Cat is useful for breaking enemy barriers on those levels with her Barrier Breaker ability, especially against [[General GreGory]] and [[Le'Solar]].
+
+Notably, [[UltraBaaBaa]] (has a Barrier with a massive 266,000 HP) appears in stages with this restriction in Cats of the Cosmos Chapter 2. So, unless you have Li'l Macho Legs Cat, [[Tasmanian Giant Crab (Special Cat)|Tasmanian Giant Crab]] or the Breakerblast Cannon, you should use Loincloth Cat to destroy her Barrier in order to beat these stages.
+
+==='''Talents'''===
+Even when fully Talented, despite the massive cost of getting there, this unit still can't compete with other [[Gross Cat (Normal Cat)|Sexy Legs]] variants.
+
+Although its [[Weaken]] against [[:Category:Alien Enemies|Alien]] enemies Talent seems useful, it is entirely outclassed by [[Psychocat (Rare Cat)|Psychocat]], who has higher range, the ability to [[Slow]] Aliens, and his own cheaper Weaken Talent. While this Talent may see some ''rare'' use in [[Restriction Stage]]s such as [[Aguham (Cats of the Cosmos)|Aguham]] and [[Wrath of the Wormhole (Merciless)|Wrath of the Wormhole]], buying such an expensive Talent for one or two stages is generally ill-advised.
+
+==='''Orb'''===
+The best orb for it would be a Defense UP against aliens, although Skirt Cat is not worth spending any talent orbs on.
+
+{{Job|Classification = Combo Slave & Midranger|TrueClass = Breaker & Midranger|UltraClass=}}
+
+==Cat Combos==
+{{Combos
+|{{CatCombo|Trick of the Wind|"Knockback" Effects Up (Sm)|Catornado|Skirt Cat|jpname=風のイタズラ}}
+|{{CatCombo|Checkered Skirt|Research Power Up (Sm)|Skirt Cat|Kalisa, type χ|jpname=チェックのスカート}}
+|{{CatCombo|Immodest Modesty|Worker Max Up (Sm)|Loincloth Cat|Fisherman Cat|jpname=ふんどし祭}}
+|{{CatCombo|Scantily Clad|"Massive Damage" Effects Up (M)|Pharaoh Reika|Skirt Cat|Panties Cat|jpname=薄着コーデ}}
+}}
+
+==Description==
+{{Description
+|Mode = Cat
+|Number = 23
+|Type = [[:Category:Special Cats|Special Cat]]
+|Image1 = Uni023 f00.png
+|Image2 = Uni023 c00.png
+|Image3 = Uni023 s00.png
+|Name1 = Skirt Cat
+|Desc1 = Found a lovely pleated skirt at the thrift store,<br>now absolutely refuses to wear anything else.<br>A silly Gross Cat variant.
+|Name2 = Tights Cat
+|Desc2 = Mistook a garter belt from the department store<br>for high-tier tactical leg armor.<br>A silly Gross Cat variant.
+|Name3 = Loincloth Cat
+|Desc3 = Chose traditional undies to better show off<br>shapely legs, and started a viral fashion trend.<br>May Break Barriers with its high attack rate!
+}}
+
+==Cost==
+*Chapter 1: 350¢
+*Chapter 2: 525¢
+*Chapter 3: 700¢
+{{Upgrade Cost|MIX
+|0
+|1,300
+|2,800
+|4,800
+|7,300
+|10,300
+|13,800
+|17,800
+|22,300
+|27,300
+|1,400
+}}
+
+==Stats==
+{{Cat Stats 1.2
+|Normal Name = Skirt Cat
+|Normal Base HP = 400
+|Normal Base AP = 100
+|Normal Range = 350
+|Normal Foreswing = 6
+|Normal Attack Cooldown = 119
+|Normal Attack Length = 12
+|Normal Speed = 10
+|Normal KB = 3
+|Normal Cost = 350
+|Normal Recharge = 330
+|Normal Attack Type = Single
+|Normal Targets = -
+|Normal Abilities = -
+|Evolved Name = Tights Cat
+|Evolved Base HP = 400
+|Evolved Base AP = 100
+|Evolved Range = 350
+|Evolved Foreswing = 6
+|Evolved Attack Cooldown = 119
+|Evolved Attack Length = 12
+|Evolved Speed = 10
+|Evolved KB = 3
+|Evolved Cost = 350
+|Evolved Recharge = 330
+|Evolved Attack Type = Single
+|Evolved Targets = -
+|Evolved Abilities = -
+|True Name = Loincloth Cat
+|True Base HP = 400
+|True Base AP = 100
+|True Range = 350
+|True Foreswing = 6
+|True Attack Cooldown = 79
+|True Attack Length = 12
+|True Speed = 10
+|True KB = 3
+|True Cost = 350
+|True Recharge = 330
+|True Attack Type = Single
+|True Targets = -
+|True Abilities = {{AbilityIcon|Barrier Breaker}} 30% chance to [[Barrier Breaker|break]] [[Barrier]]s
+|Lv.MAX = Lv.50<br>Lv.30<sup>BCU!</sup>
+|Scaling = 20x6,10x14
+|Orb = true
+|validation = on
+|val-Normal-Health = 400 HP
+|val-Normal-Attack Power = 100 damage<br>(24 DPS)
+|val-Normal-Attack Range = 350
+|val-Normal-Attack Frequency = 125f <sub>4.17 seconds</sub>
+|val-Normal-Movement Speed = 10
+|val-Normal-Knockback = 3 times
+|val-Normal-Attack Animation = 6f <sup>0.2s</sup><br>(6f <sup>0.2s</sup> backswing)
+|val-Normal-Recharge Time = 11 ~ 2.2 seconds
+|val-Normal-MaxHP = 6,800 HP
+|val-Normal-MaxAttack = 1,700 damage<br>(408 DPS)
+|val-Evolved-Health = 6,800 HP
+|val-Evolved-Attack Power = 1,700 damage<br>(408 DPS)
+|val-Evolved-Attack Range = 350
+|val-Evolved-Attack Frequency = 125f <sub>4.17 seconds</sub>
+|val-Evolved-Movement Speed = 10
+|val-Evolved-Knockback = 3 times
+|val-Evolved-Attack Animation = 6f <sup>0.2s</sup><br>(6f <sup>0.2s</sup> backswing)
+|val-Evolved-Recharge Time = 11 ~ 2.2 seconds
+|val-True-Health = 6,800 HP
+|val-True-Attack Power = 1,700 damage<br>(600 DPS)
+|val-True-Attack Range = 350
+|val-True-Attack Frequency = 85f <sub>2.83 seconds</sub>
+|val-True-Movement Speed = 10
+|val-True-Knockback = 3 times
+|val-True-Attack Animation = 6f <sup>0.2s</sup><br>(6f <sup>0.2s</sup> backswing)
+|val-True-Recharge Time = 11 ~ 2.2 seconds
+}}
+
+==Talents==
+''Accessible at level '''30'''''
+
+*'''[[Barrier Breaker]]''': Upgrades chance to break barriers by 2% per level up to 20% (Total Cost: 125 NP)
+*'''[[Immune to Warp]]''' (Cost: 75 NP)
+*'''[[Weaken]]''': Adds a 30% chance to weaken [[:Category:Alien Enemies|Alien]] enemies to 50% for 39f <sup>1.3s</sup>, improves by 9f <sup>0.3s</sup> per level up to 120f <sup>4s</sup> (Total Cost: 215 NP)
+*'''[[Special Abilities#Stat Enhancements|HP Buff]]''': Upgrades health by 8% per level up to 80% (Total Cost: 125 NP)
+*'''[[Special Abilities#Stat Enhancements|Attack Buff]]''': Upgrades attack power by 8% per level up to 80% (Total Cost: 125 NP)
+
+{{UnitViewer|cat}}
+
+{{Gallery|Uni023 f00}}
+
+==Trivia==
+*Prior to [[Version 4.7 Update|Version 4.7]], Skirt Cat was a part of another [[Cat Combo]] called [[Showing Leg (Removed Combo)|Showing Leg]].
+*Loincloth Cat was among the units that were given [[Barrier Breaker]] in [[Version 6.5 Update|Version 6.5]].
+*Prior to [[Version 15.6 Update|Version 15.6]], Skirt Cat's descriptions read as follows:
+<pre>Skirt Cat
+Found a nicely fitting skirt at a boutique.
+Likes to wear it out… all the time.
+Advanced variation of Sexy Legs Cat.</pre>
+<pre>Tights Cat
+Looking for some variety, stumbled across
+a garter belt at the dollar store.
+Advanced variation of Sexy Legs Cat</pre>
+<pre>Loincloth Cat
+Chose traditional undies to better show off
+shapely legs, and started a viral fashion trend.
+Rapid attacks with chance to break Barriers!</pre>
+*In [[The Battle Cats Unite!]], its True Form goes unused and can only be obtainable via safe file editing, when edited to its True Form, Loincloth Cat still retains the Barrier Breaker ability.
+
+==Reference==
+*https://battlecats-db.com/unit/024.html
+
+----
+{{CatNav|Boogie Cat|Valkyrie Cat}}
+----
+
+{{Cats}}

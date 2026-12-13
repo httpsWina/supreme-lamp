@@ -1,0 +1,52 @@
+---
+title: "The Astral Plains"
+source: https://battlecats.miraheze.org/wiki/The_Astral_Plains
+last_edited: 2026-10-08T16:52:57Z
+categories: ["Empress' Research", "Event Stages"]
+---
+
+# The Astral Plains
+
+{{EnemiesAppearing|Cerberus Kids|Hippoe|Teacher Bear}}
+'''The Astral Plains''' is the second stage in [[Arcane Confluence]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 100
+|enemy castle hp = 150,000 HP
+|enemies = {{Magnification|Cerberus Kids|100%
+|Hippoe|400%
+|Teacher Bear|400%}}
+|boss = {{Magnification|Cerberus Kids|100%}}
+|XP = 1,900 XP
+|width = 3,000
+|max enemies = 10
+|star = 1
+|event-chapter = [[Arcane Confluence]]
+|max clears = 1
+|difficulty = ★5
+|prev stage = [[Forbidden Archives]]
+|next stage = [[Ritual Burns]]
+|require = Complete [[Empire of Cats]] Chapter 3
+}}
+
+==Battleground==
+*Infinite [[Cerberus Kids]] spawn, delay 6.67~10 seconds<sup>200f~300f</sup>.
+*1 [[Hippoe]] spawns after 6.67 seconds<sup>200f</sup>.
+*3 [[Cerberus Kids]] spawn after 10 seconds<sup>300f</sup>, delay 1 second<sup>30f</sup>.
+*When the base reaches 99% HP:
+**1 [[Cerberus Kids]] spawns as the boss.
+**25 [[Cerberus Kids]] spawn, delay 3.33~6.67 seconds<sup>100f~200f</sup>.
+**30 [[Cerberus Kids]] spawn, delay 1 second<sup>30f</sup>.
+**5 [[Hippoe]]s spawn, delay 16.67~23.33 seconds<sup>500f~700f</sup>.
+**3 [[Teacher Bear]]s spawn, delay 10~16.67 seconds<sup>300f~500f</sup>.
+
+==Strategy==
+A fairly easy stage, but it could be considered difficult for people who are very early into the game, so try to get at least midway through [[Into the Future]] Chapter 1 before attempting this stage.
+
+==Reference==
+*https://battlecats-db.com/stage/s01255-02.html
+
+{{Empress}}

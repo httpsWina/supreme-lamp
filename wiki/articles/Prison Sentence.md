@@ -1,0 +1,67 @@
+---
+title: "Prison Sentence"
+source: https://battlecats.miraheze.org/wiki/Prison_Sentence
+last_edited: 2026-10-05T19:20:32Z
+categories: ["Stories of Legend Stages", "Sub-chapter 18 Stages"]
+---
+
+# Prison Sentence
+
+{{EnemiesAppearing|Doge|Doge Dark|B.B.Bunny|Shy Boy}}
+'''Prison Sentence''' is the second stage in [[Jail Break Tunnel]]. This stage is a remake of [[Fluffy Dark Weapon]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 105
+|enemy castle hp = 350,000 HP
+|enemies = {{Magnification|Doge|1,600%
+|Doge Dark|400%
+|B.B.Bunny|14,000%}}
+|boss = {{Magnification|Shy Boy|1,800%}}
+|enemies2 = {{Magnification|Doge|2,400%
+|Doge Dark|600%
+|B.B.Bunny|21,000%}}
+|boss2 = {{Magnification|Shy Boy|2,700%}}
+|enemies3 = {{Magnification|Doge|2,720%
+|Doge Dark|680%
+|B.B.Bunny|23,800%}}
+|boss3 = {{Magnification|Shy Boy|3,060%}}
+|enemies4 = {{Magnification|Doge|2,400%
+|Doge Dark|600%
+|B.B.Bunny|21,000%}}
+|boss4 = {{Magnification|Shy Boy|2,700%}}
+|treasure = - [[Battle Items#Speed Up|Speed Up]] +1 (1%, unlimited)
+|XP = 1,995 XP
+|width = 4,800
+|max enemies = 10
+|star = 4
+|sub-chapter = [[Jail Break Tunnel]]
+|difficulty = ★6
+|prev stage = [[Sin and Punishment]]
+|next stage = [[Harry Tunnel]]
+}}
+
+==Battleground==
+*Infinite [[Doge]]s spawn, delay 3~20 seconds<sup>90f~600f</sup>.
+*Infinite [[Doge Dark]]s spawn, delay 3~20 seconds<sup>90f~600f</sup>.
+*When the base reaches 90% HP:
+**1 [[Shy Boy]] spawns as the boss.
+**Infinite [[Doge Dark]]s spawn, delay 0.07~2 seconds<sup>2f~60f</sup>.
+**Infinite [[B.B.Bunny|B.B.Bunnies]] spawn, delay 0.07~0.67 seconds<sup>2f~20f</sup>.
+
+==Strategy==
+The Doge Darks and Doges can be a source of money if you can manage them. You can use a similar strategy to that of [[Fluffy Dark Weapon]] and remember to bring [[:Category:Anti-Red Cats|anti-Red]] and [[:Category:Anti-Floating Cats|anti-Floating]] cats to deal with Shy Boy. If you have [[Mer-Cat (Rare Cat)|Cameraman]], then use them as your main source of DPS against the Shy Boy.
+
+[[Onmyoji Cat (Rare Cat)|Thaumaturge Cat]] can easily [[Weaken|weaken]] Shy Boy continuously, essentially cutting his damage in half. This will allow you to stack ranged attackers or more anti-floating crowd-controllers like [[Bishop Cat (Rare Cat)|Sanzo Cat]]. [[Apple Cat (Super Rare Cat)|iCat]] can make this stage extremely easy with his 100% chance to [[Freeze|freeze]].
+
+==Walkthrough==
+{{Walkthrough
+|p2qXYsYwxcY|Nurse Wuffa|
+}}
+
+==Reference==
+*https://battlecats-db.com/stage/s00017-02.html
+
+{{LegendStages}}

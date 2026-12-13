@@ -1,0 +1,69 @@
+---
+title: "No Time for Slacking"
+source: https://battlecats.miraheze.org/wiki/No_Time_for_Slacking
+last_edited: 2026-04-21T22:45:24Z
+categories: ["Collaboration Stages", "Timed Score Stages", "World Trigger"]
+---
+
+# No Time for Slacking
+
+{{EnemiesAppearing|Doge Dark|Shadow Boxer K|Gory Dark|Yuma Kuga & Doge}}
+'''No Time for Slacking''' is the fifth and final stage in [[World Trigger Collaboration Event#Battle! Tamakoma Second's Ace|Battle! Tamakoma Second's Ace]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 150
+|enemy castle hp = 240,000 HP
+|enemies = {{Magnification|Doge Dark|200%
+|Shadow Boxer K|100%
+|Gory Dark|100%}}
+|boss = {{Magnification|Yuma Kuga & Doge|300%}}
+|enemies2 = {{Magnification|Doge Dark|300%
+|Shadow Boxer K|150%
+|Gory Dark|150%}}
+|boss2 = {{Magnification|Yuma Kuga & Doge|450%}}
+|enemies3 = {{Magnification|Doge Dark|400%
+|Shadow Boxer K|200%
+|Gory Dark|200%}}
+|boss3 = {{Magnification|Yuma Kuga & Doge|600%}}
+|enemies4 = {{Magnification|Doge Dark|600%
+|Shadow Boxer K|300%
+|Gory Dark|300%}}
+|boss4 = {{Magnification|Yuma Kuga & Doge|900%}}
+|treasure = - [[Yuma Kuga & Cat (Rare Cat)|Yuma Kuga & Cat]] (50%, 1 time)
+|score reward = '''6,000''': [[Battle Items#Sniper the Cat|Sniper the Cat]] +1<br>
+'''5,000''': [[Battle Items#Rich Cat|Rich Cat]] +1<br>
+'''500''': [[Cat Capsule#Rare Capsule|Rare Ticket]] +1
+|XP = 4,500 XP
+|width = 4,800
+|max enemies = 12
+|star = 4
+|event = [[World Trigger Collaboration Event]]
+|event-chapter = [[World Trigger Collaboration Event#Battle! Tamakoma Second's Ace|Battle! Tamakoma Second's Ace]]
+|difficulty = ★6
+|prev stage = [[Defeat in Aimless Wandering]]
+|next stage = N/A
+}}
+
+==Battleground==
+*1 [[Doge Dark]] spawns after 10 seconds<sup>300f</sup>.
+*1 [[Doge Dark]] spawns after 20 seconds<sup>600f</sup>.
+*1 [[Doge Dark]] spawns after 40 seconds<sup>1,200f</sup>.
+*1 [[Shadow Boxer K]] spawns after 30 seconds<sup>900f</sup>.
+*1 [[Shadow Boxer K]] spawns after 46.67 seconds<sup>1,400f</sup>.
+*When the base reaches 99% HP:
+**1 [[Yuma Kuga & Doge]] spawns as the boss.
+**12 [[Doge Dark]]s spawn, delay 6.67~10 seconds<sup>200f~300f</sup>.
+**3 [[Shadow Boxer K]]s spawn, delay 16.67~20 seconds<sup>500f~600f</sup>.
+**3 [[Gory Dark]]s spawn, delay 30 seconds<sup>900f</sup>.
+
+==Strategy==
+The Shadow Boxer Ks and Gory Darks can make this stage quite hard for some newer players, so go in with anti-Dark units like [[Weightlifter Cat (Super Rare Cat)|Ring Girl Cat]] and spammable attackers like [[Salon Cat (Rare Cat)|Paris Cat]] with tough meatshields like [[Crazed Tank Cat (Super Rare Cat)|Crazed Wall Cat]] and [[Tank Cat (Normal Cat)|Eraser Cat]].
+
+==Reference==
+*https://battlecats-db.com/stage/s02187-05.html
+
+{{World Trigger}}
+{{CollaborationStages List}}

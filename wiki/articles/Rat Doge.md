@@ -1,0 +1,68 @@
+---
+title: "Rat Doge"
+source: https://battlecats.miraheze.org/wiki/Rat_Doge
+last_edited: 2025-10-06T18:57:44Z
+categories: ["Enemy Units", "Event Enemies", "Single Attack Enemies", "Traitless Enemies"]
+---
+
+# Rat Doge
+
+:''This enemy has no official name.''
+'''Rat Doge''' is an event variant of [[Doge]] first encountered in the stage [[Year's First Dawn]] during New Year's 2020. it was added in [[Version 9.1 Update|Version 9.1]].
+
+{{Enemy Info
+|name = Rat Doge
+|image = E 494.png
+|appearance = [[Happy 2020!]]<br>
+[[Year of the Rat]]<br>
+[[Joy & Prosperity]]<br>
+''[[Great Burglar Battle!!|Nyanko Great Burglar]]''
+|money drop = 150¢ - 592¢
+}}
+
+==Enemy==
+This enemy is a Doge wearing a rat costume. Moves a bit faster and has ''slightly'' higher stats, but isn't much more threatening than a regular Doge.
+
+==Strategy==
+Because it is essentially the same as a regular Doge, almost anything will kill it.
+
+==Encounters==
+{{Collapsible}}
+===[[Special Events|Event Stages]]===
+*You Nears!: [[Happy 2020!]] (100%)
+*Lunar New Year:
+**[[Year of the Rat]] (100%)
+**[[Joy & Prosperity]] (100%)
+
+===[[Collaboration Events|Collaboration Stages]]===
+*Nyanko Great Burglar: [[Great Burglar Battle!!]] (1%, 50%)
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = Rat Doge
+|Health = 100
+|Attack Power = 40
+|Attack Range = 110
+|Attack Type = Single
+|Time Between Attacks = 47
+|Movement Speed = 8
+|Knockback = 3
+|Foreswing = 8
+|Backswing = 10
+|Ability = -
+|Element = Traitless
+}}
+
+{{UnitViewer|enemy}}
+
+==Gallery==
+
+==Reference==
+*https://battlecats-db.com/enemy/496.html
+
+----
+{{EnemyNav|Queen Mother V|Kappy Jr.}}
+----
+
+{{Enemies}}

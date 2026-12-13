@@ -1,0 +1,57 @@
+---
+title: "Hip-Hop Congress"
+source: https://battlecats.miraheze.org/wiki/Hip-Hop_Congress
+last_edited: 2026-12-08T04:13:17Z
+categories: ["Articles needing strategies", "Sub-chapter 136 Stages", "Zero Legends Stages"]
+---
+
+# Hip-Hop Congress
+
+{{StrategyNeeded}}
+{{EnemiesAppearing|The Thrillerz|Jackie Peng|Duche|Those Guys|Zackie Peng|Kappy Jr.|Deathshund|Mini Perfect Cyclone}}
+'''Hip-Hop Congress''' is the fourth stage in [[Boogie Boroughs]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 220
+|enemy castle hp = 2,000,000 HP
+|enemies = {{Magnification|The Thrillerz|240%
+|Jackie Peng|4,800%
+|Duche|1,200%
+|Those Guys|4,800%
+|Zackie Peng|360%
+|Deathshund|180%
+|Mini Perfect Cyclone|240%}}
+|boss = {{Magnification|Kappy Jr.|120%}}
+|treasure = - [[Battle Items#Cat CPU|Cat CPU]] +1 (1%, unlimited)
+|XP = 12,540 XP
+|width = 5,500
+|max enemies = 10
+|star = 1
+|sub-chapter = [[Boogie Boroughs]]
+|prev stage = [[Two-Step Choke]]
+|next stage = [[Shakedown Shuffle]]
+}}
+
+==Battleground==
+*Infinite [[The Thrillerz|Thrillerz]] spawn after 6.67 seconds<sup>200f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.
+*2 [[Jackie Peng]]s spawn after 10 seconds<sup>300f</sup>, delay 6.67~13.33 seconds<sup>200f~400f</sup>.
+*1 [[Duche]] spawns after 13.33 seconds<sup>400f</sup>.
+*30 [[Those Guys]] spawn after 16.67 seconds<sup>500f</sup>, delay 6.67~10 seconds<sup>200f~300f</sup>.
+*When the base reaches 99% HP:
+**1 [[Kappy Jr.]] spawns as the boss.
+**4 [[Zackie Peng]]s spawn, delay 66.67 seconds<sup>2,000f</sup>.
+**1 [[Deathshund]] spawns after 6.67 seconds<sup>200f</sup>.
+**15 [[Those Guys]] spawn after 13.33 seconds<sup>400f</sup>, delay 3.33~6.67 seconds<sup>100f~200f</sup>.
+**5 [[Jackie Peng]]s spawn after 33.33 seconds<sup>1,000f</sup>, delay 33.33~40 seconds<sup>1,000f~1,200f</sup>.
+**1 [[Mini Perfect Cyclone]] spawns after 50 seconds<sup>1,500f</sup>.
+
+==Strategy==
+-
+
+==Reference==
+*https://battlecats-db.com/stage/s34037-04.html
+
+{{LegendStages}}

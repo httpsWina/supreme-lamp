@@ -1,0 +1,58 @@
+---
+title: "Temptation's Tower/Floor 20"
+source: https://battlecats.miraheze.org/wiki/Temptation%27s_Tower/Floor_20
+last_edited: 2026-12-08T17:24:20Z
+categories: ["Temptation's Tower Floors"]
+---
+
+# Temptation's Tower/Floor 20
+
+{{EnemiesAppearing|Kaijin Doge|Madam Peng|Scissoroo|Malizabeth|Mind-Controlled Gold Ranger|H. Nah}}
+'''Floor 20''' is the 20th floor of [[Temptation's Tower]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 200
+|enemy castle hp = 420,000 HP
+|enemies = {{Magnification|Kaijin Doge|3,000%
+|Madam Peng|800%
+|Scissoroo|600%
+|Malizabeth|400%
+|H. Nah|200%}}
+|boss = {{Magnification|Mind-Controlled Gold Ranger|100%}}
+|treasure = - [[Squad Leader Cat (Special Cat)|Squad Leader Cat]] (100%, 1 time)
+|XP = 6,000 XP
+|width = 5,000
+|max enemies = 10
+|star = 1
+|event-chapter = [[Temptation's Tower]]
+|difficulty = ★8
+|prev stage = [[Temptation's Tower/Floor 19|Floor 19]]
+|next stage = [[Temptation's Tower/Floor 21|Floor 21]]
+}}
+
+==Rules==
+{{StageRule|13thAnni}}
+
+==Battleground==
+*5 [[Kaijin Doge]]s spawn after 5.33 seconds<sup>160f</sup>, delay 6.67~13.33 seconds<sup>200f~400f</sup>.
+*1 [[Madam Peng]] spawns after 16.67 seconds<sup>500f</sup>.
+*1 [[Scissoroo]] spawns after 30 seconds<sup>900f</sup>.
+*1 [[Malizabeth]] spawns after 46.67 seconds<sup>1,400f</sup>.
+*When the base reaches 99% HP:
+**1 [[Mind-Controlled Gold Ranger]] spawns as the boss.
+**10 [[Kaijin Doge]]s spawn, delay 10~16.67 seconds<sup>300f~500f</sup>.
+**2 [[Madam Peng]]s spawn, delay 46.67 seconds<sup>1,400f</sup>.
+**1 [[H. Nah]] spawns after 6.67 seconds<sup>200f</sup>.
+**1 [[Scissoroo]] spawns after 30 seconds<sup>900f</sup>.
+**1 [[Malizabeth]] spawns after 56.67 seconds<sup>1,700f</sup>.
+
+==Strategy==
+A challenging stage! Kill Madam Peng and Scissoroo with [[Lizard Cat (Normal Cat)|King Dragon Cats]] and [[Gross Cat (Normal Cat)|Macho Leg Cats]] while stacking [[Goggles Cat (Special Cat)|Green Nyanko Rangers]], [[Ribbon Cat (Special Cat)|Pink Nyanko Rangers]], and [[Fedora Cat (Special Cat)|Blue Nyanko Rangers]]. You'll want [[Yellow Strike (Combo)|Yellow Nyanko Ranger's Cat Combo]] to protect your cats from both Malizabeths and Mind-Controlled Gold Ranger's Wave Attacks. Meatshielding during the boss wave is very difficult with Gold Ranger's constant assault, so your Nyanko Rangers will serve as your primary layer of protection for when [[Tank Cat (Normal Cat)|Eraser Cat]] can't hold the line. You still want to spawn other backline or midranged units like [[Surfer Cat (Super Rare Cat)|Seafarer Cat]] (or just Macho Leg/King Dragon) to deal with the Scissoroos and Madam Pengs. Once [[Giga-Nyan Rex (Uber Rare Cat)|Giga-Nyan Rex]] finally goes off cooldown, you'll have a consistent source of DPS against the two big threats of this stage, so be sure to protect them well using the [[Ototo Corps#Breakerblast|Breakerblast Cannon]]. It doesn't really matter whether Gold Ranger or H-Nah dies first, since the other threat will lose its biggest support.
+
+==Reference==
+*https://battlecats-db.com/stage/s07011-20.html
+
+{{Anniversary}}

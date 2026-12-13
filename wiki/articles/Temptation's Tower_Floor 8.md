@@ -1,0 +1,51 @@
+---
+title: "Temptation's Tower/Floor 8"
+source: https://battlecats.miraheze.org/wiki/Temptation%27s_Tower/Floor_8
+last_edited: 2026-12-08T16:24:25Z
+categories: ["Temptation's Tower Floors"]
+---
+
+# Temptation's Tower/Floor 8
+
+{{EnemiesAppearing|Kaijin Doge|Gabriel|Madam Peng|Shy Boy}}
+'''Floor 8''' is the eighth floor of [[Temptation's Tower]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 80
+|enemy castle hp = 75,000 HP
+|enemies = {{Magnification|Kaijin Doge|400%
+|Gabriel|100%
+|Madam Peng|100%}}
+|boss = {{Magnification|Shy Boy|100%}}
+|treasure = - [[Catamin]] [A] +5 (100%, 1 time)
+|XP = 2,400 XP
+|width = 4,500
+|max enemies = 20
+|star = 1
+|event-chapter = [[Temptation's Tower]]
+|difficulty = ★4
+|prev stage = [[Temptation's Tower/Floor 7|Floor 7]]
+|next stage = [[Temptation's Tower/Floor 9|Floor 9]]
+}}
+
+==Rules==
+{{StageRule|13thAnni}}
+
+==Battleground==
+*12 [[Kaijin Doge]]s spawn, delay 13.33~14.67 seconds<sup>400f~440f</sup>.
+*1 [[Gabriel]] spawns after 4.67 seconds<sup>140f</sup>.
+*1 [[Madam Peng]] spawns after 13.33 seconds<sup>400f</sup>.
+*When the base reaches 99% HP:
+**1 [[Shy Boy]] spawns as the boss.
+**1 [[Gabriel]] spawns after 13.33 seconds<sup>400f</sup>.
+
+==Strategy==
+The Shy Boy is the main threat of this stage. Using [[:Category:Anti-Red Cats|anti-Red]] and [[:Category:Anti-Floating Cats|anti-Floating]] units like [[Fish Cat (Normal Cat)|Whale Cat]], [[Swimmer Cat (Super Rare Cat)|Butterfly Cat]] and [[Hip Hop Cat (Super Rare Cat)|Dancing Flasher Cat]] easily repel him.
+
+==Reference==
+*https://battlecats-db.com/stage/s07011-08.html
+
+{{Anniversary}}

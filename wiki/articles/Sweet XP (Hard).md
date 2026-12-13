@@ -1,0 +1,60 @@
+---
+title: "Sweet XP (Hard)"
+source: https://battlecats.miraheze.org/wiki/Sweet_XP_%28Hard%29
+last_edited: 2026-06-24T19:20:02Z
+categories: ["Daily Stages", "Event Stages", "Guerrilla Stages", "XP Guerrilla Stages"]
+---
+
+# Sweet XP (Hard)
+
+{{EnemiesAppearing|Doge|Snache|Those Guys|Gory|Kang Roo|Shadow Boxer K}}
+'''Sweet XP (Hard)''' is the third stage in [[XP Stage|Weekend Stage/XP Stage]].
+
+{{Stage Info
+|stage name = 
+
+|stage location = 
+|energy = 150
+|catamins = [[Catamin]] [A] x3
+|enemy castle hp = 160,000 HP
+|enemies = {{Magnification|Doge|400%
+|Snache|400%
+|Those Guys|400%
+|Gory|400%
+|Kang Roo|1,200%}}
+|boss = {{Magnification|Shadow Boxer K|100%}}
+|treasure = - 50,000 XP (10%, unlimited)<br>
+- 30,000 XP (27%, unlimited)<br>
+- 20,000 XP (63%, unlimited)
+|XP = 50,000 XP
+|width = 4,000
+|max enemies = 7
+|star = 1
+|event-chapter = [[XP Stage|Weekend Stage/XP Stage]]
+|difficulty = ★4
+|prev stage = [[Sweet XP (Normal)]]
+|next stage = [[Sweet XP (Veteran)]]
+|occurrence = See [[XP Stage]]
+}}
+
+==Battleground==
+*Infinite [[Doge]]s spawn, delay 3~20 seconds<sup>90f~600f</sup>.
+*Infinite [[Snache]]s spawn, delay 3~20 seconds<sup>90f~600f</sup>.
+*Infinite [[Those Guys]] spawn, delay 3~20 seconds<sup>90f~600f</sup>.
+*3 [[Gory|Gories]] spawn, delay 4~13.33 seconds<sup>120f~400f</sup>.
+*When the base reaches 80% HP:
+**1 [[Shadow Boxer K]] spawns as the boss.
+**1 [[Kang Roo]] spawns.
+**1 [[Kang Roo]] spawns.
+
+==Strategy==
+[[Salon Cat (Rare Cat)|Paris Cat]] at Level 20+ can easily knockback the Shadow Boxer K before she can attack.
+
+To easily beat this stage, send out 3 Paris Cats to kill the Gories, then begin saving for [[Bahamut Cat (Special Cat)|Bahamut Cat]]. After the Paris Cats reach 1/2 way across the battlefield, send out Bahamut Cat. When they begin attacking the enemy base, start spamming [[Tank Cat (Normal Cat)|Wall Cats]] and [[Cat (Normal Cat)|Macho Cats]]. Continue spamming meatshields and the occasional Paris to win.
+
+==Reference==
+*https://battlecats-db.com/stage/s01027-03.html
+*https://battlecats-db.com/stage/s01028-03.html
+
+{{Daily}}
+{{Guerrilla}}
