@@ -1,0 +1,119 @@
+# Category: Cats with Freeze ability (115 articles)
+
+Files in wiki/articles/:
+
+- A Gift of Cats (Rare Cat).md
+- Akane Tounji (Uber Rare Cat).md
+- Akira (Uber Rare Cat).md
+- Ancient Egg_ N201 (Special Cat).md
+- Ann & Cat (Special Cat).md
+- Aoshi Shinomori (Uber Rare Cat).md
+- Apple Cat (Super Rare Cat).md
+- Baby Mola (Super Rare Cat).md
+- Balaluga (Uber Rare Cat).md
+- Betrothed Balaluga (Uber Rare Cat).md
+- Bondage Cat (Special Cat).md
+- Cat Machine (Uber Rare Cat).md
+- Celestial Child Luna (Uber Rare Cat).md
+- Coppermine (Uber Rare Cat).md
+- Cornelia (Uber Rare Cat).md
+- Delinquent Cat (Super Rare Cat).md
+- Detective Vigler (Uber Rare Cat).md
+- Doppo Cat (Special Cat).md
+- Easter Neneko (Super Rare Cat).md
+- Elder Mask Doron (Special Cat).md
+- Emilia & Cat (Rare Cat).md
+- Emperor Cat (Legend Rare Cat).md
+- Empress Chronos (Uber Rare Cat).md
+- Eternis the Voyager (Uber Rare Cat).md
+- EVA Unit-08 (Uber Rare Cat).md
+- Evangelist Cat (Uber Rare Cat).md
+- Evil Cat (Rare Cat).md
+- Filibuster Cat X (Special Cat).md
+- Flower Cat (Special Cat).md
+- Frosty Kai (Uber Rare Cat).md
+- Frozen Rose Cat (Uber Rare Cat).md
+- Fuu (Rare Cat).md
+- Gardener Cat (Rare Cat).md
+- God (Special Cat).md
+- Goggles Cat (Special Cat).md
+- Good-Luck Ebisu (Super Rare Cat).md
+- Gude-Cat Machine (Uber Rare Cat).md
+- Hanasaka Cat (Uber Rare Cat).md
+- Hattori Hanzo (Uber Rare Cat).md
+- Healer (Special Cat).md
+- Hearscht (Uber Rare Cat).md
+- Hiroshi Mihara (Rare Cat).md
+- Holy Coppermine (Uber Rare Cat).md
+- Holy Phoenix (Uber Rare Cat).md
+- Homura Akemi (Uber Rare Cat).md
+- Homura Cat (Rare Cat).md
+- Hoop Cat (Rare Cat).md
+- Ice Cat (Uber Rare Cat).md
+- Juliet Cat (Super Rare Cat).md
+- Jungle Gourmet Tomoe (Uber Rare Cat).md
+- Junior God Suruzu (Rare Cat).md
+- Juri (Uber Rare Cat).md
+- Karasu-Tengu Tenten (PC Uber Rare Cat).md
+- Karin Nekozuka (Rare Cat).md
+- Li'l Axe Cat (Special Cat).md
+- Lieutenant Cat (Special Cat).md
+- Lilin (Uber Rare Cat).md
+- Lilith Cat (Uber Rare Cat).md
+- Lone Cat and Kitten (Rare Cat).md
+- Lovestruck Lesser Demon (Uber Rare Cat).md
+- Manager Cat & Clerk Cat (Special Cat).md
+- Marauder Cat (Uber Rare Cat).md
+- MARCO (Rare Cat).md
+- Mass Production EVA (Uber Rare Cat).md
+- Master of Mind Soractes (Special Cat).md
+- Mech Patrol Axel (Uber Rare Cat).md
+- Medusa Cat (Rare Cat).md
+- Michelia (Uber Rare Cat).md
+- Mighty Morta-Loncha (Uber Rare Cat).md
+- Mighty Thermae D-Lux (Uber Rare Cat).md
+- Mimiluga (PC Uber Rare Cat).md
+- Miyamoku Musashi (Special Cat).md
+- Mollyanna Cat (Rare Cat).md
+- Momotaro (Uber Rare Cat).md
+- Music Fest Thundia (Uber Rare Cat).md
+- Nekoluga (Uber Rare Cat).md
+- Ninja Girl Tomoe (Uber Rare Cat).md
+- Norn (Rare Cat).md
+- Nyamusu (Special Cat).md
+- Nyanko Village Cat (Rare Cat).md
+- Oda Nobunaga (Uber Rare Cat).md
+- PIKOTARO (Rare Cat).md
+- PPT48 (Uber Rare Cat).md
+- Pretty Cat (Rare Cat).md
+- Pumpcat (Rare Cat).md
+- Ranma Saotome (Leotard) (Uber Rare Cat).md
+- Redhead Yuki Cat (Rare Cat).md
+- Retsu Kaioh (Uber Rare Cat).md
+- Rider (Uber Rare Cat).md
+- Rider the Cat (Rare Cat).md
+- Ryu Cat (Rare Cat).md
+- Sakura Miku (Uber Rare Cat).md
+- Seabreeze Coppermine (Uber Rare Cat).md
+- Seijuro Hiko (Legend Rare Cat).md
+- Shadow Gao (Uber Rare Cat).md
+- Shaman Cat (Rare Cat).md
+- Snow Miku 2021 (Uber Rare Cat).md
+- Sora & Cat (Special Cat).md
+- Strike Unit R.E.I. (Uber Rare Cat).md
+- Surfer Cat (Super Rare Cat).md
+- Sweet Love Mekako (Uber Rare Cat).md
+- The 10th Angel (Uber Rare Cat).md
+- The Grateful Crane (Uber Rare Cat).md
+- Trixi the Merc (Uber Rare Cat).md
+- True Assassin (Uber Rare Cat).md
+- Valkyrie Cat (Special Cat).md
+- Vega (Uber Rare Cat).md
+- Voli (Uber Rare Cat).md
+- White Butler Vigler (Uber Rare Cat).md
+- White Knight Cyclops (Uber Rare Cat).md
+- Windy (Uber Rare Cat).md
+- Wise Empress Nobel (PC Uber Rare Cat).md
+- Wonder MOMOCO (Legend Rare Cat).md
+- Wrathful Poseidon (Uber Rare Cat).md
+- Yuki Cat (Special Cat).md

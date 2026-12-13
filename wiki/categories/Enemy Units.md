@@ -1,0 +1,803 @@
+# Category: Enemy Units (799 articles)
+
+Files in wiki/articles/:
+
+- 10th and 1_2 Anniversary Birthday Cake.md
+- 10th Anniv. Cake Doge.md
+- 10th Anniversary Dummy (Enemy Base).md
+- 11th Anniv. Doge Cake.md
+- 11th Anniversary Dummy (Enemy Base).md
+- 12th Anniversary Birthday Cake.md
+- 12th Anniversary Dummy (Enemy Base).md
+- 13th Anniv. Doge Cake.md
+- 14th Anniv. Doge Cake.md
+- 4D Cyclops (Enemy).md
+- 4th Anniversary Birthday Cake.md
+- 5th Anniversary Birthday Cake.md
+- 5th Anniversary Dummy (Enemy Base).md
+- 6th Anniversary Birthday Cake.md
+- 6th Anniversary Dummy (Enemy Base).md
+- 7th Anniversary Birthday Cake.md
+- 7th Anniversary Dummy (Enemy Base).md
+- 8th Anniversary Birthday Cake.md
+- 8th Anniversary Dummy (Enemy Base).md
+- 9th Anniversary Birthday Cake.md
+- 9th Anniversary Dummy (Enemy Base).md
+- Ackey.md
+- Akane Tendo (Enemy).md
+- Akaza.md
+- Aku Altar (Enemy Base).md
+- Aku Cyclone.md
+- Aku Doge.md
+- Aku Gory.md
+- Akuma (Enemy).md
+- ALLEN O'NEIL (Enemy).md
+- Alois (Enemy).md
+- Alpacky.md
+- Ancient Magamojoe.md
+- Ange Lackey.md
+- Angel Fanboy.md
+- Angelic Beast Rajakong.md
+- Angelic Gory.md
+- Angelic Sleipnir.md
+- Angelic Slug.md
+- Anji Yukyuzan (Enemy).md
+- Aoshi Shinomori (Enemy).md
+- Archangel Exiel.md
+- Archbaron Face.md
+- Archer (Enemy).md
+- Artillery Dummy (Enemy Base).md
+- Ashura (Enemy).md
+- Assassin Bear.md
+- Aura (Enemy).md
+- Awakened Bahamut Cat (Enemy).md
+- Axoloty.md
+- Ayumi Manbosaki.md
+- B.B.Bunny.md
+- Baa Baa.md
+- Baki Hanma (Enemy).md
+- Bakoo.md
+- Balrog (Enemy).md
+- Bang-Bang.md
+- Bannerman Doge.md
+- Baron Face.md
+- Baron Seal.md
+- Battle Balloon (Enemy).md
+- Battle UFO (Enemy).md
+- Bearkini.md
+- Bears Be Back.md
+- Bears Be Bare.md
+- Beastly Nero (Enemy).md
+- Beefcake Cat (Enemy).md
+- Belial (Enemy).md
+- Berserkory.md
+- Betakkuma (Enemy).md
+- Big Peng Z.md
+- Big Sal.md
+- Birthday Cake.md
+- Black Marmod.md
+- Black Slug.md
+- Black Thunder Rider (Enemy).md
+- Blanka (Enemy).md
+- Blinky Kory.md
+- Boraphim.md
+- Bore Jr.md
+- Bore.md
+- Boulder.md
+- Box Witch and Minions.md
+- Bridal Princess Punt (Enemy).md
+- Brollow.md
+- Bun Bun Black.md
+- Bun Bun Symbiote.md
+- Cadaver Bear.md
+- Cafeteria Cat (Enemy).md
+- Cala Maria.md
+- Calamary.md
+- Call Center Cat (Enemy).md
+- Camelle.md
+- Cammy (Enemy).md
+- Capy.md
+- Car (Enemy Base).md
+- Casaurian Ahirujo.md
+- Casaurian Darkjo.md
+- Castle Guard (Enemy).md
+- Castle Horseman (Enemy).md
+- Cat God.md
+- Cat Kart P (Enemy).md
+- Catclaw Castle (Enemy Base).md
+- Celeboodle.md
+- Celesse (Enemy).md
+- Cerberus Kids.md
+- Cherries (Enemy Base).md
+- Chickful A.md
+- Chief Guard Big Doge.md
+- Chief Peng.md
+- Choco Capsule (Enemy).md
+- Chocolate Cat (Enemy).md
+- Chocolate Doge.md
+- Christmas D.md
+- Chun-Li (Enemy).md
+- Cli-One.md
+- Clown Base (Enemy Base).md
+- Clyde Gory.md
+- Coco (Enemy).md
+- Codename _Red Riding_.md
+- Coffin Zoge.md
+- Commander Bun Bun.md
+- Commander Face.md
+- Commander Hannya.md
+- Commander Nyandam.md
+- Commander Ostromeda.md
+- Condemned Peng.md
+- Confessional Tree (Enemy Base).md
+- Cornelia (Enemy).md
+- Corporal Weyland.md
+- Corrupted Cat Base (Enemy Base).md
+- Corrupted Moneko (Enemy).md
+- Corrupted Valkyrie.md
+- Cosmic Cyclone.md
+- Count Owlbrow.md
+- Countess Koryessa.md
+- Cow Doge.md
+- Crazed Axe Cat (Enemy).md
+- Crazed Bird Cat (Enemy).md
+- Crazed Cat (Enemy).md
+- Crazed Cow Cat (Enemy).md
+- Crazed Fish Cat (Enemy).md
+- Crazed Gross Cat (Enemy).md
+- Crazed Lizard Cat (Enemy).md
+- Crazed Moneko (Enemy).md
+- Crazed Tank Cat (Enemy).md
+- Crazed Titan Cat (Enemy).md
+- Crazed Yuki (Enemy).md
+- Croakley.md
+- Croco.md
+- Crocodylidae Kurocroc.md
+- Croconator.md
+- Cruel Angel Clionel.md
+- Crustaceous Scissorex.md
+- CTO Seal.md
+- Cumulus Gallus.md
+- Cyber Pretty Cat (Enemy).md
+- CyberFace.md
+- Cyberhorn.md
+- Cyclops (Enemy).md
+- Daboo of the Dead.md
+- Dagshund.md
+- Dancer Cat (Enemy).md
+- Dark Cyclone.md
+- Dark Dober.md
+- Dark Emperor Santa.md
+- Dark Lazer (Enemy).md
+- Dark Otter.md
+- Dark Priest Mamon.md
+- Dark Wind.md
+- Darkmadillo.md
+- Dashing Face.md
+- Dead Donny Dash.md
+- Death Angel Z-Onel.md
+- Deathkory.md
+- Deathshund.md
+- Demon Doge.md
+- Demon Gory.md
+- Demon Teacher Bear.md
+- Dessert Witch - Obsession.md
+- Dessert Witch.md
+- Devil Wife.md
+- Dhalsim (Enemy).md
+- Diabrollow.md
+- Director Kurosawah.md
+- Divine Cyclone.md
+- DL Anniv. Doge Cake.md
+- Dober P.D.md
+- Doctor K.O.md
+- Doge Base (Enemy Base).md
+- Doge Dark.md
+- Doge.md
+- Dogenstein.md
+- Dogumaru (Enemy).md
+- Dolphina.md
+- DONALD MORDEN (Enemy).md
+- Doremi.md
+- Dot Hero.md
+- Dragon Doge.md
+- Dragon League Swordsman (Enemy).md
+- Dragon League Witch (Enemy).md
+- Dragon Rider (Enemy).md
+- Dread Bore.md
+- Duche.md
+- Dummy (Enemy Base).md
+- E-564.md
+- E-565.md
+- E-566.md
+- E-567.md
+- E-568.md
+- E-569.md
+- E-644 (Enemy Base).md
+- E. Honda (Enemy).md
+- Easter B.B.Bunny.md
+- Easter Duche.md
+- Easter Egg Cat (Enemy).md
+- Elder Flame Doron.md
+- Elder Sloth.md
+- Elephantidae Papaou.md
+- Elizabeth the LVIth.md
+- Emilia & Doge.md
+- Emperor Warumongar.md
+- Enmu.md
+- Ensanglion the Calamity.md
+- Esoteric Uril (Enemy).md
+- EVA Unit-13 (Enemy).md
+- Everlord Wanwan.md
+- Evil Emperor Cat.md
+- Evil Emperor Nyandam.md
+- Eyes of Forced Unconscious Sleep (Enemy Base).md
+- Fallen Bear.md
+- Festival Sign Girl.md
+- Festive Otter.md
+- Filibuster Obstructa.md
+- Final Boss Giga-God.md
+- Finale Base (Enemy Base).md
+- Firecracker.md
+- Fireworks Gang.md
+- Fireworks Guys (High-Yield).md
+- Fireworks Guys (Low-Yield).md
+- Flame Dragon Rider (Enemy).md
+- Flying Ninja Cat (Enemy).md
+- Formicidaean Ariant.md
+- Freeze Dummy (Enemy Base).md
+- Funghi (Enemy).md
+- Futenyan (Enemy).md
+- Fuu (Enemy).md
+- Gabriel.md
+- Galactic Overseer Nyandam.md
+- Gardeneel Bros.md
+- Gary Gory.md
+- Gato Amigo (Enemy).md
+- Gavel Base (Enemy Base).md
+- Gekirinchi (Enemy).md
+- General GreGory.md
+- Gentleman Bros. (Enemy).md
+- Ghost Baa Baa.md
+- Ghost Doge.md
+- Ghost Snache.md
+- Giant PAC-MAN.md
+- Gigahaniwan.md
+- Gilgamesh (Enemy).md
+- Ginger Snache.md
+- Glowstick Guys.md
+- Goal Plate Base (Enemy Base).md
+- Gobble.md
+- God of War - Odin (Enemy).md
+- Goddess of Abundance - Freya (Enemy).md
+- Gold Hippoe.md
+- Golden Doge.md
+- Golem (Enemy).md
+- Golem Sunfish.md
+- Gorilliam.md
+- Gory Dark.md
+- Gory Groom.md
+- Gory.md
+- Grand Emperor Warumongar.md
+- Grand Mage Mimon.md
+- Great Angel Chibinel.md
+- Great Ape Luza.md
+- Guard Doge.md
+- Guard Emperor Nyandam.md
+- Gude-Doge Machine.md
+- Gudebene Cat (Enemy).md
+- Gudegude à la mode (Enemy).md
+- Gudetama Plate (Enemy).md
+- Guile (Enemy).md
+- Gummy Cat (Enemy).md
+- H. Nah.md
+- Hackey.md
+- Hajime Saito (Enemy).md
+- Haniwanwan.md
+- Hannya.md
+- HAPPI & Maji Cat & Cat (Enemy).md
+- HAPPI (Enemy).md
+- Happy 100 (Enemy).md
+- Happy Birthday Cake.md
+- Hater.md
+- Haterbaa 2.0.md
+- Hatsune Miku (Enemy).md
+- Hatsune Miku XVI (Enemy).md
+- Head Guard Celeboodle.md
+- Head Rococo (Enemy).md
+- Healer (Enemy).md
+- Healer Cat.md
+- Hearscht (Enemy).md
+- Heavenly Herald Papuu.md
+- Heavenly Hippoe.md
+- Heavenly Le'saint.md
+- Heavy Assault C.A.T. (Enemy).md
+- Helmut Krabbe.md
+- Henry.md
+- Heracrist (Enemy).md
+- Hermit Cat (Enemy).md
+- Hermit Peng.md
+- HI-DO (Enemy).md
+- High Countess Koryessa.md
+- High Priest Mamon.md
+- Hikakin (Enemy).md
+- Hikaru Saotome (Enemy).md
+- Hippoe.md
+- Hiroshi Mihara (Enemy).md
+- Hitomi Saionji (Enemy).md
+- Holy Valkyrie Cat (Enemy).md
+- Horse Doge.md
+- Hoshi Grandmarnier (Enemy).md
+- HUGE HERMIT (Enemy).md
+- Hyper Mr. (Enemy).md
+- Hyppoh.md
+- I.M. Phace.md
+- Ice Doge.md
+- Idi_Ne.md
+- Idi_Re.md
+- Idol Mihara & Cat (Enemy).md
+- Iguanidae Ibilujon.md
+- Illyasviel (Enemy).md
+- Imperator Sael.md
+- Inactive Aku Altar (Enemy Base).md
+- Incubator.md
+- Infernal Pegasus Deonil.md
+- Infernal Tyrant Nyandam.md
+- Inky Doge.md
+- Inumusha.md
+- Iron Claw X (Enemy).md
+- Iron Fist Guard Bun Bun.md
+- J.J. Jackrabbit.md
+- J.K. Bun Bun.md
+- Jack Hammer (Enemy).md
+- Jackie Peng.md
+- Jar Base (Enemy Base).md
+- Johnnyleon.md
+- Judgment (Enemy).md
+- Jumbo Jones.md
+- Junior God Brynhildr (Enemy).md
+- Junior God of Light - Valkyrie (Enemy).md
+- Junior God Suruzu (Enemy).md
+- JUPITER KING (Enemy).md
+- Juri (Enemy).md
+- Kabuki Ashura (Enemy).md
+- Kagamine Rin & Len (Enemy).md
+- Kaijin Doge.md
+- Kang Roo.md
+- Kano & Souma (Enemy).md
+- Kaoru Hanayama (Enemy).md
+- Kappy Jr.md
+- Kappy Kawano.md
+- Karin Nekozuka (Enemy).md
+- Katsumi Orochi (Enemy).md
+- Ken (Enemy).md
+- Kenshin Himura (Enemy).md
+- Kerihime (form 1) (Enemy).md
+- Kerihime (form 2) (Enemy).md
+- Kid Tappa.md
+- Killer Axe Cat Base (Enemy Base).md
+- Killer Cat (Enemy).md
+- Killer Cowbird Cat (Enemy).md
+- Killer Gross Cat (Enemy).md
+- Killer Tank Cat (Enemy).md
+- King Doge.md
+- King Wahwah.md
+- King's Mimic.md
+- Kiss and Koi (Enemy).md
+- Kitarou (Enemy).md
+- Kite Cat (Enemy).md
+- Knuckles (Enemy).md
+- Koronium.md
+- Kory.md
+- Kroxo.md
+- Kuromi (Enemy).md
+- Kyuubei.md
+- Lancer (Enemy).md
+- Large Iron Ball.md
+- Large Red Ball.md
+- Large White Ball.md
+- Le'Behemoth.md
+- Le'boin.md
+- Le'Grim.md
+- Le'mammoth.md
+- Le'noir.md
+- Le'Prude.md
+- Le'Solar.md
+- LeMurr.md
+- Li'l Bore.md
+- Li'l Bun Bun.md
+- Li'l Cake Doge.md
+- Li'l Dark Cat (Enemy).md
+- Li'l Doge.md
+- Li'l Eraser Cat (Enemy).md
+- Li'l Flying Cat (Enemy).md
+- Li'l Gau (form 1) (Enemy).md
+- Li'l Gau (form 2) (Enemy).md
+- Li'l Island Cat (Enemy).md
+- Li'l Jamiera Cat (Enemy).md
+- Li'l King Dragon Cat (Enemy).md
+- Li'l Lion Cat (Enemy).md
+- Li'l Macho Legs Cat (Enemy).md
+- Li'l Mohawk Cat (Enemy).md
+- Li'l Nyandam (Enemy).md
+- Li'l Zyclone.md
+- Lione Hippoe.md
+- Log.md
+- Loincloth Cat (Enemy).md
+- Lollycat (Enemy).md
+- Lookout Guard Face.md
+- Lophiiformes Angaburu.md
+- Lord Enma.md
+- Lord Gravey.md
+- Lord of Ruin Jagando.md
+- Loris.md
+- Lost World Yuki (Enemy).md
+- Lowkey.md
+- Lucky Dags.md
+- Lucky Sloth.md
+- Luke (Enemy).md
+- Lutrinae Gokurakko.md
+- M. Bison (Enemy).md
+- M. Ost.md
+- Maawth.md
+- Madam Peng.md
+- Madam the Savannah (Enemy).md
+- Madhead (Enemy).md
+- Maji Cat & Cat Tour Group (Enemy).md
+- Makoto Shishio (Enemy).md
+- Malevolent Dark Cat.md
+- Malevolent Eraser Cat.md
+- Malevolent Flying Cat.md
+- Malevolent Island Cat.md
+- Malevolent Jamiera Cat.md
+- Malevolent King Dragon Cat.md
+- Malevolent Lion Cat.md
+- Malevolent Macho Leg Cat.md
+- Malevolent Mohawk Cat.md
+- Malizabeth.md
+- Manager Cat & Clerk Cat (Enemy).md
+- Manic Dark Cat (Enemy).md
+- Manic Eraser Cat (Enemy).md
+- Manic Flying Cat (Enemy).md
+- Manic Island Cat (Enemy).md
+- Manic Jamiera Cat (Enemy).md
+- Manic King Dragon (Enemy).md
+- Manic Lion Cat (Enemy).md
+- Manic Macho Legs (Enemy).md
+- Manic Mohawk Cat (Enemy).md
+- Marching Kory.md
+- MARCO (Enemy).md
+- Marmod.md
+- Marquis Clionius.md
+- MARS PEOPLE (Enemy).md
+- Masked Grandmaster Cat (Enemy).md
+- Masked Okame.md
+- Mass Production EVA (Enemy).md
+- Master A.md
+- Master Da Xun.md
+- Master Uril (Enemy).md
+- Mecha-Bun (Enemy).md
+- Medama-Oyaji (Enemy).md
+- Medu-san.md
+- Mega Baa Baa.md
+- Mega Cat (Enemy).md
+- Mega Cat EX (Enemy).md
+- Mega-Mooth.md
+- Megurine Luka (Enemy).md
+- Mentori (Enemy).md
+- Merc & Cat.md
+- Mesmerizing Mage Mimon.md
+- Mesocosmocyclone.md
+- Messier.md
+- Metafilibuster (Enemy).md
+- Metal Cyclone.md
+- Metal Doge.md
+- Metal Hippoe.md
+- Metal One Horn.md
+- Metal Snache.md
+- Michelia (Enemy).md
+- Midnite D.md
+- Mighty Gui Zuli.md
+- MikuBear.md
+- MikuDoge.md
+- MikuGory.md
+- Mind-Controlled Gold Ranger.md
+- Mind-Controlled Silver Ranger.md
+- Mini Angel Cyclone.md
+- Mini Perfect Cyclone.md
+- Mini White Cyclone.md
+- Misa Ono & Doge.md
+- Misaki Konno (Enemy).md
+- Miss Haka.md
+- Mistress Celeboodle.md
+- Miz Devil.md
+- Moai Statue (Enemy Base).md
+- Mob Cat (Enemy).md
+- Mobius (Enemy).md
+- Moe Uzumasa & Doge.md
+- Mola King (Enemy).md
+- Monkey King (Enemy).md
+- Mooth.md
+- Mousse (Enemy).md
+- Mr. Angel.md
+- Mr. Mer.md
+- Mr. Mole.md
+- Mr. Puffington.md
+- Ms. Madonna.md
+- Ms. Sign.md
+- Mukyakin (Enemy).md
+- Mysterious Calamity.md
+- Mystery Snowmound.md
+- Mystic Mask Yulala.md
+- Nana & Doge.md
+- Naughty Woody (Enemy Base).md
+- Nazousagi (Enemy).md
+- Nebaaru-kun (Enemy).md
+- Neko Hakase (Enemy).md
+- Neko-Musume (Enemy).md
+- Nekondo SP (Enemy).md
+- Neutralization Type Nimue (Enemy).md
+- Niconico TV (Enemy Base).md
+- Nimoy Bore.md
+- Nimue (Enemy).md
+- Nisetama Army (Enemy).md
+- Nono (Enemy).md
+- Norn (Enemy).md
+- Nuclear Dragon King Berius (PC Enemy).md
+- Nutcracker Witch (Enemy).md
+- Nyalladin (Enemy).md
+- Nyamusu (Enemy).md
+- Nyanko Village Cat (Enemy).md
+- Oldhorn.md
+- Oldstrich.md
+- Olga (Enemy).md
+- Omens.md
+- One Horn.md
+- Origin Base (Enemy Base).md
+- Orthos (Enemy).md
+- Osamu Mikumo & Doge.md
+- Othom.md
+- Otta-smack-u.md
+- Oversleeping Beauty Punt (Enemy).md
+- Ovis (Enemy).md
+- Owlbrow.md
+- Package Doge.md
+- Parasol Base (Enemy Base).md
+- Pastry Cat (Enemy).md
+- Perry Duche.md
+- Pigeon de Sable.md
+- Pigge Back.md
+- Pigge Victorious.md
+- Pigge.md
+- Pikotaro (Enemy).md
+- Pinky Bear.md
+- Pochi (Enemy).md
+- Pokota (Enemy).md
+- Possessed Empress.md
+- Possessed King Doge.md
+- Poultrio.md
+- Pretty Cat (Enemy).md
+- Primeval Cyclone.md
+- Princess Head.md
+- Prisoner Cat (Enemy).md
+- Prof. Owlbrowley.md
+- Prof. Wild Base (Enemy Base).md
+- Professor A.md
+- Project A.md
+- Pterowl Hazuku.md
+- Puffsley's Comet.md
+- Puffzerker.md
+- Pumpkin Doge.md
+- Pure Gold R.Ost.md
+- Queen B.md
+- Queen Mother V.md
+- R.Ost.md
+- Rabbit Doge.md
+- Ragin' Gory.md
+- Raging Bahamut Cat.md
+- Rain D.md
+- Rampage Cats (Enemy).md
+- Ranma Saotome (M) (Enemy).md
+- Rat Doge.md
+- Rathalos (Enemy).md
+- Rathian (Enemy).md
+- Raynard.md
+- Razorback.md
+- Red Cyclone.md
+- Red EnerG.md
+- Red Marmod.md
+- Red Slug.md
+- Red Wind.md
+- Redhead Muscled Yuki Cat (Enemy).md
+- Rei (Enemy).md
+- Relay Base (Enemy Base).md
+- Relic Bun-Bun.md
+- Relic Doge Base (Enemy Base).md
+- Relic Doge.md
+- Ren Katagiri (Enemy).md
+- Retsu Kaioh (Enemy).md
+- Revolutionary Nobunaga.md
+- Ribbo.md
+- Riceball Cat (Enemy).md
+- Rider (Enemy).md
+- Rin Tohsaka (Enemy).md
+- Ritual Cat (Enemy).md
+- Ritual Drum Doge.md
+- Rui.md
+- Ryoga Hibiki (Enemy).md
+- Ryu (Enemy).md
+- Saber (Enemy).md
+- Saber Alter (Enemy).md
+- Sagat (Enemy).md
+- Sage of Life Dr. Nova.md
+- Sage of Logic Newtone.md
+- Sage of Mind Soractes.md
+- Sage of Selection Darvin.md
+- Sairi Nijitani (Enemy).md
+- Saki Matsuga & Doge.md
+- Sakura (Enemy).md
+- Sakura Android (Enemy).md
+- Sakura Miku (Enemy).md
+- Samurai Doggy.md
+- Sanosuke Sagara (Enemy).md
+- Sardine (Enemy).md
+- Satan Claus.md
+- Satanmaria (Enemy).md
+- Sathankhamun VIII.md
+- Scissoroo.md
+- Secret Crush Base (Enemy Base).md
+- Seijuro Hiko (Enemy).md
+- Selena.md
+- Serum (Enemy).md
+- Setsuko (Enemy).md
+- Shachiko.md
+- Shadow (Enemy).md
+- Shadow Boxer K.md
+- Shakurel Doge.md
+- Shakurel Face.md
+- Shakurel Gory.md
+- Shakurel Lion (Enemy).md
+- Shakurel Panda (Enemy).md
+- Shakurel Tiger (Enemy).md
+- Shaman Khan (Enemy).md
+- Shampoo (Enemy).md
+- Shibalien Elite.md
+- Shibalien.md
+- Shin Godzilla.md
+- Sho Ayanokoji (Enemy).md
+- Shouchikubai Shiratori (Enemy).md
+- Shy Boy.md
+- Sinner Snache.md
+- Sir Metal Seal.md
+- Sir Rel.md
+- Sir Seal.md
+- Sister Lione.md
+- Skelecat (Enemy).md
+- Snache Doge.md
+- Snache.md
+- Snow Miku 2021 (Enemy).md
+- Snowball.md
+- Sojiro Seta (Enemy).md
+- SOL DAE ROKKER (Enemy).md
+- Sonic (Enemy).md
+- South Seas Doge.md
+- South Seas Otter.md
+- Spacefish Jones.md
+- Speaker Base (Enemy Base).md
+- Spiritual Yulala (Enemy).md
+- Squid (Enemy).md
+- Squire Rel.md
+- SSS Monkey King (Enemy).md
+- St. Dober.md
+- St. Pigge the 2nd.md
+- Star Peng.md
+- Suidae Piggicus.md
+- Sunfish Jones.md
+- Sunny Celeboodle.md
+- Sunrise Doge.md
+- Super Cosmic Cyclone.md
+- Super Devil (Enemy).md
+- Super Hyppoh.md
+- Super Metal Hippoe.md
+- Super Zeus (Enemy).md
+- Surge Base (Enemy Base).md
+- SV-001 (Enemy).md
+- Swordsman (form 1) (Enemy).md
+- Swordsman (form 2) (Enemy).md
+- Tackey.md
+- Tails (Enemy).md
+- Takuya (Enemy).md
+- Takuya and Lovely Yuki (Enemy).md
+- Talent Orb Castle (Enemy Base).md
+- Tarsiriel.md
+- Tasmanian Giant Crab (Enemy).md
+- Teacher A.md
+- Teacher Bear.md
+- Teacher Bun Bun.md
+- Teacher Cybear.md
+- Techn-Old Hyena.md
+- The 10th Angel (Enemy).md
+- The 4th Angel (Enemy).md
+- The 6th Angel (Enemy).md
+- The 9th Angel (Enemy).md
+- The Cat God.md
+- The Face.md
+- THE FOLIVOREAN.md
+- The Golden Face.md
+- THE METAL SLOTH.md
+- The Perfect Cyclone.md
+- The Red Malice.md
+- The Rose Garden Witch.md
+- THE SLOTH.md
+- The Thrillerz.md
+- Those Guys.md
+- Tiger Doge.md
+- Titi Cat.md
+- Todomeki (Enemy).md
+- Trolly Blogger.md
+- True Assassin (Enemy).md
+- Two Can.md
+- Type 10 (Enemy).md
+- Type 10 (Hometown Self-Defense Force).md
+- Ultima Beast Naala.md
+- Ultimate Bondage Cat (Enemy).md
+- UltraBaaBaa.md
+- Unicycle Cat (Enemy).md
+- Unit-13's False Evolution.md
+- Urs & Fenrir (Enemy).md
+- Ursamajor.md
+- Ururun Wolf (Enemy).md
+- Value Meal Cat (Enemy).md
+- Vega (Enemy).md
+- Vendor El.md
+- Vermilingua Rangmaster.md
+- Vlad de Sable.md
+- Volcano Golem (Enemy).md
+- Voluptuous Peony - Daji (Enemy).md
+- W (form 1).md
+- W (form 2).md
+- W (form 3).md
+- Wafer Cat XL (Enemy).md
+- Wall Doge.md
+- Walpurgisnacht (Enemy).md
+- Wave Dummy (Enemy Base).md
+- Whiskingmeister.md
+- White Cyclone.md
+- White Wind.md
+- Wicked Axe Cat (Enemy).md
+- Wicked Cat (Enemy).md
+- Wicked Face.md
+- Wicked Tank Cat (Enemy).md
+- Wild Doge.md
+- Winged Pigge.md
+- Wise Swordsman (Enemy).md
+- Wondermaria (Enemy).md
+- Wrestling Cat (Enemy).md
+- Wyvern (Enemy).md
+- Xenobeast Bunaglios.md
+- Xmas Pudding Cat (Enemy).md
+- Yakisoba Face.md
+- Yakisoba U.F.O. Cat (Enemy).md
+- Yakuza Vampire (Enemy).md
+- Yoichi (Enemy).md
+- Youcan.md
+- Young Man Mola (Enemy).md
+- Yuki (Enemy).md
+- Yuma Kuga & Doge.md
+- Yurinchi (Enemy).md
+- Zackie Peng.md
+- Zamelle.md
+- Zang Roo.md
+- Zangief (Enemy).md
+- Zapy.md
+- Zero Luza.md
+- Zigge.md
+- Zir Zeal.md
+- Znache.md
+- Zoge.md
+- Zollow.md
+- Zomboe.md
+- Zory.md
+- Zroco.md
+- Zuche.md
+- Zyclone.md

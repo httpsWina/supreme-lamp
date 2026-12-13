@@ -1,0 +1,49 @@
+# Category: Wave Attack Cats (45 articles)
+
+Files in wiki/articles/:
+
+- Akio Yabe (Rare Cat).md
+- Anji Yukyuzan (Uber Rare Cat).md
+- Baby Cat (Uber Rare Cat).md
+- Bean Cats (Special Cat).md
+- Cat Base Mini (Super Rare Cat).md
+- Chicken Cat (Uber Rare Cat).md
+- Crazed Gross Cat (Super Rare Cat).md
+- Crazed Titan Cat (Super Rare Cat).md
+- Detective Vigler (Uber Rare Cat).md
+- Doll Cats (Rare Cat).md
+- Dom Cat (Special Cat).md
+- Eyewaltz (Uber Rare Cat).md
+- First-Love Myrcia (Uber Rare Cat).md
+- Gravi (Uber Rare Cat).md
+- Hell Warden Emma (Uber Rare Cat).md
+- Hermit Cat (Special Cat).md
+- Hina (Super Rare Cat).md
+- Kitaro Cat & Nezumi-Otoko Cat (PC Uber Rare Cat).md
+- Koneko (Uber Rare Cat).md
+- Kubiluga (Uber Rare Cat).md
+- Li'l Fish Cat (Special Cat).md
+- Li'l Valkyrie Dark (Uber Rare Cat).md
+- Lightmother Aset (Uber Rare Cat).md
+- Maeda Keiji (Uber Rare Cat).md
+- Megidora (Uber Rare Cat).md
+- Mighty Kat-A-Pult (Uber Rare Cat).md
+- Mighty Sphinx Korps (Uber Rare Cat).md
+- Myrcia (Uber Rare Cat).md
+- Nekondo (Special Cat).md
+- Saber (Uber Rare Cat).md
+- Shakurel Lion (Special Cat).md
+- Shakurel Panda (Special Cat).md
+- Shakurel Tiger (Special Cat).md
+- Shaman Cat (Rare Cat).md
+- Shinji Cat (Uber Rare Cat).md
+- Shirou Emiya (Uber Rare Cat).md
+- Slime Cat (Rare Cat).md
+- Souma Cat (Rare Cat).md
+- Squad Leader Cat (Special Cat).md
+- The Grateful Crane (Uber Rare Cat).md
+- Type-Monshiro (PC Uber Rare Cat).md
+- Victorious Skanda (Uber Rare Cat).md
+- Weightlifter Cat (Super Rare Cat).md
+- White Butler Vigler (Uber Rare Cat).md
+- Wonder MOMOCO (Legend Rare Cat).md

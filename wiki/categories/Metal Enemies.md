@@ -1,0 +1,45 @@
+# Category: Metal Enemies (41 articles)
+
+Files in wiki/articles/:
+
+- 10th and 1_2 Anniversary Birthday Cake.md
+- 10th Anniv. Cake Doge.md
+- 11th Anniv. Doge Cake.md
+- 12th Anniversary Birthday Cake.md
+- 13th Anniv. Doge Cake.md
+- 14th Anniv. Doge Cake.md
+- 4th Anniversary Birthday Cake.md
+- 5th Anniversary Birthday Cake.md
+- 6th Anniversary Birthday Cake.md
+- 7th Anniversary Birthday Cake.md
+- 8th Anniversary Birthday Cake.md
+- 9th Anniversary Birthday Cake.md
+- Angel Fanboy.md
+- Birthday Cake.md
+- Croconator.md
+- CyberFace.md
+- DL Anniv. Doge Cake.md
+- Finale Base (Enemy Base).md
+- Happy Birthday Cake.md
+- Haterbaa 2.0.md
+- Hiroshi Mihara (Enemy).md
+- King Doge.md
+- Koronium.md
+- Large Iron Ball.md
+- Li'l Cake Doge.md
+- Mega Cat (Enemy).md
+- Mega Cat EX (Enemy).md
+- Metal Cyclone.md
+- Metal Doge.md
+- Metal Hippoe.md
+- Metal One Horn.md
+- Metal Snache.md
+- Package Doge.md
+- Pikotaro (Enemy).md
+- Pure Gold R.Ost.md
+- Sir Metal Seal.md
+- Sunrise Doge.md
+- Super Metal Hippoe.md
+- Teacher Cybear.md
+- THE METAL SLOTH.md
+- Type 10 (Enemy).md

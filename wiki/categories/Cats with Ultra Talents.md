@@ -1,0 +1,42 @@
+# Category: Cats with Ultra Talents (38 articles)
+
+Files in wiki/articles/:
+
+- Akira (Uber Rare Cat).md
+- Anubis the Protector (Uber Rare Cat).md
+- Cat Machine (Uber Rare Cat).md
+- Coppermine (Uber Rare Cat).md
+- Date Masamune (Uber Rare Cat).md
+- Empress Chronos (Uber Rare Cat).md
+- Graveflower Verbena (Uber Rare Cat).md
+- Hades the Punisher (Uber Rare Cat).md
+- Hayabusa (Uber Rare Cat).md
+- Ice Cat (Uber Rare Cat).md
+- Imagawa Yoshimoto (Uber Rare Cat).md
+- Kachi-Kachi (Uber Rare Cat).md
+- Kai (Uber Rare Cat).md
+- Kamukura (Uber Rare Cat).md
+- Kuu (Uber Rare Cat).md
+- Maeda Keiji (Uber Rare Cat).md
+- Marauder Cat (Uber Rare Cat).md
+- Megidora (Uber Rare Cat).md
+- Mekako Saionji (Uber Rare Cat).md
+- Momotaro (Uber Rare Cat).md
+- Nekoluga (Uber Rare Cat).md
+- Nurse Cat (Uber Rare Cat).md
+- Queen Reika (Uber Rare Cat).md
+- Radiant Aphrodite (Uber Rare Cat).md
+- Raiden (Uber Rare Cat).md
+- Sea Maiden Ruri (Uber Rare Cat).md
+- Sharpshooter Saki (Uber Rare Cat).md
+- Shining Amaterasu (Uber Rare Cat).md
+- Sodom (Uber Rare Cat).md
+- Splendid Ganesha (Uber Rare Cat).md
+- Takeda Shingen (Uber Rare Cat).md
+- Thunder God Zeus (Uber Rare Cat).md
+- Trickster Himeyuri (Uber Rare Cat).md
+- Twinstars (Uber Rare Cat).md
+- Urashima Taro (Uber Rare Cat).md
+- Vars (Uber Rare Cat).md
+- Warlock and Pierre (Uber Rare Cat).md
+- Wolfchild Deale (Uber Rare Cat).md

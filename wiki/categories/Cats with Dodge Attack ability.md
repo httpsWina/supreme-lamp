@@ -1,0 +1,54 @@
+# Category: Cats with Dodge Attack ability (50 articles)
+
+Files in wiki/articles/:
+
+- Aer (Uber Rare Cat).md
+- Akane Tounji (Uber Rare Cat).md
+- Amakusa Shiro (Uber Rare Cat).md
+- Asiluga (Uber Rare Cat).md
+- Bebe (Uber Rare Cat).md
+- Benevolent Souma (Uber Rare Cat).md
+- Blinky Cat (Special Cat).md
+- Bondage Cat (Special Cat).md
+- Brainwashed Cat (Super Rare Cat).md
+- Cammy (Uber Rare Cat).md
+- Cat Clan Heroes (Uber Rare Cat).md
+- Cat God the Great (Special Cat).md
+- Catman (Uber Rare Cat).md
+- Eternis the Voyager (Uber Rare Cat).md
+- Firecracker Cat (Special Cat).md
+- First-Love Myrcia (Uber Rare Cat).md
+- Ice Cat (Uber Rare Cat).md
+- Juvens (Uber Rare Cat).md
+- Kaoru Cat (Special Cat).md
+- Li'l Tank Cat (Special Cat).md
+- Luka Cat (Rare Cat).md
+- Marauder Cat (Uber Rare Cat).md
+- Matador Cat (Rare Cat).md
+- Mekako Saionji (Uber Rare Cat).md
+- Mighty Aethur Ltd. (Uber Rare Cat).md
+- Mighty Drednot (Uber Rare Cat).md
+- Miku Cat (Rare Cat).md
+- Mola King (Uber Rare Cat).md
+- Myrcia (Uber Rare Cat).md
+- Neko Len (Rare Cat).md
+- Neko Rin (Rare Cat).md
+- Nekoluga (Uber Rare Cat).md
+- Night Beach Lilin (Uber Rare Cat).md
+- Ninja Cat (Special Cat).md
+- Occultist Cat (Special Cat).md
+- Raiden (Uber Rare Cat).md
+- Ranma Cat (M) (Rare Cat).md
+- Rei Ayanami (Super Rare Cat).md
+- Sardine (Special Cat).md
+- Sea Maiden Ruri (Uber Rare Cat).md
+- Shining Amaterasu (Uber Rare Cat).md
+- Squad Leader Cat (Special Cat).md
+- Suntan Cat (Super Rare Cat).md
+- Tatewaki Kuno (Gi) (Super Rare Cat).md
+- Tekachi (Uber Rare Cat).md
+- The 6th Angel (Uber Rare Cat).md
+- Tin Cat (Rare Cat).md
+- True Assassin (Uber Rare Cat).md
+- Wrathful Poseidon (Uber Rare Cat).md
+- Zangief (Uber Rare Cat).md

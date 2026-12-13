@@ -1,6 +1,6 @@
 # Wiki categories (article count)
 
-To list a category's articles, Grep `"<Category>"` in wiki/articles (it is in each file's `categories:` front matter) with files_with_matches.
+To list a category's articles, read wiki/categories/<Category>.md (same file name rules as articles), or Grep `"<Category>"` in wiki/articles (it is in each file's `categories:` front matter).
 
 1-Slot Combos (27)
 2-Slot Combos (209)

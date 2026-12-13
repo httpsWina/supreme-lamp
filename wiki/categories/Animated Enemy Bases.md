@@ -1,0 +1,41 @@
+# Category: Animated Enemy Bases (37 articles)
+
+Files in wiki/articles/:
+
+- 10th Anniversary Dummy (Enemy Base).md
+- 12th Anniversary Dummy (Enemy Base).md
+- 5th Anniversary Dummy (Enemy Base).md
+- 6th Anniversary Dummy (Enemy Base).md
+- 7th Anniversary Dummy (Enemy Base).md
+- 8th Anniversary Dummy (Enemy Base).md
+- 9th Anniversary Dummy (Enemy Base).md
+- Aku Altar (Enemy Base).md
+- Artillery Dummy (Enemy Base).md
+- Car (Enemy Base).md
+- Catclaw Castle (Enemy Base).md
+- Cherries (Enemy Base).md
+- Clown Base (Enemy Base).md
+- Confessional Tree (Enemy Base).md
+- Corrupted Cat Base (Enemy Base).md
+- Doge Base (Enemy Base).md
+- Dummy (Enemy Base).md
+- E-644 (Enemy Base).md
+- Finale Base (Enemy Base).md
+- Freeze Dummy (Enemy Base).md
+- Gavel Base (Enemy Base).md
+- Goal Plate Base (Enemy Base).md
+- Inactive Aku Altar (Enemy Base).md
+- Jar Base (Enemy Base).md
+- Killer Axe Cat Base (Enemy Base).md
+- Moai Statue (Enemy Base).md
+- Niconico TV (Enemy Base).md
+- Origin Base (Enemy Base).md
+- Parasol Base (Enemy Base).md
+- Prof. Wild Base (Enemy Base).md
+- Relay Base (Enemy Base).md
+- Relic Doge Base (Enemy Base).md
+- Secret Crush Base (Enemy Base).md
+- Speaker Base (Enemy Base).md
+- Surge Base (Enemy Base).md
+- Talent Orb Castle (Enemy Base).md
+- Wave Dummy (Enemy Base).md

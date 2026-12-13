@@ -1,0 +1,81 @@
+# Category: Cats with Knockback Immunity (77 articles)
+
+Files in wiki/articles/:
+
+- Akane Tendo (Uber Rare Cat).md
+- Akane Tounji (Uber Rare Cat).md
+- Ancient Egg_ N112 (Rare Cat).md
+- Ancient Egg_ N204 (Special Cat).md
+- Ancient Egg_ N206 (Special Cat).md
+- Anji Yukyuzan (Uber Rare Cat).md
+- Anubis the Protector (Uber Rare Cat).md
+- Battle God Odin (PC Uber Rare Cat).md
+- Brainwashed Axe Cat (Super Rare Cat).md
+- Brainwashed Titan Cat (Super Rare Cat).md
+- C. Honda (Super Rare Cat).md
+- Cat Machine (Uber Rare Cat).md
+- Catnip Tricky (Special Cat).md
+- Curling Cat (Rare Cat).md
+- Dark Mitama (Uber Rare Cat).md
+- Dotty Cat (Special Cat).md
+- Dynasaurus Cat (Uber Rare Cat).md
+- Elder Mask Doron (Special Cat).md
+- Eternis the Voyager (Uber Rare Cat).md
+- Eyewaltz (Uber Rare Cat).md
+- Figure Skating Cats (Super Rare Cat).md
+- Gacha Cat (Special Cat).md
+- Glass Cat (Rare Cat).md
+- Goddess of Light Sirius (Uber Rare Cat).md
+- Gravi (Uber Rare Cat).md
+- Hades the Punisher (Uber Rare Cat).md
+- Hearscht (Uber Rare Cat).md
+- Hevijak the Wicked (Uber Rare Cat).md
+- High Lord Babel (Legend Rare Cat).md
+- Holy Knight Alibaba (Super Rare Cat).md
+- Honda Tadakatsu (PC Uber Rare Cat).md
+- Iz the Dancer (Uber Rare Cat).md
+- Iz the Dancer of Grief (Uber Rare Cat).md
+- Kagamine Rin & Len (Uber Rare Cat).md
+- Kai (Uber Rare Cat).md
+- Kaoru Hanayama (Uber Rare Cat).md
+- Lasvoss (Uber Rare Cat).md
+- Legeluga (Legend Rare Cat).md
+- Li'l Gau (Rare Cat).md
+- Li'l Valkyrie (Uber Rare Cat).md
+- Lone Cat and Kitten (Rare Cat).md
+- Lone Moon Lunos (Uber Rare Cat).md
+- Lost World Yuki (Uber Rare Cat).md
+- Mamoluga (Uber Rare Cat).md
+- Manager Cat & Clerk Cat (Special Cat).md
+- Marauder Cat (Uber Rare Cat).md
+- Mass Production EVA (Uber Rare Cat).md
+- Megurine Luka (Uber Rare Cat).md
+- Mighty Deth-Troy-R (Uber Rare Cat).md
+- Mighty Drednot (Uber Rare Cat).md
+- Miko Mitama (Uber Rare Cat).md
+- Mummy Sumo (Super Rare Cat).md
+- Nobiluga (Uber Rare Cat).md
+- Osamu Mikumo & Cat (Rare Cat).md
+- Principal Cat (Special Cat).md
+- Raclesa (Uber Rare Cat).md
+- Raiden (Uber Rare Cat).md
+- Rei Ayanami (___) (Super Rare Cat).md
+- Saber the Cat (Special Cat).md
+- Sayaka Miki (Uber Rare Cat).md
+- Sea Serpent Daliasan (Uber Rare Cat).md
+- Shadow Gao (Uber Rare Cat).md
+- Shirou Emiya (Uber Rare Cat).md
+- Sodom (Uber Rare Cat).md
+- Splendid Ganesha (Uber Rare Cat).md
+- Squire Luno (Uber Rare Cat).md
+- Stealth Cat (Special Cat).md
+- Stone Cat (Rare Cat).md
+- Summoner Satoru (Uber Rare Cat).md
+- Sumo Cat (Special Cat).md
+- Super Zeus (Uber Rare Cat).md
+- Tatewaki Kuno (Gi) (Super Rare Cat).md
+- Tin Cat (Rare Cat).md
+- Ukyo Kuonji (GR) (Super Rare Cat).md
+- Wafer Cat (Special Cat).md
+- Warlock and Pierre (Uber Rare Cat).md
+- Zangief (Uber Rare Cat).md

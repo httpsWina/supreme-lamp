@@ -1,0 +1,58 @@
+# Category: Critical Hit Cats (54 articles)
+
+Files in wiki/articles/:
+
+- Agent Staal (Uber Rare Cat).md
+- Aku Researcher (Rare Cat).md
+- Baby Gao (Uber Rare Cat).md
+- Backhoe Cat (Super Rare Cat).md
+- Baki Hanma (Uber Rare Cat).md
+- Cat Clan Heroes (Uber Rare Cat).md
+- Catornado (Super Rare Cat).md
+- Cheerleader Cat (Super Rare Cat).md
+- Chun-Li Cat (Special Cat).md
+- Crazed Fish Cat (Super Rare Cat).md
+- Crazed Moneko (Special Cat).md
+- Crazed Princess Punt (Uber Rare Cat).md
+- Easter Neneko (Super Rare Cat).md
+- Felix the Cat Duke Cat (Special Cat).md
+- Fish Cat (Normal Cat).md
+- Gloomy Neneko (Super Rare Cat).md
+- Graveflower Verbena (Uber Rare Cat).md
+- Hatsuyume Mikan (PC Uber Rare Cat).md
+- Hayabusa (Uber Rare Cat).md
+- Hearscht (Uber Rare Cat).md
+- Imoto (Special Cat).md
+- Jurassic Cat (Rare Cat).md
+- Koneko (Uber Rare Cat).md
+- Kubiluga (Uber Rare Cat).md
+- Kyosaka Nanaho (Legend Rare Cat).md
+- Li'l Cat (Special Cat).md
+- Li'l Fish Cat (Special Cat).md
+- Li'l Prisoner Cat (Special Cat).md
+- Li'l Sakura (Special Cat).md
+- Marauder Cat (Uber Rare Cat).md
+- Medama-Oyaji (Special Cat).md
+- Mer-Cat (Rare Cat).md
+- Merc (Special Cat).md
+- Million-Dollar Cat (Special Cat).md
+- Mimiluga (PC Uber Rare Cat).md
+- Moneko (Special Cat).md
+- Neko Hakase (Special Cat).md
+- Neneko (Super Rare Cat).md
+- Pochi (Special Cat).md
+- Rei Uzumasa & Cat (Special Cat).md
+- Rope Jump Cat (Rare Cat).md
+- Ryoga Hibiki (Pig) (Uber Rare Cat).md
+- Sakura Sonic (Uber Rare Cat).md
+- Sakura the Cat (Rare Cat).md
+- Shakurel Lion (Special Cat).md
+- Shinobu Kocho (Uber Rare Cat).md
+- Space Cat (Rare Cat).md
+- Sunny Neneko (Super Rare Cat).md
+- Tecoluga (Uber Rare Cat).md
+- Ukyo Kuonji (GR) (Super Rare Cat).md
+- Valentine's Neneko (Super Rare Cat).md
+- Vega (Uber Rare Cat).md
+- Volley Cat (Rare Cat).md
+- Years-End Neneko (Super Rare Cat).md

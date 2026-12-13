@@ -1,0 +1,42 @@
+# Category: Cats evolving using Epic Catfruit Seeds (38 articles)
+
+Files in wiki/articles/:
+
+- Amakusa Shiro (Uber Rare Cat).md
+- Anubis the Protector (Uber Rare Cat).md
+- Backhoe Cat (Super Rare Cat).md
+- Blooming Kamukura (Uber Rare Cat).md
+- Cat Clan Heroes (Uber Rare Cat).md
+- Cutter Cat (Super Rare Cat).md
+- Driller Cat (Super Rare Cat).md
+- Empress Chronos (Uber Rare Cat).md
+- EVA Unit-01 (Uber Rare Cat).md
+- Furiluga (Uber Rare Cat).md
+- Hades the Punisher (Uber Rare Cat).md
+- Hevijak the Wicked (Uber Rare Cat).md
+- Kenshin Himura (Uber Rare Cat).md
+- Lasvoss (Uber Rare Cat).md
+- Lightmother Aset (Uber Rare Cat).md
+- Lilin (Uber Rare Cat).md
+- Lucifer the Fallen (Uber Rare Cat).md
+- Matador Cat (Rare Cat).md
+- Mighty Deth-Troy-R (Uber Rare Cat).md
+- Miter Saw Cat (Super Rare Cat).md
+- Moneko (Special Cat).md
+- Narita Kaihime (Uber Rare Cat).md
+- Piledriver Cat (Super Rare Cat).md
+- Radiant Aphrodite (Uber Rare Cat).md
+- Sakura Sonic (Uber Rare Cat).md
+- Sharpshooter Saki (Uber Rare Cat).md
+- Shining Amaterasu (Uber Rare Cat).md
+- Shitakiri Sparrow (Uber Rare Cat).md
+- Splendid Ganesha (Uber Rare Cat).md
+- Squirtgun Saki (Uber Rare Cat).md
+- Summoner Satoru (Uber Rare Cat).md
+- Sweet Love Mekako (Uber Rare Cat).md
+- Thunder God Zeus (Uber Rare Cat).md
+- Thunder Jack (Uber Rare Cat).md
+- White Knight Cyclops (Uber Rare Cat).md
+- Wrathful Poseidon (Uber Rare Cat).md
+- Yamii (Uber Rare Cat).md
+- Years-End Neneko (Super Rare Cat).md

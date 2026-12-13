@@ -1,0 +1,71 @@
+# Category: Enigma Stages (67 articles)
+
+Files in wiki/articles/:
+
+- 10 Meters Deep (Deadly).md
+- A Month's Training (Deadly).md
+- A Year's Training (Deadly).md
+- Afternoon Bug Hunt.md
+- An Hour's Training (Insane).md
+- Beastly Roost (Deadly).md
+- Blue Crystal Desert.md
+- Blue Stone Desert II.md
+- Blue Stone Desert III.md
+- Blue Stone Desert IV.md
+- Cradle Shrine (Deadly)_Aku.md
+- Cradle Shrine (Deadly)_Alien.md
+- Cradle Shrine (Deadly)_Angel.md
+- Cradle Shrine (Deadly)_Dark.md
+- Cradle Shrine (Deadly)_Floating.md
+- Cradle Shrine (Deadly)_Metal.md
+- Cradle Shrine (Deadly)_Red.md
+- Cradle Shrine (Deadly)_Relic.md
+- Cradle Shrine (Deadly)_Zombie.md
+- Evening Bug Hunt.md
+- Frontier Shrine (Merciless)_Aku.md
+- Frontier Shrine (Merciless)_Alien.md
+- Frontier Shrine (Merciless)_Angel.md
+- Frontier Shrine (Merciless)_Dark.md
+- Frontier Shrine (Merciless)_Floating.md
+- Frontier Shrine (Merciless)_Metal.md
+- Frontier Shrine (Merciless)_Red.md
+- Frontier Shrine (Merciless)_Relic.md
+- Frontier Shrine (Merciless)_Zombie.md
+- Green Crystal Desert.md
+- Green Stone Desert II.md
+- Green Stone Desert III.md
+- Green Stone Desert IV.md
+- Hunter's Map I.md
+- Hunter's Map II.md
+- Hunter's Map III.md
+- Hunter's Map IV.md
+- Lake of Lava (Insane).md
+- Light, Shadow and Air.md
+- Midnight Bug Hunt.md
+- Monster's Nest (Deadly).md
+- Moonborn Lifeform.md
+- Purple Crystal Forest.md
+- Purple Stone Forest I.md
+- Purple Stone Forest II.md
+- Purple Stone Forest III.md
+- Purple Stone Forest IV.md
+- Red Crystal Forest.md
+- Red Stone Forest I.md
+- Red Stone Forest II.md
+- Red Stone Forest III.md
+- Red Stone Forest IV.md
+- Red, White and Beast.md
+- Summit Shrine (Merciless)_Aku.md
+- Summit Shrine (Merciless)_Alien.md
+- Summit Shrine (Merciless)_Angel.md
+- Summit Shrine (Merciless)_Dark.md
+- Summit Shrine (Merciless)_Floating.md
+- Summit Shrine (Merciless)_Metal.md
+- Summit Shrine (Merciless)_Red.md
+- Summit Shrine (Merciless)_Relic.md
+- Summit Shrine (Merciless)_Zombie.md
+- The Precipice (Insane).md
+- Trench Warfare (Insane).md
+- Yellow Crystal Volcano.md
+- Yellow Stone Volcano III.md
+- Yellow Stone Volcano IV.md

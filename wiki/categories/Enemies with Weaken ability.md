@@ -1,0 +1,54 @@
+# Category: Enemies with Weaken ability (50 articles)
+
+Files in wiki/articles/:
+
+- Archangel Exiel.md
+- Baron Seal.md
+- Bears Be Back.md
+- Calamary.md
+- Cli-One.md
+- Coco (Enemy).md
+- Cosmic Cyclone.md
+- Crocodylidae Kurocroc.md
+- Dark Dober.md
+- Dhalsim (Enemy).md
+- Elder Flame Doron.md
+- Ensanglion the Calamity.md
+- Gigahaniwan.md
+- Great Angel Chibinel.md
+- Guard Emperor Nyandam.md
+- Haniwanwan.md
+- Hannya.md
+- Hatsune Miku (Enemy).md
+- Head Guard Celeboodle.md
+- Jack Hammer (Enemy).md
+- LeMurr.md
+- Lost World Yuki (Enemy).md
+- Maji Cat & Cat Tour Group (Enemy).md
+- Medama-Oyaji (Enemy).md
+- Mesmerizing Mage Mimon.md
+- Mini Perfect Cyclone.md
+- Miz Devil.md
+- Mousse (Enemy).md
+- Mr. Angel.md
+- Mysterious Calamity.md
+- Nutcracker Witch (Enemy).md
+- Prof. Wild Base (Enemy Base).md
+- Puffzerker.md
+- Rathian (Enemy).md
+- Red Marmod.md
+- Red Wind.md
+- Sairi Nijitani (Enemy).md
+- Saki Matsuga & Doge.md
+- Shakurel Tiger (Enemy).md
+- Sister Lione.md
+- Sojiro Seta (Enemy).md
+- Super Zeus (Enemy).md
+- Tails (Enemy).md
+- The 9th Angel (Enemy).md
+- True Assassin (Enemy).md
+- Unit-13's False Evolution.md
+- Urs & Fenrir (Enemy).md
+- Vendor El.md
+- Winged Pigge.md
+- Zroco.md

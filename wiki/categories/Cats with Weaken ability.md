@@ -1,0 +1,117 @@
+# Category: Cats with Weaken ability (113 articles)
+
+Files in wiki/articles/:
+
+- Aer (Uber Rare Cat).md
+- Ancient Egg_ N104 (Rare Cat).md
+- Ancient Egg_ N108 (Super Rare Cat).md
+- Ancient Egg_ N202 (Special Cat).md
+- Ancient Egg_ N204 (Special Cat).md
+- Ancient Egg_ N207 (Special Cat).md
+- Baby Mola (Super Rare Cat).md
+- Balaluga (Uber Rare Cat).md
+- Bebe (Uber Rare Cat).md
+- Benevolent Souma (Uber Rare Cat).md
+- Bird Cat (Normal Cat).md
+- Bishop Cat (Rare Cat).md
+- Bodhisattva Cat (Super Rare Cat).md
+- Bora (Uber Rare Cat).md
+- Cake Machine (Uber Rare Cat).md
+- Calette (Uber Rare Cat).md
+- Cat Clan Heroes (Uber Rare Cat).md
+- Cat God the Great (Special Cat).md
+- Cats in a Box (Special Cat).md
+- Chronos the Bride (Uber Rare Cat).md
+- Coco (Rare Cat).md
+- Dark Mitama (Uber Rare Cat).md
+- Dhalsim (Uber Rare Cat).md
+- Driller Cat (Super Rare Cat).md
+- Drumcorps Cat (Rare Cat).md
+- Easter Neneko (Super Rare Cat).md
+- Elder Beast Naala (Special Cat).md
+- Emperor Cat (Legend Rare Cat).md
+- EVA Unit-08 (Uber Rare Cat).md
+- Felyne (Special Cat).md
+- Figure Skating Cats (Super Rare Cat).md
+- Freshman Cat Jobs (Super Rare Cat).md
+- Ganglion (Uber Rare Cat).md
+- Good-Luck Ebisu (Super Rare Cat).md
+- Guile (Uber Rare Cat).md
+- Hades the Punisher (Uber Rare Cat).md
+- Hatsune Miku (Uber Rare Cat).md
+- Hell Warden Emma (Uber Rare Cat).md
+- Imagawa Yoshimoto (Uber Rare Cat).md
+- Issun Boushi (PC Uber Rare Cat).md
+- Jack Hammer (Uber Rare Cat).md
+- Kachi-Kachi (Uber Rare Cat).md
+- Kaoru Cat (Special Cat).md
+- Kotatsu Cat (Super Rare Cat).md
+- Kotomine & Gilgamesh Cats (Super Rare Cat).md
+- Kuu (Uber Rare Cat).md
+- Kyoko Cat (Rare Cat).md
+- Kyoko Sakura (Uber Rare Cat).md
+- Li'l Homura (Special Cat).md
+- Li'l Kaoru (Super Rare Cat).md
+- Lovestruck Lesser Demon (Uber Rare Cat).md
+- Lumina (Legend Rare Cat).md
+- Madhead (Rare Cat).md
+- Maji Cat & Cat Tour Group (Rare Cat).md
+- Mamoluga (Uber Rare Cat).md
+- MARS PEOPLE (Rare Cat).md
+- Master of Selection Darvin (Special Cat).md
+- Mech Patrol Axel (Uber Rare Cat).md
+- Medama-Oyaji (Special Cat).md
+- Mekako Saionji (Uber Rare Cat).md
+- Mighty Kat-A-Pult (Uber Rare Cat).md
+- Mighty Sphinx Korps (Uber Rare Cat).md
+- Mightycat (Rare Cat).md
+- Mimiluga (PC Uber Rare Cat).md
+- Misa Ono & Cat (Rare Cat).md
+- Momotaro (Uber Rare Cat).md
+- Nakamura Kanae (Special Cat).md
+- Narita Kaihime (Uber Rare Cat).md
+- Natsu Mikan (PC Uber Rare Cat).md
+- Netherworld Nymph Lunacia (Uber Rare Cat).md
+- Onmyoji Cat (Rare Cat).md
+- Otaku Geek Cat (Super Rare Cat).md
+- Pegasa (Uber Rare Cat).md
+- Pied Piper Cat (Rare Cat).md
+- Princess Cat (Uber Rare Cat).md
+- Prisoner Girl Cat (Special Cat).md
+- Psychocat (Rare Cat).md
+- Rathian (Special Cat).md
+- Red Riding Mina (Special Cat).md
+- Rei Ayanami (___) (Super Rare Cat).md
+- Rei Ayanami (Super Rare Cat).md
+- Ribbon Cat (Special Cat).md
+- Ritsuko Akagi (Super Rare Cat).md
+- Rosary Angel (Special Cat).md
+- Ryuichi (Uber Rare Cat).md
+- Sairi Nijitani (Rare Cat).md
+- Saki Matsuga & Cat (Rare Cat).md
+- Sakura Matou (Uber Rare Cat).md
+- Sakura Sonic (Uber Rare Cat).md
+- Samurai Cat (Special Cat).md
+- Sea Maiden Ruri (Uber Rare Cat).md
+- Seaside Pegasa (Uber Rare Cat).md
+- Shinobu Kocho (Uber Rare Cat).md
+- Skirt Cat (Special Cat).md
+- Sodom (Uber Rare Cat).md
+- Sojiro Seta (Uber Rare Cat).md
+- Spectral Goth Vega (Uber Rare Cat).md
+- Super Devil (Uber Rare Cat).md
+- Super Zeus (Uber Rare Cat).md
+- Sushi Cat (Super Rare Cat).md
+- Tails (Uber Rare Cat).md
+- Tatewaki Kuno (Gi) (Super Rare Cat).md
+- The 9th Angel (Uber Rare Cat).md
+- The White Rabbit (Uber Rare Cat).md
+- True Assassin (Uber Rare Cat).md
+- Ukyo Kuonji (GR) (Super Rare Cat).md
+- Urs & Fenrir (Special Cat).md
+- Victorious Skanda (Uber Rare Cat).md
+- Wushu Cat (Rare Cat).md
+- Wyvern (Uber Rare Cat).md
+- Yamaoka Minori (Special Cat).md
+- Yamii (Uber Rare Cat).md
+- Zombie Cat (Special Cat).md

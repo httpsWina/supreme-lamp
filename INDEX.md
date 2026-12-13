@@ -10,15 +10,16 @@ Offline copy of The Battle Cats Wiki (battlecats.miraheze.org, fetched 2026-12-1
 | What a cat is good for | `wiki/articles/<Cat> (<Rarity> Cat).md` `==Strategy/Usage==` |
 | An enemy's stats / where it appears | `wiki/articles/<Enemy>.md` (`{{Enemy Stats}}`), `<Enemy>_Encounters.md` |
 | A stage: enemies, magnifications, rewards, spawns, strategy | `wiki/articles/<Stage>.md` (main chapters: `<Stage> (<Chapter>).md`) |
-| Any name you can't find | Grep `wiki/ALIASES.md` (evolved forms, nicknames, `Gamatoto`, `NP`, `Knockback`...) |
-| All cats/enemies/stages in a group | Grep `"<Category>"` in `wiki/articles` (names: `wiki/CATEGORIES.md`) |
-| Progression, what to do next | `sites/bc-guides/progress-outline.md`, `eoc.md`, `itf.md`, `cotc.md`; `guides/` beginner guide |
+| Any name you can't find | `wiki/aliases/<first letter>.md`, or Grep `wiki/ALIASES.md` (evolved forms, nicknames, `NP`...) |
+| All cats/enemies/stages in a group | `wiki/categories/<Category>.md` (names: `wiki/CATEGORIES.md`) |
+| Advice: progression, what to upgrade, how to beat X, mechanics | **`TOPICS.md`** (question -> guide file and section) |
+| Progression, what to do next | `sites/bc-guides/progress-outline.md`, `itf.md`, `cotc.md`; `sites/guides/` beginner guide |
 | Advent bosses | `sites/bc-guides/advents_<boss>.md` |
-| TF / talent / orb / catseye priorities | `sites/bc-guides/true-form-priority.md`, `talent-priority.md`, `talent-orbs.md`; `guides/*true-form-guide.md`; `sites/reddit/` |
-| Mechanics (attacks, levelling, Gamatoto, combos, cannons, waves, surges) | `sites/bc-guides/<topic>.md`, `guides/`, wiki hub pages below |
+| TF / talent / orb / catseye priorities | `sites/bc-guides/true-form-priority.md`, `talent-priority.md`, `talent-orbs.md`; `sites/guides/*true-form-guide.md`; `sites/reddit/` |
+| Mechanics (attacks, levelling, Gamatoto, combos, cannons, waves, surges) | `sites/bc-guides/<topic>.md`, `sites/guides/`, wiki hub pages below |
 | XP cost to level a cat | `sites/thanksfeanor/xpcurves/xpcurves.md` -> `xpcurves/<curve>.md` |
 | Slang, abbreviations | `sites/bc-guides/terminology.md` (glossary), `wiki/ALIASES.md` |
-| Cat food, tickets, seed tracking, exploits | `sites/reddit/`, `guides/Seed-Track-Guide.md`, `guides/BC-Exploits-Guide.md` |
+| Cat food, tickets, seed tracking, exploits | `sites/reddit/`, `sites/guides/Seed-Track-Guide.md`, `sites/guides/BC-Exploits-Guide.md` |
 
 File names = page titles, with `/` `:` `*` `?` `"` `<` `>` `|` replaced by `_` (`Doge/Encounters` -> `Doge_Encounters.md`).
 
@@ -47,11 +48,9 @@ Full list: `wiki/CATEGORIES.md`.
 - `aku-realms.md`: Aku Realms
 - `almost-everything-about-attacks.md`: Almost Everything about Attacks
 - `attack-timings.md`: Attack Timings
-- `behemoth-culling.md`: Behemoth Culling Stages
 - `cannons.md`: Cannons, Styles, and Foundations
 - `catcombos.md`: CatCombos
 - `cotc.md`: Cats of the Cosmos + Mid SoL guide
-- `eoc.md`: Empire of Cats
 - `gamatoto-mechanics.md`: Gamatoto Mechanics
 - `itf.md`: ItF + Early SoL guide
 - `legend-quest.md`: Legend Quest
@@ -67,7 +66,7 @@ Full list: `wiki/CATEGORIES.md`.
 - `unlockables_li_l_<name>.md` (9): Li’l Dark, Li’l Eraser, Li’l Flying, Li’l Island, Li'l Jamiera, Li’l King Dragon, Li’l Lion, Li’l Macho Legs, Li’l Mohawk
 - `unlockables_manic_<name>.md` (9): Manic Dark, Manic Eraser, Manic Flying, Manic Island, Manic Jamiera, Manic King Dragon, Manic Lion, Manic Macho Legs, Manic Mohawk
 
-### `guides/`: r/battlecats guide collection: YouTube transcripts, imgur charts, Google Docs
+### `sites/guides/`: r/battlecats guide collection: YouTube transcripts, imgur charts, Google Docs
 
 - `Aku-Fruit-true-form-guide.md`: Aku Fruit true form guide (imgur-album)
 - `BC-Exploits-Guide.md`: BC Exploits Guide (google-doc)

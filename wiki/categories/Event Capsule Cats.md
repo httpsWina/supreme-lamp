@@ -1,0 +1,59 @@
+# Category: Event Capsule Cats (55 articles)
+
+Files in wiki/articles/:
+
+- Ancient Egg_ N201 (Special Cat).md
+- Ancient Egg_ N202 (Special Cat).md
+- Ancient Egg_ N203 (Special Cat).md
+- Ancient Egg_ N204 (Special Cat).md
+- Ancient Egg_ N205 (Special Cat).md
+- Ancient Egg_ N206 (Special Cat).md
+- Ancient Egg_ N207 (Special Cat).md
+- Baki Cat (Special Cat).md
+- Baozi Cat (Special Cat).md
+- Blinky Cat (Special Cat).md
+- Blue Shinobi (Special Cat).md
+- Burgle Boss Cat (Retired) (Special Cat).md
+- Cat Devil (Special Cat).md
+- Cat Giraffe Modoki (Special Cat).md
+- Catburger (Special Cat).md
+- Catnip Dragon (Special Cat).md
+- Catnip Tricky (Special Cat).md
+- Chalkboard Eraser Cat (Special Cat).md
+- Class Rep Cat (Special Cat).md
+- Coin Cat (Special Cat).md
+- Consultant Cat (Special Cat).md
+- Doppo Cat (Special Cat).md
+- Farmer Cat (Special Cat).md
+- Firecracker Cat (Special Cat).md
+- Heavenly Jack (Special Cat).md
+- Inky Cat (Special Cat).md
+- Kabuto Cat (Special Cat).md
+- Kaioh Cat (Special Cat).md
+- Kirin Cat (Special Cat).md
+- Kuromi (Special Cat).md
+- Kuwagata Cat (Special Cat).md
+- Lieutenant Cat (Special Cat).md
+- Lizard Cat (Normal Cat).md
+- Maneki Cat (Special Cat).md
+- Medal King (Special Cat).md
+- Meditation Cat (Special Cat).md
+- Million-Dollar Cat (Special Cat).md
+- Mr. Ninja (Special Cat).md
+- Nebaaru-kun (Special Cat).md
+- Nekonosuke (Special Cat).md
+- Nyamusu (Special Cat).md
+- Occultist Cat (Special Cat).md
+- Pochi (Special Cat).md
+- Rathalos (Special Cat).md
+- Rathian (Special Cat).md
+- Rosary Angel (Special Cat).md
+- Sardine (Special Cat).md
+- Secret Crush Cat (Special Cat).md
+- Setsuko (Special Cat).md
+- Sheria - Kirin (Special Cat).md
+- Squid (Special Cat).md
+- Tasmanian Giant Crab (Special Cat).md
+- Tomboy Lion Cat (Special Cat).md
+- Undead Cat (Special Cat).md
+- Wakamiko Cat (Special Cat).md

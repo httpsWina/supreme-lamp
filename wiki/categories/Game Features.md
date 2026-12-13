@@ -1,0 +1,108 @@
+# Category: Game Features (104 articles)
+
+Files in wiki/articles/:
+
+- Abyssal Stage.md
+- April Fools' Jokes.md
+- Attack Timings.md
+- Backgrounds.md
+- Barrier.md
+- Base Barrier.md
+- Battle Cats Officers' Club.md
+- Battle Items.md
+- Battle.md
+- Behemoth Culling.md
+- Cat Base Menu.md
+- Cat Base.md
+- Cat Beacon.md
+- Cat Cannon.md
+- Cat Capsule.md
+- Cat Combo Order.md
+- Cat Combo.md
+- Cat Energy.md
+- Cat Food.md
+- Cat Guide.md
+- Cat Release Order.md
+- Cat Scratcher.md
+- Cat Shrine.md
+- Cat Units.md
+- Catamin.md
+- Catclaw Championships.md
+- Catclaw Dojo.md
+- Catfruit.md
+- Catnip Challenges.md
+- Cats of the Cosmos.md
+- Catseye.md
+- Collaboration Events.md
+- Continuation Stage.md
+- Critical Hit.md
+- Daily Bonus.md
+- Empire of Cats.md
+- Empress' Research.md
+- Enemy Bases.md
+- Enemy Guide.md
+- Enemy Release Order.md
+- Enemy Units.md
+- Enigma Stages.md
+- Event Release Order.md
+- Explosion.md
+- Gamatoto Expedition.md
+- Game Chapters.md
+- Glitches.md
+- Higher Score.md
+- Hitbox.md
+- Into the Future.md
+- Intro Cutscene.md
+- Invasion Stage.md
+- Invite Friends to get Moneko.md
+- Leadership.md
+- Legend Stages.md
+- Level-up.md
+- Main Chapters Levels.md
+- Main Menu.md
+- Maps.md
+- Meow Medals.md
+- Minna de Nyanko Daisensou_PostPet Collaboration Event.md
+- Music.md
+- No Continues.md
+- Ototo Corps.md
+- Ototo Corps_Base Upgrade Materials.md
+- Ototo Corps_Item Drop Rates.md
+- Ranking Dojo.md
+- Recovery Mode.md
+- Regional Differences.md
+- Restriction Stage.md
+- Serial Codes.md
+- Shield.md
+- Special Abilities.md
+- Special Events.md
+- Splash Text.md
+- Stage Difficulties.md
+- Stage Rewards.md
+- Store.md
+- Surge Attack.md
+- Talent Orbs.md
+- Talents.md
+- The Aku Realms.md
+- The Battle Cats POP!_Names.md
+- The Battle Cats Unite! Name_Description Differences.md
+- The Battle Cats Unite!_Patch 1.0.3 Update.md
+- The Battle Cats Unite!_Update History.md
+- The Battle Cats Unite!_Version Differences.md
+- The Battle Cats Unite!_Versus Mode.md
+- Timed Score Reward.md
+- Treasure Festival.md
+- Treasure.md
+- True Form.md
+- Ultra Form.md
+- Unimplemented Features.md
+- Unimplemented Features_Mobile.md
+- Unimplemented Features_Nintendo Switch.md
+- Unimplemented Features_PC Browser.md
+- Upgrade Menu.md
+- User Rank.md
+- Wave Attack.md
+- Wildcat Slots.md
+- Worker Cat.md
+- XP Function.md
+- Zombie Outbreaks.md

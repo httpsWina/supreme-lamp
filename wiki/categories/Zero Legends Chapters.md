@@ -1,0 +1,42 @@
+# Category: Zero Legends Chapters (38 articles)
+
+Files in wiki/articles/:
+
+- A Journey of Moments.md
+- Artisan's Sanctum.md
+- Bento Region.md
+- Boogie Boroughs.md
+- Booklet Islands.md
+- Candy Paradise.md
+- Cats Cradle Basin.md
+- Cats of a Common Sea.md
+- Cruise Ship Panic.md
+- Demon of Deciliter Bay.md
+- Eden of Evolution.md
+- En Garde Shrine.md
+- Forest Playground.md
+- Forgotten Republic.md
+- Garden of Wilted Thoughts.md
+- Haute Horror.md
+- Konjac Valley.md
+- Muscle Empire.md
+- New Horizon.md
+- New World Ehen.md
+- Newtown Trench.md
+- Noodle Nirvana.md
+- Patisserie Parklands.md
+- Phantasmagoria.md
+- Resort De La Cospa.md
+- Restricted Area.md
+- Reverse Royal Grave.md
+- Secluded Cavy Island.md
+- Six Flans.md
+- Sleeping Chasm.md
+- Stratospheric Pathway.md
+- The Edge of Spacetime.md
+- The Ururuvu Journals.md
+- Truth in Extremes.md
+- Truth's Devouring Maw.md
+- Vainglorious Venture.md
+- Yandere Chemistry.md
+- Zero Field.md

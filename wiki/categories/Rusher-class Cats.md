@@ -1,0 +1,85 @@
+# Category: Rusher-class Cats (81 articles)
+
+Files in wiki/articles/:
+
+- A Gift of Cats (Rare Cat).md
+- Aku Researcher (Rare Cat).md
+- Akuma Giraffe (Rare Cat).md
+- Ancient Egg_ N004 (Special Cat).md
+- Ancient Egg_ N101 (Rare Cat).md
+- Ancient Egg_ N112 (Rare Cat).md
+- Bahamut Cat (Special Cat).md
+- Barista Cat (Special Cat).md
+- Blanka (Uber Rare Cat).md
+- Brainwashed Cow Cat (Super Rare Cat).md
+- Bun Bun Monger Prototype (PC Special Cat).md
+- Capsule Cat (Special Cat).md
+- Cat Giraffe Modoki (Special Cat).md
+- Cat Princess (Special Cat).md
+- Cats in a Box (Special Cat).md
+- Choco Capsule (Special Cat).md
+- Chun-Li (Uber Rare Cat).md
+- Clockwork Cat (Rare Cat).md
+- Count Yukimura (Uber Rare Cat).md
+- Cow Cat (Normal Cat).md
+- Cow Princess (Rare Cat).md
+- Crazed Cow Cat (Super Rare Cat).md
+- Curling Cat (Rare Cat).md
+- Cutter Cat (Super Rare Cat).md
+- D'arktanyan (Uber Rare Cat).md
+- D'artanyan (Uber Rare Cat).md
+- E. Honda (Uber Rare Cat).md
+- Elder Mask Doron (Special Cat).md
+- Express Cat (Super Rare Cat).md
+- Floral Kalisa (Uber Rare Cat).md
+- Food Stall Cat (Rare Cat).md
+- Fuma Kotaro (Uber Rare Cat).md
+- Ganglion (Uber Rare Cat).md
+- Giraffe Unit-01 (Rare Cat).md
+- Hajime Saito (Uber Rare Cat).md
+- HAPPI (Rare Cat).md
+- Happosai (Super Rare Cat).md
+- Hare of Inaba (Uber Rare Cat).md
+- Hayabusa (Uber Rare Cat).md
+- Idi_N (Special Cat).md
+- Issun Boshi (Uber Rare Cat).md
+- Iz the Dancer (Uber Rare Cat).md
+- Iz the Dancer of Grief (Uber Rare Cat).md
+- Kaioh Cat (Special Cat).md
+- Kalisa (Uber Rare Cat).md
+- Kerihime (Special Cat).md
+- Kirin Cat (Special Cat).md
+- Knuckles (Uber Rare Cat).md
+- Koi Cat (Rare Cat).md
+- Kyojuro Rengoku (Uber Rare Cat).md
+- Legeluga (Legend Rare Cat).md
+- Li'l Cow Cat (Special Cat).md
+- Li'l Valkyrie (Uber Rare Cat).md
+- Li'l Valkyrie Dark (Uber Rare Cat).md
+- Li'l Yahiko (Super Rare Cat).md
+- Lumina (Legend Rare Cat).md
+- Masked Yulala (Special Cat).md
+- Mecha-Bun (Special Cat).md
+- Merc (Special Cat).md
+- Mighty Sphinx Korps (Uber Rare Cat).md
+- Mightycat (Rare Cat).md
+- Momotaro (Uber Rare Cat).md
+- Mr. (Special Cat).md
+- Paperboy Cat (Rare Cat).md
+- Prince Yamato (Rare Cat).md
+- Prisoner Cat (Special Cat).md
+- Saber (Uber Rare Cat).md
+- Sanada Yukimura (Uber Rare Cat).md
+- Satanmaria (Uber Rare Cat).md
+- Shadow (Uber Rare Cat).md
+- Snow Angel Twinstars (Uber Rare Cat).md
+- Sonic (Uber Rare Cat).md
+- Superfeline (Normal Cat).md
+- Swimmer Cat (Super Rare Cat).md
+- Thunder Jack (Uber Rare Cat).md
+- Tomboy Lion Cat (Special Cat).md
+- Tropical Kalisa (Uber Rare Cat).md
+- Twinstars (Uber Rare Cat).md
+- Valkyrie Cat (Special Cat).md
+- Victorious Skanda (Uber Rare Cat).md
+- Wrathful Poseidon (Uber Rare Cat).md

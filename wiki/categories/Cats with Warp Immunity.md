@@ -1,0 +1,74 @@
+# Category: Cats with Warp Immunity (70 articles)
+
+Files in wiki/articles/:
+
+- Aer (Uber Rare Cat).md
+- Ancient Egg_ N000 (Special Cat).md
+- Ancient Egg_ N112 (Rare Cat).md
+- Bakery Cat (Rare Cat).md
+- Bebe (Uber Rare Cat).md
+- Bliza (Uber Rare Cat).md
+- Bondage Cat (Special Cat).md
+- Bora (Uber Rare Cat).md
+- Cammy (Uber Rare Cat).md
+- Catman (Uber Rare Cat).md
+- Curling Cat (Rare Cat).md
+- D'arktanyan (Uber Rare Cat).md
+- D'artanyan (Uber Rare Cat).md
+- Dogumaru (Special Cat).md
+- Elder Mask Doron (Special Cat).md
+- Empress Chronos (Uber Rare Cat).md
+- Fencer Cat (Super Rare Cat).md
+- Frosty Kai (Uber Rare Cat).md
+- Gacha Cat (Special Cat).md
+- Glass Cat (Rare Cat).md
+- Goddess of Light Sirius (Uber Rare Cat).md
+- Hades the Punisher (Uber Rare Cat).md
+- Hell Warden Emma (Uber Rare Cat).md
+- Heracrist (Uber Rare Cat).md
+- Hip Hop Cat (Super Rare Cat).md
+- HUGE HERMIT (Uber Rare Cat).md
+- Iz the Dancer of Grief (Uber Rare Cat).md
+- Kaoru Hanayama (Uber Rare Cat).md
+- Kasli the Bane (Uber Rare Cat).md
+- Komori (Uber Rare Cat).md
+- Kung Fu Cat X (Rare Cat).md
+- Lasvoss (Uber Rare Cat).md
+- Legeluga (Legend Rare Cat).md
+- Li'l Sakonji Urokodaki (Super Rare Cat).md
+- Li'l Valkyrie (Uber Rare Cat).md
+- Lone Cat and Kitten (Rare Cat).md
+- Lone Moon Lunos (Uber Rare Cat).md
+- Lost World Yuki (Uber Rare Cat).md
+- Lumina (Legend Rare Cat).md
+- M. Bison (Uber Rare Cat).md
+- Madam Bride (Rare Cat).md
+- Mamoluga (Uber Rare Cat).md
+- Master of Selection Darvin (Special Cat).md
+- Mech Patrol Axel (Uber Rare Cat).md
+- Miter Saw Cat (Super Rare Cat).md
+- Mizli (Uber Rare Cat).md
+- Mr. (Special Cat).md
+- Night Beach Lilin (Uber Rare Cat).md
+- Nobiluga (Uber Rare Cat).md
+- Ritsuko Akagi (Super Rare Cat).md
+- Rover Cat (Rare Cat).md
+- Saber the Cat (Special Cat).md
+- Skirt Cat (Special Cat).md
+- Sonic Cat (Rare Cat).md
+- Sports Day Cat (Rare Cat).md
+- Stealth Cat (Special Cat).md
+- Stone Cat (Rare Cat).md
+- Super Zeus (Uber Rare Cat).md
+- Surfer Cat (Super Rare Cat).md
+- Tekachi (Uber Rare Cat).md
+- The 9th Angel (Uber Rare Cat).md
+- The White Rabbit (Uber Rare Cat).md
+- Trixi the Merc (Uber Rare Cat).md
+- U.F.O. Cat (Rare Cat).md
+- Voli (Uber Rare Cat).md
+- Wafer Cat (Special Cat).md
+- Warlock and Pierre (Uber Rare Cat).md
+- Wushu Cat (Rare Cat).md
+- Yamii (Uber Rare Cat).md
+- Yuletide Nurse (Uber Rare Cat).md

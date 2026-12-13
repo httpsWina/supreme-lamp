@@ -1,0 +1,138 @@
+# Category: Multi-Hit Cats (134 articles)
+
+Files in wiki/articles/:
+
+- Adventurer Kanna (Uber Rare Cat).md
+- Agent Staal (Uber Rare Cat).md
+- Akio Yabe (Rare Cat).md
+- Akuma (Legend Rare Cat).md
+- Amakusa Shiro (Uber Rare Cat).md
+- Ancient Egg_ N000 (Special Cat).md
+- Ancient Egg_ N105 (Rare Cat).md
+- Bahamut Cat (Special Cat).md
+- Bebe (Uber Rare Cat).md
+- Betrothed Balaluga (Uber Rare Cat).md
+- Bliza (Uber Rare Cat).md
+- Blue Shinobi (Special Cat).md
+- C. Honda (Super Rare Cat).md
+- Cat God the Great (Special Cat).md
+- Cat Godzilla (Rare Cat).md
+- Cat Kart R (Rare Cat).md
+- Child of Destiny Phono (Uber Rare Cat).md
+- Chronos the Bride (Uber Rare Cat).md
+- Chun-Li (Uber Rare Cat).md
+- Chun-Li Cat (Special Cat).md
+- Coastal Explorer Kanna (Uber Rare Cat).md
+- Cossack Cat (Rare Cat).md
+- Count Yukimura (Uber Rare Cat).md
+- Crazed Moneko (Special Cat).md
+- Daybreaker Izanagi (Legend Rare Cat).md
+- Delinquent Cat (Super Rare Cat).md
+- Dhalsim (Uber Rare Cat).md
+- Dioramos (Uber Rare Cat).md
+- Dom Cat (Special Cat).md
+- Drumcorps Cat (Rare Cat).md
+- Dynasaurus Cat (Uber Rare Cat).md
+- Elder Beast Naala (Special Cat).md
+- Emilia & Cat (Rare Cat).md
+- Empress Chronos (Uber Rare Cat).md
+- Eternis the Voyager (Uber Rare Cat).md
+- EVA Unit-08 (Uber Rare Cat).md
+- EVA Unit-13 (Uber Rare Cat).md
+- Fiendish Nero (Super Rare Cat).md
+- First-Love Myrcia (Uber Rare Cat).md
+- Fuma Kotaro (Uber Rare Cat).md
+- Gaia the Creator (Legend Rare Cat).md
+- Gilgamesh (Uber Rare Cat).md
+- Giyu Tomioka (Uber Rare Cat).md
+- Goddess of Light Sirius (Uber Rare Cat).md
+- Good-Luck Ebisu (Super Rare Cat).md
+- Graveflower Verbena (Uber Rare Cat).md
+- Guile (Uber Rare Cat).md
+- Hades the Punisher (Uber Rare Cat).md
+- Hanasaka Cat (Uber Rare Cat).md
+- Hatsune Miku_ MM2020 Osaka (Uber Rare Cat).md
+- Hatsune Miku_ MM2020 Tokyo (Uber Rare Cat).md
+- Hell Warden Emma (Uber Rare Cat).md
+- Herme (Uber Rare Cat).md
+- Hermit Cat (Special Cat).md
+- High School Kingpin Riki (Uber Rare Cat).md
+- Hijiri Rokudo (Super Rare Cat).md
+- Illyasviel (Uber Rare Cat).md
+- Iz the Dancer (Uber Rare Cat).md
+- Iz the Dancer of Grief (Uber Rare Cat).md
+- Izanami of Dusk (Legend Rare Cat).md
+- Jagando Jr. (Special Cat).md
+- Jamie Cat (Super Rare Cat).md
+- Jungle Gourmet Tomoe (Uber Rare Cat).md
+- Juri (Uber Rare Cat).md
+- Kasa Jizo (Uber Rare Cat).md
+- Kasli the Scourge (Uber Rare Cat).md
+- Ken (Uber Rare Cat).md
+- King of Doom Phono (Uber Rare Cat).md
+- Kintaro (Uber Rare Cat).md
+- Knuckles (Uber Rare Cat).md
+- Kung Fu Cat (Special Cat).md
+- Kung Fu Cat X (Rare Cat).md
+- Kunio-kun (Uber Rare Cat).md
+- Kuromi (Special Cat).md
+- Kyosaka Nanaho (Legend Rare Cat).md
+- Li'l Shirou (Rare Cat).md
+- M. Bison (Uber Rare Cat).md
+- Madam Bride (Rare Cat).md
+- Maize Cat (Rare Cat).md
+- Master of Selection Darvin (Special Cat).md
+- Mech Patrol Axel (Uber Rare Cat).md
+- Mighty Carrowsell (Uber Rare Cat).md
+- Mighty Thermae D-Lux (Uber Rare Cat).md
+- Moonshade Kaworu (Legend Rare Cat).md
+- Mummy Sumo (Super Rare Cat).md
+- Musashi Miyamoto (Legend Rare Cat).md
+- Myrcia (Uber Rare Cat).md
+- Natsu Mikan (PC Uber Rare Cat).md
+- Nezuko Kamado (Uber Rare Cat).md
+- Ninja Cat (Special Cat).md
+- Ninja Girl Tomoe (Uber Rare Cat).md
+- Nobiluga (Uber Rare Cat).md
+- Nymph Cat (Super Rare Cat).md
+- Papaluga (Uber Rare Cat).md
+- Paperboy Cat (Rare Cat).md
+- Piledriver Cat (Super Rare Cat).md
+- Pokota (Rare Cat).md
+- Queen Reika (Uber Rare Cat).md
+- Ranma Cat (M) (Rare Cat).md
+- Ranma Saotome (M) (Uber Rare Cat).md
+- Reaper (Super Rare Cat).md
+- Rich Cat III (Super Rare Cat).md
+- Ryuichi (Uber Rare Cat).md
+- Sakura (Uber Rare Cat).md
+- Sanada Yukimura (Uber Rare Cat).md
+- Sea Maiden Ruri (Uber Rare Cat).md
+- Shampoo (Cat) (Uber Rare Cat).md
+- Shinji & Cat (Rare Cat).md
+- Shinobu Kocho (Uber Rare Cat).md
+- Shirou Emiya (Uber Rare Cat).md
+- Snow Angel Twinstars (Uber Rare Cat).md
+- Sojiro Seta (Uber Rare Cat).md
+- SOL DAE ROKKER (Uber Rare Cat).md
+- Sorceress Sidmi (Uber Rare Cat).md
+- Spectral Goth Vega (Uber Rare Cat).md
+- Sumo Cat (Special Cat).md
+- The White Rabbit (Uber Rare Cat).md
+- Thunder Jack (Uber Rare Cat).md
+- Thundia (Uber Rare Cat).md
+- Titi (Special Cat).md
+- Trickster Himeyuri (Uber Rare Cat).md
+- Trixi the Merc (Uber Rare Cat).md
+- Twinstars (Uber Rare Cat).md
+- Vacation Queen (Rare Cat).md
+- Vega Cat (Rare Cat).md
+- Voli (Uber Rare Cat).md
+- Welterweight Cat (Rare Cat).md
+- White Knight Cyclops (Uber Rare Cat).md
+- Wolfchild Deale (Uber Rare Cat).md
+- Wonder MOMOCO (Legend Rare Cat).md
+- Wushu Cat (Rare Cat).md
+- Yamii (Uber Rare Cat).md
+- Years-End Neneko (Super Rare Cat).md
+- Zangief (Uber Rare Cat).md

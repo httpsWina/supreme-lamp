@@ -1,0 +1,108 @@
+# Category: Cats with Wave Immunity (104 articles)
+
+Files in wiki/articles/:
+
+- Akechi Mitsuhide (Uber Rare Cat).md
+- Akira (Uber Rare Cat).md
+- Akuma Giraffe (Rare Cat).md
+- Ancient Egg_ N005 (Special Cat).md
+- Ancient Egg_ N106 (Rare Cat).md
+- Ancient Egg_ N110 (Rare Cat).md
+- Anubis the Protector (Uber Rare Cat).md
+- Archer (Uber Rare Cat).md
+- Archer the Cat (Rare Cat).md
+- Baby Gao (Uber Rare Cat).md
+- Baby Garu (Uber Rare Cat).md
+- Blooming Kamukura (Uber Rare Cat).md
+- Brainwashed Bird Cat (Super Rare Cat).md
+- Brainwashed Lizard Cat (Super Rare Cat).md
+- Calligraphy Cat (Rare Cat).md
+- Carpenter Cat (Rare Cat).md
+- Cat Clan Heroes (Uber Rare Cat).md
+- Cat Machine (Uber Rare Cat).md
+- Cat Tengu (Uber Rare Cat).md
+- Child of Destiny Phono (Uber Rare Cat).md
+- Cossack Cat (Rare Cat).md
+- Curling Cat (Rare Cat).md
+- Cutter Cat (Super Rare Cat).md
+- D'arktanyan (Uber Rare Cat).md
+- D'artanyan (Uber Rare Cat).md
+- Dark Aegis Garu (Uber Rare Cat).md
+- Dark Mitama (Uber Rare Cat).md
+- Daybreaker Izanagi (Legend Rare Cat).md
+- Detective Vigler (Uber Rare Cat).md
+- Elder Beast Naala (Special Cat).md
+- Elder Mask Doron (Special Cat).md
+- Eyewaltz (Uber Rare Cat).md
+- Glass Cat (Rare Cat).md
+- Gold Cat (Super Rare Cat).md
+- Gravi (Uber Rare Cat).md
+- Gudetama Cat (Special Cat).md
+- Gunduros (Uber Rare Cat).md
+- Hatsuyume Mikan (PC Uber Rare Cat).md
+- Hevijak the Wicked (Uber Rare Cat).md
+- HMS Princess (Uber Rare Cat).md
+- Issun Boushi (PC Uber Rare Cat).md
+- Iz the Dancer (Uber Rare Cat).md
+- Iz the Dancer of Grief (Uber Rare Cat).md
+- Jungle Gourmet Tomoe (Uber Rare Cat).md
+- Juri (Uber Rare Cat).md
+- Kalisa (Uber Rare Cat).md
+- Kasli the Bane (Uber Rare Cat).md
+- Kasli the Scourge (Uber Rare Cat).md
+- Keiji Claus (Uber Rare Cat).md
+- King of Doom Phono (Uber Rare Cat).md
+- Knuckles (Uber Rare Cat).md
+- Koneko (Uber Rare Cat).md
+- Kubiluga (Uber Rare Cat).md
+- Kung Fu Cat (Special Cat).md
+- Lasvoss (Uber Rare Cat).md
+- Legeluga (Legend Rare Cat).md
+- Li'l Cat (Special Cat).md
+- Li'l Cow Cat (Special Cat).md
+- Li'l Prisoner Cat (Special Cat).md
+- Li'l Valkyrie (Uber Rare Cat).md
+- Li'l Valkyrie Dark (Uber Rare Cat).md
+- Lifeguard Cats (Super Rare Cat).md
+- Madoka Cat & Homura (Uber Rare Cat).md
+- Maeda Keiji (Uber Rare Cat).md
+- Makoto Shishio (Uber Rare Cat).md
+- Mass Production EVA (Uber Rare Cat).md
+- Midsummer Rabbit (Uber Rare Cat).md
+- Miko Mitama (Uber Rare Cat).md
+- Miyabi Oyama (Uber Rare Cat).md
+- Miyamoku Musashi (Special Cat).md
+- Momotaro (Uber Rare Cat).md
+- Moonshade Kaworu (Legend Rare Cat).md
+- Natsu Mikan (PC Uber Rare Cat).md
+- Nobiluga (Uber Rare Cat).md
+- Nuclear Dragon King Berius (PC Uber Rare Cat).md
+- Onmyoji Cat (Rare Cat).md
+- Pirate Cat (Rare Cat).md
+- Pumpkin Sodom (Uber Rare Cat).md
+- Rabbit Satoru (Uber Rare Cat).md
+- Ranma Saotome (Leotard) (Uber Rare Cat).md
+- Retsu Kaioh (Uber Rare Cat).md
+- Rugby Cat (Rare Cat).md
+- Saber the Cat (Special Cat).md
+- Sagat Cat (Rare Cat).md
+- Sakura Matou (Uber Rare Cat).md
+- Sakura Sonic (Uber Rare Cat).md
+- Satanmaria (Uber Rare Cat).md
+- Sea Serpent Daliasan (Uber Rare Cat).md
+- Seaside Pegasa (Uber Rare Cat).md
+- Shadow Gao (Uber Rare Cat).md
+- Splendid Ganesha (Uber Rare Cat).md
+- Springtime Kenshin (Uber Rare Cat).md
+- Stilts Cat (Rare Cat).md
+- Stone Cat (Rare Cat).md
+- Terun (Uber Rare Cat).md
+- The Amazing Catman (Uber Rare Cat).md
+- Togeluga (Uber Rare Cat).md
+- Type-Monshiro (PC Uber Rare Cat).md
+- Vars (Uber Rare Cat).md
+- Wafer Cat (Special Cat).md
+- Warlock and Pierre (Uber Rare Cat).md
+- White Knight Cyclops (Uber Rare Cat).md
+- Wolfchild Deale (Uber Rare Cat).md
+- Wonder MOMOCO (Legend Rare Cat).md

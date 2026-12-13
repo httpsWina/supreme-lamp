@@ -1,0 +1,41 @@
+# Category: Stages with Base Barriers (37 articles)
+
+Files in wiki/articles/:
+
+- A.K.A. Miles Prower.md
+- Age of Havoc.md
+- Aoshi Shinomori Strikes!_Oniwaban Group Lv.1~20.md
+- Aqua Saint Climax (Brutal).md
+- Aqua Saint II (Merciless).md
+- Be Bee Queen (Merciless).md
+- Dark Clouds Rising.md
+- Decaying Town.md
+- Despot's Ambition (Merciless).md
+- Feathergeddon I (Merciless).md
+- Feathergeddon II (Merciless).md
+- Feathergeddon III (Merciless).md
+- Feathergeddon_ Swan Song (Brutal).md
+- High-Flying Partner.md
+- Hot-Headed Echidna.md
+- I Disavow You Entirely.md
+- Immeasurable Power.md
+- Impending Calamity.md
+- Journey to Talent (Bahamut Cat).md
+- Journey to Talent (Valkyrie Cat).md
+- King of the Beasts I (Deadly).md
+- King of the Beasts II (Merciless).md
+- King of the Beasts III (Merciless).md
+- King of the Beasts_ Final Bout (Brutal).md
+- Leave Treasure Hunting to Me!.md
+- Master Emerald's Protector.md
+- Professional Babbler (Merciless).md
+- Radical Highway_Chaos Control Lv.1~20.md
+- Revival of Origin_Invasion.md
+- Round 1 (Plus One_ Special).md
+- Round 2 (Plus One_ Special).md
+- Round 2 (Plus One_ Uber).md
+- Round 5 (Plus One_ Uber).md
+- Sonic's Dependable Pal.md
+- The Cats Allied.md
+- The Commodore Demands a Decision (Merciless).md
+- The Face of God_Invasion.md

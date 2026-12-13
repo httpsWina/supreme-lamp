@@ -1,0 +1,52 @@
+# Category: Dark Enemies (48 articles)
+
+Files in wiki/articles/:
+
+- Akuma (Enemy).md
+- Assassin Bear.md
+- Bakoo.md
+- Bears Be Back.md
+- Black Marmod.md
+- Black Slug.md
+- Bun Bun Black.md
+- Casaurian Darkjo.md
+- Chocolate Doge.md
+- Commander Hannya.md
+- Countess Koryessa.md
+- Crocodylidae Kurocroc.md
+- Dark Cyclone.md
+- Dark Dober.md
+- Dark Lazer (Enemy).md
+- Dark Otter.md
+- Dark Wind.md
+- Darkmadillo.md
+- Director Kurosawah.md
+- Doge Dark.md
+- Dragon League Swordsman (Enemy).md
+- Dragon League Witch (Enemy).md
+- Gory Dark.md
+- Gory Groom.md
+- High Countess Koryessa.md
+- Killer Cat (Enemy).md
+- Killer Cowbird Cat (Enemy).md
+- Killer Gross Cat (Enemy).md
+- Killer Tank Cat (Enemy).md
+- Le'Grim.md
+- Le'noir.md
+- Lucky Dags.md
+- Madam Peng.md
+- Masked Okame.md
+- Mystery Snowmound.md
+- Nazousagi (Enemy).md
+- Perry Duche.md
+- Poultrio.md
+- Prof. Owlbrowley.md
+- Ragin' Gory.md
+- Razorback.md
+- Samurai Doggy.md
+- Selena.md
+- Shadow (Enemy).md
+- Shadow Boxer K.md
+- Tackey.md
+- True Assassin (Enemy).md
+- Two Can.md

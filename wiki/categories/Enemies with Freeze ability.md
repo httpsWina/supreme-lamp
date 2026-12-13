@@ -1,0 +1,72 @@
+# Category: Enemies with Freeze ability (68 articles)
+
+Files in wiki/articles/:
+
+- Ackey.md
+- Aoshi Shinomori (Enemy).md
+- Bakoo.md
+- Baron Seal.md
+- Bears Be Back.md
+- Cerberus Kids.md
+- Chickful A.md
+- Commander Hannya.md
+- Crazed Axe Cat (Enemy).md
+- CTO Seal.md
+- Dark Emperor Santa.md
+- Death Angel Z-Onel.md
+- Deathshund.md
+- Dogenstein.md
+- Emilia & Doge.md
+- Enmu.md
+- Evil Emperor Cat.md
+- Freeze Dummy (Enemy Base).md
+- Fuu (Enemy).md
+- Gentleman Bros. (Enemy).md
+- Gigahaniwan.md
+- Gold Hippoe.md
+- Golem Sunfish.md
+- Guard Doge.md
+- Guard Emperor Nyandam.md
+- Gude-Doge Machine.md
+- Haniwanwan.md
+- Head Rococo (Enemy).md
+- Healer Cat.md
+- Henry.md
+- Holy Valkyrie Cat (Enemy).md
+- I.M. Phace.md
+- Idol Mihara & Cat (Enemy).md
+- Infernal Pegasus Deonil.md
+- Juri (Enemy).md
+- Karin Nekozuka (Enemy).md
+- Large White Ball.md
+- Li'l Dark Cat (Enemy).md
+- Maawth.md
+- Madam Peng.md
+- Manager Cat & Clerk Cat (Enemy).md
+- Manic Dark Cat (Enemy).md
+- Marquis Clionius.md
+- Mass Production EVA (Enemy).md
+- Misa Ono & Doge.md
+- Mukyakin (Enemy).md
+- Nyamusu (Enemy).md
+- Nyanko Village Cat (Enemy).md
+- Omens.md
+- Parasol Base (Enemy Base).md
+- Possessed King Doge.md
+- Prof. Owlbrowley.md
+- Redhead Muscled Yuki Cat (Enemy).md
+- Retsu Kaioh (Enemy).md
+- Revolutionary Nobunaga.md
+- Rider (Enemy).md
+- Ritual Drum Doge.md
+- Sage of Mind Soractes.md
+- Sakura Miku (Enemy).md
+- Seijuro Hiko (Enemy).md
+- Suidae Piggicus.md
+- Sunrise Doge.md
+- THE FOLIVOREAN.md
+- Ultima Beast Naala.md
+- Unit-13's False Evolution.md
+- Wicked Face.md
+- Yakuza Vampire (Enemy).md
+- Zir Zeal.md

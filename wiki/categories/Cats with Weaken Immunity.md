@@ -1,0 +1,83 @@
+# Category: Cats with Weaken Immunity (79 articles)
+
+Files in wiki/articles/:
+
+- Akane Tendo (Uber Rare Cat).md
+- Akira (Uber Rare Cat).md
+- Ancient Egg_ N000 (Special Cat).md
+- Ancient Egg_ N112 (Rare Cat).md
+- Anji Yukyuzan (Uber Rare Cat).md
+- Black Zeus (Legend Rare Cat).md
+- Brainwashed Titan Cat (Super Rare Cat).md
+- Cat Tengu (Uber Rare Cat).md
+- Cats in a Box (Special Cat).md
+- Curling Cat (Rare Cat).md
+- Cutter Cat (Super Rare Cat).md
+- Dark Mitama (Uber Rare Cat).md
+- Dom Cat (Special Cat).md
+- Elder Mask Doron (Special Cat).md
+- Eyewaltz (Uber Rare Cat).md
+- Ganglion (Uber Rare Cat).md
+- Giga-Nyan Rex (Uber Rare Cat).md
+- Glass Cat (Rare Cat).md
+- Goddess of Light Sirius (Uber Rare Cat).md
+- Hare of Inaba (Uber Rare Cat).md
+- Hattori Hanzo (Uber Rare Cat).md
+- HMS Princess (Uber Rare Cat).md
+- Iz the Dancer (Uber Rare Cat).md
+- Iz the Dancer of Grief (Uber Rare Cat).md
+- Juri (Uber Rare Cat).md
+- Kalisa (Uber Rare Cat).md
+- Kaoru Hanayama (Uber Rare Cat).md
+- Kasli the Bane (Uber Rare Cat).md
+- Kasli the Scourge (Uber Rare Cat).md
+- Knuckles (Uber Rare Cat).md
+- Kung Fu Cat (Special Cat).md
+- Kung Fu Cat X (Rare Cat).md
+- Kuu (Uber Rare Cat).md
+- Kyojuro Rengoku (Uber Rare Cat).md
+- Kyoko Sakura (Uber Rare Cat).md
+- Lasvoss (Uber Rare Cat).md
+- Legeluga (Legend Rare Cat).md
+- Lesser Demon Cat (Uber Rare Cat).md
+- Li'l Titan Cat (Special Cat).md
+- Li'l Valkyrie (Uber Rare Cat).md
+- Lilin (Uber Rare Cat).md
+- Lone Cat and Kitten (Rare Cat).md
+- Mighty Aethur Ltd. (Uber Rare Cat).md
+- Miko Mitama (Uber Rare Cat).md
+- Musashi Miyamoto (Legend Rare Cat).md
+- Music Fest Thundia (Uber Rare Cat).md
+- Mystery Girl Yuki (Uber Rare Cat).md
+- Nobiluga (Uber Rare Cat).md
+- Pai-Pai (Uber Rare Cat).md
+- Panties Cat (Special Cat).md
+- Phantom Cat (Rare Cat).md
+- Principal Cat (Special Cat).md
+- Raclesa (Uber Rare Cat).md
+- Rei Ayanami (Super Rare Cat).md
+- Ritsuko Akagi (Super Rare Cat).md
+- Rover Cat (Rare Cat).md
+- Saber the Cat (Special Cat).md
+- Sakura Sonic (Uber Rare Cat).md
+- Salon Cat (Rare Cat).md
+- Sarukani (Uber Rare Cat).md
+- Sea Serpent Daliasan (Uber Rare Cat).md
+- Seijuro Hiko (Legend Rare Cat).md
+- Sodom (Uber Rare Cat).md
+- Sorceress Sidmi (Uber Rare Cat).md
+- Springtime Kenshin (Uber Rare Cat).md
+- Squire Luno (Uber Rare Cat).md
+- Stealth Cat (Special Cat).md
+- Stone Cat (Rare Cat).md
+- Super Zeus (Uber Rare Cat).md
+- Tecoluga (Uber Rare Cat).md
+- Terun (Uber Rare Cat).md
+- Thunder Jack (Uber Rare Cat).md
+- Thundia (Uber Rare Cat).md
+- Twinstars (Uber Rare Cat).md
+- Urashima Taro (Uber Rare Cat).md
+- Viking Cat (Rare Cat).md
+- Wafer Cat (Special Cat).md
+- Warlock and Pierre (Uber Rare Cat).md
+- Wolfchild Deale (Uber Rare Cat).md
